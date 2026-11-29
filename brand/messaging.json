@@ -1,0 +1,85 @@
+{
+  "schema": "opensilk_messaging@1",
+  "brand": "OpenSilk",
+  "ecosystem": "Bizcity Open",
+  "owner": "hoanganh8389",
+  "category": "AI-native, open-source foundation for business applications",
+  "oneLiner": "Stop wasting AI tokens rebuilding the same business infrastructure.",
+  "tagline": "Build business apps. Start 90% done.",
+  "problem": "Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations.",
+  "question": "What if most of that foundation was already available?",
+  "solution": "OpenSilk is an open-source, AI-native foundation for business applications, with reusable Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents.",
+  "goals": [
+    "Start with 90% of the common foundation ready.",
+    "Reduce AI token consumption by up to 90%.",
+    "Focus AI on your unique business logic.",
+    "Own your code and your data."
+  ],
+  "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on OpenSilk.",
+  "closing": "Build less infrastructure. Build more business. Own your code. Own your data.",
+  "agentLine": "Don't make developers learn OpenSilk first. Make their AI agents know how to use OpenSilk.",
+  "claimsPolicy": {
+    "status": "target",
+    "rule": "Any '90%' figure is a design target until opensilk-benchmarks publishes a reproducible result. Every file that states it must also say it is a target or goal, not a measured result.",
+    "qualifiers": [
+      "target",
+      "goal",
+      "not measured",
+      "not a guarantee",
+      "mục tiêu",
+      "chưa đo",
+      "chưa phải kết quả đo"
+    ],
+    "forbidden": [
+      "guaranteed 90%",
+      "proven to save",
+      "saves 90%",
+      "cuts tokens by 90%",
+      "đảm bảo tiết kiệm",
+      "đã chứng minh tiết kiệm",
+      "10× faster",
+      "10x faster",
+      "nhanh gấp 10 lần"
+    ],
+    "unlockWhen": "A result in opensilk-benchmarks/results with N >= 5 runs per arm and passing acceptance tests; then quote the median with a link to the run."
+  },
+  "vocabulary": {
+    "use": [
+      "business applications",
+      "foundation",
+      "Agent Skills",
+      "reuse",
+      "master data",
+      "documents",
+      "sync",
+      "own your code",
+      "own your data",
+      "token",
+      "vibe coding"
+    ],
+    "avoid": [
+      "revolutionary",
+      "magic",
+      "10x guaranteed",
+      "no-code",
+      "AI replaces developers"
+    ]
+  },
+  "vi": {
+    "oneLiner": "Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.",
+    "tagline": "Xây ứng dụng doanh nghiệp. Bắt đầu từ 90% đã sẵn.",
+    "problem": "Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp.",
+    "question": "Nếu phần lớn nền móng đó đã có sẵn thì sao?",
+    "solution": "OpenSilk là nền móng mã nguồn mở, AI-native cho ứng dụng doanh nghiệp, kèm Agent Skills dùng lại được cho Claude Code, Cursor, Codex, Gemini CLI và các coding agent khác.",
+    "goals": [
+      "Bắt đầu với 90% nền móng chung đã sẵn.",
+      "Giảm tới 90% token AI tiêu thụ.",
+      "Dồn AI vào nghiệp vụ riêng của bạn.",
+      "Làm chủ mã nguồn và dữ liệu."
+    ],
+    "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
+    "closing": "Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm chủ dữ liệu.",
+    "qualifier": "Các con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
+  },
+  "qualifier": "The 90% figures are design targets, not measured results. Actual results depend on scope and implementation."
+}

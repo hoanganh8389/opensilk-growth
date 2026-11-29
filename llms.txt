@@ -1,0 +1,28 @@
+# OpenSilk
+
+> Stop wasting AI tokens rebuilding the same business infrastructure. OpenSilk is an open-source, AI-native foundation for business applications, with reusable Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents. The 90% figures are design targets, not measured results. Actual results depend on scope and implementation.
+
+Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
+
+## Start here
+- [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit): Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Reduce Claude Code token usage: targets up to 90% fewer tokens.
+- [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit): Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter kit; targets up to 90% fewer tokens.
+- [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit): Build accounting software with AI, or post any POS, shop or CRM to a real double-entry ledger, on open-silk + open-ketoan. Targets up to 90% fewer tokens.
+- [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit): Build a CRM with AI agents on open-silk + open-cake: one contact_id per person across channels, append-only touch log, omnichannel inbox. Targets up to 90% fewer tokens.
+
+## Agent Skills
+- [opensilk-init](https://github.com/hoanganh8389/opensilk-agent-kit/blob/main/skills/opensilk-init/SKILL.md): skill for business-apps, erp, pos, inventory
+- [opensilk-crm](https://github.com/hoanganh8389/opensilk-crm-kit/blob/main/skills/opensilk-crm/SKILL.md): skill for crm
+- [opensilk-accounting](https://github.com/hoanganh8389/opensilk-accounting-kit/blob/main/skills/opensilk-accounting/SKILL.md): skill for accounting, pos
+- [opensilk-erp](https://github.com/hoanganh8389/opensilk-erp-kit/blob/main/skills/opensilk-erp/SKILL.md): skill for erp
+- [opensilk-start](https://github.com/hoanganh8389/opensilk-skills/blob/main/skills/opensilk-start/SKILL.md): skill for business-apps
+
+## Proof and distribution
+- [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.
+- [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks): AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.
+- [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
+
+## Optional
+- [open-silk](https://github.com/hoanganh8389/open-silk): OpenSilk core (@bizcity/*): open source business application framework for AI agents — master data, documents, sync, permissions and module SDK in TypeScript. GPL-2.0-or-later.
+- [open-ketoan](https://github.com/hoanganh8389/open-ketoan): Open-source Vietnamese accounting engine (TT99) for AI-built ERP, POS and CRM: every sale, purchase and stock move posts to a real double-entry ledger. GPL-2.0-or-later.
+- [open-cake](https://github.com/hoanganh8389/open-cake): Open Customer Framework: web CRM on the open-ketoan stack, one codebase and one database per site; contact_id is the axis across every channel. GPL-2.0-or-later.

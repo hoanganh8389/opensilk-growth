@@ -1,0 +1,57 @@
+name: Ecosystem
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 2 * * 1' # Monday 02:00 UTC: weekly audit of every registered repo
+  workflow_dispatch:
+    inputs:
+      sync-metadata:
+        description: Push registry description/topics to GitHub (needs secret OPENSILK_ADMIN_TOKEN)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  self:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: node automation/generate-sitemap/run.mjs --check
+      - run: node automation/validate-skills/run.mjs
+      - run: node automation/audit-readme/run.mjs --repo opensilk-growth --dir .
+
+  ecosystem:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit every registered repo on GitHub
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node automation/audit-readme/run.mjs --all --report reports/seo-audit.md || true
+      - name: Discover unregistered repos
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node automation/discover-repositories/run.mjs
+      - name: Sync description and topics
+        if: inputs.sync-metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.OPENSILK_ADMIN_TOKEN }}
+        run: node automation/sync-metadata/run.mjs --all --apply
+      - run: cat reports/seo-audit.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seo-audit
+          path: reports/seo-audit.md

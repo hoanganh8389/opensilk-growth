@@ -1,0 +1,22 @@
+{
+  "name": "opensilk-growth",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and SEO / AI-search audits.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "audit": "node automation/audit-readme/run.mjs --all --root .. --report reports/seo-audit.md",
+    "audit:remote": "node automation/audit-readme/run.mjs --all --report reports/seo-audit.md",
+    "blocks": "node automation/readme-blocks/run.mjs",
+    "sync": "node automation/sync-metadata/run.mjs --all",
+    "discover": "node automation/discover-repositories/run.mjs",
+    "skills": "node automation/validate-skills/run.mjs && node automation/validate-skills/run.mjs --mirrors --root ..",
+    "sitemap": "node automation/generate-sitemap/run.mjs",
+    "visibility": "node automation/measure-ai-visibility/run.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

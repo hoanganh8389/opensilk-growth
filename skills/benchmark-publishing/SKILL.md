@@ -1,0 +1,21 @@
+---
+name: benchmark-publishing
+description: Turn an opensilk-benchmarks run into a public claim - check the run is valid, update BENCHMARKS.md, and decide whether the 90% target wording may change. Use when a benchmark result lands, when someone wants to quote a token-saving number, or when editing claimsPolicy in brand/messaging.json.
+---
+
+# Publishing benchmark results
+
+The only source of numbers is `opensilk-benchmarks`. Its `METHODOLOGY.md` defines a valid run.
+
+## Gate (all must hold)
+
+- Same task spec, model, agent version and acceptance checks in both arms (baseline from scratch vs OpenSilk kit).
+- N ≥ 5 runs per arm; acceptance passes in every counted run; failed runs are reported, not dropped.
+- Token totals come from `tools/tokens.mjs` over the raw transcripts, never typed by hand.
+- Result JSON is in `results/` and `npm run report` regenerated `BENCHMARKS.md`.
+
+## Then
+
+1. Quote the **median** with task, model and link, e.g. "On task `crm-contacts`, median tokens were 71% lower (N=5, <model>) — [run](…)". Never generalize one task to "90% for every app".
+2. Until a task supports it, keep the 90% wording as a target. If results contradict the target, say so in BENCHMARKS.md.
+3. If the claims policy changes, edit `brand/messaging.json` `claimsPolicy`, regenerate README blocks in every repo (`npm run blocks -- --repo <name> --dir <path> --write`) and re-run the audit.

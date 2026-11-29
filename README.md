@@ -1,0 +1,98 @@
+# OpenSilk Growth
+
+**English** · [Tiếng Việt](README.vi.md)
+
+<!-- opensilk:value:start -->
+> **Stop wasting AI tokens rebuilding the same business infrastructure.**
+>
+> Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
+>
+> - Start with 90% of the common foundation ready.
+> - Reduce AI token consumption by up to 90%.
+> - Focus AI on your unique business logic.
+> - Own your code and your data.
+>
+> <sub>The 90% figures are design targets, not measured results. Actual results depend on scope and implementation. Proof: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
+<!-- opensilk:value:end -->
+
+### The distribution engine behind OpenSilk: one value statement, one keyword map, one repo standard, audited by GitHub Actions.
+
+Every OpenSilk and Bizcity Open repo describes the same promise and links the same proof. This repo is where that is written once and checked everywhere, so each product does not have to market itself to developers from scratch.
+
+## What is here
+
+| Path | What it holds |
+| --- | --- |
+| [`brand/messaging.json`](brand/messaging.json) | The value statement (EN + VI), goals, closing line, and the **claims policy** for the 90% figures |
+| [`registry/repositories.json`](registry/repositories.json) | Every repo: role, GitHub description, topics, profile of required files, keyword targets |
+| [`registry/keywords.json`](registry/keywords.json) | What developers search for, grouped in clusters; "Reduce Claude Code token usage" is the north star |
+| [`registry/skills.json`](registry/skills.json) | Every Agent Skill, its home repo and mirrors |
+| [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
+| [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
+| [`docs/STRATEGY.md`](docs/STRATEGY.md) | Positioning, funnel, keyword map, 90-day plan, metrics |
+| [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Generated map of the ecosystem for AI search engines and people |
+
+## Standardize a repo's SEO with GitHub Actions
+
+Add one file to any OpenSilk repo:
+
+```yaml
+# .github/workflows/opensilk-seo.yml
+name: OpenSilk SEO
+on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
+jobs:
+  seo:
+    uses: hoanganh8389/opensilk-growth/.github/workflows/repo-seo.yml@main
+```
+
+On every push it checks: required files for the repo's profile, the generated value and ecosystem blocks are current, every "90%" is qualified as a target, skills have valid frontmatter, primary keywords appear, and the GitHub description and topics match the registry. [`ecosystem.yml`](.github/workflows/ecosystem.yml) audits all registered repos weekly and can sync metadata on demand (secret `OPENSILK_ADMIN_TOKEN`).
+
+## Run it locally
+
+Requires Node ≥ 22.12 and, for GitHub reads, `gh auth login` or `GITHUB_TOKEN`. Clone the repos side by side (`../opensilk-agent-kit`, …).
+
+```bash
+npm test                                                     # the standard's own tests
+npm run audit                                                # every repo: local checkout if present, else GitHub → reports/seo-audit.md
+npm run blocks -- --repo opensilk-crm-kit --dir ../opensilk-crm-kit --write   # write value + ecosystem blocks
+npm run sync                                                 # dry run: description + topics → GitHub
+npm run sync -- --apply                                      # write them
+npm run skills                                               # validate SKILL.md files and mirrors
+npm run sitemap                                              # regenerate llms.txt and ECOSYSTEM.md
+npm run discover                                             # public repos that look like OpenSilk but are unregistered
+npm run visibility                                           # GitHub search rank per keyword + AI-engine checklist
+```
+
+## Change the message
+
+Edit `brand/messaging.json`, run `npm test`, then `npm run blocks -- --repo <name> --dir <path> --write` for each repo and commit there. The audit fails any repo whose block is out of date, so drift is visible.
+
+## Add a product to the ecosystem
+
+1. Add it to `registry/repositories.json` (role, description with its primary keyword, topics, `short` labels) and to the `targets` of its keyword clusters.
+2. Add its skill to `registry/skills.json`.
+3. In the repo: required files, generated blocks, the workflow file above.
+4. `npm run sync -- --repo <name> --apply`, `npm run sitemap`.
+
+<!-- opensilk:ecosystem:start -->
+## OpenSilk ecosystem
+
+| Repo | Role |
+| --- | --- |
+| [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills) | Agent Skills catalog and Claude Code plugin marketplace |
+| [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Proof: reproducible token and cost benchmarks |
+| **opensilk-growth** (this repo) | Distribution: value statement, keywords, SEO audit |
+| [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit) | Start here: skills + pinned core + `plan/fetch/verify` tool |
+| [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) | ERP: sales, purchasing, inventory, accounting, customers |
+| [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit) | Accounting software, or post any app to a real ledger |
+| [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit) | CRM: one contact_id across channels, inbox |
+| [open-silk](https://github.com/hoanganh8389/open-silk) | Core runtime `@bizcity/*`: master data, documents, sync |
+| [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | Accounting engine (Vietnam, double-entry ledger) |
+| [open-cake](https://github.com/hoanganh8389/open-cake) | Customer framework (web CRM) |
+
+_Build less infrastructure. Build more business. Own your code. Own your data._
+<!-- opensilk:ecosystem:end -->
+
+## License
+
+[MIT](LICENSE).

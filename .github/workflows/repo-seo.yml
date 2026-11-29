@@ -1,0 +1,66 @@
+# Reusable workflow: audit the calling repo against the OpenSilk standard
+# (required files, generated value/ecosystem blocks, 90% claims qualifier, skills frontmatter,
+#  keywords, GitHub description and topics).
+#
+# Use it from any OpenSilk repo:
+#
+#   # .github/workflows/opensilk-seo.yml
+#   name: OpenSilk SEO
+#   on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
+#   jobs:
+#     seo:
+#       uses: hoanganh8389/opensilk-growth/.github/workflows/repo-seo.yml@main
+#
+name: OpenSilk repo SEO (reusable)
+
+on:
+  workflow_call:
+    inputs:
+      repo:
+        description: Registry name of the repo (defaults to the calling repo's name)
+        type: string
+        default: ''
+      strict:
+        description: Fail on warnings too
+        type: boolean
+        default: false
+      growth-ref:
+        description: opensilk-growth ref holding the standard
+        type: string
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo under audit
+        uses: actions/checkout@v4
+        with:
+          path: target
+      - name: Check out the OpenSilk standard
+        uses: actions/checkout@v4
+        with:
+          repository: hoanganh8389/opensilk-growth
+          ref: ${{ inputs.growth-ref }}
+          path: growth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPO_NAME: ${{ inputs.repo || github.event.repository.name }}
+          STRICT: ${{ inputs.strict && '--strict' || '' }}
+        run: |
+          node growth/automation/audit-readme/run.mjs --repo "$REPO_NAME" --dir target --meta $STRICT | tee audit.txt
+          {
+            echo '### OpenSilk SEO audit'
+            echo '```'
+            cat audit.txt
+            echo '```'
+            echo 'Fix generated blocks locally: `node ../opensilk-growth/automation/readme-blocks/run.mjs --repo <name> --dir . --write`'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit ${PIPESTATUS[0]}

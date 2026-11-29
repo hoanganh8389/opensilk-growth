@@ -1,0 +1,31 @@
+---
+name: github-repo-seo
+description: Make an OpenSilk repository rank and convert on GitHub search, Google and AI answer engines - description, topics, README structure, generated value block, keywords. Use when creating or polishing any OpenSilk / Bizcity Open repo, when the SEO audit fails, or when the user asks to "optimize the repo", "chuẩn hoá SEO" or set topics.
+---
+
+# GitHub repo SEO for OpenSilk
+
+The standard lives in this repo (opensilk-growth). Never restate it from memory; read the files:
+
+- `brand/messaging.json`: one-liner, goals, claims policy (90% is a **target** until benchmarks publish).
+- `registry/repositories.json`: role, description (≤ 350 chars), topics, profile of required files.
+- `registry/keywords.json`: the problem phrases developers type. Each repo has target clusters.
+
+## Steps
+
+1. Register first. Add or update the repo in `registry/repositories.json` (role `kit`, `hub` or `core`, `short.en/vi`, a description that contains the primary keyword of its main cluster, specific topics). Add it to the `targets` of the right keyword clusters.
+2. Files. The profile's `required` list is the checklist (README.md, README.vi.md, AGENTS.md, skills/*/SKILL.md, examples/, docs/, BENCHMARKS.md, CHANGELOG.md, LICENSE, CONTRIBUTING.md for kits). Write real content; an empty placeholder is worse than a missing file.
+3. README shape, top to bottom:
+   - H1 = product name; language switch line.
+   - Generated `value` block (never hand-edit): `node automation/readme-blocks/run.mjs --repo <name> --dir <path> --write`.
+   - One H3 headline with the repo's primary keyword in plain words ("Build ERP with AI…").
+   - What the agent reuses (table), Quick start (commands that run), "Try this prompt" (```text block), honest status, generated `ecosystem` block, License.
+4. Metadata: `node automation/sync-metadata/run.mjs --repo <name>` (dry run), then `--apply` after the user approves.
+5. Verify: `node automation/audit-readme/run.mjs --repo <name> --dir <path> --meta` must have 0 errors. Add `.github/workflows/opensilk-seo.yml` calling the reusable workflow (see README).
+6. Profile pins follow `pin` (max 6). Pinning is manual on github.com; tell the user.
+
+## Rules
+
+- Keywords in natural sentences, once or twice; no stuffing, no hidden text.
+- Every "90%" sits next to "target" / "goal" / "mục tiêu". Forbidden phrases are in the claims policy.
+- English first; README.vi.md says the same thing in natural Vietnamese, not a word-for-word translation.

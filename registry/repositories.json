@@ -1,0 +1,330 @@
+{
+  "schema": "opensilk_repositories@1",
+  "owner": "hoanganh8389",
+  "baseTopics": [
+    "opensilk",
+    "agent-skills",
+    "vibe-coding",
+    "ai-agents",
+    "claude-code",
+    "open-source",
+    "business-apps"
+  ],
+  "profiles": {
+    "kit": {
+      "required": [
+        "README.md",
+        "README.vi.md",
+        "AGENTS.md",
+        "skills/*/SKILL.md",
+        "examples/",
+        "docs/",
+        "BENCHMARKS.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "CONTRIBUTING.md"
+      ],
+      "recommended": [
+        ".github/workflows/opensilk-seo.yml"
+      ],
+      "blocks": [
+        "value",
+        "ecosystem"
+      ]
+    },
+    "hub": {
+      "required": [
+        "README.md",
+        "README.vi.md",
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "CONTRIBUTING.md"
+      ],
+      "recommended": [
+        "docs/",
+        ".github/workflows/opensilk-seo.yml"
+      ],
+      "blocks": [
+        "value",
+        "ecosystem"
+      ]
+    },
+    "core": {
+      "required": [
+        "README.md",
+        "LICENSE",
+        "AGENTS.md"
+      ],
+      "recommended": [
+        "README.vi.md",
+        "CHANGELOG.md",
+        "CONTRIBUTING.md",
+        "docs/"
+      ],
+      "blocks": []
+    }
+  },
+  "repositories": [
+    {
+      "name": "opensilk-agent-kit",
+      "role": "kit",
+      "pin": 1,
+      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Reduce Claude Code token usage: targets up to 90% fewer tokens.",
+      "topics": [
+        "typescript",
+        "erp",
+        "llm",
+        "cursor",
+        "codex"
+      ],
+      "keywords": [
+        "token-saving",
+        "vibe-coding",
+        "framework",
+        "skills",
+        "self-hosted",
+        "master-data"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Start here: skills + pinned core + `plan/fetch/verify` tool",
+        "vi": "Bắt đầu ở đây: skill + lõi ghim + công cụ `plan/fetch/verify`"
+      }
+    },
+    {
+      "name": "opensilk-skills",
+      "role": "hub",
+      "pin": 2,
+      "description": "Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.",
+      "topics": [
+        "claude-skills",
+        "claude-code-plugin",
+        "cursor",
+        "codex",
+        "gemini-cli",
+        "erp",
+        "crm"
+      ],
+      "keywords": [
+        "skills",
+        "token-saving",
+        "vibe-coding"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Agent Skills catalog and Claude Code plugin marketplace",
+        "vi": "Danh mục Agent Skills và plugin marketplace cho Claude Code"
+      }
+    },
+    {
+      "name": "opensilk-benchmarks",
+      "role": "hub",
+      "pin": 3,
+      "description": "AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.",
+      "topics": [
+        "benchmark",
+        "token-usage",
+        "llm-cost",
+        "claude",
+        "evaluation"
+      ],
+      "keywords": [
+        "benchmarks",
+        "token-saving"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Proof: reproducible token and cost benchmarks",
+        "vi": "Bằng chứng: benchmark token và chi phí tái lập được"
+      }
+    },
+    {
+      "name": "opensilk-erp-kit",
+      "role": "kit",
+      "pin": 4,
+      "description": "Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter kit; targets up to 90% fewer tokens.",
+      "topics": [
+        "erp",
+        "pos",
+        "inventory",
+        "accounting",
+        "crm",
+        "multi-tenant"
+      ],
+      "keywords": [
+        "erp",
+        "architecture",
+        "retail",
+        "vibe-coding",
+        "self-hosted"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "ERP: sales, purchasing, inventory, accounting, customers",
+        "vi": "ERP: bán hàng, mua hàng, kho, kế toán, khách hàng"
+      }
+    },
+    {
+      "name": "opensilk-accounting-kit",
+      "role": "kit",
+      "pin": 5,
+      "description": "Build accounting software with AI, or post any POS, shop or CRM to a real double-entry ledger, on open-silk + open-ketoan. Targets up to 90% fewer tokens.",
+      "topics": [
+        "accounting",
+        "ledger",
+        "double-entry",
+        "pos",
+        "erp"
+      ],
+      "keywords": [
+        "accounting",
+        "retail"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Accounting software, or post any app to a real ledger",
+        "vi": "Phần mềm kế toán, hoặc ghi sổ mọi ứng dụng vào sổ cái thật"
+      }
+    },
+    {
+      "name": "opensilk-crm-kit",
+      "role": "kit",
+      "pin": 6,
+      "description": "Build a CRM with AI agents on open-silk + open-cake: one contact_id per person across channels, append-only touch log, omnichannel inbox. Targets up to 90% fewer tokens.",
+      "topics": [
+        "crm",
+        "omnichannel",
+        "inbox",
+        "customer-data"
+      ],
+      "keywords": [
+        "crm"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "CRM: one contact_id across channels, inbox",
+        "vi": "CRM: một contact_id xuyên kênh, hộp thư"
+      }
+    },
+    {
+      "name": "opensilk-growth",
+      "role": "hub",
+      "pin": 0,
+      "description": "Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.",
+      "topics": [
+        "seo",
+        "github-actions",
+        "developer-relations",
+        "ai-search",
+        "llms-txt"
+      ],
+      "keywords": [
+        "token-saving",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Distribution: value statement, keywords, SEO audit",
+        "vi": "Phân phối: tuyên bố giá trị, từ khoá, audit SEO"
+      }
+    },
+    {
+      "name": "open-silk",
+      "role": "core",
+      "pin": 0,
+      "description": "OpenSilk core (@bizcity/*): open source business application framework for AI agents — master data, documents, sync, permissions and module SDK in TypeScript. GPL-2.0-or-later.",
+      "topics": [
+        "typescript",
+        "erp",
+        "master-data",
+        "business-framework",
+        "monorepo"
+      ],
+      "keywords": [
+        "framework",
+        "master-data",
+        "architecture",
+        "self-hosted"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Core runtime `@bizcity/*`: master data, documents, sync",
+        "vi": "Lõi `@bizcity/*`: dữ liệu gốc, chứng từ, đồng bộ"
+      }
+    },
+    {
+      "name": "open-ketoan",
+      "role": "core",
+      "pin": 0,
+      "description": null,
+      "proposedDescription": "Open-source Vietnamese accounting engine (TT99) for AI-built ERP, POS and CRM: every sale, purchase and stock move posts to a real double-entry ledger. GPL-2.0-or-later.",
+      "topics": [
+        "accounting",
+        "vietnam",
+        "erp",
+        "ledger",
+        "typescript"
+      ],
+      "keywords": [
+        "accounting"
+      ],
+      "manage": {
+        "description": false,
+        "topics": true
+      },
+      "short": {
+        "en": "Accounting engine (Vietnam, double-entry ledger)",
+        "vi": "Lõi kế toán (Việt Nam, sổ kép)"
+      }
+    },
+    {
+      "name": "open-cake",
+      "role": "core",
+      "pin": 0,
+      "description": null,
+      "proposedDescription": "Open Customer Framework: web CRM on the open-ketoan stack, one codebase and one database per site; contact_id is the axis across every channel. GPL-2.0-or-later.",
+      "topics": [
+        "crm",
+        "customer-data",
+        "omnichannel",
+        "typescript"
+      ],
+      "keywords": [
+        "crm"
+      ],
+      "manage": {
+        "description": false,
+        "topics": true
+      },
+      "short": {
+        "en": "Customer framework (web CRM)",
+        "vi": "Khung khách hàng (CRM web)"
+      }
+    }
+  ]
+}

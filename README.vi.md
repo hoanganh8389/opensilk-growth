@@ -1,0 +1,98 @@
+# OpenSilk Growth
+
+[English](README.md) · **Tiếng Việt**
+
+<!-- opensilk:value:start -->
+> **Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
+>
+> Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp. Nếu phần lớn nền móng đó đã có sẵn thì sao?
+>
+> - Bắt đầu với 90% nền móng chung đã sẵn.
+> - Giảm tới 90% token AI tiêu thụ.
+> - Dồn AI vào nghiệp vụ riêng của bạn.
+> - Làm chủ mã nguồn và dữ liệu.
+>
+> <sub>Các con số 90% là mục tiêu thiết kế, chưa phải kết quả đo. Bằng chứng: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
+<!-- opensilk:value:end -->
+
+### Bộ máy phân phối của OpenSilk: một tuyên bố giá trị, một bản đồ từ khoá, một chuẩn repo, được GitHub Actions kiểm.
+
+Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tới cùng một bằng chứng. Repo này là nơi viết điều đó một lần và kiểm ở mọi nơi, để mỗi sản phẩm không phải tự marketing tới developer từ đầu.
+
+## Có gì ở đây
+
+| Đường dẫn | Nội dung |
+| --- | --- |
+| [`brand/messaging.json`](brand/messaging.json) | Tuyên bố giá trị (EN + VI), mục tiêu, câu kết, và **chính sách tuyên bố** cho các con số 90% |
+| [`registry/repositories.json`](registry/repositories.json) | Mọi repo: vai trò, mô tả GitHub, topic, bộ file bắt buộc, từ khoá nhắm tới |
+| [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Reduce Claude Code token usage" là từ khoá chính |
+| [`registry/skills.json`](registry/skills.json) | Mọi Agent Skill, repo gốc và bản sao |
+| [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
+| [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
+| [`docs/STRATEGY.vi.md`](docs/STRATEGY.vi.md) | Định vị, phễu, bản đồ từ khoá, kế hoạch 90 ngày, chỉ số |
+| [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Bản đồ hệ sinh thái sinh tự động cho AI search và cho người đọc |
+
+## Chuẩn hoá SEO repo bằng GitHub Actions
+
+Thêm một file vào repo OpenSilk bất kỳ:
+
+```yaml
+# .github/workflows/opensilk-seo.yml
+name: OpenSilk SEO
+on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
+jobs:
+  seo:
+    uses: hoanganh8389/opensilk-growth/.github/workflows/repo-seo.yml@main
+```
+
+Mỗi lần push sẽ kiểm: đủ file theo loại repo, khối giá trị và khối hệ sinh thái đúng bản mới nhất, mọi chữ "90%" đều ghi rõ là mục tiêu, skill có frontmatter hợp lệ, có từ khoá chính, mô tả và topic trên GitHub khớp registry. [`ecosystem.yml`](.github/workflows/ecosystem.yml) audit mọi repo hằng tuần và đồng bộ metadata khi được gọi (secret `OPENSILK_ADMIN_TOKEN`).
+
+## Chạy tại máy
+
+Cần Node ≥ 22.12, và để đọc GitHub thì `gh auth login` hoặc `GITHUB_TOKEN`. Clone các repo cạnh nhau (`../opensilk-agent-kit`, …).
+
+```bash
+npm test                                                     # test của chính bộ chuẩn
+npm run audit                                                # mọi repo: bản ở máy nếu có, không thì GitHub → reports/seo-audit.md
+npm run blocks -- --repo opensilk-crm-kit --dir ../opensilk-crm-kit --write   # ghi khối giá trị + hệ sinh thái
+npm run sync                                                 # chạy thử: mô tả + topic → GitHub
+npm run sync -- --apply                                      # ghi thật
+npm run skills                                               # kiểm SKILL.md và bản sao
+npm run sitemap                                              # sinh lại llms.txt và ECOSYSTEM.md
+npm run discover                                             # repo công khai giống OpenSilk nhưng chưa đăng ký
+npm run visibility                                           # thứ hạng GitHub search theo từ khoá + bảng kiểm AI
+```
+
+## Đổi thông điệp
+
+Sửa `brand/messaging.json`, chạy `npm test`, rồi `npm run blocks -- --repo <tên> --dir <đường dẫn> --write` cho từng repo và commit ở đó. Audit đánh trượt repo nào có khối cũ, nên lệch là thấy ngay.
+
+## Thêm một sản phẩm vào hệ sinh thái
+
+1. Thêm vào `registry/repositories.json` (vai trò, mô tả chứa từ khoá chính, topic, nhãn `short`) và vào `targets` của cụm từ khoá tương ứng.
+2. Thêm skill vào `registry/skills.json`.
+3. Trong repo: đủ file bắt buộc, khối sinh tự động, file workflow ở trên.
+4. `npm run sync -- --repo <tên> --apply`, `npm run sitemap`.
+
+<!-- opensilk:ecosystem:start -->
+## Hệ sinh thái OpenSilk
+
+| Repo | Vai trò |
+| --- | --- |
+| [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills) | Danh mục Agent Skills và plugin marketplace cho Claude Code |
+| [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Bằng chứng: benchmark token và chi phí tái lập được |
+| **opensilk-growth** (repo này) | Phân phối: tuyên bố giá trị, từ khoá, audit SEO |
+| [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit) | Bắt đầu ở đây: skill + lõi ghim + công cụ `plan/fetch/verify` |
+| [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) | ERP: bán hàng, mua hàng, kho, kế toán, khách hàng |
+| [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit) | Phần mềm kế toán, hoặc ghi sổ mọi ứng dụng vào sổ cái thật |
+| [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit) | CRM: một contact_id xuyên kênh, hộp thư |
+| [open-silk](https://github.com/hoanganh8389/open-silk) | Lõi `@bizcity/*`: dữ liệu gốc, chứng từ, đồng bộ |
+| [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | Lõi kế toán (Việt Nam, sổ kép) |
+| [open-cake](https://github.com/hoanganh8389/open-cake) | Khung khách hàng (CRM web) |
+
+_Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm chủ dữ liệu._
+<!-- opensilk:ecosystem:end -->
+
+## Giấy phép
+
+[MIT](LICENSE).

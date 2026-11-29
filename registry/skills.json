@@ -1,0 +1,18 @@
+{
+  "schema": "opensilk_skills@1",
+  "note": "home = the repo whose copy is the source of truth. mirrors must be byte-identical (checked by automation/validate-skills --mirrors). audience: 'builder' skills ship to users' agents; 'growth' skills are for maintaining the ecosystem itself.",
+  "skills": [
+    { "name": "opensilk-init", "audience": "builder", "home": "opensilk-agent-kit", "path": "skills/opensilk-init/SKILL.md", "mirrors": ["opensilk-skills"], "needs": ["business-apps", "erp", "pos", "inventory"] },
+    { "name": "opensilk-crm", "audience": "builder", "home": "opensilk-crm-kit", "path": "skills/opensilk-crm/SKILL.md", "mirrors": ["opensilk-skills"], "needs": ["crm"] },
+    { "name": "opensilk-accounting", "audience": "builder", "home": "opensilk-accounting-kit", "path": "skills/opensilk-accounting/SKILL.md", "mirrors": ["opensilk-skills"], "needs": ["accounting", "pos"] },
+    { "name": "opensilk-erp", "audience": "builder", "home": "opensilk-erp-kit", "path": "skills/opensilk-erp/SKILL.md", "mirrors": ["opensilk-skills"], "needs": ["erp"] },
+    { "name": "opensilk-start", "audience": "builder", "home": "opensilk-skills", "path": "skills/opensilk-start/SKILL.md", "mirrors": [], "needs": ["business-apps"] },
+    { "name": "github-repo-seo", "audience": "growth", "home": "opensilk-growth", "path": "skills/github-repo-seo/SKILL.md", "mirrors": [] },
+    { "name": "agent-skill-discovery", "audience": "growth", "home": "opensilk-growth", "path": "skills/agent-skill-discovery/SKILL.md", "mirrors": [] },
+    { "name": "skill-publishing", "audience": "growth", "home": "opensilk-growth", "path": "skills/skill-publishing/SKILL.md", "mirrors": [] },
+    { "name": "ai-search-optimization", "audience": "growth", "home": "opensilk-growth", "path": "skills/ai-search-optimization/SKILL.md", "mirrors": [] },
+    { "name": "benchmark-publishing", "audience": "growth", "home": "opensilk-growth", "path": "skills/benchmark-publishing/SKILL.md", "mirrors": [] },
+    { "name": "technical-content-writer", "audience": "growth", "home": "opensilk-growth", "path": "skills/technical-content-writer/SKILL.md", "mirrors": [] },
+    { "name": "community-seeding", "audience": "growth", "home": "opensilk-growth", "path": "skills/community-seeding/SKILL.md", "mirrors": [] }
+  ]
+}

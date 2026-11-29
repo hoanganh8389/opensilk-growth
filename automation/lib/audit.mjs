@@ -1,0 +1,113 @@
+// The OpenSilk repo standard as code. Each check returns findings:
+// { level: 'error' | 'warn', id, file?, message, fix? }
+import { loadRegistry, loadMessaging, loadKeywords, hasPath, renderBlock, readBlock, topicsFor, langOf } from './core.mjs';
+
+const lower = (s) => (s ?? '').toLowerCase();
+
+export function parseFrontmatter(text) {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text ?? '');
+  if (!m) return null;
+  const out = {};
+  for (const line of m[1].split(/\r?\n/)) {
+    const kv = /^([A-Za-z0-9_-]+):\s*(.*)$/.exec(line);
+    if (kv) out[kv[1]] = kv[2].replace(/^["']|["']$/g, '');
+  }
+  return out;
+}
+
+export function checkSkill(path, text) {
+  const f = [];
+  const dir = path.split('/').at(-2);
+  const fm = parseFrontmatter(text);
+  if (!fm) return [{ level: 'error', id: 'skill-frontmatter', file: path, message: 'SKILL.md has no YAML frontmatter (--- name / description ---).' }];
+  if (!fm.name) f.push({ level: 'error', id: 'skill-name', file: path, message: 'frontmatter `name` is missing.' });
+  else if (fm.name !== dir) f.push({ level: 'error', id: 'skill-name', file: path, message: `frontmatter name "${fm.name}" must equal its folder "${dir}".` });
+  else if (!/^[a-z0-9-]{1,64}$/.test(fm.name)) f.push({ level: 'error', id: 'skill-name', file: path, message: 'name must be lowercase letters, digits and hyphens, at most 64 chars.' });
+  const d = fm.description ?? '';
+  if (d.length < 40) f.push({ level: 'error', id: 'skill-description', file: path, message: 'description is missing or shorter than 40 chars; agents pick skills by it.' });
+  if (d.length > 1024) f.push({ level: 'error', id: 'skill-description', file: path, message: 'description is longer than 1024 chars.' });
+  if (d && !/\buse (it )?when\b/i.test(d)) f.push({ level: 'warn', id: 'skill-trigger', file: path, message: 'description should say "Use when …" so agents know when to load it.' });
+  return f;
+}
+
+export function checkClaims(path, text, messaging = loadMessaging()) {
+  const f = [];
+  const t = lower(text);
+  for (const bad of messaging.claimsPolicy.forbidden) {
+    if (t.includes(lower(bad))) f.push({ level: 'error', id: 'claims-forbidden', file: path, message: `forbidden claim "${bad}". ${messaging.claimsPolicy.rule}` });
+  }
+  if (/\b90\s?%/.test(text) && !messaging.claimsPolicy.qualifiers.some((q) => t.includes(lower(q)))) {
+    f.push({ level: 'error', id: 'claims-qualifier', file: path, message: 'mentions 90% without saying it is a target/goal (mục tiêu).', fix: messaging.qualifier });
+  }
+  return f;
+}
+
+export async function auditRepo({ name, source, registry = loadRegistry(), messaging = loadMessaging(), keywords = loadKeywords() }) {
+  const repo = registry.repositories.find((r) => r.name === name);
+  if (!repo) return { name, findings: [{ level: 'error', id: 'registry', message: `${name} is not in registry/repositories.json.` }] };
+  const profile = registry.profiles[repo.role];
+  const files = source.files;
+  const findings = [];
+  const push = (...xs) => findings.push(...xs);
+
+  for (const p of profile.required) if (!hasPath(files, p)) push({ level: 'error', id: 'file-required', file: p, message: `missing ${p} (profile "${repo.role}").` });
+  for (const p of profile.recommended) if (!hasPath(files, p)) push({ level: 'warn', id: 'file-recommended', file: p, message: `missing ${p} (recommended).` });
+
+  const readmes = ['README.md', 'README.vi.md'].filter((p) => files.includes(p));
+  const texts = {};
+  for (const p of readmes) texts[p] = await source.read(p);
+
+  const en = texts['README.md'];
+  if (en != null) {
+    if (!/^# .+/m.test(en)) push({ level: 'error', id: 'readme-h1', file: 'README.md', message: 'README.md has no H1 title.' });
+    if (texts['README.vi.md'] != null) {
+      if (!en.includes('README.vi.md')) push({ level: 'warn', id: 'lang-switch', file: 'README.md', message: 'README.md does not link README.vi.md.' });
+      if (!texts['README.vi.md'].includes('README.md')) push({ level: 'warn', id: 'lang-switch', file: 'README.vi.md', message: 'README.vi.md does not link README.md.' });
+    }
+    if (repo.role === 'kit' && !/```text/.test(en) && !/try this prompt/i.test(en)) push({ level: 'warn', id: 'agent-prompt', file: 'README.md', message: 'no copy-paste prompt for coding agents ("Try this prompt" + ```text block).' });
+  }
+
+  for (const p of readmes) {
+    for (const kind of profile.blocks) {
+      const have = readBlock(texts[p], kind);
+      const want = renderBlock(kind, langOf(p), name, { registry, messaging });
+      if (have == null) push({ level: 'error', id: `block-${kind}`, file: p, message: `missing generated "${kind}" block.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
+      else if (have.replace(/\r\n/g, '\n') !== want) push({ level: 'error', id: `block-${kind}`, file: p, message: `"${kind}" block is out of date with brand/messaging.json or the registry.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
+    }
+  }
+
+  // Core repos carry large internal doc trees: check only their root files.
+  const mdFiles = files.filter((p) => /\.md$/i.test(p) && (!p.includes('/') || /^skills\/[^/]+\/SKILL\.md$/.test(p) || (repo.role !== 'core' && /^docs\//.test(p))));
+  for (const p of mdFiles) push(...checkClaims(p, texts[p] ?? (await source.read(p)), messaging));
+  for (const p of files.filter((x) => /^skills\/[^/]+\/SKILL\.md$/.test(x))) push(...checkSkill(p, await source.read(p)));
+
+  const meta = await source.metadata();
+  const haystack = lower([en, meta?.description ?? repo.description].join('\n'));
+  for (const c of keywords.clusters.filter((k) => k.targets.includes(name))) {
+    if (!haystack.includes(lower(c.primary))) push({ level: 'warn', id: 'keyword', message: `primary keyword "${c.primary}" (${c.id}) is not in README.md or the description.` });
+  }
+
+  if (meta) {
+    if (!meta.description) push({ level: 'error', id: 'meta-description', message: 'GitHub description is empty.' });
+    else if (meta.description.length > 350) push({ level: 'error', id: 'meta-description', message: 'GitHub description is longer than 350 chars.' });
+    if (repo.manage?.description && repo.description && meta.description !== repo.description) push({ level: 'warn', id: 'meta-drift', message: 'GitHub description differs from the registry.', fix: `node automation/sync-metadata/run.mjs --repo ${name} --apply` });
+    const want = topicsFor(repo, registry);
+    const missing = want.filter((t) => !meta.topics.includes(t));
+    if (repo.manage?.topics && missing.length) push({ level: 'warn', id: 'meta-topics', message: `missing topics: ${missing.join(', ')}.`, fix: `node automation/sync-metadata/run.mjs --repo ${name} --apply` });
+  }
+
+  return { name, role: repo.role, findings };
+}
+
+export function score(findings) {
+  const e = findings.filter((f) => f.level === 'error').length;
+  const w = findings.filter((f) => f.level === 'warn').length;
+  return Math.max(0, 100 - 10 * e - 3 * w);
+}
+
+export function formatText(result) {
+  const lines = [`${result.name}: score ${score(result.findings)}/100`];
+  for (const f of result.findings) lines.push(`  ${f.level === 'error' ? 'ERROR' : 'warn '} [${f.id}]${f.file ? ' ' + f.file + ':' : ''} ${f.message}${f.fix ? `\n         fix: ${f.fix}` : ''}`);
+  if (!result.findings.length) lines.push('  all checks pass');
+  return lines.join('\n');
+}

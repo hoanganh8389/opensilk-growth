@@ -1,0 +1,165 @@
+// Shared helpers for opensilk-growth automation. No dependencies; Node >= 22.12.
+import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { join, dirname, relative, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+
+export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+export const loadRegistry = () => readJson('registry/repositories.json');
+export const loadMessaging = () => readJson('brand/messaging.json');
+export const loadKeywords = () => readJson('registry/keywords.json');
+export const loadSkills = () => readJson('registry/skills.json');
+
+export function parseArgs(argv) {
+  const out = { _: [] };
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (!a.startsWith('--')) { out._.push(a); continue; }
+    const [k, v] = a.slice(2).split('=', 2);
+    if (v !== undefined) out[k] = v;
+    else if (argv[i + 1] && !argv[i + 1].startsWith('--')) out[k] = argv[++i];
+    else out[k] = true;
+  }
+  return out;
+}
+
+export function findRepo(name, registry = loadRegistry()) {
+  return registry.repositories.find((r) => r.name === name) ?? null;
+}
+
+export function topicsFor(repo, registry = loadRegistry()) {
+  const all = [...registry.baseTopics, ...(repo.topics ?? [])];
+  return [...new Set(all)].slice(0, 20);
+}
+
+// ---------- GitHub ----------
+export function githubToken() {
+  if (process.env.GITHUB_TOKEN) return process.env.GITHUB_TOKEN;
+  if (process.env.GH_TOKEN) return process.env.GH_TOKEN;
+  try { return execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim(); } catch { return null; }
+}
+
+export async function gh(path, { method = 'GET', body, raw = false, token = githubToken() } = {}) {
+  const res = await fetch(`https://api.github.com${path}`, {
+    method,
+    headers: {
+      accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json',
+      'x-github-api-version': '2022-11-28',
+      'user-agent': 'opensilk-growth',
+      ...(token ? { authorization: `Bearer ${token}` } : {}),
+      ...(body ? { 'content-type': 'application/json' } : {}),
+    },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`GitHub ${method} ${path}: ${res.status} ${await res.text()}`);
+  return raw ? res.text() : res.json();
+}
+
+// ---------- Sources: a repo seen as a file list + reader ----------
+function walk(dir, base = dir, acc = []) {
+  for (const name of readdirSync(dir)) {
+    if (name === '.git' || name === 'node_modules' || name === '.opensilk') continue;
+    const p = join(dir, name);
+    const st = statSync(p);
+    if (st.isDirectory()) walk(p, base, acc);
+    else acc.push(relative(base, p).split(sep).join('/'));
+  }
+  return acc;
+}
+
+export function localSource(dir) {
+  const files = walk(dir);
+  return {
+    kind: 'local',
+    files,
+    async read(path) { const p = join(dir, path); return existsSync(p) ? readFileSync(p, 'utf8') : null; },
+    async metadata() { return null; },
+  };
+}
+
+export async function remoteSource(owner, name) {
+  const meta = await gh(`/repos/${owner}/${name}`);
+  if (!meta) throw new Error(`Repository ${owner}/${name} not found`);
+  const tree = await gh(`/repos/${owner}/${name}/git/trees/${meta.default_branch}?recursive=1`);
+  const files = (tree?.tree ?? []).filter((t) => t.type === 'blob').map((t) => t.path);
+  return {
+    kind: 'remote',
+    files,
+    async read(path) { return files.includes(path) ? gh(`/repos/${owner}/${name}/contents/${encodeURI(path)}`, { raw: true }) : null; },
+    async metadata() { return { description: meta.description, topics: meta.topics ?? [], homepage: meta.homepage, visibility: meta.visibility }; },
+  };
+}
+
+// "skills/*/SKILL.md" → at least one match; "docs/" → a file under it; else exact path.
+export function hasPath(files, pattern) {
+  if (pattern.endsWith('/')) return files.some((f) => f.startsWith(pattern));
+  if (pattern.includes('*')) {
+    const re = new RegExp('^' + pattern.split('*').map((s) => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('[^/]+') + '$');
+    return files.some((f) => re.test(f));
+  }
+  return files.includes(pattern);
+}
+
+// ---------- Generated README blocks ----------
+const GH = (owner, name) => `https://github.com/${owner}/${name}`;
+
+export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), messaging = loadMessaging() } = {}) {
+  const owner = registry.owner;
+  const vi = lang === 'vi';
+  if (kind === 'value') {
+    const m = vi ? messaging.vi : messaging;
+    const goals = m.goals.map((g) => `> - ${g}`).join('\n');
+    const bench = `[opensilk-benchmarks](${GH(owner, 'opensilk-benchmarks')})`;
+    const qual = vi ? `${messaging.vi.qualifier} Bằng chứng: ${bench}.` : `${messaging.qualifier} Proof: ${bench}.`;
+    return [`> **${m.oneLiner}**`, '>', `> ${m.problem} ${m.question}`, '>', goals, '>', `> <sub>${qual}</sub>`].join('\n');
+  }
+  if (kind === 'ecosystem') {
+    const order = { hub: 0, kit: 1, core: 2 };
+    const repos = [...registry.repositories].sort((a, b) => order[a.role] - order[b.role] || (a.pin || 99) - (b.pin || 99));
+    const head = vi ? '| Repo | Vai trò |\n| --- | --- |' : '| Repo | Role |\n| --- | --- |';
+    const rows = repos.map((r) => {
+      const label = r.name === repoName ? `**${r.name}** (${vi ? 'repo này' : 'this repo'})` : `[${r.name}](${GH(owner, r.name)})`;
+      return `| ${label} | ${r.short[vi ? 'vi' : 'en']} |`;
+    });
+    const title = vi ? '## Hệ sinh thái OpenSilk' : '## OpenSilk ecosystem';
+    const tail = vi
+      ? `_${messaging.vi.closing}_`
+      : `_${messaging.closing}_`;
+    return [title, '', head, ...rows, '', tail].join('\n');
+  }
+  throw new Error(`Unknown block ${kind}`);
+}
+
+const marker = (kind, edge) => `<!-- opensilk:${kind}:${edge} -->`;
+
+export function readBlock(text, kind) {
+  const s = text.indexOf(marker(kind, 'start'));
+  const e = text.indexOf(marker(kind, 'end'));
+  if (s < 0 || e < s) return null;
+  return text.slice(s + marker(kind, 'start').length, e).replace(/^\r?\n|\r?\n$/g, '');
+}
+
+// Returns the text with the block replaced (or inserted at a sensible place).
+export function applyBlock(text, kind, body) {
+  const wrapped = `${marker(kind, 'start')}\n${body}\n${marker(kind, 'end')}`;
+  const s = text.indexOf(marker(kind, 'start'));
+  const e = text.indexOf(marker(kind, 'end'));
+  if (s >= 0 && e > s) return text.slice(0, s) + wrapped + text.slice(e + marker(kind, 'end').length);
+  const lines = text.split('\n');
+  if (kind === 'value') {
+    // after the language switch line if present, else after the H1
+    let at = lines.findIndex((l) => /README(\.vi)?\.md\)/.test(l) && /English|Tiếng Việt/.test(l));
+    if (at < 0) at = lines.findIndex((l) => /^# /.test(l));
+    lines.splice(at + 1, 0, '', wrapped);
+    return lines.join('\n');
+  }
+  // ecosystem: before the License section, else at the end
+  const at = lines.findIndex((l) => /^## (License|Giấy phép)/.test(l));
+  if (at < 0) return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
+  lines.splice(at, 0, wrapped, '');
+  return lines.join('\n');
+}
+
+export function langOf(path) { return /\.vi\.md$/.test(path) ? 'vi' : 'en'; }

@@ -1,0 +1,98 @@
+{
+  "schema": "opensilk_keywords@1",
+  "note": "Developers search for a way to solve a problem, not for a brand. Each cluster has one primary phrase (use it verbatim in at least one README heading or first paragraph of the target repos) and supporting phrases. 'north-star' is the cluster every repo should touch.",
+  "clusters": [
+    {
+      "id": "token-saving",
+      "northStar": true,
+      "group": { "en": "Token savings", "vi": "Tiết kiệm token" },
+      "primary": "Reduce Claude Code token usage",
+      "supporting": [
+        "save AI tokens when building business apps",
+        "cut LLM cost of vibe coding",
+        "AI coding token optimization",
+        "stop AI from rebuilding infrastructure",
+        "reduce Cursor token usage",
+        "agent skills that save tokens"
+      ],
+      "targets": ["opensilk-agent-kit", "opensilk-skills", "opensilk-benchmarks", "opensilk-growth"]
+    },
+    {
+      "id": "vibe-coding",
+      "group": { "en": "Vibe coding", "vi": "Vibe coding" },
+      "primary": "Vibe coding business applications",
+      "supporting": ["vibe coding ERP", "vibe coding with a business foundation", "AI-built internal tools"],
+      "targets": ["opensilk-agent-kit", "opensilk-erp-kit", "opensilk-skills"]
+    },
+    {
+      "id": "erp",
+      "group": { "en": "ERP", "vi": "ERP" },
+      "primary": "Build ERP with AI",
+      "supporting": ["open source ERP for AI agents", "build ERP with Claude Code", "ERP starter for coding agents"],
+      "targets": ["opensilk-erp-kit", "open-silk"]
+    },
+    {
+      "id": "framework",
+      "group": { "en": "Framework", "vi": "Framework" },
+      "primary": "Open source business application framework",
+      "supporting": ["AI-native business framework", "business app foundation for TypeScript"],
+      "targets": ["open-silk", "opensilk-agent-kit"]
+    },
+    {
+      "id": "accounting",
+      "group": { "en": "Accounting", "vi": "Kế toán" },
+      "primary": "Build accounting software with AI",
+      "supporting": ["post POS sales to a ledger", "double-entry ledger for AI-built apps", "Vietnamese accounting open source"],
+      "targets": ["opensilk-accounting-kit", "open-ketoan"]
+    },
+    {
+      "id": "retail",
+      "group": { "en": "Retail", "vi": "Bán lẻ" },
+      "primary": "Build a POS system with Claude Code",
+      "supporting": ["AI-built POS with inventory", "retail chain app with coding agents"],
+      "targets": ["opensilk-erp-kit", "opensilk-accounting-kit"]
+    },
+    {
+      "id": "master-data",
+      "group": { "en": "Data", "vi": "Dữ liệu" },
+      "primary": "Master data framework for TypeScript",
+      "supporting": ["immutable item identity", "versioned catalogs", "master data governance open source"],
+      "targets": ["open-silk", "opensilk-agent-kit"]
+    },
+    {
+      "id": "architecture",
+      "group": { "en": "Architecture", "vi": "Kiến trúc" },
+      "primary": "Multi-tenant ERP starter kit",
+      "supporting": ["one codebase one database per site", "multi-tenant business app template"],
+      "targets": ["opensilk-erp-kit", "open-silk"]
+    },
+    {
+      "id": "skills",
+      "group": { "en": "Skills", "vi": "Skill" },
+      "primary": "Agent skills for business applications",
+      "supporting": ["Claude Code skills for ERP", "Cursor rules for business apps", "Codex AGENTS.md for ERP", "Claude Code plugin marketplace business"],
+      "targets": ["opensilk-skills", "opensilk-agent-kit"]
+    },
+    {
+      "id": "self-hosted",
+      "group": { "en": "Self-hosted", "vi": "Tự chủ" },
+      "primary": "Self-hosted AI-generated business apps",
+      "supporting": ["own your code and your data", "no vendor lock-in business software"],
+      "targets": ["opensilk-agent-kit", "open-silk", "opensilk-erp-kit"]
+    },
+    {
+      "id": "crm",
+      "group": { "en": "CRM", "vi": "CRM" },
+      "primary": "Build a CRM with AI agents",
+      "supporting": ["one contact id across channels", "omnichannel inbox open source"],
+      "targets": ["opensilk-crm-kit", "open-cake"]
+    },
+    {
+      "id": "benchmarks",
+      "group": { "en": "Proof", "vi": "Bằng chứng" },
+      "primary": "AI coding token benchmark",
+      "supporting": ["Claude Code token usage benchmark", "reproducible LLM cost benchmark for app development"],
+      "targets": ["opensilk-benchmarks"]
+    }
+  ]
+}

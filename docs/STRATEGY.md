@@ -1,0 +1,90 @@
+# OpenSilk growth strategy
+
+[Tiếng Việt](STRATEGY.vi.md)
+
+## Position
+
+**Stop wasting AI tokens rebuilding the same business infrastructure.**
+
+Category: an AI-native, open-source foundation for business applications. We do not compete as "another ERP". We compete for one moment: a developer asks a coding agent to build a business app and watches it burn tokens regenerating customers, items, documents, permissions and integrations. OpenSilk is the answer to "how do I stop that?".
+
+North-star keyword: **Reduce Claude Code token usage** (and its Cursor / Codex variants), applied to business applications. Every repo touches it; each repo also owns a domain keyword (ERP, accounting, CRM, POS, master data).
+
+Claims: "90% of the foundation ready" and "up to 90% fewer tokens" are **targets** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
+
+## Three strategic assets
+
+| Asset | Job | Owns |
+| --- | --- | --- |
+| [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills) | Capability: what agents can do with OpenSilk | Agent Skills, Claude Code plugin marketplace, install paths for Cursor / Codex / Gemini CLI |
+| [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Proof: is the value real? | methodology, task specs, token counter, results |
+| opensilk-growth (this repo) | Distribution: who finds it | value statement, keyword map, repo registry, SEO + AI-search audits, content and seeding playbooks |
+
+Every Bizcity Open product (open-ketoan, open-cake, open-silk, future kits) plugs into these three instead of doing its own developer marketing: register the repo, ship a skill, add a benchmark task.
+
+## Flywheel
+
+```
+skills → developers try them → benchmark runs → sourced numbers
+   ↑                                                  ↓
+more kits and skills ← contributors ← discovery ← content + rankings
+```
+
+## Funnel and the asset that serves each step
+
+1. **Discover**: GitHub search (description, topics, H1/H3 keywords), AI answers (llms.txt, answer-shaped sections), awesome lists. → `github-repo-seo`, `ai-search-optimization`, `community-seeding`.
+2. **Try** in 2 minutes: "Try this prompt" block + `install-skill` + `/plugin marketplace add hoanganh8389/opensilk-skills`.
+3. **Trust**: honest status tables in every kit, methodology and runs in opensilk-benchmarks.
+4. **Adopt**: kit pins verified sources; `plan → fetch → deps → verify`.
+5. **Contribute**: CONTRIBUTING.md in every repo; "core candidate" flow from the skills.
+
+## Keyword map
+
+Source of truth: [`registry/keywords.json`](../registry/keywords.json).
+
+| Group | Primary keyword | Main repos |
+| --- | --- | --- |
+| Token savings (north star) | Reduce Claude Code token usage | agent-kit, skills, benchmarks |
+| Vibe coding | Vibe coding business applications | agent-kit, erp-kit, skills |
+| ERP | Build ERP with AI | erp-kit, open-silk |
+| Framework | Open source business application framework | open-silk, agent-kit |
+| Accounting | Build accounting software with AI | accounting-kit, open-ketoan |
+| Retail | Build a POS system with Claude Code | erp-kit, accounting-kit |
+| Data | Master data framework for TypeScript | open-silk |
+| Architecture | Multi-tenant ERP starter kit | erp-kit |
+| Skills | Agent skills for business applications | skills, agent-kit |
+| Self-hosted | Self-hosted AI-generated business apps | agent-kit, open-silk |
+| CRM | Build a CRM with AI agents | crm-kit, open-cake |
+| Proof | AI coding token benchmark | benchmarks |
+
+## The standard, enforced
+
+- `brand/messaging.json` is the only place the value statement is written. READMEs carry it through generated blocks.
+- `registry/repositories.json` holds each repo's description, topics, role and required files.
+- The reusable workflow `repo-seo.yml` audits every repo on push; `ecosystem.yml` audits all of them weekly. Locally: `npm run audit`.
+
+## Cadence
+
+| When | What |
+| --- | --- |
+| Every push | repo audit (reusable workflow, or `npm run audit` while Actions are unavailable) |
+| Weekly | `npm run audit:remote`, `npm run discover` |
+| Monthly | `npm run visibility`; work on the two weakest keyword clusters |
+| Each release | `skill-publishing`, CHANGELOG, one post (`technical-content-writer`), seeding log |
+
+## First 90 days
+
+| Weeks | Outcome |
+| --- | --- |
+| 1–2 | Standard live: three assets published, all kits pass the audit, metadata synced, profile README, pins set |
+| 3–6 | First benchmark task (`crm-contacts`) run N=5 per arm; methodology post (EN + VI); submit opensilk-skills to Claude Code / Cursor / agent-skills awesome lists |
+| 7–10 | Second task (`pos-to-ledger`); publish medians honestly; Show HN with the method, not the claim |
+| 11–13 | Review `reports/visibility-*`; top 10 GitHub search rank for at least 6 primary keywords; plan the next kit |
+
+## Metrics
+
+- GitHub search rank per primary keyword (`npm run visibility`).
+- AI answer citations per engine (manual table in the same report).
+- Stars, unique cloners and referrers per repo (GitHub traffic API).
+- Benchmark runs completed and median token delta per task.
+- Skills installed: marketplace adds reported by users, `install-skill` usage in issues.
