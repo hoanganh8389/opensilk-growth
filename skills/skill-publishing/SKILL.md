@@ -12,3 +12,4 @@ description: Release a new or changed OpenSilk Agent Skill - home repo, mirror i
 5. In the home repo: CHANGELOG entry; run its tests (`npm test`).
 6. New skill? Register it in `registry/skills.json`, regenerate `llms.txt` (`npm run sitemap`), and add its trigger phrases to the keyword clusters if they are new search intents.
 7. Commit per repo and open PRs; ask the user before pushing tags.
+8. skills.sh: there is no submission. The leaderboard lists `hoanganh8389/opensilk-skills` automatically from `npx skills add` telemetry. After a release run `npx skills add hoanganh8389/opensilk-skills --list` (set `DISABLE_TELEMETRY=1` to avoid counting) and check every skill appears. Never inflate installs.
