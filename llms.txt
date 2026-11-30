@@ -4,6 +4,9 @@
 
 Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
 
+## Clone Everything
+- [clone-everything](https://github.com/hoanganh8389/clone-everything): Build business software with 90% of the work already done. One Business Document. One App. 10 Minutes. Powered by OpenSilk.
+
 ## Start here
 - [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit): Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Build business software with 90% of the work already done (target); just add your business document.
 - [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit): Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter kit.

@@ -29,7 +29,8 @@
       ],
       "blocks": [
         "value",
-        "ecosystem"
+        "ecosystem",
+        "footer"
       ]
     },
     "hub": {
@@ -47,7 +48,8 @@
       ],
       "blocks": [
         "value",
-        "ecosystem"
+        "ecosystem",
+        "footer"
       ]
     },
     "core": {
@@ -62,7 +64,9 @@
         "CONTRIBUTING.md",
         "docs/"
       ],
-      "blocks": []
+      "blocks": [
+        "footer"
+      ]
     }
   },
   "repositories": [

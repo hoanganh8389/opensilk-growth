@@ -29,6 +29,33 @@
       ]
     },
     {
+      "id": "clone-everything",
+      "group": {
+        "en": "Clone Everything",
+        "vi": "Clone Everything"
+      },
+      "primary": "Clone Everything",
+      "supporting": [
+        "one business document one app",
+        "business document to app in 10 minutes",
+        "clone business software with AI",
+        "build business software with 90% of the work already done"
+      ],
+      "targets": [
+        "opensilk-agent-kit",
+        "opensilk-skills",
+        "opensilk-benchmarks",
+        "opensilk-erp-kit",
+        "opensilk-accounting-kit",
+        "opensilk-crm-kit",
+        "clone-everything",
+        "opensilk-growth",
+        "open-silk",
+        "open-ketoan",
+        "open-cake"
+      ]
+    },
+    {
       "id": "token-saving",
       "group": {
         "en": "Token savings",
