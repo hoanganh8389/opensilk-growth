@@ -226,6 +226,32 @@
       }
     },
     {
+      "name": "clone-everything",
+      "role": "kit",
+      "pin": 0,
+      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10-minute target; reduce Claude Code token usage by reusing the foundation.",
+      "topics": [
+        "business-requirements",
+        "acceptance-testing",
+        "app-generator",
+        "typescript",
+        "codex"
+      ],
+      "keywords": [
+        "vibe-coding",
+        "token-saving",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "One business document → one app (10-minute target)",
+        "vi": "Một tài liệu nghiệp vụ → một ứng dụng (mục tiêu 10 phút)"
+      }
+    },
+    {
       "name": "opensilk-growth",
       "role": "hub",
       "pin": 0,

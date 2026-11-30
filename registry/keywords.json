@@ -22,7 +22,8 @@
         "opensilk-agent-kit",
         "opensilk-skills",
         "opensilk-benchmarks",
-        "opensilk-growth"
+        "opensilk-growth",
+        "clone-everything"
       ]
     },
     {
@@ -40,7 +41,8 @@
       "targets": [
         "opensilk-agent-kit",
         "opensilk-erp-kit",
-        "opensilk-skills"
+        "opensilk-skills",
+        "clone-everything"
       ]
     },
     {
