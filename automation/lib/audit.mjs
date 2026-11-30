@@ -82,7 +82,7 @@ export async function auditRepo({ name, source, registry = loadRegistry(), messa
   for (const p of readmes) {
     for (const kind of profile.blocks) {
       const have = readBlock(texts[p], kind);
-      const want = renderBlock(kind, langOf(p), name, { registry, messaging });
+      const want = renderBlock(kind, kind === 'footer' && p === 'README.md' && !readmes.includes('README.vi.md') ? 'both' : langOf(p), name, { registry, messaging });
       if (have == null) push({ level: 'error', id: `block-${kind}`, file: p, message: `missing generated "${kind}" block.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
       else if (have.replace(/\r\n/g, '\n') !== want) push({ level: 'error', id: `block-${kind}`, file: p, message: `"${kind}" block is out of date with brand/messaging.json or the registry.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
     }

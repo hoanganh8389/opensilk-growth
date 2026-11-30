@@ -23,6 +23,7 @@
 | Group | Primary keyword | Repos |
 | --- | --- | --- |
 | Business document to software / Từ tài liệu nghiệp vụ ra phần mềm | Build business software | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything |
+| Clone Everything / Clone Everything | Clone Everything | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, opensilk-growth, open-silk, open-ketoan, open-cake |
 | Token savings / Tiết kiệm token | Reduce Claude Code token usage | opensilk-skills, opensilk-benchmarks |
 | Vibe coding / Vibe coding | Vibe coding business applications | opensilk-agent-kit, opensilk-erp-kit, opensilk-skills, clone-everything |
 | ERP / ERP | Build ERP with AI | opensilk-erp-kit, open-silk |
@@ -37,3 +38,21 @@
 | Proof / Bằng chứng | AI coding token benchmark | opensilk-benchmarks |
 
 _The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation._
+
+---
+
+## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
+
+**Build business software with 90% of the work already done.**
+
+One Business Document. One App. 10 Minutes.
+
+- 90% of the foundation is ready.
+- Focus on your unique business logic.
+- Build with trust.
+- Connect applications by design.
+- Own your code. Own your data.
+
+**[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
+
+<sub>The 90% figure is a design target, not a measured result.</sub>

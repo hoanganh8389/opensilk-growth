@@ -129,7 +129,28 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
       : `_${messaging.closing}_`;
     return [title, '', head, ...rows, '', tail].join('\n');
   }
+  if (kind === 'footer') return renderFooter(lang, { owner, messaging });
   throw new Error(`Unknown block ${kind}`);
+}
+
+// Footer for every README of the owner's repositories. lang 'both' (a README.md with no README.vi.md
+// beside it) renders English then Vietnamese.
+export function renderFooter(lang, { owner = loadRegistry().owner, messaging = loadMessaging() } = {}) {
+  const f = messaging.footer;
+  const one = (l) => {
+    const t = f[l];
+    return [
+      `## [${t.heading}](${GH(owner, f.repo)})`,
+      '',
+      ...t.lines,
+      '',
+      `**[${t.powered.replace(/\.$/, '')}](${GH(owner, f.poweredBy)}).**`,
+      '',
+      `<sub>${t.qualifier}</sub>`,
+    ].join('\n');
+  };
+  const parts = lang === 'both' ? [one('en'), one('vi')] : [one(lang === 'vi' ? 'vi' : 'en')];
+  return ['---', '', parts.join('\n\n')].join('\n');
 }
 
 const marker = (kind, edge) => `<!-- opensilk:${kind}:${edge} -->`;
@@ -155,6 +176,8 @@ export function applyBlock(text, kind, body) {
     lines.splice(at + 1, 0, '', wrapped);
     return lines.join('\n');
   }
+  // footer: always the last thing in the file
+  if (kind === 'footer') return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
   // ecosystem: before the License section, else at the end
   const at = lines.findIndex((l) => /^## (License|Giấy phép)/.test(l));
   if (at < 0) return text.replace(/\s*$/, '\n\n') + wrapped + '\n';

@@ -94,3 +94,17 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
   assert.ok(r.findings.some((f) => f.id === 'claims-qualifier'));
 });
 
+
+test('footer: Clone Everything block, English + Vietnamese when there is no README.vi.md', async () => {
+  const { renderFooter, applyBlock, readBlock } = await import('../automation/lib/core.mjs');
+  const en = renderFooter('en');
+  assert.ok(en.includes('## [Clone Everything](https://github.com/hoanganh8389/clone-everything)'));
+  assert.ok(en.includes('One Business Document. One App. 10 Minutes.'));
+  assert.ok(en.includes('Powered by OpenSilk'));
+  assert.ok(/target/.test(en), 'the 90% keeps its target qualifier');
+  const both = renderFooter('both');
+  assert.ok(both.includes('Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút.') && both.includes('One App.'));
+  const text = applyBlock('# x\n\n## License\n\nMIT\n', 'footer', en);
+  assert.ok(text.trimEnd().endsWith('<!-- opensilk:footer:end -->'), 'footer is the last block');
+  assert.equal(readBlock(text, 'footer'), en);
+});

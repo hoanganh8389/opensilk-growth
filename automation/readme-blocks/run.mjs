@@ -11,9 +11,11 @@ import { parseArgs, loadRegistry, findRepo, renderBlock, applyBlock, langOf } fr
 const args = parseArgs(process.argv.slice(2));
 if (!args.repo || !args.dir) { console.error('usage: --repo <name> --dir <path> [--write]'); process.exit(2); }
 const registry = loadRegistry();
-const repo = findRepo(args.repo, registry);
-if (!repo) { console.error(`${args.repo} is not in registry/repositories.json`); process.exit(2); }
-const kinds = registry.profiles[repo.role].blocks;
+// Unregistered repositories (the owner's other repos) only get the blocks named in --blocks (e.g. footer).
+const repo = findRepo(args.repo, registry) ?? (args.blocks ? { name: args.repo } : null);
+if (!repo) { console.error(`${args.repo} is not in registry/repositories.json (pass --blocks footer for an unregistered repo)`); process.exit(2); }
+const kinds = args.blocks ? String(args.blocks).split(',') : registry.profiles[repo.role].blocks;
+const hasVi = existsSync(join(args.dir, 'README.vi.md'));
 
 let changed = 0;
 for (const file of ['README.md', 'README.vi.md']) {
@@ -21,7 +23,7 @@ for (const file of ['README.md', 'README.vi.md']) {
   if (!existsSync(p)) continue;
   const before = readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
   let after = before;
-  for (const kind of kinds) after = applyBlock(after, kind, renderBlock(kind, langOf(file), repo.name, { registry }));
+  for (const kind of kinds) after = applyBlock(after, kind, renderBlock(kind, kind === 'footer' && file === 'README.md' && !hasVi ? 'both' : langOf(file), repo.name, { registry }));
   if (after !== before) {
     changed++;
     console.log(`${args.write ? 'updated' : 'would update'} ${file}`);

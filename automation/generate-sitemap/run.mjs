@@ -3,7 +3,7 @@
 // and agents get one compact, current map of OpenSilk. --check fails if the files are stale.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { parseArgs, loadRegistry, loadMessaging, loadSkills, loadKeywords, ROOT } from '../lib/core.mjs';
+import { parseArgs, loadRegistry, loadMessaging, loadSkills, loadKeywords, renderFooter, ROOT } from '../lib/core.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const reg = loadRegistry(), msg = loadMessaging(), skills = loadSkills(), kw = loadKeywords();
@@ -16,6 +16,9 @@ const llms = [
   `> ${msg.oneLiner} ${msg.solution} ${msg.qualifier}`,
   '',
   msg.problem + ' ' + msg.question,
+  '',
+  '## Clone Everything',
+  `- [clone-everything](${url('clone-everything')}): ${msg.footer.en.lines[0].replace(/\*\*/g, '')} One Business Document. One App. 10 Minutes. Powered by OpenSilk.`,
   '',
   '## Start here',
   ...byRole('kit').map((r) => `- [${r.name}](${url(r.name)}): ${r.description}`),
@@ -47,6 +50,8 @@ const eco = [
   ...kw.clusters.map((c) => `| ${c.group.en} / ${c.group.vi} | ${c.primary} | ${c.targets.join(', ')} |`),
   '',
   `_${msg.qualifier}_`,
+  '',
+  renderFooter('en', { owner: reg.owner, messaging: msg }),
   '',
 ].join('\n');
 
