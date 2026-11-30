@@ -4,7 +4,7 @@
 
 Every time we vibe-code a business application, AI rebuilds master data, document workflows, permissions, database structures and integrations. OpenSilk is an open-source, AI-native foundation for business applications so your coding agent starts with the common foundation and spends its tokens on your business logic.
 
-Goals: start with 90% of the common foundation ready, reduce AI token consumption by up to 90%, own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
+Goal: build business software with 90% of the work already done — just add your business document. Own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 
 | Start here | |
 | --- | --- |

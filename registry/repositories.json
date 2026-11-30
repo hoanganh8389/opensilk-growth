@@ -70,7 +70,7 @@
       "name": "opensilk-agent-kit",
       "role": "kit",
       "pin": 1,
-      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Reduce Claude Code token usage: targets up to 90% fewer tokens.",
+      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Build business software with 90% of the work already done (target); just add your business document.",
       "topics": [
         "typescript",
         "erp",
@@ -152,7 +152,7 @@
       "name": "opensilk-erp-kit",
       "role": "kit",
       "pin": 4,
-      "description": "Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter kit; targets up to 90% fewer tokens.",
+      "description": "Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter kit.",
       "topics": [
         "erp",
         "pos",
@@ -181,7 +181,7 @@
       "name": "opensilk-accounting-kit",
       "role": "kit",
       "pin": 5,
-      "description": "Build accounting software with AI, or post any POS, shop or CRM to a real double-entry ledger, on open-silk + open-ketoan. Targets up to 90% fewer tokens.",
+      "description": "Build accounting software with AI, or post any POS, shop or CRM to a real double-entry ledger, on open-silk + open-ketoan.",
       "topics": [
         "accounting",
         "ledger",
@@ -206,7 +206,7 @@
       "name": "opensilk-crm-kit",
       "role": "kit",
       "pin": 6,
-      "description": "Build a CRM with AI agents on open-silk + open-cake: one contact_id per person across channels, append-only touch log, omnichannel inbox. Targets up to 90% fewer tokens.",
+      "description": "Build a CRM with AI agents on open-silk + open-cake: one contact_id per person across channels, append-only touch log, omnichannel inbox.",
       "topics": [
         "crm",
         "omnichannel",
@@ -229,7 +229,7 @@
       "name": "clone-everything",
       "role": "kit",
       "pin": 0,
-      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10-minute target; reduce Claude Code token usage by reusing the foundation.",
+      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; 90% of the work already done (target), just add your business document.",
       "topics": [
         "business-requirements",
         "acceptance-testing",

@@ -8,9 +8,9 @@
 
 Hạng mục: nền móng mã nguồn mở, AI-native cho ứng dụng doanh nghiệp. Chúng ta không cạnh tranh như "thêm một ERP nữa". Chúng ta giành đúng một khoảnh khắc: lập trình viên nhờ coding agent làm app doanh nghiệp và thấy nó đốt token để dựng lại khách hàng, hàng hoá, chứng từ, phân quyền, tích hợp. OpenSilk là câu trả lời cho câu hỏi "làm sao để ngừng việc đó?".
 
-Từ khoá ngôi sao Bắc Đẩu: **Reduce Claude Code token usage** (và biến thể Cursor / Codex), áp vào ứng dụng doanh nghiệp. Repo nào cũng chạm tới nó; mỗi repo còn giữ một từ khoá nghiệp vụ riêng (ERP, kế toán, CRM, POS, dữ liệu gốc).
+Thông điệp ngôi sao Bắc Đẩu: **Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.** Từ khoá ngôi sao Bắc Đẩu: **Build business software**. "Reduce Claude Code token usage" chỉ còn là cụm phụ, không còn là tiêu đề. Repo nào cũng chạm tới nó; mỗi repo còn giữ một từ khoá nghiệp vụ riêng (ERP, kế toán, CRM, POS, dữ liệu gốc).
 
-Tuyên bố: "90% nền móng có sẵn" và "giảm tới 90% token" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Trung thực là một phần của định vị: dev vốn nghi ngờ các lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
+Tuyên bố: "90% công việc đã hoàn tất" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Trung thực là một phần của định vị: dev vốn nghi ngờ các lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
 
 ## Ba tài sản chiến lược
 

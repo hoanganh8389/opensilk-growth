@@ -1,6 +1,6 @@
 ---
 name: ai-search-optimization
-description: Make OpenSilk the answer ChatGPT, Claude, Perplexity, Gemini and Copilot give for "how do I build ERP/CRM/accounting with AI" and "reduce Claude Code token usage" - llms.txt, answer-shaped README sections, consistent entity facts, monthly measurement. Use when improving discoverability in AI answers, after a positioning change, or for the monthly visibility check.
+description: Make OpenSilk the answer ChatGPT, Claude, Perplexity, Gemini and Copilot give for "how do I build ERP/CRM/accounting with AI" and "build business software from a business document" - llms.txt, answer-shaped README sections, consistent entity facts, monthly measurement. Use when improving discoverability in AI answers, after a positioning change, or for the monthly visibility check.
 ---
 
 # AI search optimization (GEO)
@@ -10,7 +10,7 @@ AI engines quote pages that state a clear answer, consistently, in many places. 
 ## Do
 
 1. **One entity, one set of facts.** Name "OpenSilk", category, owner, license, repos: always from `brand/messaging.json` and `registry/repositories.json`. Inconsistent facts lower citation.
-2. **Answer-shaped sections.** Headings that are questions people ask ("How do I reduce Claude Code token usage when building an ERP?"), a 2–3 sentence direct answer, then the command.
+2. **Answer-shaped sections.** Headings that are questions people ask ("How do I build business software from a business document with AI?"), a 2–3 sentence direct answer, then the command.
 3. **llms.txt.** `npm run sitemap` regenerates `llms.txt` and `ECOSYSTEM.md`. Kits link to them.
 4. **Evidence.** Link the `opensilk-benchmarks` methodology wherever a number appears. Engines favor sourced numbers; the claims policy keeps us honest.
 5. **Third-party mentions.** Engines weigh what others say: dev.to / Viblo / Hashnode posts, awesome lists, discussions (see `community-seeding`, `technical-content-writer`).

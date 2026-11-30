@@ -3,8 +3,33 @@
   "note": "Developers search for a way to solve a problem, not for a brand. Each cluster has one primary phrase (use it verbatim in at least one README heading or first paragraph of the target repos) and supporting phrases. 'north-star' is the cluster every repo should touch.",
   "clusters": [
     {
-      "id": "token-saving",
+      "id": "business-document",
       "northStar": true,
+      "group": {
+        "en": "Business document to software",
+        "vi": "Từ tài liệu nghiệp vụ ra phần mềm"
+      },
+      "primary": "Build business software",
+      "supporting": [
+        "build business software with AI",
+        "business software with 90% of the work already done",
+        "turn a business document into an app",
+        "clone business software from a requirements document",
+        "AI-built internal tools from a spec"
+      ],
+      "targets": [
+        "opensilk-agent-kit",
+        "opensilk-skills",
+        "opensilk-benchmarks",
+        "opensilk-growth",
+        "opensilk-erp-kit",
+        "opensilk-accounting-kit",
+        "opensilk-crm-kit",
+        "clone-everything"
+      ]
+    },
+    {
+      "id": "token-saving",
       "group": {
         "en": "Token savings",
         "vi": "Tiết kiệm token"
@@ -19,11 +44,8 @@
         "agent skills that save tokens"
       ],
       "targets": [
-        "opensilk-agent-kit",
         "opensilk-skills",
-        "opensilk-benchmarks",
-        "opensilk-growth",
-        "clone-everything"
+        "opensilk-benchmarks"
       ]
     },
     {

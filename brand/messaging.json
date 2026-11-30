@@ -5,13 +5,12 @@
   "owner": "hoanganh8389",
   "category": "AI-native, open-source foundation for business applications",
   "oneLiner": "Stop wasting AI tokens rebuilding the same business infrastructure.",
-  "tagline": "Build business apps. Start 90% done.",
+  "tagline": "Build business software with 90% of the work already done. Just add your business document.",
   "problem": "Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations.",
   "question": "What if most of that foundation was already available?",
   "solution": "OpenSilk is an open-source, AI-native foundation for business applications, with reusable Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents.",
   "goals": [
-    "Start with 90% of the common foundation ready.",
-    "Reduce AI token consumption by up to 90%.",
+    "Build business software with 90% of the work already done. Just add your business document.",
     "Focus AI on your unique business logic.",
     "Own your code and your data."
   ],
@@ -67,19 +66,18 @@
   },
   "vi": {
     "oneLiner": "Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.",
-    "tagline": "Xây ứng dụng doanh nghiệp. Bắt đầu từ 90% đã sẵn.",
+    "tagline": "Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
     "problem": "Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp.",
     "question": "Nếu phần lớn nền móng đó đã có sẵn thì sao?",
     "solution": "OpenSilk là nền móng mã nguồn mở, AI-native cho ứng dụng doanh nghiệp, kèm Agent Skills dùng lại được cho Claude Code, Cursor, Codex, Gemini CLI và các coding agent khác.",
     "goals": [
-      "Bắt đầu với 90% nền móng chung đã sẵn.",
-      "Giảm tới 90% token AI tiêu thụ.",
+      "Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
       "Dồn AI vào nghiệp vụ riêng của bạn.",
       "Làm chủ mã nguồn và dữ liệu."
     ],
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
     "closing": "Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm chủ dữ liệu.",
-    "qualifier": "Các con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
+    "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
   },
-  "qualifier": "The 90% figures are design targets, not measured results. Actual results depend on scope and implementation."
+  "qualifier": "The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation."
 }
