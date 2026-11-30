@@ -80,7 +80,7 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
   assert.ok(before.findings.some((f) => f.id === 'block-value'));
   for (const p of ['README.md', 'README.vi.md']) {
     let t = readFileSync(join(dir, p), 'utf8');
-    for (const k of ['value', 'ecosystem']) t = applyBlock(t, k, renderBlock(k, p.includes('.vi.') ? 'vi' : 'en', 'opensilk-crm-kit'));
+    for (const k of ['value', 'ecosystem', 'footer']) t = applyBlock(t, k, renderBlock(k, p.includes('.vi.') ? 'vi' : 'en', 'opensilk-crm-kit'));
     writeFileSync(join(dir, p), t);
   }
   const after = await auditRepo({ name: 'opensilk-crm-kit', source: localSource(dir) });
