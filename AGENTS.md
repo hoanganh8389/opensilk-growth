@@ -5,7 +5,7 @@ This repo is the single source of truth for how OpenSilk describes itself and ho
 ## Rules
 
 - **Never write the value statement by hand anywhere.** Read `brand/messaging.json`. In READMEs it lives in generated blocks (`<!-- opensilk:value:start -->` … `end`); regenerate with `automation/readme-blocks/run.mjs`, never edit inside the markers.
-- **Claims policy.** "90%" (foundation ready, fewer tokens) is a target until `opensilk-benchmarks` publishes a valid result. Every file that mentions it must also say target / goal / mục tiêu. No forbidden phrases (`claimsPolicy.forbidden`). The audit enforces this.
+- **Claims policy.** "90%" (of the work already done) is a target until `opensilk-benchmarks` publishes a valid result. Every file that mentions it must also say target / goal / mục tiêu. No forbidden phrases (`claimsPolicy.forbidden`). The audit enforces this.
 - **Registry first.** Repo descriptions, topics, roles and required files live in `registry/repositories.json`; keywords in `registry/keywords.json`; skills in `registry/skills.json`. Change the registry, then run the tools. Do not hand-edit GitHub metadata.
 - **Outward actions need approval.** `sync-metadata --apply`, pushing, creating repos, posting in communities: ask first; default to dry run.
 - English first; every user-facing doc has a Vietnamese edition kept in sync (`README.vi.md`, `docs/*.vi.md`).

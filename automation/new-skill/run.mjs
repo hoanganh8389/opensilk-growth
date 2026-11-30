@@ -53,7 +53,7 @@ Run the user's tests and report what passed, what failed and what is still "plan
 
 ## Never
 
-Invent packages, endpoints, account codes or commands; touch existing data or run migrations without approval; state token savings as measured (the 90% figure is a target).
+Invent packages, endpoints, account codes or commands; touch existing data or run migrations without approval; state the 90% figure as measured (it is a target).
 `;
   return { text, description };
 }

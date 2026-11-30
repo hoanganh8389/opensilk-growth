@@ -7,12 +7,11 @@
 >
 > Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp. Nếu phần lớn nền móng đó đã có sẵn thì sao?
 >
-> - Bắt đầu với 90% nền móng chung đã sẵn.
-> - Giảm tới 90% token AI tiêu thụ.
+> - Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.
 > - Dồn AI vào nghiệp vụ riêng của bạn.
 > - Làm chủ mã nguồn và dữ liệu.
 >
-> <sub>Các con số 90% là mục tiêu thiết kế, chưa phải kết quả đo. Bằng chứng: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
+> <sub>Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo. Bằng chứng: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 <!-- opensilk:value:end -->
 
 ### Bộ máy phân phối của OpenSilk: một tuyên bố giá trị, một bản đồ từ khoá, một chuẩn repo, được GitHub Actions kiểm.
@@ -25,7 +24,7 @@ Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tớ
 | --- | --- |
 | [`brand/messaging.json`](brand/messaging.json) | Tuyên bố giá trị (EN + VI), mục tiêu, câu kết, và **chính sách tuyên bố** cho các con số 90% |
 | [`registry/repositories.json`](registry/repositories.json) | Mọi repo: vai trò, mô tả GitHub, topic, bộ file bắt buộc, từ khoá nhắm tới |
-| [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Reduce Claude Code token usage" là từ khoá chính |
+| [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Build business software" là từ khoá chính |
 | [`registry/skills.json`](registry/skills.json) | Mọi Agent Skill, repo gốc và bản sao |
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
