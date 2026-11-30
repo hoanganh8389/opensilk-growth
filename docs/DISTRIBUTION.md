@@ -1,0 +1,50 @@
+# Distribution playbook: getting developers to use OpenSilk skills
+
+[Tiếng Việt](DISTRIBUTION.vi.md)
+
+Skills spread when (1) an agent loads them at the right moment, (2) a developer can try one in under two minutes, (3) there is proof, (4) people hear about them where they already look. The first is enforced by code in this repo; the rest is a routine.
+
+## A. Every skill, automatically (enforced by `npm run audit`)
+
+| Rule | Why it drives adoption | Check |
+| --- | --- | --- |
+| Name = folder, lowercase-hyphen, `opensilk-*` | stable install name, brand search | `skill-name`, `skill-brand` |
+| Description: the job in the user's words + "Use when …" ≤ 600 chars, names OpenSilk | agents choose skills by this line | `skill-trigger`, `skill-description-long`, `skill-brand` |
+| Builder skills ask approval before writes and forbid inventing packages/APIs | trust; one bad run ends adoption | `skill-approval`, `skill-no-invent` |
+| Under 300 lines, detail in reference files | fewer tokens per load: the product's own promise | `skill-size` |
+| "90%" only as a target | credibility | `claims-*` |
+| Registered in `registry/skills.json`, mirrored in opensilk-skills | one catalog, one install command | `skill-unregistered`, `validate-skills --mirrors` |
+
+New skill: `npm run new-skill -- --name opensilk-pos --home opensilk-erp-kit --needs pos,inventory --job "Build a POS" --uses "open-silk + open-ketoan" --when "the user wants a POS"`. It writes a compliant SKILL.md, registers it and prints the remaining steps (see `skills/skill-publishing`).
+
+## B. Every release (15 minutes)
+
+1. `npm run audit` is 100 for all repos; mirrors in sync; plugin `version` bumped; CHANGELOG written.
+2. `npx skills add hoanganh8389/opensilk-skills --list` shows every skill (set `DISABLE_TELEMETRY=1` so the check is not counted).
+3. Test triggering in a fresh session with three real requests per skill (see `skills/agent-skill-discovery`); fix descriptions on misses.
+4. One post per release (`skills/technical-content-writer`): the problem, one command that runs today, the benchmark link or "target" wording.
+
+## C. Where developers find skills (do once, then maintain)
+
+| Place | Action | Done by |
+| --- | --- | --- |
+| skills.sh | repo listed automatically from `npx skills add` telemetry; put the command in every README | automatic |
+| Claude Code plugin marketplace | `/plugin marketplace add hoanganh8389/opensilk-skills` in every README | done |
+| GitHub | description, topics, pins (agent-kit, skills, benchmarks, erp, accounting, crm), social preview image, Releases with notes | `npm run sync`; pins and image by hand |
+| Awesome lists (Claude Code skills, agent skills, Cursor rules, ERP/accounting) | one PR each, after benchmarks have a first result | owner, with `skills/community-seeding` drafts |
+| dev.to / Hashnode (EN), Viblo / Vietnamese groups (VI) | tutorial: "Build a POS that posts to a real ledger with Claude Code" | owner |
+| Hacker News, Reddit r/ClaudeAI | Show HN with the benchmark method, not the claim | owner, after first results |
+
+## D. Make the first two minutes work
+
+- Every README has a copy-paste prompt block and an install line per agent (`docs/INSTALL.md` in opensilk-skills).
+- `opensilk-start` is the single recommended entry point; it picks the kit.
+- Examples folders show real requests ("furniture retailer CRM", "POS to ledger") rather than API lists.
+
+## E. Proof (the bottleneck)
+
+Nothing converts like a number with a method. Priority order: run `crm-contacts` N=5 per arm → publish medians in opensilk-benchmarks → then quote them via `skills/benchmark-publishing`. Until then every claim stays "target".
+
+## F. Measure
+
+`npm run visibility` monthly; skills.sh installs and GitHub traffic (Insights → Traffic, 14-day window, copy it into `reports/`) weekly. Work on the two weakest keyword clusters. Never inflate installs or stars.

@@ -30,6 +30,7 @@ Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tớ
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
 | [`docs/STRATEGY.vi.md`](docs/STRATEGY.vi.md) | Định vị, phễu, bản đồ từ khoá, kế hoạch 90 ngày, chỉ số |
+| [`docs/DISTRIBUTION.vi.md`](docs/DISTRIBUTION.vi.md) | Cẩm nang để developer dùng skill: luật ép bằng máy, checklist phát hành, kênh phân phối |
 | [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Bản đồ hệ sinh thái sinh tự động cho AI search và cho người đọc |
 
 ## Chuẩn hoá SEO repo bằng GitHub Actions
@@ -57,6 +58,7 @@ npm run audit                                                # mọi repo: bản
 npm run blocks -- --repo opensilk-crm-kit --dir ../opensilk-crm-kit --write   # ghi khối giá trị + hệ sinh thái
 npm run sync                                                 # chạy thử: mô tả + topic → GitHub
 npm run sync -- --apply                                      # ghi thật
+npm run new-skill -- --name opensilk-pos --home opensilk-erp-kit --needs pos --job "Build a POS" --uses "open-silk + open-ketoan" --when "the user wants a POS"   # skill đúng chuẩn, đã đăng ký
 npm run skills                                               # kiểm SKILL.md và bản sao
 npm run sitemap                                              # sinh lại llms.txt và ECOSYSTEM.md
 npm run discover                                             # repo công khai giống OpenSilk nhưng chưa đăng ký

@@ -30,6 +30,7 @@ Every OpenSilk and Bizcity Open repo describes the same promise and links the sa
 | [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
 | [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
 | [`docs/STRATEGY.md`](docs/STRATEGY.md) | Positioning, funnel, keyword map, 90-day plan, metrics |
+| [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md) | Playbook to get developers using the skills: enforced rules, release checklist, channels |
 | [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Generated map of the ecosystem for AI search engines and people |
 
 ## Standardize a repo's SEO with GitHub Actions
@@ -57,6 +58,7 @@ npm run audit                                                # every repo: local
 npm run blocks -- --repo opensilk-crm-kit --dir ../opensilk-crm-kit --write   # write value + ecosystem blocks
 npm run sync                                                 # dry run: description + topics → GitHub
 npm run sync -- --apply                                      # write them
+npm run new-skill -- --name opensilk-pos --home opensilk-erp-kit --needs pos --job "Build a POS" --uses "open-silk + open-ketoan" --when "the user wants a POS"   # compliant skill, registered
 npm run skills                                               # validate SKILL.md files and mirrors
 npm run sitemap                                              # regenerate llms.txt and ECOSYSTEM.md
 npm run discover                                             # public repos that look like OpenSilk but are unregistered

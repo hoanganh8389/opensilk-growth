@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadRegistry, loadMessaging, loadKeywords, loadSkills, localSource, hasPath, renderBlock, applyBlock, readBlock, topicsFor } from '../automation/lib/core.mjs';
-import { auditRepo, checkClaims, checkSkill, score } from '../automation/lib/audit.mjs';
+import { auditRepo, checkClaims, checkSkill, checkBuilderSkill, score } from '../automation/lib/audit.mjs';
 
 test('registries are consistent', () => {
   const reg = loadRegistry();
@@ -93,3 +93,4 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
   assert.ok(r.findings.some((f) => f.id === 'file-required'));
   assert.ok(r.findings.some((f) => f.id === 'claims-qualifier'));
 });
+

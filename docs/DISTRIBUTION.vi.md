@@ -1,0 +1,50 @@
+# Cẩm nang phân phối: để developer dùng nhiều skill OpenSilk
+
+[English](DISTRIBUTION.md)
+
+Skill lan rộng khi: (1) agent nạp đúng lúc, (2) developer thử được trong dưới hai phút, (3) có bằng chứng, (4) người ta nghe tới nó ở nơi họ vẫn tìm. Mục (1) được ép bằng mã trong repo này; phần còn lại là việc làm đều đặn.
+
+## A. Mọi skill, tự động (do `npm run audit` ép)
+
+| Luật | Vì sao giúp người dùng tăng | Kiểm |
+| --- | --- | --- |
+| Tên = tên thư mục, chữ thường-gạch nối, bắt đầu `opensilk-` | tên cài ổn định, tìm theo thương hiệu | `skill-name`, `skill-brand` |
+| Mô tả: việc cần làm theo lời người dùng + "Use when …", ≤ 600 ký tự, có tên OpenSilk | agent chọn skill chỉ nhờ dòng này | `skill-trigger`, `skill-description-long`, `skill-brand` |
+| Skill xây ứng dụng phải hỏi duyệt trước khi ghi và cấm bịa gói/API | độ tin cậy; một lần chạy hỏng là mất người dùng | `skill-approval`, `skill-no-invent` |
+| Dưới 300 dòng, chi tiết để file tham chiếu | mỗi lần nạp tốn ít token: chính lời hứa của sản phẩm | `skill-size` |
+| "90%" chỉ là mục tiêu | uy tín | `claims-*` |
+| Có trong `registry/skills.json`, có bản sao ở opensilk-skills | một danh mục, một lệnh cài | `skill-unregistered`, `validate-skills --mirrors` |
+
+Tạo skill mới: `npm run new-skill -- --name opensilk-pos --home opensilk-erp-kit --needs pos,inventory --job "Build a POS" --uses "open-silk + open-ketoan" --when "the user wants a POS"`. Lệnh ghi SKILL.md đúng chuẩn, đăng ký, và in các bước còn lại (xem `skills/skill-publishing`).
+
+## B. Mỗi bản phát hành (15 phút)
+
+1. `npm run audit` đạt 100 cho mọi repo; bản sao khớp; tăng `version` plugin; viết CHANGELOG.
+2. `npx skills add hoanganh8389/opensilk-skills --list` hiện đủ skill (đặt `DISABLE_TELEMETRY=1` để lần kiểm này không bị tính).
+3. Thử kích hoạt trong phiên mới với ba yêu cầu thật cho mỗi skill (xem `skills/agent-skill-discovery`); trượt thì sửa mô tả.
+4. Một bài viết mỗi bản phát hành (`skills/technical-content-writer`): vấn đề, một lệnh chạy được hôm nay, liên kết benchmark hoặc chữ "mục tiêu".
+
+## C. Nơi developer tìm skill (làm một lần, rồi duy trì)
+
+| Nơi | Việc | Ai làm |
+| --- | --- | --- |
+| skills.sh | repo tự lên danh sách nhờ telemetry của `npx skills add`; đặt lệnh trong mọi README | tự động |
+| Plugin marketplace của Claude Code | `/plugin marketplace add hoanganh8389/opensilk-skills` trong mọi README | xong |
+| GitHub | mô tả, topic, ghim repo (agent-kit, skills, benchmarks, erp, accounting, crm), ảnh social preview, Releases có ghi chú | `npm run sync`; ghim và ảnh làm tay |
+| Awesome list (Claude Code skills, agent skills, Cursor rules, ERP/kế toán) | mỗi nơi một PR, sau khi benchmark có kết quả đầu tiên | chủ repo, dùng bản nháp từ `skills/community-seeding` |
+| dev.to / Hashnode (EN), Viblo / nhóm dev Việt (VI) | bài hướng dẫn: "Làm POS ghi sổ kế toán thật bằng Claude Code" | chủ repo |
+| Hacker News, Reddit r/ClaudeAI | Show HN bằng phương pháp benchmark, không bằng lời hứa | chủ repo, sau khi có kết quả |
+
+## D. Hai phút đầu phải chạy được
+
+- Mọi README có khối prompt để dán và một dòng cài cho từng agent (`docs/INSTALL.md` ở opensilk-skills).
+- `opensilk-start` là cửa vào duy nhất được khuyên dùng; nó chọn kit.
+- Thư mục examples cho thấy yêu cầu thật ("CRM cho cửa hàng nội thất", "POS ghi sổ") thay vì danh sách API.
+
+## E. Bằng chứng (điểm nghẽn)
+
+Không gì thuyết phục bằng một con số có phương pháp. Thứ tự: chạy `crm-contacts` N=5 mỗi nhánh → công bố trung vị ở opensilk-benchmarks → rồi mới trích dẫn bằng `skills/benchmark-publishing`. Cho tới lúc đó mọi tuyên bố vẫn là "mục tiêu".
+
+## F. Đo lường
+
+`npm run visibility` hằng tháng; lượt cài trên skills.sh và GitHub traffic (Insights → Traffic, cửa sổ 14 ngày, chép vào `reports/`) hằng tuần. Làm tiếp hai cụm từ khoá yếu nhất. Không bơm lượt cài hay sao.

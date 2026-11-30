@@ -10,6 +10,9 @@ This repo is the single source of truth for how OpenSilk describes itself and ho
 - **Outward actions need approval.** `sync-metadata --apply`, pushing, creating repos, posting in communities: ask first; default to dry run.
 - English first; every user-facing doc has a Vietnamese edition kept in sync (`README.vi.md`, `docs/*.vi.md`).
 
+- **New skill?** Never hand-write the first draft: `npm run new-skill -- --name … --home <kit> --needs … --job … --uses … --when …`. The audit enforces name, "Use when" description ≤ 600 chars naming OpenSilk, approval + no-invent rules for builder skills, registration and mirrors.
+- Distribution routine (release checklist, channels, measurement): `docs/DISTRIBUTION.md`.
+
 ## Tasks → skill
 
 | Task | Skill |

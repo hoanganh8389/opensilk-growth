@@ -5,6 +5,7 @@ description: Release a new or changed OpenSilk Agent Skill - home repo, mirror i
 
 # Publishing an OpenSilk skill
 
+0. New skill: scaffold with `npm run new-skill -- --name … --home <kit> --needs … --job … --uses … --when …` (compliant draft + registration), then fill the TODO.
 1. Edit the skill in its **home** repo only (`registry/skills.json` → `home`). Kit skills depend on the kit's `opensilk.json` and `tools/opensilk.mjs`, so the kit is home.
 2. Validate: `node automation/validate-skills/run.mjs --dir <home checkout>`.
 3. Mirror: `node automation/validate-skills/run.mjs --mirrors --root .. --fix` copies home → `opensilk-skills/skills/<name>/SKILL.md` byte for byte.
