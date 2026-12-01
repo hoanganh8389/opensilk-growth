@@ -381,6 +381,31 @@
         "en": "Customer framework (web CRM)",
         "vi": "Khung khách hàng (CRM web)"
       }
+    },
+    {
+      "name": "open-kiot",
+      "role": "core",
+      "pin": 0,
+      "description": null,
+      "proposedDescription": "Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit, customers come from open-cake. GPL-2.0-or-later.",
+      "topics": [
+        "pos",
+        "point-of-sale",
+        "retail",
+        "multi-store",
+        "typescript"
+      ],
+      "keywords": [
+        "retail"
+      ],
+      "manage": {
+        "description": false,
+        "topics": true
+      },
+      "short": {
+        "en": "Retail POS for store chains (P0: design, no code yet)",
+        "vi": "POS bán lẻ cho chuỗi cửa hàng (P0: thiết kế, chưa có mã)"
+      }
     }
   ]
 }

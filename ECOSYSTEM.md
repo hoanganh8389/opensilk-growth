@@ -18,6 +18,7 @@
 | [open-silk](https://github.com/hoanganh8389/open-silk) | core | Core runtime `@bizcity/*`: master data, documents, sync |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) |
+| [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (P0: design, no code yet) |
 
 ## What developers search for
 
@@ -30,7 +31,7 @@
 | ERP / ERP | Build ERP with AI | opensilk-erp-kit, open-silk |
 | Framework / Framework | Open source business application framework | open-silk, opensilk-agent-kit |
 | Accounting / Kế toán | Build accounting software with AI | opensilk-accounting-kit, open-ketoan |
-| Retail / Bán lẻ | Build a POS system with Claude Code | opensilk-erp-kit, opensilk-accounting-kit |
+| Retail / Bán lẻ | Build a POS system with Claude Code | opensilk-erp-kit, opensilk-accounting-kit, open-kiot |
 | Data / Dữ liệu | Master data framework for TypeScript | open-silk, opensilk-agent-kit |
 | Architecture / Kiến trúc | Multi-tenant ERP starter kit | opensilk-erp-kit, open-silk |
 | Skills / Skill | Agent skills for business applications | opensilk-skills, opensilk-agent-kit |

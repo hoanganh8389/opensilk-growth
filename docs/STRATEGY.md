@@ -20,7 +20,7 @@ Claims: "Start with 90% done" is a **target** until `opensilk-benchmarks` publis
 | [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Proof: is the value real? | methodology, task specs, token counter, results |
 | opensilk-growth (this repo) | Distribution: who finds it | value statement, keyword map, repo registry, SEO + AI-search audits, content and seeding playbooks |
 
-Every Bizcity Open product (open-ketoan, open-cake, open-silk, future kits) plugs into these three instead of doing its own developer marketing: register the repo, ship a skill, add a benchmark task.
+Every Bizcity Open product (open-ketoan, open-cake, open-kiot, open-silk, future kits) plugs into these three instead of doing its own developer marketing: register the repo, ship a skill, add a benchmark task.
 
 ## Flywheel
 
@@ -50,7 +50,7 @@ Source of truth: [`registry/keywords.json`](../registry/keywords.json).
 | ERP | Build ERP with AI | erp-kit, open-silk |
 | Framework | Open source business application framework | open-silk, agent-kit |
 | Accounting | Build accounting software with AI | accounting-kit, open-ketoan |
-| Retail | Build a POS system with Claude Code | erp-kit, accounting-kit |
+| Retail | Build a POS system with Claude Code | erp-kit, accounting-kit, open-kiot |
 | Data | Master data framework for TypeScript | open-silk |
 | Architecture | Multi-tenant ERP starter kit | erp-kit |
 | Skills | Agent skills for business applications | skills, agent-kit |
