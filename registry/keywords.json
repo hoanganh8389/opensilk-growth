@@ -9,10 +9,10 @@
         "en": "Business document to software",
         "vi": "Từ tài liệu nghiệp vụ ra phần mềm"
       },
-      "primary": "Build business software",
+      "primary": "Start with 90% done",
       "supporting": [
         "build business software with AI",
-        "business software with 90% of the work already done",
+        "build business software",
         "turn a business document into an app",
         "clone business software from a requirements document",
         "AI-built internal tools from a spec"
@@ -39,7 +39,7 @@
         "one business document one app",
         "business document to app in 10 minutes",
         "clone business software with AI",
-        "build business software with 90% of the work already done"
+        "start with 90% done, just add your business document"
       ],
       "targets": [
         "opensilk-agent-kit",

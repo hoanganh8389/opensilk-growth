@@ -7,7 +7,7 @@
 >
 > Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
 >
-> - Build business software with 90% of the work already done. Just add your business document.
+> - Start with 90% done. Just add your business document.
 > - Focus AI on your unique business logic.
 > - Own your code and your data.
 >
@@ -24,7 +24,7 @@ Every OpenSilk and Bizcity Open repo describes the same promise and links the sa
 | --- | --- |
 | [`brand/messaging.json`](brand/messaging.json) | The value statement (EN + VI), goals, closing line, and the **claims policy** for the 90% figures |
 | [`registry/repositories.json`](registry/repositories.json) | Every repo: role, GitHub description, topics, profile of required files, keyword targets |
-| [`registry/keywords.json`](registry/keywords.json) | What developers search for, grouped in clusters; "Build business software" is the north star |
+| [`registry/keywords.json`](registry/keywords.json) | What developers search for, grouped in clusters; "Start with 90% done" is the north star |
 | [`registry/skills.json`](registry/skills.json) | Every Agent Skill, its home repo and mirrors |
 | [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
 | [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
@@ -104,7 +104,7 @@ _Build less infrastructure. Build more business. Own your code. Own your data._
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Build business software with 90% of the work already done.**
+**Start with 90% done.**
 
 One Business Document. One App. 10 Minutes.
 

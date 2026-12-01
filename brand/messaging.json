@@ -5,12 +5,12 @@
   "owner": "hoanganh8389",
   "category": "AI-native, open-source foundation for business applications",
   "oneLiner": "Stop wasting AI tokens rebuilding the same business infrastructure.",
-  "tagline": "Build business software with 90% of the work already done. Just add your business document.",
+  "tagline": "Start with 90% done. Just add your business document.",
   "problem": "Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations.",
   "question": "What if most of that foundation was already available?",
   "solution": "OpenSilk is an open-source, AI-native foundation for business applications, with reusable Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents.",
   "goals": [
-    "Build business software with 90% of the work already done. Just add your business document.",
+    "Start with 90% done. Just add your business document.",
     "Focus AI on your unique business logic.",
     "Own your code and your data."
   ],
@@ -66,12 +66,12 @@
   },
   "vi": {
     "oneLiner": "Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.",
-    "tagline": "Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
+    "tagline": "Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
     "problem": "Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp.",
     "question": "Nếu phần lớn nền móng đó đã có sẵn thì sao?",
     "solution": "OpenSilk là nền móng mã nguồn mở, AI-native cho ứng dụng doanh nghiệp, kèm Agent Skills dùng lại được cho Claude Code, Cursor, Codex, Gemini CLI và các coding agent khác.",
     "goals": [
-      "Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
+      "Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
       "Dồn AI vào nghiệp vụ riêng của bạn.",
       "Làm chủ mã nguồn và dữ liệu."
     ],
@@ -87,7 +87,7 @@
     "en": {
       "heading": "Clone Everything",
       "lines": [
-        "**Build business software with 90% of the work already done.**",
+        "**Start with 90% done.**",
         "",
         "One Business Document. One App. 10 Minutes.",
         "",
@@ -103,7 +103,7 @@
     "vi": {
       "heading": "Clone Everything",
       "lines": [
-        "**Viết phần mềm với 90% công việc đã hoàn thành.**",
+        "**Bắt đầu với 90% đã hoàn tất.**",
         "",
         "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút.",
         "",
