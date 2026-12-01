@@ -114,5 +114,49 @@
       "powered": "Powered by OpenSilk.",
       "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
     }
+  },
+  "campaigns": {
+    "note": "Named campaigns. Copy on pages, posts and READMEs comes from here. Every line that says 90% carries the qualifier. Owner approved Vibe Anything on 2026-12-01 (open-hub docs/marketing/BIEN-TAP-WEBSITE-v2.1.md).",
+    "vibe-anything": {
+      "name": "Vibe Anything",
+      "headline": "Start with 90% done.",
+      "sub": "Just add your business document.",
+      "audience": "developers and AI builders",
+      "entries": [
+        {
+          "repo": "clone-everything",
+          "line": "One Business Document. One App. 10 Minutes."
+        },
+        {
+          "repo": "excel-to-anything",
+          "line": "One Excel. One working app."
+        }
+      ],
+      "kits": [
+        "opensilk-agent-kit",
+        "opensilk-skills",
+        "opensilk-erp-kit",
+        "opensilk-accounting-kit",
+        "opensilk-crm-kit",
+        "opensilk-benchmarks"
+      ],
+      "page": "https://bizcity.vn/vibe-anything/",
+      "qualifier": "The 90% figure is a design target, not a measured result.",
+      "vi": {
+        "headline": "Bắt đầu với 90% đã hoàn tất.",
+        "sub": "Chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
+        "entries": [
+          {
+            "repo": "clone-everything",
+            "line": "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút."
+          },
+          {
+            "repo": "excel-to-anything",
+            "line": "Một file Excel. Một ứng dụng chạy được."
+          }
+        ],
+        "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
+      }
+    }
   }
 }
