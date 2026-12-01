@@ -12,7 +12,8 @@
 | [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) | kit | ERP: sales, purchasing, inventory, accounting, customers |
 | [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit) | kit | Accounting software, or post any app to a real ledger |
 | [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit) | kit | CRM: one contact_id across channels, inbox |
-| [clone-everything](https://github.com/hoanganh8389/clone-everything) | kit | One business document → one app (10-minute target) |
+| [clone-everything](https://github.com/hoanganh8389/clone-everything) | kit | One business document → one app in 10 minutes |
+| [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything) | kit | One Excel → one working app |
 | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) | hub | Distribution: value statement, keywords, SEO audit |
 | [open-silk](https://github.com/hoanganh8389/open-silk) | core | Core runtime `@bizcity/*`: master data, documents, sync |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) |
@@ -22,8 +23,8 @@
 
 | Group | Primary keyword | Repos |
 | --- | --- | --- |
-| Business document to software / Từ tài liệu nghiệp vụ ra phần mềm | Start with 90% done | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything |
-| Clone Everything / Clone Everything | Clone Everything | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, opensilk-growth, open-silk, open-ketoan, open-cake |
+| Business document to software / Từ tài liệu nghiệp vụ ra phần mềm | Start with 90% done | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything |
+| Clone Everything / Clone Everything | Clone Everything | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, opensilk-growth, open-silk, open-ketoan, open-cake, excel-to-anything |
 | Token savings / Tiết kiệm token | Reduce Claude Code token usage | opensilk-skills, opensilk-benchmarks |
 | Vibe coding / Vibe coding | Vibe coding business applications | opensilk-agent-kit, opensilk-erp-kit, opensilk-skills, clone-everything |
 | ERP / ERP | Build ERP with AI | opensilk-erp-kit, open-silk |
@@ -36,6 +37,7 @@
 | Self-hosted / Tự chủ | Self-hosted AI-generated business apps | opensilk-agent-kit, open-silk, opensilk-erp-kit |
 | CRM / CRM | Build a CRM with AI agents | opensilk-crm-kit, open-cake |
 | Proof / Bằng chứng | AI coding token benchmark | opensilk-benchmarks |
+| Excel to app / Từ Excel ra ứng dụng | Excel to app | excel-to-anything, clone-everything |
 
 _The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation._
 

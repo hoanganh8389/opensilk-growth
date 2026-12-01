@@ -25,7 +25,8 @@
         "opensilk-erp-kit",
         "opensilk-accounting-kit",
         "opensilk-crm-kit",
-        "clone-everything"
+        "clone-everything",
+        "excel-to-anything"
       ]
     },
     {
@@ -52,7 +53,8 @@
         "opensilk-growth",
         "open-silk",
         "open-ketoan",
-        "open-cake"
+        "open-cake",
+        "excel-to-anything"
       ]
     },
     {
@@ -259,6 +261,25 @@
       ],
       "targets": [
         "opensilk-benchmarks"
+      ]
+    },
+    {
+      "id": "excel-to-anything",
+      "group": {
+        "en": "Excel to app",
+        "vi": "Từ Excel ra ứng dụng"
+      },
+      "primary": "Excel to app",
+      "supporting": [
+        "turn Excel into an app",
+        "convert spreadsheet to web app",
+        "replace Excel with software",
+        "Excel to database app",
+        "start with 90% done, just add your Excel"
+      ],
+      "targets": [
+        "excel-to-anything",
+        "clone-everything"
       ]
     }
   ]

@@ -13,6 +13,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit): Build accounting software with AI, or post any POS, shop or CRM to a real double-entry ledger, on open-silk + open-ketoan.
 - [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit): Build a CRM with AI agents on open-silk + open-cake: one contact_id per person across channels, append-only touch log, omnichannel inbox.
 - [clone-everything](https://github.com/hoanganh8389/clone-everything): One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done (target), just add your business document.
+- [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything): Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your Excel.
 
 ## Agent Skills
 - [opensilk-init](https://github.com/hoanganh8389/opensilk-agent-kit/blob/main/skills/opensilk-init/SKILL.md): skill for business-apps, erp, pos, inventory
@@ -21,6 +22,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [opensilk-erp](https://github.com/hoanganh8389/opensilk-erp-kit/blob/main/skills/opensilk-erp/SKILL.md): skill for erp
 - [opensilk-start](https://github.com/hoanganh8389/opensilk-skills/blob/main/skills/opensilk-start/SKILL.md): skill for business-apps
 - [clone-everything](https://github.com/hoanganh8389/clone-everything/blob/main/skills/clone-everything/SKILL.md): skill for business-apps
+- [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything/blob/main/skills/excel-to-anything/SKILL.md): skill for business-apps
 
 ## Proof and distribution
 - [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.

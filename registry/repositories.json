@@ -251,8 +251,34 @@
         "topics": true
       },
       "short": {
-        "en": "One business document → one app (10-minute target)",
-        "vi": "Một tài liệu nghiệp vụ → một ứng dụng (mục tiêu 10 phút)"
+        "en": "One business document → one app in 10 minutes",
+        "vi": "Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút"
+      }
+    },
+    {
+      "name": "excel-to-anything",
+      "role": "kit",
+      "pin": 0,
+      "description": "Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your Excel.",
+      "topics": [
+        "excel",
+        "spreadsheet",
+        "xlsx",
+        "excel-to-app",
+        "app-generator",
+        "data-migration"
+      ],
+      "keywords": [
+        "vibe-coding",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "One Excel → one working app",
+        "vi": "Một file Excel → một ứng dụng chạy được"
       }
     },
     {
