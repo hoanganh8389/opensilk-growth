@@ -4,7 +4,7 @@
 
 Every time we vibe-code a business application, AI rebuilds master data, document workflows, permissions, database structures and integrations. OpenSilk is an open-source, AI-native foundation for business applications so your coding agent starts with the common foundation and spends its tokens on your business logic.
 
-Goal: build business software with 90% of the work already done — just add your business document. Own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
+Goal: start with 90% done — just add your business document. Own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 
 | Start here | |
 | --- | --- |
@@ -20,7 +20,7 @@ Goal: build business software with 90% of the work already done — just add you
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Build business software with 90% of the work already done.**
+**start with 90% done.**
 
 One Business Document. One App. 10 Minutes.
 
@@ -36,7 +36,7 @@ One Business Document. One App. 10 Minutes.
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Viết phần mềm với 90% công việc đã hoàn thành.**
+**Bắt đầu với 90% đã hoàn tất.**
 
 Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút.
 

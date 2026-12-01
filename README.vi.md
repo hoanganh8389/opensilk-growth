@@ -7,7 +7,7 @@
 >
 > Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp. Nếu phần lớn nền móng đó đã có sẵn thì sao?
 >
-> - Viết phần mềm doanh nghiệp với 90% công việc đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.
+> - Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.
 > - Dồn AI vào nghiệp vụ riêng của bạn.
 > - Làm chủ mã nguồn và dữ liệu.
 >
@@ -24,7 +24,7 @@ Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tớ
 | --- | --- |
 | [`brand/messaging.json`](brand/messaging.json) | Tuyên bố giá trị (EN + VI), mục tiêu, câu kết, và **chính sách tuyên bố** cho các con số 90% |
 | [`registry/repositories.json`](registry/repositories.json) | Mọi repo: vai trò, mô tả GitHub, topic, bộ file bắt buộc, từ khoá nhắm tới |
-| [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Build business software" là từ khoá chính |
+| [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Start with 90% done" là từ khoá chính |
 | [`registry/skills.json`](registry/skills.json) | Mọi Agent Skill, repo gốc và bản sao |
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
@@ -104,7 +104,7 @@ _Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm 
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Viết phần mềm với 90% công việc đã hoàn thành.**
+**Bắt đầu với 90% đã hoàn tất.**
 
 Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút.
 

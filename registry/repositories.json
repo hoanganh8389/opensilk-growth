@@ -74,7 +74,7 @@
       "name": "opensilk-agent-kit",
       "role": "kit",
       "pin": 1,
-      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Build business software with 90% of the work already done (target); just add your business document.",
+      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Start with 90% done (target); just add your business document.",
       "topics": [
         "typescript",
         "erp",
@@ -233,7 +233,7 @@
       "name": "clone-everything",
       "role": "kit",
       "pin": 0,
-      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; 90% of the work already done (target), just add your business document.",
+      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done (target), just add your business document.",
       "topics": [
         "business-requirements",
         "acceptance-testing",

@@ -8,9 +8,9 @@
 
 Category: an AI-native, open-source foundation for business applications. We do not compete as "another ERP". We compete for one moment: a developer asks a coding agent to build a business app and watches it burn tokens regenerating customers, items, documents, permissions and integrations. OpenSilk is the answer to "how do I stop that?".
 
-North-star message: **Build business software with 90% of the work already done. Just add your business document.** North-star keyword: **Build business software**. "Reduce Claude Code token usage" stays a supporting cluster, no longer the headline. Every repo touches it; each repo also owns a domain keyword (ERP, accounting, CRM, POS, master data).
+North-star message: **Start with 90% done. Just add your business document.** North-star keyword: **Start with 90% done** ("build business software" stays a supporting phrase). "Reduce Claude Code token usage" stays a supporting cluster, no longer the headline. Every repo touches it; each repo also owns a domain keyword (ERP, accounting, CRM, POS, master data).
 
-Claims: "90% of the work already done" is a **target** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
+Claims: "Start with 90% done" is a **target** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
 
 ## Three strategic assets
 
@@ -44,7 +44,7 @@ Source of truth: [`registry/keywords.json`](../registry/keywords.json).
 
 | Group | Primary keyword | Main repos |
 | --- | --- | --- |
-| Business document to software (north star) | Build business software | all kits, hubs |
+| Business document to software (north star) | Start with 90% done | all kits, hubs |
 | Token savings | Reduce Claude Code token usage | agent-kit, skills, benchmarks |
 | Vibe coding | Vibe coding business applications | agent-kit, erp-kit, skills |
 | ERP | Build ERP with AI | erp-kit, open-silk |
