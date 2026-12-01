@@ -387,7 +387,7 @@
       "role": "core",
       "pin": 0,
       "description": null,
-      "proposedDescription": "Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit, customers come from open-cake. GPL-2.0-or-later.",
+      "proposedDescription": "Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit; order requests come from open-cake. GPL-2.0-or-later.",
       "topics": [
         "pos",
         "point-of-sale",
