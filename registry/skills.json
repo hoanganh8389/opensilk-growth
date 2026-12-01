@@ -8,6 +8,7 @@
     { "name": "opensilk-erp", "audience": "builder", "home": "opensilk-erp-kit", "path": "skills/opensilk-erp/SKILL.md", "mirrors": ["opensilk-skills"], "needs": ["erp"] },
     { "name": "opensilk-start", "audience": "builder", "home": "opensilk-skills", "path": "skills/opensilk-start/SKILL.md", "mirrors": [], "needs": ["business-apps"] },
     { "name": "clone-everything", "audience": "builder", "home": "clone-everything", "path": "skills/clone-everything/SKILL.md", "mirrors": [], "needs": ["business-apps"] },
+    { "name": "excel-to-anything", "audience": "builder", "home": "excel-to-anything", "path": "skills/excel-to-anything/SKILL.md", "mirrors": [], "needs": ["business-apps"] },
     { "name": "github-repo-seo", "audience": "growth", "home": "opensilk-growth", "path": "skills/github-repo-seo/SKILL.md", "mirrors": [] },
     { "name": "agent-skill-discovery", "audience": "growth", "home": "opensilk-growth", "path": "skills/agent-skill-discovery/SKILL.md", "mirrors": [] },
     { "name": "skill-publishing", "audience": "growth", "home": "opensilk-growth", "path": "skills/skill-publishing/SKILL.md", "mirrors": [] },
