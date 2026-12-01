@@ -20,7 +20,7 @@ Tuyên bố: "Bắt đầu với 90% đã hoàn tất" là **mục tiêu** cho t
 | [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Bằng chứng: giá trị có thật không? | phương pháp, đề bài, bộ đếm token, kết quả |
 | opensilk-growth (repo này) | Phân phối: ai tìm thấy nó | tuyên bố giá trị, bản đồ từ khoá, registry repo, audit SEO + AI search, cẩm nang nội dung và gieo cộng đồng |
 
-Mọi sản phẩm Bizcity Open (open-ketoan, open-cake, open-silk, các kit sau này) cắm vào ba tài sản này thay vì tự làm marketing cho developer từ đầu: đăng ký repo, phát hành một skill, thêm một đề bài benchmark.
+Mọi sản phẩm Bizcity Open (open-ketoan, open-cake, open-kiot, open-silk, các kit sau này) cắm vào ba tài sản này thay vì tự làm marketing cho developer từ đầu: đăng ký repo, phát hành một skill, thêm một đề bài benchmark.
 
 ## Bánh đà
 

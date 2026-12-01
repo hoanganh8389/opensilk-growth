@@ -155,11 +155,14 @@
       "primary": "Build a POS system with Claude Code",
       "supporting": [
         "AI-built POS with inventory",
-        "retail chain app with coding agents"
+        "retail chain app with coding agents",
+        "open source POS for retail chains",
+        "multi-store POS that posts to a ledger"
       ],
       "targets": [
         "opensilk-erp-kit",
-        "opensilk-accounting-kit"
+        "opensilk-accounting-kit",
+        "open-kiot"
       ]
     },
     {
