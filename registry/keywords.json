@@ -26,7 +26,8 @@
         "opensilk-accounting-kit",
         "opensilk-crm-kit",
         "clone-everything",
-        "excel-to-anything"
+        "excel-to-anything",
+        "screenshot-to-anything"
       ]
     },
     {
@@ -54,7 +55,8 @@
         "open-silk",
         "open-ketoan",
         "open-cake",
-        "excel-to-anything"
+        "excel-to-anything",
+        "screenshot-to-anything"
       ]
     },
     {
@@ -283,6 +285,25 @@
       ],
       "targets": [
         "excel-to-anything",
+        "clone-everything"
+      ]
+    },
+    {
+      "id": "screenshot-to-anything",
+      "group": {
+        "en": "Screenshot to app",
+        "vi": "Từ ảnh chụp ra ứng dụng"
+      },
+      "primary": "Screenshot to app",
+      "supporting": [
+        "rebuild SaaS from screenshots",
+        "screenshot to business app",
+        "replace rented software with your own app",
+        "own your software instead of renting it",
+        "start with 90% done, just add your screenshots"
+      ],
+      "targets": [
+        "screenshot-to-anything",
         "clone-everything"
       ]
     }
