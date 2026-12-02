@@ -130,6 +130,10 @@
         {
           "repo": "excel-to-anything",
           "line": "One Excel. One working app."
+        },
+        {
+          "repo": "screenshot-to-anything",
+          "line": "Screenshot it. Rebuild it. Own it."
         }
       ],
       "kits": [
@@ -153,6 +157,10 @@
           {
             "repo": "excel-to-anything",
             "line": "Một file Excel. Một ứng dụng chạy được."
+          },
+          {
+            "repo": "screenshot-to-anything",
+            "line": "Chụp màn hình. Dựng lại. Làm chủ."
           }
         ],
         "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
