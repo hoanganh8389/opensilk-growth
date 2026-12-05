@@ -7,9 +7,9 @@
   "standard_url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-ADOPTION-SCOREBOARD-v1.md",
   "summary": {
     "ZF": {
-      "pass": 0,
+      "pass": 2,
       "miss": 0,
-      "unknown": 9,
+      "unknown": 7,
       "blocked": 0,
       "observe": 0,
       "total": 9
