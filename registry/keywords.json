@@ -285,6 +285,38 @@
         "excel-to-anything",
         "clone-everything"
       ]
+    },
+    {
+      "id": "agent-centric",
+      "group": {
+        "en": "Agent-centric business software",
+        "vi": "Phần mềm doanh nghiệp lấy agent làm trung tâm"
+      },
+      "primary": "AI-built business applications",
+      "supporting": [
+        "foundation for AI-built business applications",
+        "agent-centric business platform",
+        "context as an asset",
+        "business registry of verified assets",
+        "MCP tools for business apps",
+        "AI agent adoption scoreboard",
+        "nền tảng cho ứng dụng doanh nghiệp do AI xây dựng"
+      ],
+      "targets": [
+        "opensilk-agent-kit",
+        "opensilk-skills",
+        "opensilk-benchmarks",
+        "opensilk-erp-kit",
+        "opensilk-accounting-kit",
+        "opensilk-crm-kit",
+        "clone-everything",
+        "excel-to-anything",
+        "opensilk-growth",
+        "open-silk",
+        "open-ketoan",
+        "open-cake",
+        "open-kiot"
+      ]
     }
   ]
 }

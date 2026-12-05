@@ -12,6 +12,45 @@ North-star message: **Start with 90% done. Just add your business document.** No
 
 Claims: "Start with 90% done" is a **target** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
 
+<!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
+## Vision, mission, North Star (confirmed 2026-12-05)
+
+- **Vision:** The default foundation for AI-built business applications.
+- **Mission:** Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.
+- **Thesis:** the agent orchestrates; context is the asset; software is the tool; people set the goals, the policies and the invariants that matter.
+- **North Star:** time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. OpenSilk must be chosen because its efficiency is proven, not because agents are forced to use it.
+
+The full strategy (agent-centric architecture, context as an asset, tool contracts, Zero Friction in eight levels, Business Registry, Growth Flywheel, SilkBench, roadmap D0–D365) is canonical in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md); this file only maps it to distribution. Wording lives in `brand/messaging.json` (`vision`, `mission`, `thesis`, `northStar`, `maxim`).
+
+### Zero Friction, eight levels
+
+| Level | Friction removed | First small win (D90 target) |
+| --- | --- | --- |
+| ZF1 Discovery | the agent does not know what to use | registry search, Recall@5 ≥ 80 % |
+| ZF2 Learning | too many docs, wrong API calls | versioned golden path, error docs, skill eval |
+| ZF3 Setup | manual install, dependency conflicts | sample app p50 ≤ 2 min, first-run success ≥ 95 % |
+| ZF4 Configuration | re-deciding stack, secrets, ports | ≤ 1 technical config fix (median) |
+| ZF5 Business | rewriting business logic, no tests | simple MVP ≤ 10 min, reuse ≥ 40 % |
+| ZF6 Integration | ad-hoc mapping, broken data | cross-app replay, identity, reconciliation tests |
+| ZF7 Deployment | long infra setup, no restore | verified staging p50 ≤ 10 min |
+| ZF8 Upgrade | core upgrades break plugins / DB | rehearsal ≥ 95 %, no critical regression |
+
+All numbers are R&D targets, not measured results.
+
+### Four adoption levels (never mixed in one number)
+
+L1 explicit (the user asks for OpenSilk) · L2 installed (the agent invokes an installed skill) · L3 discoverable (no skill installed, neutral search, the agent picks OpenSilk) · L4 native recognition (no hint, no search). Each is measured separately.
+
+### SEO in three dimensions
+
+| Dimension | Work | Measured by |
+| --- | --- | --- |
+| Search | static pages, unique title / description, canonical URLs, sitemap, internal links by taxonomy | AD01–AD04 |
+| User | intent landing pages (retail POS, expiry inventory, jewelry…) with fit / non-fit, quickstart, evidence | AD05, AD12 |
+| Agent | machine-readable manifests, stable IDs, capability taxonomy (VI / EN), schemas, verified examples, `llms.txt` | AD06–AD12 |
+
+No link buying, doorway pages, keyword stuffing or cloaking. Indexing and ranking are up to the engines: no promised dates or ranks.
+
 ## Three strategic assets
 
 | Asset | Job | Owns |
@@ -83,6 +122,9 @@ Source of truth: [`registry/keywords.json`](../registry/keywords.json).
 | 11–13 | Review `reports/visibility-*`; top 10 GitHub search rank for at least 6 primary keywords; plan the next kit |
 
 ## Metrics
+
+<!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
+**Public scoreboard:** [reports/scoreboard.md](../reports/scoreboard.md) — the 59 metrics of the Agent Adoption Scoreboard (catalog in bizcity-platform, `bizcity_adoption_scoreboard@1`), D30–D365 targets, measured actuals with evidence, mandatory gates shown separately. Update: edit `registry/scoreboard-actuals.json`, then `npm run scoreboard`; every registered README carries the `scoreboard` block (vision + North Star targets + link). Distribution metrics below feed the AD group.
 
 - GitHub search rank per primary keyword (`npm run visibility`).
 - AI answer citations per engine (manual table in the same report).

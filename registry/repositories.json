@@ -29,6 +29,7 @@
       ],
       "blocks": [
         "value",
+        "scoreboard",
         "ecosystem",
         "footer"
       ]
@@ -48,6 +49,7 @@
       ],
       "blocks": [
         "value",
+        "scoreboard",
         "ecosystem",
         "footer"
       ]
@@ -65,6 +67,7 @@
         "docs/"
       ],
       "blocks": [
+        "scoreboard",
         "footer"
       ]
     }

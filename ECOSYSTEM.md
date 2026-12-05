@@ -39,6 +39,7 @@
 | CRM / CRM | Build a CRM with AI agents | opensilk-crm-kit, open-cake |
 | Proof / Bằng chứng | AI coding token benchmark | opensilk-benchmarks |
 | Excel to app / Từ Excel ra ứng dụng | Excel to app | excel-to-anything, clone-everything |
+| Agent-centric business software / Phần mềm doanh nghiệp lấy agent làm trung tâm | AI-built business applications | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, opensilk-growth, open-silk, open-ketoan, open-cake, open-kiot |
 
 _The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation._
 

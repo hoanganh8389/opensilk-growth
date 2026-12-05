@@ -12,6 +12,45 @@ Thông điệp ngôi sao Bắc Đẩu: **Bắt đầu với 90% đã hoàn tất
 
 Tuyên bố: "Bắt đầu với 90% đã hoàn tất" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Trung thực là một phần của định vị: dev vốn nghi ngờ các lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
 
+<!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
+## Tầm nhìn, sứ mệnh, North Star (chốt 2026-12-05)
+
+- **Tầm nhìn:** Nền tảng mặc định cho ứng dụng doanh nghiệp do AI xây dựng.
+- **Sứ mệnh:** Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.
+- **Luận điểm:** agent là trung tâm điều phối; ngữ cảnh là tài sản; phần mềm là công cụ; con người xác lập mục tiêu, chính sách và các bất biến quan trọng.
+- **North Star:** thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. OpenSilk phải được chọn vì hiệu quả đã chứng minh, không phải vì ép agent dùng.
+
+Bản đầy đủ (kiến trúc lấy agent làm trung tâm, ngữ cảnh là tài sản, hợp đồng công cụ, Zero Friction tám cấp, Business Registry, bánh đà tăng trưởng, SilkBench, lộ trình D0–D365) là bản chuẩn ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md); tệp này chỉ ánh xạ sang phân phối. Câu chữ nằm ở `brand/messaging.json` (`vision`, `mission`, `thesis`, `northStar`, `maxim`).
+
+### Zero Friction tám cấp
+
+| Cấp | Ma sát cần bỏ | Small win đầu (mục tiêu D90) |
+| --- | --- | --- |
+| ZF1 Khám phá | agent không biết dùng gì | tìm trong registry, Recall@5 ≥ 80 % |
+| ZF2 Học | đọc quá nhiều tài liệu, gọi sai API | golden path có phiên bản, tài liệu lỗi, đánh giá skill |
+| ZF3 Cài đặt | cài tay, xung đột phụ thuộc | app mẫu p50 ≤ 2 phút, chạy lần đầu thành công ≥ 95 % |
+| ZF4 Cấu hình | phải chọn lại stack, bí mật, cổng | trung vị ≤ 1 lần sửa cấu hình kỹ thuật |
+| ZF5 Nghiệp vụ | viết lại nghiệp vụ, thiếu test | MVP nhỏ ≤ 10 phút, tái dùng ≥ 40 % |
+| ZF6 Liên thông | ánh xạ tuỳ tiện, dữ liệu đứt | test chạy lại giữa app, định danh, đối chiếu |
+| ZF7 Triển khai | dựng hạ tầng lâu, không có khôi phục | staging đã kiểm p50 ≤ 10 phút |
+| ZF8 Nâng cấp | nâng lõi làm vỡ plugin / CSDL | diễn tập ≥ 95 %, không hồi quy nghiêm trọng |
+
+Mọi con số là mục tiêu R&D, chưa phải kết quả đo.
+
+### Bốn mức adoption (không trộn trong một con số)
+
+L1 gọi rõ (người dùng yêu cầu OpenSilk) · L2 đã cài (agent tự gọi skill đã cài) · L3 tìm được (chưa cài skill, tìm kiếm trung lập, agent tự chọn) · L4 nhận biết sẵn (không gợi ý, không tìm). Mỗi mức đo riêng.
+
+### SEO ba chiều
+
+| Chiều | Việc làm | Đo bằng |
+| --- | --- | --- |
+| Tìm kiếm | trang tĩnh, tiêu đề / mô tả riêng, URL chuẩn, sitemap, liên kết nội bộ theo phân loại | AD01–AD04 |
+| Người dùng | trang theo ý định (POS bán lẻ, kho theo hạn dùng, tiệm vàng…) có phù hợp / không phù hợp, quickstart, bằng chứng | AD05, AD12 |
+| Agent | manifest máy đọc, ID ổn định, phân loại năng lực (VI / EN), schema, ví dụ đã kiểm, `llms.txt` | AD06–AD12 |
+
+Không mua link, không trang cửa ngõ, không nhồi từ khoá, không cloaking. Việc đánh chỉ mục và thứ hạng do công cụ tìm kiếm quyết định: không hứa ngày hay thứ hạng.
+
 ## Ba tài sản chiến lược
 
 | Tài sản | Nhiệm vụ | Nắm giữ |
@@ -67,6 +106,9 @@ Nguồn chuẩn: [`registry/keywords.json`](../registry/keywords.json). Bảng n
 | 11–13 | Xem `reports/visibility-*`; top 10 GitHub search cho ít nhất 6 từ khoá chính; lên kế hoạch kit tiếp |
 
 ## Chỉ số
+
+<!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
+**Bảng chỉ số công khai:** [reports/scoreboard.vi.md](../reports/scoreboard.vi.md) — 59 chỉ số của bảng chỉ số áp dụng (danh mục ở bizcity-platform, `bizcity_adoption_scoreboard@1`), mục tiêu D30–D365, số đo kèm bằng chứng, cổng bắt buộc hiện riêng. Cập nhật: sửa `registry/scoreboard-actuals.json` rồi `npm run scoreboard`; mọi README đã đăng ký mang khối `scoreboard` (tầm nhìn + mục tiêu North Star + liên kết). Các chỉ số phân phối dưới đây nuôi nhóm AD.
 
 - Thứ hạng GitHub search theo từ khoá chính (`npm run visibility`).
 - Số lần câu trả lời AI nhắc tới OpenSilk theo từng engine (bảng tay trong cùng báo cáo).

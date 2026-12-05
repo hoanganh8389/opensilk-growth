@@ -15,7 +15,9 @@
     "skills": "node automation/validate-skills/run.mjs && node automation/validate-skills/run.mjs --mirrors --root ..",
     "new-skill": "node automation/new-skill/run.mjs",
     "sitemap": "node automation/generate-sitemap/run.mjs",
-    "visibility": "node automation/measure-ai-visibility/run.mjs"
+    "visibility": "node automation/measure-ai-visibility/run.mjs",
+    "scoreboard": "node automation/scoreboard/run.mjs",
+    "scoreboard:check": "node automation/scoreboard/run.mjs --check"
   },
   "engines": {
     "node": ">=22.12"
