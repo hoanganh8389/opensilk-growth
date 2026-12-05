@@ -1,0 +1,69 @@
+{
+  "schema": "bizcity_adoption_scoreboard@1/actuals",
+  "metric_schema_version": "0.1.0",
+  "note": "Measured values only. A metric with no row here is `unknown`. Observations taken outside the baseline protocol (single run, warm cache, one machine) stay `unknown` with a note; they are not baselines. Validated by bizcity-platform tools/scoreboard-check.mjs (R-SB-1…8).",
+  "actuals": [
+    {
+      "metric_id": "ZF03",
+      "checkpoint": "D0",
+      "scope": "open-silk personal-assets, clean clone → running app, Windows 11, warm pnpm store",
+      "measured_at": "2026-12-03",
+      "sample_count": 1,
+      "value": 0.75,
+      "unit": "minutes",
+      "evidence_ref": "https://github.com/hoanganh8389/open-silk/blob/main/examples/personal-assets/EVIDENCE.md",
+      "status": "unknown",
+      "owner_role": "UAR",
+      "next_action": "measure with the D0–D14 protocol: Linux reference + Windows, cold and warm, n ≥ 10, p50/p95",
+      "note": "45 s machine time (clone 0.8 s, install 6.3 s warm, build 26.4 s, dev 3.6 s); excludes reading and the mockup approval. One run, warm store.",
+      "note_vi": "45 s thời gian máy (clone 0,8 s, cài 6,3 s kho ấm, build 26,4 s, dev 3,6 s); không tính thời gian đọc và duyệt mockup. Một lần chạy, kho ấm."
+    },
+    {
+      "metric_id": "ZF03",
+      "checkpoint": "D0",
+      "scope": "open-silk template minimal-app, clean clone → app outside the repo passes acceptance, Windows 11, warm pnpm store",
+      "measured_at": "2026-12-04",
+      "sample_count": 1,
+      "value": 0.88,
+      "unit": "minutes",
+      "evidence_ref": "https://github.com/hoanganh8389/open-silk/blob/main/examples/personal-assets/EVIDENCE.md",
+      "status": "unknown",
+      "owner_role": "UAR",
+      "next_action": "same protocol as above",
+      "note": "About 53 s machine time from an empty folder; the template steps alone (list, create, acceptance tests) about 9 s. One run.",
+      "note_vi": "Khoảng 53 s thời gian máy từ thư mục trống; riêng các bước khuôn mẫu (list, create, test nghiệm thu) khoảng 9 s. Một lần chạy."
+    },
+    {
+      "metric_id": "ZF04",
+      "checkpoint": "D0",
+      "scope": "open-silk template clean-clone runs during development, Windows 11",
+      "measured_at": "2026-12-04",
+      "sample_count": 3,
+      "value": 33.3,
+      "numerator": 1,
+      "denominator": 3,
+      "unit": "percent",
+      "evidence_ref": "https://github.com/hoanganh8389/open-silk/pull/303",
+      "status": "unknown",
+      "owner_role": "UAR",
+      "next_action": "measure first-run success in clean CI (Linux + Windows), n ≥ 20",
+      "note": "Development runs, not the protocol: the first two failed on real defects (stale template digest; a documented test command that does not run on Node 24), both fixed before merge.",
+      "note_vi": "Lần chạy trong lúc phát triển, chưa theo giao thức: hai lần đầu hỏng vì lỗi thật (digest khuôn cũ; lệnh test trong tài liệu không chạy trên Node 24), đều đã sửa trước khi merge."
+    },
+    {
+      "metric_id": "PE08",
+      "checkpoint": "D0",
+      "scope": "open-silk local templates (minimal-app, personal-assets): template check TPL-5 / R-TPL-7",
+      "measured_at": "2026-12-05",
+      "sample_count": 2,
+      "value": 0,
+      "unit": "count",
+      "evidence_ref": "https://github.com/hoanganh8389/open-silk/blob/main/packages/platform/test/khuon-mau.test.mjs",
+      "status": "pass",
+      "owner_role": "Architecture",
+      "next_action": "extend to a dependency audit of every registered app repo (open-ketoan, open-cake, open-kiot)",
+      "note": "Scope is the two local templates only (no relative path into the core; core used as a dependency). Not yet a dependency audit of the app repos.",
+      "note_vi": "Phạm vi chỉ hai khuôn mẫu trong open-silk (không đường dẫn tương đối vào lõi; lõi dùng như phụ thuộc). Chưa phải kiểm phụ thuộc của các repo app."
+    }
+  ]
+}

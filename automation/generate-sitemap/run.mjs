@@ -17,6 +17,12 @@ const llms = [
   '',
   msg.problem + ' ' + msg.question,
   '',
+  // [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 — vision + public scoreboard for AI search engines
+  '## Vision and scoreboard',
+  `- Vision: ${msg.vision} North Star: ${msg.northStar}`,
+  `- [OpenSilk Agent Adoption Scoreboard](${url('opensilk-growth', 'reports/scoreboard.md')}): 59 metrics with D30–D365 R&D targets (not measured results), measured actuals with evidence, mandatory gates.`,
+  `- [Bizcity Agent-Centric Strategy](https://github.com/${reg.owner}/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md): agent-centric architecture, Zero Friction levels, Business Registry, Growth Flywheel, roadmap D0–D365.`,
+  '',
   '## Clone Everything',
   `- [clone-everything](${url('clone-everything')}): ${msg.footer.en.lines[0].replace(/\*\*/g, '')} One Business Document. One App. 10 Minutes. Powered by OpenSilk.`,
   '',

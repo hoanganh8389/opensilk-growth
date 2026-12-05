@@ -1,0 +1,166 @@
+{
+  "schema": "opensilk_scoreboard_summary@1",
+  "catalog": "opensilk-agent-adoption",
+  "metric_schema_version": "0.1.0",
+  "report_url": "https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md",
+  "strategy_url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md",
+  "standard_url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-ADOPTION-SCOREBOARD-v1.md",
+  "summary": {
+    "ZF": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 9,
+      "blocked": 0,
+      "observe": 0,
+      "total": 9
+    },
+    "PE": {
+      "pass": 1,
+      "miss": 0,
+      "unknown": 7,
+      "blocked": 0,
+      "observe": 0,
+      "total": 8
+    },
+    "AD": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 11,
+      "blocked": 0,
+      "observe": 1,
+      "total": 12
+    },
+    "BR": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 6,
+      "blocked": 0,
+      "observe": 0,
+      "total": 6
+    },
+    "FW": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 4,
+      "blocked": 0,
+      "observe": 0,
+      "total": 4
+    },
+    "TR": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 10,
+      "blocked": 0,
+      "observe": 0,
+      "total": 10
+    },
+    "OP": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 6,
+      "blocked": 0,
+      "observe": 0,
+      "total": 6
+    },
+    "AP": {
+      "pass": 0,
+      "miss": 0,
+      "unknown": 4,
+      "blocked": 0,
+      "observe": 0,
+      "total": 4
+    }
+  },
+  "north_star": [
+    {
+      "id": "PE03",
+      "name": "Cost per accepted app reduction",
+      "label": "Cost per Accepted App",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 40,
+      "D365": 60,
+      "status": "unknown"
+    },
+    {
+      "id": "PE04",
+      "name": "Time to trusted app reduction",
+      "label": "Time to Trusted App",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 50,
+      "D365": 70,
+      "status": "unknown"
+    },
+    {
+      "id": "AD11",
+      "name": "Organic agent selection rate",
+      "label": "Organic Selection",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 15,
+      "D365": 35,
+      "status": "unknown"
+    },
+    {
+      "id": "BR03",
+      "name": "Business reuse rate",
+      "label": "Business Reuse",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 40,
+      "D365": 65,
+      "status": "unknown"
+    },
+    {
+      "id": "FW01",
+      "name": "Verified learning conversion",
+      "label": "Verified learning conversion",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 75,
+      "D365": 95,
+      "status": "unknown"
+    },
+    {
+      "id": "FW03",
+      "name": "Known error recurrence",
+      "label": "Known error recurrence",
+      "unit": "per_1000_runs",
+      "comparison": "<=",
+      "D90": 15,
+      "D365": 4,
+      "status": "unknown"
+    },
+    {
+      "id": "TR08",
+      "name": "Context continuity task success",
+      "label": "Context continuity",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 90,
+      "D365": 98,
+      "status": "unknown"
+    },
+    {
+      "id": "AP01",
+      "name": "Repeat adoption",
+      "label": "Repeat Adoption",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 35,
+      "D365": 60,
+      "status": "unknown"
+    },
+    {
+      "id": "AP03",
+      "name": "Verified cross-app agent task rate",
+      "label": "Verified cross-app task rate",
+      "unit": "percent",
+      "comparison": ">=",
+      "D90": 90,
+      "D365": 98,
+      "status": "unknown"
+    }
+  ]
+}

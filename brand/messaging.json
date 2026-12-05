@@ -4,6 +4,11 @@
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
   "category": "AI-native, open-source foundation for business applications",
+  "vision": "The default foundation for AI-built business applications.",
+  "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
+  "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
+  "northStar": "Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.",
+  "maxim": "Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.",
   "oneLiner": "Stop wasting AI tokens rebuilding the same business infrastructure.",
   "tagline": "Start with 90% done. Just add your business document.",
   "problem": "Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations.",
@@ -65,6 +70,11 @@
     ]
   },
   "vi": {
+    "vision": "Nền tảng mặc định cho ứng dụng doanh nghiệp do AI xây dựng.",
+    "mission": "Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.",
+    "thesis": "Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ. Con người xác lập mục tiêu, chính sách và các bất biến quan trọng.",
+    "northStar": "Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra.",
+    "maxim": "Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.",
     "oneLiner": "Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.",
     "tagline": "Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
     "problem": "Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp.",
@@ -158,5 +168,10 @@
         "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
       }
     }
+  },
+  "strategy": {
+    "source": "bizcity-platform docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md",
+    "version": "0.1.0",
+    "confirmed": "2026-12-05"
   }
 }

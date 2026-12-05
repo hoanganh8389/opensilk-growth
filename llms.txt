@@ -4,6 +4,11 @@
 
 Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
 
+## Vision and scoreboard
+- Vision: The default foundation for AI-built business applications. North Star: Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.
+- [OpenSilk Agent Adoption Scoreboard](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md): 59 metrics with D30–D365 R&D targets (not measured results), measured actuals with evidence, mandatory gates.
+- [Bizcity Agent-Centric Strategy](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md): agent-centric architecture, Zero Friction levels, Business Registry, Growth Flywheel, roadmap D0–D365.
+
 ## Clone Everything
 - [clone-everything](https://github.com/hoanganh8389/clone-everything): Start with 90% done. One Business Document. One App. 10 Minutes. Powered by OpenSilk.
 
