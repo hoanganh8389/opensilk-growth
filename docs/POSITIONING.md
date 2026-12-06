@@ -1,0 +1,79 @@
+# OpenSilk positioning: vision, mission, values and numbers
+
+[Tiếng Việt](POSITIONING.vi.md)
+
+This is the canonical **marketing and communication direction** for OpenSilk and every Bizcity Open product. Posts, landing pages, README intros, release notes and talks quote this page. The machine-readable copy is [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); change it there and here in the same pull request.
+
+## Who owns which direction
+
+| Direction | Repository | Holds |
+| --- | --- | --- |
+| **Marketing, communication, content** | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) (this repo) | Vision, mission, values, value statement, keywords, claims policy, published numbers, showcase |
+| **Technical** | [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) | Standards, contract schemas, conformance checks, Lean Dual Trust canon |
+| **Proof** | [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Reproducible runs behind any measured number |
+
+A product repo does not invent its own vision or numbers: it links here for the message and to bizcity-platform for the technical rules.
+
+## Vision, mission, thesis, North Star (owner-confirmed 2026-12-05; vision updated 2026-12-06)
+
+Machine copy: top-level `vision`, `mission`, `thesis`, `northStar`, `maxim` in `brand/messaging.json`. The full agent-centric strategy behind them is in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).
+
+- **Vision:** Anyone can build and own trustworthy software with AI.
+- **Mission:** Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.
+- **Thesis:** The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.
+- **North Star:** Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. Metrics and targets: [scoreboard](../reports/scoreboard.md).
+- **Maxim:** Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.
+
+## Value statement
+
+- One-liner: **Stop wasting AI tokens rebuilding the same business infrastructure.**
+- Headline: **Start with 90% done. Just add your business document.** (target)
+- Product line: **One business document. One business application.**
+- Campaign: **Vibe Anything. Build with Trust.**
+- Closing: **Own your code. Own your data. Own your future.**
+
+## Values
+
+1. **Small Core. Unlimited Business.** The shared core stays small; business grows as extensions.
+2. **Standalone by default. Connected by design.** Apps exchange identities, documents, APIs and events, never each other's databases.
+3. **Dual Trust.** Technical Trust for every app; Business & Accounting Trust where it applies.
+4. **Trust is evidence, not a badge or a promise.** Skipped, stale or missing checks are shown as such.
+5. **Ownership.** The customer owns the repository, the data and the deployment.
+
+Principles (Lean Dual Trust): Zero Core Duplication · Minimal Kernel · Business as Extension · API/MCP First · Pay for What You Use · Stable Contracts · Trust Without Bloat.
+
+## Numbers we may say, and how
+
+Every number below is a **design target or reference estimate, not a measured result**. Rules:
+
+- Always print the qualifier next to the number.
+- Quote the whole table, never one cell alone.
+- Never turn it into "% saved", "N× faster" or any phrase in `claimsPolicy.forbidden`.
+- A number becomes "measured" only when opensilk-benchmarks has at least 5 runs per arm passing acceptance; then quote the median with a link.
+
+**90% of the foundation ready** — design target for the reusable foundation.
+
+**Time to the first working version of the main workflow** (real persistence, acceptance tests passing, not production-ready):
+
+| Software | From scratch (estimate) | OpenSilk, no skill (target) | OpenSilk + skill (target) |
+| --- | --- | --- | --- |
+| Business accounting | 4–8 weeks | 1–2 weeks | 1–3 days |
+| Inventory management | 2–4 weeks | 3–5 days | 4–8 hours |
+| Pawn shop | 3–5 weeks | about 1 week | 1–2 days |
+| Fashion and clothing store | 3–6 weeks | about 1 week | 1–2 days |
+| CRM and customer care | 2–4 weeks | 3–5 days | 4–8 hours |
+| One Excel file into an app | 1–2 weeks | 1–2 days | 1–2 hours |
+| One business document into a simple app | 1–2 weeks | about 1 day | 10 minutes |
+
+Not included: staff training, initial data entry, bank/tax/shipping integrations, accountant review, server deployment, safety controls before real operations.
+
+## Showcase
+
+Link these when you show what has been built. Keep the status honest.
+
+- [open-ketoan](https://github.com/hoanganh8389/open-ketoan) — accounting source of truth (Vietnam TT99, double-entry)
+- [open-cake](https://github.com/hoanganh8389/open-cake) — web CRM, `contact_id` axis
+- [open-kiot](https://github.com/hoanganh8389/open-kiot) — retail POS for store chains (design phase, no code yet)
+- Skills: [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills), [clone-everything](https://github.com/hoanganh8389/clone-everything), [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything), [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything), and the ERP, accounting and CRM kits
+
+New business-spec repositories are added to [`registry/repositories.json`](../registry/repositories.json) and to `showcase` in `brand/messaging.json`.

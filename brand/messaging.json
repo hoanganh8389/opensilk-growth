@@ -4,7 +4,7 @@
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
   "category": "AI-native, open-source foundation for business applications",
-  "vision": "The default foundation for AI-built business applications.",
+  "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
   "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
   "northStar": "Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.",
@@ -70,7 +70,7 @@
     ]
   },
   "vi": {
-    "vision": "Nền tảng mặc định cho ứng dụng doanh nghiệp do AI xây dựng.",
+    "vision": "Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.",
     "mission": "Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.",
     "thesis": "Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ. Con người xác lập mục tiêu, chính sách và các bất biến quan trọng.",
     "northStar": "Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra.",
@@ -90,6 +90,133 @@
     "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
   },
   "qualifier": "The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation.",
+  "positioning": {
+    "note": "Values and principles for marketing and communication (technical direction lives in bizcity-platform). Vision, mission, thesis, northStar and maxim are the top-level fields of this file (owner-confirmed 2026-12-05). Human-readable page: docs/POSITIONING.md (+ .vi.md); change both in the same PR.",
+    "values": [
+      "Small Core. Unlimited Business.",
+      "Standalone by default. Connected by design.",
+      "Dual Trust: Technical Trust + Business & Accounting Trust",
+      "Own your code. Own your data. Own your future.",
+      "Trust is evidence, not a badge or a promise."
+    ],
+    "principles": [
+      "Zero Core Duplication",
+      "Minimal Kernel",
+      "Business as Extension",
+      "API/MCP First",
+      "Pay for What You Use",
+      "Stable Contracts",
+      "Trust Without Bloat"
+    ],
+    "vi": {
+      "values": [
+        "Lõi nhỏ. Nghiệp vụ không giới hạn.",
+        "Độc lập mặc định. Kết nối từ thiết kế.",
+        "Dual Trust: tin cậy kỹ thuật + tin cậy nghiệp vụ & kế toán",
+        "Làm chủ mã nguồn. Làm chủ dữ liệu. Làm chủ tương lai.",
+        "Tin cậy đến từ bằng chứng, không phải dấu xanh hay lời hứa."
+      ]
+    }
+  },
+  "timeTargets": {
+    "note": "Time to first working version of the main workflow (real persistence, acceptance tests passing, not production-ready). Reference estimates and design targets, NOT measured. Owner supplied 2026-12-06. Always show the qualifier next to the table; never quote one cell alone; never convert to a '% saved' or 'Nx faster' figure. unlockWhen: same as claimsPolicy (opensilk-benchmarks results, N >= 5 per arm).",
+    "status": "target",
+    "arms": [
+      "from-scratch",
+      "foundation-no-skill",
+      "foundation-with-skill"
+    ],
+    "rows": [
+      {
+        "id": "accounting",
+        "vi": "Kế toán doanh nghiệp",
+        "en": "Business accounting",
+        "from-scratch": "4-8 weeks",
+        "foundation-no-skill": "1-2 weeks",
+        "foundation-with-skill": "1-3 days"
+      },
+      {
+        "id": "inventory",
+        "vi": "Quản lý kho",
+        "en": "Inventory management",
+        "from-scratch": "2-4 weeks",
+        "foundation-no-skill": "3-5 days",
+        "foundation-with-skill": "4-8 hours"
+      },
+      {
+        "id": "pawn-shop",
+        "vi": "Cửa hàng cầm đồ",
+        "en": "Pawn shop",
+        "from-scratch": "3-5 weeks",
+        "foundation-no-skill": "about 1 week",
+        "foundation-with-skill": "1-2 days"
+      },
+      {
+        "id": "fashion-retail",
+        "vi": "Thời trang, quần áo",
+        "en": "Fashion and clothing store",
+        "from-scratch": "3-6 weeks",
+        "foundation-no-skill": "about 1 week",
+        "foundation-with-skill": "1-2 days"
+      },
+      {
+        "id": "crm",
+        "vi": "CRM chăm sóc khách hàng",
+        "en": "CRM and customer care",
+        "from-scratch": "2-4 weeks",
+        "foundation-no-skill": "3-5 days",
+        "foundation-with-skill": "4-8 hours"
+      },
+      {
+        "id": "excel-to-app",
+        "vi": "Từ một file Excel",
+        "en": "One Excel file into an app",
+        "from-scratch": "1-2 weeks",
+        "foundation-no-skill": "1-2 days",
+        "foundation-with-skill": "1-2 hours"
+      },
+      {
+        "id": "document-to-app",
+        "vi": "Một tài liệu nghiệp vụ, ứng dụng đơn giản",
+        "en": "One business document into a simple app",
+        "from-scratch": "1-2 weeks",
+        "foundation-no-skill": "about 1 day",
+        "foundation-with-skill": "10 minutes"
+      }
+    ],
+    "excludes": "staff training, initial data entry, bank/tax/shipping integrations, accountant review, server deployment, safety controls required before real operations",
+    "qualifier": "Design targets and reference estimates, not measured results and not a guarantee. Real results depend on scope, the business document and the implementation.",
+    "qualifierVi": "Mục tiêu thiết kế và ước tính tham chiếu, chưa phải kết quả đo, không phải cam kết. Kết quả thật phụ thuộc phạm vi, tài liệu nghiệp vụ và cách triển khai.",
+    "evidence": "https://github.com/hoanganh8389/opensilk-benchmarks"
+  },
+  "showcase": {
+    "note": "Projects and skills to link from READMEs, posts and landing pages. Status is honest: open-kiot is design phase only. Add new business-spec repos here and in registry/repositories.json.",
+    "projects": [
+      {
+        "repo": "open-ketoan",
+        "role": "accounting source of truth (Vietnam TT99, double-entry)"
+      },
+      {
+        "repo": "open-cake",
+        "role": "web CRM, contact_id axis"
+      },
+      {
+        "repo": "open-kiot",
+        "role": "retail POS for store chains",
+        "status": "design phase, no code yet"
+      }
+    ],
+    "skills": [
+      "opensilk-start",
+      "clone-everything",
+      "excel-to-anything",
+      "screenshot-to-anything",
+      "opensilk-init",
+      "opensilk-accounting",
+      "opensilk-crm",
+      "opensilk-erp"
+    ]
+  },
   "footer": {
     "note": "Footer every README of the owner's repositories carries (block 'footer'). Copy supplied by the owner on 2026-12-01; edit here, then regenerate.",
     "repo": "clone-everything",

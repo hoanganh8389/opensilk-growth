@@ -1,10 +1,11 @@
 # Agent instructions — opensilk-growth
 
-This repo is the single source of truth for how OpenSilk describes itself and how its repos are found.
+This repo is the single source of truth for how OpenSilk describes itself and how its repos are found. It owns the **marketing direction** (vision, mission, values, messaging, published numbers: `docs/POSITIONING.md` + `brand/messaging.json`). Technical direction (standards, contracts, conformance) belongs to bizcity-platform; do not restate technical rules here.
 
 ## Rules
 
 - **Never write the value statement by hand anywhere.** Read `brand/messaging.json`. In READMEs it lives in generated blocks (`<!-- opensilk:value:start -->` … `end`); regenerate with `automation/readme-blocks/run.mjs`, never edit inside the markers.
+- **Vision, mission, values, numbers.** Quote `docs/POSITIONING.md`; never restate them from memory. Time-to-app figures are targets: whole table plus qualifier, never one cell, never "% saved".
 - **Claims policy.** "90%" (Start with 90% done) is a target until `opensilk-benchmarks` publishes a valid result. Every file that mentions it must also say target / goal / mục tiêu. No forbidden phrases (`claimsPolicy.forbidden`). The audit enforces this.
 - **Registry first.** Repo descriptions, topics, roles and required files live in `registry/repositories.json`; keywords in `registry/keywords.json`; skills in `registry/skills.json`. Change the registry, then run the tools. Do not hand-edit GitHub metadata.
 - **Outward actions need approval.** `sync-metadata --apply`, pushing, creating repos, posting in communities: ask first; default to dry run.

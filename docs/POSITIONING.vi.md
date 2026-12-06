@@ -1,0 +1,79 @@
+# Định vị OpenSilk: tầm nhìn, sứ mệnh, giá trị và con số
+
+[English](POSITIONING.md)
+
+Đây là **định hướng marketing và truyền thông** chuẩn của OpenSilk và mọi sản phẩm Bizcity Open. Bài viết, landing page, phần mở đầu README, release note và bài nói đều trích từ trang này. Bản máy đọc là [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); đổi ở đó và ở đây trong cùng một pull request.
+
+## Repo nào giữ định hướng nào
+
+| Định hướng | Repo | Giữ gì |
+| --- | --- | --- |
+| **Marketing, truyền thông, nội dung** | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) (repo này) | Tầm nhìn, sứ mệnh, giá trị, tuyên bố giá trị, từ khoá, chính sách tuyên bố, con số được công bố, dự án nổi bật |
+| **Kỹ thuật** | [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) | Chuẩn, schema hợp đồng, bộ kiểm tương thích, canon Lean Dual Trust |
+| **Bằng chứng** | [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Lượt chạy tái lập được đứng sau mọi con số đã đo |
+
+Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về đây cho thông điệp, về bizcity-platform cho luật kỹ thuật.
+
+## Tầm nhìn, sứ mệnh, luận điểm, North Star (chủ xác nhận 2026-12-05; tầm nhìn đổi 2026-12-06)
+
+Bản máy đọc: các trường gốc `vision`, `mission`, `thesis`, `northStar`, `maxim` trong `brand/messaging.json` (bản `vi`). Chiến lược đầy đủ lấy agent làm trung tâm ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).
+
+- **Tầm nhìn:** Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.
+- **Sứ mệnh:** Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.
+- **Luận điểm:** Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ. Con người xác lập mục tiêu, chính sách và các bất biến quan trọng.
+- **North Star:** Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. Chỉ số và mục tiêu: [bảng chỉ số](../reports/scoreboard.vi.md).
+- **Châm ngôn:** Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.
+
+## Tuyên bố giá trị
+
+- Câu chính: **Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
+- Tiêu đề: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.** (mục tiêu)
+- Dòng sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
+- Chiến dịch: **Vibe Anything. Build with Trust.**
+- Câu kết: **Làm chủ mã nguồn. Làm chủ dữ liệu. Làm chủ tương lai.**
+
+## Giá trị
+
+1. **Lõi nhỏ. Nghiệp vụ không giới hạn.** Lõi dùng chung giữ nhỏ; nghiệp vụ lớn lên thành phần mở rộng.
+2. **Độc lập mặc định. Kết nối từ thiết kế.** Ứng dụng trao đổi định danh, chứng từ, API và sự kiện, không đọc CSDL của nhau.
+3. **Dual Trust.** Tin cậy kỹ thuật cho mọi app; tin cậy nghiệp vụ & kế toán khi áp dụng.
+4. **Tin cậy đến từ bằng chứng, không phải dấu xanh hay lời hứa.** Phép kiểm bỏ qua, hết hạn hay thiếu nguồn được hiện đúng như vậy.
+5. **Quyền sở hữu.** Khách hàng sở hữu repo, dữ liệu và bản triển khai.
+
+Nguyên tắc (Lean Dual Trust): Zero Core Duplication · Minimal Kernel · Business as Extension · API/MCP First · Pay for What You Use · Stable Contracts · Trust Without Bloat.
+
+## Con số được nói và cách nói
+
+Mọi con số dưới đây là **mục tiêu thiết kế hoặc ước tính tham chiếu, chưa phải kết quả đo**. Luật:
+
+- Luôn ghi câu "mục tiêu, chưa đo" cạnh con số.
+- Trích cả bảng, không trích một ô riêng lẻ.
+- Không đổi thành "tiết kiệm X%", "nhanh gấp N lần" hay bất kỳ cụm nào trong `claimsPolicy.forbidden`.
+- Con số chỉ thành "đã đo" khi opensilk-benchmarks có ít nhất 5 lượt qua nghiệm thu mỗi nhánh; khi đó trích số trung vị kèm liên kết.
+
+**90% nền móng sẵn sàng** — mục tiêu thiết kế cho phần móng tái sử dụng.
+
+**Thời gian tới bản chạy được đầu tiên của luồng chính** (lưu dữ liệu thật, qua kiểm thử nghiệm thu, chưa phải bản vận hành chính thức):
+
+| Loại phần mềm | Từ đầu (ước tính) | OpenSilk, chưa dùng skill (mục tiêu) | OpenSilk + skill (mục tiêu) |
+| --- | --- | --- | --- |
+| Kế toán doanh nghiệp | 4–8 tuần | 1–2 tuần | 1–3 ngày |
+| Quản lý kho | 2–4 tuần | 3–5 ngày | 4–8 giờ |
+| Cửa hàng cầm đồ | 3–5 tuần | khoảng 1 tuần | 1–2 ngày |
+| Cửa hàng thời trang, quần áo | 3–6 tuần | khoảng 1 tuần | 1–2 ngày |
+| CRM chăm sóc khách hàng | 2–4 tuần | 3–5 ngày | 4–8 giờ |
+| Một file Excel thành ứng dụng | 1–2 tuần | 1–2 ngày | 1–2 giờ |
+| Một tài liệu nghiệp vụ thành ứng dụng đơn giản | 1–2 tuần | khoảng 1 ngày | 10 phút |
+
+Không gồm: đào tạo nhân viên, nhập dữ liệu ban đầu, tích hợp ngân hàng/thuế/vận chuyển, rà soát của kế toán viên, triển khai máy chủ, kiểm soát an toàn trước khi vận hành thật.
+
+## Dự án nổi bật
+
+Gắn các liên kết này khi giới thiệu những gì đã xây. Ghi trạng thái trung thực.
+
+- [open-ketoan](https://github.com/hoanganh8389/open-ketoan) — nguồn sự thật kế toán (Việt Nam TT99, sổ kép)
+- [open-cake](https://github.com/hoanganh8389/open-cake) — CRM web, trục `contact_id`
+- [open-kiot](https://github.com/hoanganh8389/open-kiot) — POS bán lẻ cho chuỗi cửa hàng (đang thiết kế, chưa có mã)
+- Skill: [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills), [clone-everything](https://github.com/hoanganh8389/clone-everything), [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything), [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything), và các kit ERP, kế toán, CRM
+
+Repo đặc tả nghiệp vụ mới được thêm vào [`registry/repositories.json`](../registry/repositories.json) và `showcase` trong `brand/messaging.json`.

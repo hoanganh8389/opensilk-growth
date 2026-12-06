@@ -5,14 +5,14 @@ description: Write OpenSilk posts, READMEs, docs and release notes in the house 
 
 # Technical content in the OpenSilk voice
 
-Source of truth for wording: `brand/messaging.json` (EN + `vi`). Load it; do not paraphrase the one-liner or the goals.
+Source of truth for wording: `brand/messaging.json` (EN + `vi`); vision, mission, values and publishable numbers in readable form: `docs/POSITIONING.md`. Load it; do not paraphrase the one-liner or the goals.
 
 ## Shape of every piece
 
 1. **The reader's problem**, in their words: tokens burned regenerating master data, documents, permissions, integrations.
 2. **The idea**: start from a shared foundation; the agent writes only the business-specific part.
 3. **Show it**: a real command or prompt that runs today (`node tools/opensilk.mjs plan …`). Mark anything not shipped as "planned".
-4. **Numbers**: only from opensilk-benchmarks with a link; otherwise "target", "goal", "mục tiêu".
+4. **Numbers**: only from opensilk-benchmarks with a link; otherwise "target", "goal", "mục tiêu". Time-to-app figures live in `brand/messaging.json` → `timeTargets` (targets, not measured): quote the whole row set with its qualifier, never one cell, never as "% saved". Vision, mission, values: `positioning`. Projects to link: `showcase`.
 5. **One call to action**: a kit or opensilk-skills, plus "Try this prompt".
 
 ## Style

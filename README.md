@@ -18,6 +18,8 @@
 
 Every OpenSilk and Bizcity Open repo describes the same promise and links the same proof. This repo is where that is written once and checked everywhere, so each product does not have to market itself to developers from scratch.
 
+**Two directions, two repos.** This repo owns the **marketing direction**: vision, mission, values, value statement, keywords, claims policy and the numbers we may publish ([POSITIONING](docs/POSITIONING.md)). [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) owns the **technical direction**: standards, contract schemas and conformance checks. Product repos link to both instead of writing their own.
+
 ## What is here
 
 | Path | What it holds |
@@ -28,6 +30,7 @@ Every OpenSilk and Bizcity Open repo describes the same promise and links the sa
 | [`registry/skills.json`](registry/skills.json) | Every Agent Skill, its home repo and mirrors |
 | [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
 | [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
+| [`docs/POSITIONING.md`](docs/POSITIONING.md) | Vision, mission, North Star, values, publishable numbers (targets, not measured) and showcase |
 | [`docs/STRATEGY.md`](docs/STRATEGY.md) | Positioning, funnel, keyword map, 90-day plan, metrics |
 | [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md) | Playbook to get developers using the skills: enforced rules, release checklist, channels |
 | [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Generated map of the ecosystem for AI search engines and people |
@@ -76,9 +79,9 @@ Edit `brand/messaging.json`, run `npm test`, then `npm run blocks -- --repo <nam
 4. `npm run sync -- --repo <name> --apply`, `npm run sitemap`.
 
 <!-- opensilk:scoreboard:start -->
-## Vision and scoreboard
+## Vision and scoreboard for AI-built business applications
 
-**Vision:** The default foundation for AI-built business applications.
+**Vision:** Anyone can build and own trustworthy software with AI.
 
 **Mission:** Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.
 

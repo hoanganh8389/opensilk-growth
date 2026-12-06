@@ -18,6 +18,8 @@
 
 Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tới cùng một bằng chứng. Repo này là nơi viết điều đó một lần và kiểm ở mọi nơi, để mỗi sản phẩm không phải tự marketing tới developer từ đầu.
 
+**Hai định hướng, hai repo.** Repo này giữ **định hướng marketing**: tầm nhìn, sứ mệnh, giá trị, tuyên bố giá trị, từ khoá, chính sách tuyên bố và các con số được phép công bố ([POSITIONING](docs/POSITIONING.vi.md)). [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) giữ **định hướng kỹ thuật**: chuẩn, schema hợp đồng và bộ kiểm tương thích. Repo sản phẩm trỏ về cả hai thay vì tự viết.
+
 ## Có gì ở đây
 
 | Đường dẫn | Nội dung |
@@ -28,6 +30,7 @@ Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tớ
 | [`registry/skills.json`](registry/skills.json) | Mọi Agent Skill, repo gốc và bản sao |
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
+| [`docs/POSITIONING.vi.md`](docs/POSITIONING.vi.md) | Tầm nhìn, sứ mệnh, North Star, giá trị, con số được công bố (mục tiêu, chưa đo) và dự án nổi bật |
 | [`docs/STRATEGY.vi.md`](docs/STRATEGY.vi.md) | Định vị, phễu, bản đồ từ khoá, kế hoạch 90 ngày, chỉ số |
 | [`docs/DISTRIBUTION.vi.md`](docs/DISTRIBUTION.vi.md) | Cẩm nang để developer dùng skill: luật ép bằng máy, checklist phát hành, kênh phân phối |
 | [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Bản đồ hệ sinh thái sinh tự động cho AI search và cho người đọc |
@@ -76,9 +79,9 @@ Sửa `brand/messaging.json`, chạy `npm test`, rồi `npm run blocks -- --repo
 4. `npm run sync -- --repo <tên> --apply`, `npm run sitemap`.
 
 <!-- opensilk:scoreboard:start -->
-## Tầm nhìn và bảng chỉ số
+## Tầm nhìn và bảng chỉ số cho ứng dụng doanh nghiệp do AI xây dựng
 
-**Tầm nhìn:** Nền tảng mặc định cho ứng dụng doanh nghiệp do AI xây dựng.
+**Tầm nhìn:** Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.
 
 **Sứ mệnh:** Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.
 

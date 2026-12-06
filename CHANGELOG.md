@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-06 — Positioning: growth owns marketing direction <!-- [2026-12-06 03:42 PM Johnny Chu - Chu Hoàng Anh] POSITIONING -->
+
+- Owner decision: **opensilk-growth owns marketing and communication direction** (vision, mission, values, value statement, publishable numbers); **bizcity-platform owns technical direction** (standards, contracts, conformance); **opensilk-benchmarks owns proof**. Stated in README, AGENTS, STRATEGY and the new `docs/POSITIONING.md` (+ `.vi.md`).
+- Vision changed to **"Anyone can build and own trustworthy software with AI."** / "Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy." Mission, thesis, North Star and maxim unchanged. The scoreboard block heading now carries the keyword "AI-built business applications".
+- `brand/messaging.json`: `positioning` (values, principles), `timeTargets` (time to first working version by software type, three arms: from scratch, OpenSilk without skill, OpenSilk with skill — **targets, not measured**, quoting rules), `showcase` (open-ketoan, open-cake, open-kiot, skills).
+- `skills/technical-content-writer`: quote `docs/POSITIONING.md`; time figures always as the whole table with the qualifier, never "% saved".
+
 ## 2026-12-05 — Vision + public Agent Adoption Scoreboard <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
 
 - `brand/messaging.json`: `vision`, `mission`, `thesis`, `northStar`, `maxim` (EN + VI), from the Bizcity Agent-Centric Strategy confirmed 2026-12-05 (canonical in bizcity-platform). Headline and tagline unchanged.
