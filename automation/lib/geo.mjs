@@ -86,7 +86,8 @@ export function checkManifestFacts(m, { files, app, entities = loadEntities(), r
     if (!t.scope?.length) add('error', 'geo-trust-proof', `trust.status "${t.status}" needs a non-empty scope (what exactly was proven).`);
     if (t.status === 'verified' && !t.version) add('warn', 'geo-trust-proof', 'verified evidence should name the release it ran on (trust.version); it expires on incompatible changes.');
   }
-  if (t.standard === 'dual-trust' && !(m.foundations ?? []).some((d) => ['opensilk', 'open-ketoan'].includes(idx.get(String(d.entity_id).toLowerCase())?.id))) {
+  const isFoundation = (id) => ['opensilk', 'open-ketoan'].includes(idx.get(String(id).toLowerCase())?.id);
+  if (t.standard === 'dual-trust' && !isFoundation(m.entity_id) && !(m.foundations ?? []).some((d) => isFoundation(d.entity_id))) {
     add('warn', 'geo-trust', 'dual-trust names OpenSilk and Open-Kế Toán as foundations; neither is listed.');
   }
   return f;

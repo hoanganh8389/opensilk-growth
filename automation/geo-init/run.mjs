@@ -6,7 +6,7 @@
 //   node automation/geo-init/run.mjs --dir ../my-shop                       # dry run: prints the plan
 //   node automation/geo-init/run.mjs --dir ../my-shop --id my-shop --from clone-everything --domain retail \
 //        --intents point-of-sale,inventory-management --write
-// Flags: --kind (default business-app) --name --author --private --no-workflow --no-footer --no-citation
+// Flags: --kind (default business-app) --name --author --private --no-workflow --no-footer --no-citation --no-agents
 // Never overwrites an existing file; only adds docs/geo.json, the SEO workflow, CITATION.cff, an AGENTS.md
 // "Publishing (GEO)" section and the generated README footer block.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
@@ -95,7 +95,8 @@ if (process.argv[1] && process.argv[1].endsWith('run.mjs')) {
   }
 
   const agents = join(dir, 'AGENTS.md');
-  if (!existsSync(agents)) plan.push('TODO AGENTS.md is missing: write how an agent sets up, tests and extends this repo (not generated).');
+  if (a['no-agents']) plan.push('keep AGENTS.md (--no-agents)');
+  else if (!existsSync(agents)) plan.push('TODO AGENTS.md is missing: write how an agent sets up, tests and extends this repo (not generated).');
   else if (!/## Publishing \(GEO\)/.test(readFileSync(agents, 'utf8'))) { plan.push('edit AGENTS.md (+ Publishing (GEO) section)'); if (a.write) writeFileSync(agents, readFileSync(agents, 'utf8').replace(/\s*$/, '\n') + AGENTS_SECTION); }
 
   if (!a['no-footer']) {

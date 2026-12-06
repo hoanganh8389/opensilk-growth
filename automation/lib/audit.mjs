@@ -43,9 +43,12 @@ export function checkBuilderSkill(path, text) {
   return f;
 }
 
+// [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — a line that lists phrases NOT to say (style guides, claims policies) quotes them; it does not claim them.
+const PROHIBITION = /không (được )?(nói|dùng|viết)|never (say|use|write)|do not (say|use|write)|don't (say|use|write)|forbidden|(^|\s)cấm(\s|:|$)/i;
+
 export function checkClaims(path, text, messaging = loadMessaging()) {
   const f = [];
-  const t = lower(text);
+  const t = lower((text ?? '').split('\n').filter((l) => !PROHIBITION.test(l)).join('\n'));
   for (const bad of messaging.claimsPolicy.forbidden) {
     if (t.includes(lower(bad))) f.push({ level: 'error', id: 'claims-forbidden', file: path, message: `forbidden claim "${bad}". ${messaging.claimsPolicy.rule}` });
   }
@@ -62,6 +65,8 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   const registered = !fork ? registry.repositories.find((r) => r.name === name) : null;
   if (!registered && !source.files.includes(GEO_FILE)) return { name, findings: [{ level: 'error', id: 'registry', message: `${name} is neither in registry/repositories.json nor carries ${GEO_FILE}.`, fix: 'node <opensilk-growth>/automation/geo-init/run.mjs --dir . --write' }] };
   const repo = registered ?? { name, role: 'business', community: true };
+  // A private business repo (visibility private) carries no public footer: nothing about it is published.
+  const isPrivate = repo.community && /"visibility"s*:s*"private"/.test((await source.read(GEO_FILE)) ?? '');
   const profile = registry.profiles[repo.role];
   const files = source.files;
   const findings = [];
@@ -85,7 +90,7 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   }
 
   for (const p of readmes) {
-    for (const kind of profile.blocks) {
+    for (const kind of isPrivate ? [] : profile.blocks) {
       const have = readBlock(texts[p], kind);
       const want = renderBlock(kind, kind === 'footer' && p === 'README.md' && !readmes.includes('README.vi.md') ? 'both' : langOf(p), name, { registry, messaging });
       if (have == null) push({ level: 'error', id: `block-${kind}`, file: p, message: `missing generated "${kind}" block.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });

@@ -39,6 +39,9 @@ test('claims: 90% needs a qualifier, forbidden phrases fail', () => {
   assert.equal(checkClaims('a.md', 'Targets 90% fewer tokens.').length, 0);
   assert.equal(checkClaims('a.md', 'Giảm 90% token — mục tiêu thiết kế.').length, 0);
   assert.ok(checkClaims('a.md', 'OpenSilk saves 90% of tokens, a target.').some((f) => f.id === 'claims-forbidden'));
+  // GEO-1: a style guide that lists what not to say quotes the phrase, it does not claim it
+  assert.equal(checkClaims('a.md', '**Không được nói:** "nhanh gấp 10 lần"').length, 0);
+  assert.equal(checkClaims('a.md', 'Never say "10x faster".').length, 0);
 });
 
 test('skill frontmatter', () => {
