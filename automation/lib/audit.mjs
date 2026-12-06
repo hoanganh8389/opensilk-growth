@@ -52,7 +52,7 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
   for (const bad of messaging.claimsPolicy.forbidden) {
     if (t.includes(lower(bad))) f.push({ level: 'error', id: 'claims-forbidden', file: path, message: `forbidden claim "${bad}". ${messaging.claimsPolicy.rule}` });
   }
-  if (/\b90\s?%/.test(text) && !messaging.claimsPolicy.qualifiers.some((q) => t.includes(lower(q)))) {
+  if (/\b90\s?%/.test(t) && !messaging.claimsPolicy.qualifiers.some((q) => lower(text).includes(lower(q)))) {
     f.push({ level: 'error', id: 'claims-qualifier', file: path, message: 'mentions 90% without saying it is a target/goal (mục tiêu).', fix: messaging.qualifier });
   }
   return f;
