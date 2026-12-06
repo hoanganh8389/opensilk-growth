@@ -13,14 +13,16 @@ North-star message: **Start with 90% done. Just add your business document.** No
 Claims: "Start with 90% done" is a **target** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
-## Vision, mission, North Star (confirmed 2026-12-05)
+## Vision, mission, North Star (confirmed 2026-12-05; vision updated 2026-12-06)
 
-- **Vision:** The default foundation for AI-built business applications.
+- **Vision:** Anyone can build and own trustworthy software with AI.
 - **Mission:** Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.
 - **Thesis:** the agent orchestrates; context is the asset; software is the tool; people set the goals, the policies and the invariants that matter.
 - **North Star:** time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. OpenSilk must be chosen because its efficiency is proven, not because agents are forced to use it.
 
 The full strategy (agent-centric architecture, context as an asset, tool contracts, Zero Friction in eight levels, Business Registry, Growth Flywheel, SilkBench, roadmap D0–D365) is canonical in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md); this file only maps it to distribution. Wording lives in `brand/messaging.json` (`vision`, `mission`, `thesis`, `northStar`, `maxim`).
+
+Values, publishable numbers (time-to-app targets) and showcase: [POSITIONING.md](POSITIONING.md). This repo owns marketing direction; bizcity-platform owns technical direction.
 
 ### Zero Friction, eight levels
 

@@ -13,14 +13,16 @@ Thông điệp ngôi sao Bắc Đẩu: **Bắt đầu với 90% đã hoàn tất
 Tuyên bố: "Bắt đầu với 90% đã hoàn tất" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Trung thực là một phần của định vị: dev vốn nghi ngờ các lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
-## Tầm nhìn, sứ mệnh, North Star (chốt 2026-12-05)
+## Tầm nhìn, sứ mệnh, North Star (chốt 2026-12-05; tầm nhìn đổi 2026-12-06)
 
-- **Tầm nhìn:** Nền tảng mặc định cho ứng dụng doanh nghiệp do AI xây dựng.
+- **Tầm nhìn:** Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.
 - **Sứ mệnh:** Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.
 - **Luận điểm:** agent là trung tâm điều phối; ngữ cảnh là tài sản; phần mềm là công cụ; con người xác lập mục tiêu, chính sách và các bất biến quan trọng.
 - **North Star:** thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. OpenSilk phải được chọn vì hiệu quả đã chứng minh, không phải vì ép agent dùng.
 
 Bản đầy đủ (kiến trúc lấy agent làm trung tâm, ngữ cảnh là tài sản, hợp đồng công cụ, Zero Friction tám cấp, Business Registry, bánh đà tăng trưởng, SilkBench, lộ trình D0–D365) là bản chuẩn ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md); tệp này chỉ ánh xạ sang phân phối. Câu chữ nằm ở `brand/messaging.json` (`vision`, `mission`, `thesis`, `northStar`, `maxim`).
+
+Giá trị, con số được công bố (mục tiêu thời gian ra ứng dụng) và dự án nổi bật: [POSITIONING.vi.md](POSITIONING.vi.md). Repo này giữ định hướng marketing; bizcity-platform giữ định hướng kỹ thuật.
 
 ### Zero Friction tám cấp
 
