@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
+
+- GEO trust-claim check ignores link targets and inline code (a link to `docs/DUAL-TRUST.vi.md` next to `verified` is not a claim).
+- A Vietnamese-first repo may pair `README.md` with `README.en.md` instead of `README.vi.md`.
+
 ## 0.2.0 — 2026-12-06 — GEO standard v1 <!-- [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
 
 - `docs/GEO.md` (+ `.vi.md`): the owner's GEO draft adopted onto the existing tooling. Publishing policy only, no runtime part.
