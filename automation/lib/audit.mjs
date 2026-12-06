@@ -73,7 +73,9 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   const push = (...xs) => findings.push(...xs);
 
   for (const p of profile.required) if (!hasPath(files, p)) push({ level: 'error', id: 'file-required', file: p, message: `missing ${p} (profile "${repo.role}").` });
-  for (const p of profile.recommended) if (!hasPath(files, p)) push({ level: 'warn', id: 'file-recommended', file: p, message: `missing ${p} (recommended).` });
+  // [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — a Vietnamese-first repo (open-ketoan) pairs README.md with README.en.md; that satisfies the second language.
+  const langPair = (p) => p === 'README.vi.md' && files.includes('README.en.md');
+  for (const p of profile.recommended) if (!hasPath(files, p) && !langPair(p)) push({ level: 'warn', id: 'file-recommended', file: p, message: `missing ${p} (recommended).` });
 
   const readmes = ['README.md', 'README.vi.md'].filter((p) => files.includes(p));
   const texts = {};

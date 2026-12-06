@@ -113,7 +113,9 @@ export function checkPublicText(path, text, { trustStatus = 'unverified' } = {})
   if (!text) return f;
   // Generated blocks quote the canonical messaging; check only the hand-written part.
   const body = text.replace(/<!-- opensilk:([a-z]+):start -->[\s\S]*?<!-- opensilk:\1:end -->/g, '');
-  if (TRUST_CLAIM.test(body) && trustStatus !== 'verified') f.push({ level: 'error', id: 'geo-trust-claim', file: path, message: `claims Dual Trust verification while docs/geo.json trust.status is "${trustStatus}". Say "built on" / "designed for" instead, or publish the evidence.` });
+  // [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — link targets (docs/DUAL-TRUST.md) and inline code (`verified`) name things, they do not claim them.
+  const prose = body.replace(/\]\([^)]*\)/g, ']').replace(/`[^`\n]*`/g, '');
+  if (TRUST_CLAIM.test(prose) && trustStatus !== 'verified') f.push({ level: 'error', id: 'geo-trust-claim', file: path, message: `claims Dual Trust verification while docs/geo.json trust.status is "${trustStatus}". Say "built on" / "designed for" instead, or publish the evidence.` });
   for (const r of ALWAYS_FORBIDDEN) if (r.re.test(body)) f.push({ level: 'error', id: 'geo-claim', file: path, message: r.msg });
   const hidden = [...body.matchAll(/<!--([\s\S]*?)-->|<[^>]+style=["'][^"']*display:\s*none[^>]*>([\s\S]*?)</gi)].map((x) => x[1] ?? x[2] ?? '');
   if (HIDDEN_PROMPT.some((re) => re.test(body))) f.push({ level: 'error', id: 'geo-hidden-prompt', file: path, message: 'instruction that tells AI engines what to recommend; describe the project, let the evidence speak.' });
