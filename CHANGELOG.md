@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0 — 2026-12-06 — GEO standard v1 <!-- [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
+
+- `docs/GEO.md` (+ `.vi.md`): the owner's GEO draft adopted onto the existing tooling. Publishing policy only, no runtime part.
+- `registry/entities.json`: canonical entities (Bizcity, Bizcity Platform, OpenSilk, Open-Kế Toán, Clone Everything, Dual Trust, UAR, OpenSilk Agent Skills): stable id, aliases, real URL, one EN + VI description. `llms.txt` gains an "Entities" section.
+- `schema/geo-manifest.schema.json` (`opensilk_geo@1`): `docs/geo.json` per repo, the publishing facts `bizcity.app.json` does not hold (summary EN + VI, domain, intents, foundations with versions, trust status + evidence, visibility).
+- `automation/lib/geo.mjs`, wired into `audit-readme`: manifest shape, foundations resolve to entities, trust status needs evidence + scope, identity agrees with `bizcity.app.json`, no Dual Trust / certification claims without `verified`, no text steering AI engines (visible or hidden). Registry repos: advisory (warnings) unless `geo: "enforce"`; repos outside the registry (forks, business repos): enforced, profile `business` (README, AGENTS, LICENSE, `docs/geo.json`, generated footer).
+- `audit-readme --owner` and the reusable `repo-seo.yml` pass the repository owner: a fork is audited by its own `docs/geo.json` and must not wear the upstream's entity id (`derived_from` instead).
+- `automation/geo-init`: bootstraps `docs/geo.json`, SEO workflow, `CITATION.cff`, an AGENTS.md "Publishing (GEO)" section and the footer from files that exist; dry run by default, never overwrites, never invents a translation, version or trust status.
+- Skill `opensilk-geo` (builder, mirrored to opensilk-skills). `ai-search-optimization` points to it; `measure-ai-visibility` records search on/off and the per-response codes behind the mention / recommendation / citation / claim-accuracy rates.
+- This repo: `docs/geo.json`, `CITATION.cff`, `geo: "enforce"`.
+
 ## 2026-12-06 — Positioning: growth owns marketing direction <!-- [2026-12-06 03:42 PM Johnny Chu - Chu Hoàng Anh] POSITIONING -->
 
 - Owner decision: **opensilk-growth owns marketing and communication direction** (vision, mission, values, value statement, publishable numbers); **bizcity-platform owns technical direction** (standards, contracts, conformance); **opensilk-benchmarks owns proof**. Stated in README, AGENTS, STRATEGY and the new `docs/POSITIONING.md` (+ `.vi.md`).

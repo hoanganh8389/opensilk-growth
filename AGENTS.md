@@ -13,6 +13,7 @@ This repo is the single source of truth for how OpenSilk describes itself and ho
 
 - **New skill?** Never hand-write the first draft: `npm run new-skill -- --name … --home <kit> --needs … --job … --uses … --when …`. The audit enforces name, "Use when" description ≤ 600 chars naming OpenSilk, approval + no-invent rules for builder skills, registration and mirrors.
 - Distribution routine (release checklist, channels, measurement): `docs/DISTRIBUTION.md`.
+- **GEO.** Entities live in `registry/entities.json` (one id, one description each); every repo publishes `docs/geo.json` (`schema/geo-manifest.schema.json`); forks and new business repos bootstrap with `automation/geo-init`. Standard: `docs/GEO.md`.
 
 ## Tasks → skill
 
@@ -22,6 +23,7 @@ This repo is the single source of truth for how OpenSilk describes itself and ho
 | Write or rename an Agent Skill, skill not triggering | `skills/agent-skill-discovery` |
 | Release a skill, sync mirrors | `skills/skill-publishing` |
 | Visibility in ChatGPT / Claude / Perplexity answers, llms.txt | `skills/ai-search-optimization` |
+| Publish a repo, fork or skill the GEO way (docs/geo.json, entity ids, trust status) | `skills/opensilk-geo` · standard `docs/GEO.md` <!-- [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 --> |
 | Quote or publish a benchmark number | `skills/benchmark-publishing` |
 | Any public text (post, README section, release note) | `skills/technical-content-writer` |
 | Launch plan, where to submit | `skills/community-seeding` |

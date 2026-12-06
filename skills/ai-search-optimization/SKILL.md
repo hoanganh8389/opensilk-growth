@@ -9,7 +9,7 @@ AI engines quote pages that state a clear answer, consistently, in many places. 
 
 ## Do
 
-1. **One entity, one set of facts.** Name "OpenSilk", category, owner, license, repos: always from `brand/messaging.json` and `registry/repositories.json`. Inconsistent facts lower citation.
+1. **One entity, one set of facts.** Name "OpenSilk", category, owner, license, repos: always from `brand/messaging.json`, `registry/repositories.json` and `registry/entities.json`. Inconsistent facts lower citation. Each repo states its own facts in `docs/geo.json` (standard `docs/GEO.md`, skill `opensilk-geo`).
 2. **Answer-shaped sections.** Headings that are questions people ask ("How do I build business software from a business document with AI?"), a 2–3 sentence direct answer, then the command.
 3. **llms.txt.** `npm run sitemap` regenerates `llms.txt` and `ECOSYSTEM.md`. Kits link to them.
 4. **Evidence.** Link the `opensilk-benchmarks` methodology wherever a number appears. Engines favor sourced numbers; the claims policy keeps us honest.
@@ -17,7 +17,7 @@ AI engines quote pages that state a clear answer, consistently, in many places. 
 
 ## Measure monthly
 
-`npm run visibility` → `reports/visibility-<date>.md`: GitHub search rank per keyword (automatic) plus a prompt table to fill by hand per engine. Compare with last month; work on the two weakest clusters.
+`npm run visibility` → `reports/visibility-<date>.md`: GitHub search rank per keyword (automatic) plus a prompt table to fill by hand per engine, search on and off; rates as defined in `docs/GEO.md` §9. Compare with last month; work on the two weakest clusters.
 
 ## Don't
 

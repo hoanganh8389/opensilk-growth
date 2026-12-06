@@ -5,6 +5,7 @@
 //   node automation/audit-readme/run.mjs --all --report reports/seo-audit.md
 //   node automation/audit-readme/run.mjs --all --root ..     # local checkouts where present, GitHub otherwise
 //   add --meta to a local audit to also check GitHub description/topics
+//   --owner <github-owner>: a fork or another owner's repo is audited by its docs/geo.json (GEO-1)
 // Flags: --json, --strict (warnings fail too). Exit 1 on errors.
 import { writeFileSync, existsSync } from 'node:fs';
 import { resolve, join } from 'node:path';
@@ -27,7 +28,7 @@ for (const name of names) {
       const remote = await remoteSource(registry.owner, name).catch(() => null);
       if (remote) source.metadata = remote.metadata;
     }
-    results.push(await auditRepo({ name, source, registry }));
+    results.push(await auditRepo({ name, source, registry, owner: args.owner }));
   } catch (e) {
     results.push({ name, findings: [{ level: 'error', id: 'fetch', message: e.message }] });
   }

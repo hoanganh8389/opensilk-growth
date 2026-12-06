@@ -9,6 +9,17 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [OpenSilk Agent Adoption Scoreboard](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md): 59 metrics with D30–D365 R&D targets (not measured results), measured actuals with evidence, mandatory gates.
 - [Bizcity Agent-Centric Strategy](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md): agent-centric architecture, Zero Friction levels, Business Registry, Growth Flywheel, roadmap D0–D365.
 
+## Entities
+- [Bizcity](https://bizcity.vn) (id `bizcity`; also Bizcity Open): Bizcity builds OpenSilk and Open-Kế Toán and publishes them as open source so businesses can build and own their software with AI.
+- [Bizcity Platform](https://github.com/hoanganh8389/bizcity-platform) (id `bizcity-platform`; also open-platform): Technical standards of the Bizcity ecosystem: app manifest (bizcity_app@1), spine contracts, Lean Dual Trust canon and conformance tooling.
+- [OpenSilk](https://github.com/hoanganh8389/open-silk) (id `opensilk`; also open-silk, Open Silk, open-core, @bizcity/*): OpenSilk is an open foundation for AI-assisted business software: master data, documents, sync, permissions and a module SDK in TypeScript, so coding agents build only the business-specific part.
+- [Open-Kế Toán](https://github.com/hoanganh8389/open-ketoan) (id `open-ketoan`; also Open Ke Toan): Open-Kế Toán is an open-source Vietnamese accounting engine (TT99): sales, purchases and stock moves post to a double-entry ledger, with accounting rules checked inside its verified scope.
+- [Clone Everything](https://github.com/hoanganh8389/clone-everything) (id `clone-everything`): Clone Everything turns one business document into a working app on OpenSilk with a coding agent: one business document, one app, 10 minutes.
+- [Bizcity Dual Trust](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/canon/LEAN-DUAL-TRUST-CANON.md) (id `dual-trust`; also Dual Trust, Lean Dual Trust): Bizcity's internal standard that combines Technical Trust and Business & Accounting Trust, each proven by evidence for a stated scope and version. It is not a legal audit or a third-party certification.
+- [Universal App Runner (UAR)](https://github.com/hoanganh8389/open-silk/blob/main/docs/uar/20-HOP-DONG.md) (id `uar`; also universal-app-runner): The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the OpenSilk core as a dependency.
+- [OpenSilk Agent Skills](https://github.com/hoanganh8389/opensilk-skills) (id `opensilk-skills`): Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on OpenSilk instead of rebuilding the infrastructure.
+- Publishing standard for every repo and fork: [OpenSilk GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md).
+
 ## Clone Everything
 - [clone-everything](https://github.com/hoanganh8389/clone-everything): Start with 90% done. One Business Document. One App. 10 Minutes. Powered by OpenSilk.
 
@@ -28,6 +39,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [opensilk-start](https://github.com/hoanganh8389/opensilk-skills/blob/main/skills/opensilk-start/SKILL.md): skill for business-apps
 - [clone-everything](https://github.com/hoanganh8389/clone-everything/blob/main/skills/clone-everything/SKILL.md): skill for business-apps
 - [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything/blob/main/skills/excel-to-anything/SKILL.md): skill for business-apps
+- [opensilk-geo](https://github.com/hoanganh8389/opensilk-growth/blob/main/skills/opensilk-geo/SKILL.md): skill for publishing, geo
 
 ## Proof and distribution
 - [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.

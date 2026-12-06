@@ -4,9 +4,10 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs, loadRegistry, loadMessaging, loadSkills, loadKeywords, renderFooter, ROOT } from '../lib/core.mjs';
+import { loadEntities } from '../lib/geo.mjs';
 
 const args = parseArgs(process.argv.slice(2));
-const reg = loadRegistry(), msg = loadMessaging(), skills = loadSkills(), kw = loadKeywords();
+const reg = loadRegistry(), msg = loadMessaging(), skills = loadSkills(), kw = loadKeywords(), ents = loadEntities();
 const url = (name, path = '') => `https://github.com/${reg.owner}/${name}${path ? `/blob/main/${path}` : ''}`;
 const byRole = (role) => reg.repositories.filter((r) => r.role === role).sort((a, b) => (a.pin || 99) - (b.pin || 99));
 
@@ -22,6 +23,11 @@ const llms = [
   `- Vision: ${msg.vision} North Star: ${msg.northStar}`,
   `- [OpenSilk Agent Adoption Scoreboard](${url('opensilk-growth', 'reports/scoreboard.md')}): 59 metrics with D30–D365 R&D targets (not measured results), measured actuals with evidence, mandatory gates.`,
   `- [Bizcity Agent-Centric Strategy](https://github.com/${reg.owner}/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md): agent-centric architecture, Zero Friction levels, Business Registry, Growth Flywheel, roadmap D0–D365.`,
+  '',
+  // [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — canonical entities, one description each (registry/entities.json, docs/GEO.md §2)
+  '## Entities',
+  ...ents.entities.filter((e) => e.url).map((e) => `- [${e.name}](${e.url}) (id \`${e.id}\`${e.aliases?.length ? `; also ${e.aliases.join(', ')}` : ''}): ${e.description.en}`),
+  `- Publishing standard for every repo and fork: [OpenSilk GEO](${url('opensilk-growth', 'docs/GEO.md')}).`,
   '',
   '## Clone Everything',
   `- [clone-everything](${url('clone-everything')}): ${msg.footer.en.lines[0].replace(/\*\*/g, '')} One Business Document. One App. 10 Minutes. Powered by OpenSilk.`,

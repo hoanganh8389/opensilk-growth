@@ -1,6 +1,7 @@
 // The OpenSilk repo standard as code. Each check returns findings:
 // { level: 'error' | 'warn', id, file?, message, fix? }
 import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, langOf } from './core.mjs';
+import { checkGeo, GEO_FILE } from './geo.mjs';
 
 const lower = (s) => (s ?? '').toLowerCase();
 
@@ -54,9 +55,13 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
   return f;
 }
 
-export async function auditRepo({ name, source, registry = loadRegistry(), messaging = loadMessaging(), keywords = loadKeywords() }) {
-  const repo = registry.repositories.find((r) => r.name === name);
-  if (!repo) return { name, findings: [{ level: 'error', id: 'registry', message: `${name} is not in registry/repositories.json.` }] };
+// [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — repos outside the registry (forks, business repos made from a skill or a kit,
+// private deployments) are audited as profile "business" when they carry docs/geo.json; `owner` other than the registry owner = fork.
+export async function auditRepo({ name, source, owner, registry = loadRegistry(), messaging = loadMessaging(), keywords = loadKeywords() }) {
+  const fork = Boolean(owner) && owner.toLowerCase() !== registry.owner.toLowerCase();
+  const registered = !fork ? registry.repositories.find((r) => r.name === name) : null;
+  if (!registered && !source.files.includes(GEO_FILE)) return { name, findings: [{ level: 'error', id: 'registry', message: `${name} is neither in registry/repositories.json nor carries ${GEO_FILE}.`, fix: 'node <opensilk-growth>/automation/geo-init/run.mjs --dir . --write' }] };
+  const repo = registered ?? { name, role: 'business', community: true };
   const profile = registry.profiles[repo.role];
   const files = source.files;
   const findings = [];
@@ -93,9 +98,12 @@ export async function auditRepo({ name, source, registry = loadRegistry(), messa
   for (const p of mdFiles) push(...checkClaims(p, texts[p] ?? (await source.read(p)), messaging));
   for (const p of files.filter((x) => /^skills\/[^/]+\/SKILL\.md$/.test(x))) push(...checkSkill(p, await source.read(p)));
 
-  const meta = await source.metadata();
+  // GEO publishing contract (docs/GEO.md): enforced for repos outside the registry and for registry repos marked geo: "enforce".
+  push(...await checkGeo(source, { registered: Boolean(registered), enforce: repo.community || repo.geo === 'enforce', fork }));
+
+  const meta = repo.community ? null : await source.metadata();
   const haystack = lower([en, meta?.description ?? repo.description].join('\n'));
-  for (const c of keywords.clusters.filter((k) => k.targets.includes(name))) {
+  for (const c of keywords.clusters.filter((k) => !repo.community && k.targets.includes(name))) {
     if (!haystack.includes(lower(c.primary))) push({ level: 'warn', id: 'keyword', message: `primary keyword "${c.primary}" (${c.id}) is not in README.md or the description.` });
   }
 

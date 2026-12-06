@@ -70,6 +70,23 @@
         "scoreboard",
         "footer"
       ]
+    },
+    "business": {
+      "required": [
+        "README.md",
+        "AGENTS.md",
+        "LICENSE",
+        "docs/geo.json"
+      ],
+      "recommended": [
+        "README.vi.md",
+        "CHANGELOG.md",
+        "CITATION.cff",
+        ".github/workflows/opensilk-seo.yml"
+      ],
+      "blocks": [
+        "footer"
+      ]
     }
   },
   "repositories": [
@@ -286,6 +303,7 @@
     },
     {
       "name": "opensilk-growth",
+      "geo": "enforce",
       "role": "hub",
       "pin": 0,
       "description": "Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.",

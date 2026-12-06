@@ -28,10 +28,12 @@ Every OpenSilk and Bizcity Open repo describes the same promise and links the sa
 | [`registry/repositories.json`](registry/repositories.json) | Every repo: role, GitHub description, topics, profile of required files, keyword targets |
 | [`registry/keywords.json`](registry/keywords.json) | What developers search for, grouped in clusters; "Start with 90% done" is the north star |
 | [`registry/skills.json`](registry/skills.json) | Every Agent Skill, its home repo and mirrors |
+| [`registry/entities.json`](registry/entities.json) | Canonical entities (OpenSilk, Open-Kế Toán, Clone Everything, Dual Trust…): one id, one description, for search and AI engines |
 | [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
 | [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
 | [`docs/POSITIONING.md`](docs/POSITIONING.md) | Vision, mission, North Star, values, publishable numbers (targets, not measured) and showcase |
 | [`docs/STRATEGY.md`](docs/STRATEGY.md) | Positioning, funnel, keyword map, 90-day plan, metrics |
+| [`docs/GEO.md`](docs/GEO.md) | GEO standard: what every repo, fork and business repo publishes (`docs/geo.json`), honest trust status, how it spreads |
 | [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md) | Playbook to get developers using the skills: enforced rules, release checklist, channels |
 | [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Generated map of the ecosystem for AI search engines and people |
 

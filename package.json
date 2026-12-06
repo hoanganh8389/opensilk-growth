@@ -1,6 +1,6 @@
 {
   "name": "opensilk-growth",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "license": "MIT",
   "description": "Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and SEO / AI-search audits.",

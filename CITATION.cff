@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you cite the OpenSilk distribution standard or its tooling, please cite it as below.
+title: "OpenSilk growth: value statement, repo registry and GEO standard"
+authors:
+  - name: "Johnny Chu - Chu Hoàng Anh"
+license: MIT
+repository-code: "https://github.com/hoanganh8389/opensilk-growth"
+version: "0.2.0"
+date-released: "2026-12-06"

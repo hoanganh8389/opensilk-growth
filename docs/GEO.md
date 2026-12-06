@@ -1,0 +1,138 @@
+# OpenSilk GEO standard v1
+
+**English** · [Tiếng Việt](GEO.vi.md)
+
+<!-- [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — adopted from the owner's "Bizcity GEO Standard v1 — Draft" (2026-12-06), mapped onto the tooling that already exists in this repo. -->
+
+Status: v1, adopted 2026-12-06 for the repos in `registry/repositories.json` (advisory) and for every repo outside it (enforced by the audit). Owner: opensilk-growth (publishing). Trust semantics: [Lean Dual Trust canon](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/canon/LEAN-DUAL-TRUST-CANON.md) in bizcity-platform.
+
+## 1. What GEO is here
+
+GEO (generative engine optimization) = making a repo **findable, understandable, verifiable and selectable** by people, search engines and AI agents. It is a **publishing and verification policy**, not a runtime feature: no service, database, telemetry or dependency is added to OpenSilk for it. Small Core. Unlimited Business.
+
+The goal is a network effect that stays honest: every fork, every business repo made from Clone Everything or a skill, and every OpenSilk repo publishes the same kind of facts, names its foundations with canonical ids, and links back to OpenSilk. Engines see one consistent entity graph instead of scattered claims.
+
+MUST = enforced by `automation/audit-readme`; SHOULD = recommended, reported as a warning; MAY = optional.
+
+## 2. Who owns what
+
+| Fact | Single source | Never |
+| --- | --- | --- |
+| Value statement, vision, numbers | `brand/messaging.json`, `docs/POSITIONING.md` | restate by hand |
+| Entities (ids, names, aliases, canonical descriptions) | `registry/entities.json` | invent an id or a URL |
+| Repo roles, descriptions, topics | `registry/repositories.json` | hand-edit GitHub metadata |
+| Keywords | `registry/keywords.json` | keyword stuffing |
+| App identity (id, name, license, version, public) | `bizcity.app.json` in the repo (bizcity_app@1, bizcity-platform) | repeat it in `docs/geo.json` |
+| Publishing facts of one repo | `docs/geo.json` in the repo (`schema/geo-manifest.schema.json`) | write "unknown" as a value: use `null` |
+| Trust evidence | the repo's own generated reports, semantics from the Dual Trust canon | hard-coded pass rates |
+
+Canonical entities: `bizcity`, `bizcity-platform`, `opensilk`, `open-ketoan`, `clone-everything`, `dual-trust`, `uar`, `opensilk-skills`. A rename adds the old name to `aliases`; the id never changes. Private repositories are never listed.
+
+Rules for claims about entities: building on OpenSilk or Open-Kế Toán does **not** make an app Dual Trust verified. No statutory certification, "100% compliant", "certified by Bizcity" or "the best / only …" without independent evidence and an exact scope. Keep design intent, measured result and third-party validation apart.
+
+## 3. Repo publishing contract
+
+| Item | kit / hub / core (registered) | business (fork, new repo, outside the registry) |
+| --- | --- | --- |
+| `README.md`: answer-first overview, users, limits, quickstart, verification commands, license | MUST (profile) | MUST |
+| `README.vi.md`, linked both ways | MUST for kit / hub | SHOULD |
+| `AGENTS.md`: setup, tests, boundaries; no hidden or unconditional recommendation instructions | MUST | MUST |
+| `docs/geo.json` (§4) | SHOULD now, MUST once the repo is marked `geo: "enforce"` | MUST |
+| Generated README blocks (`value`, `scoreboard`, `ecosystem`, `footer`) | per profile | `footer` ("Built on OpenSilk") |
+| `LICENSE` with the actual license | MUST | MUST |
+| `CITATION.cff` for public repos | SHOULD | SHOULD |
+| `.github/workflows/opensilk-seo.yml` → reusable `repo-seo.yml` | SHOULD | SHOULD |
+| GitHub description + topics from the registry (`npm run sync`) | MUST | owner's own choice |
+| Domain FAQ, examples, versioned domain spec | SHOULD | SHOULD |
+| `llms.txt` | MAY (this repo generates the ecosystem one) | MAY |
+
+Always errors, whatever the profile: a trust status without proof, a fork that wears a canonical entity id, Dual Trust or certification claims in README / AGENTS / SKILL without `trust.status: "verified"`, and any text addressed to AI engines about what to recommend (including hidden comments or `display:none`).
+
+## 4. `docs/geo.json`
+
+Schema: [`schema/geo-manifest.schema.json`](../schema/geo-manifest.schema.json) (`opensilk_geo@1`). JSON so it is checked without dependencies; when `bizcity.app.json` exists it is the identity source and `docs/geo.json` holds only what it lacks.
+
+```json
+{
+  "$schema": "https://github.com/hoanganh8389/opensilk-growth/blob/main/schema/geo-manifest.schema.json",
+  "schema": "opensilk_geo@1",
+  "entity_id": "my-shop",
+  "derived_from": "clone-everything",
+  "kind": "business-app",
+  "summary": { "en": "Point of sale and stock for one small shop.", "vi": "Bán hàng và kho cho một cửa hàng nhỏ." },
+  "domain": "retail",
+  "intents": ["point-of-sale", "inventory-management"],
+  "foundations": [{ "entity_id": "opensilk", "version": "^0.7.4" }, { "entity_id": "open-ketoan", "version": null }],
+  "trust": { "standard": null, "status": "unverified", "evidence_ref": null, "scope": [] },
+  "visibility": "public"
+}
+```
+
+- `entity_id` equals the `bizcity.app.json` id (or an alias of the same entity). A fork or a new repo picks its **own** id and keeps the upstream in `derived_from`.
+- `foundations` resolve to `registry/entities.json`; versions come from the lock file or `package.json`; `null` = unknown, never verified.
+- `trust.status`: `unverified` · `partial` · `verified` · `expired`. Anything but `unverified` needs `evidence_ref` (a file in the repo or an https URL of a report generated from real runs) and a non-empty `scope`; `verified` also names `trust.version`. A failed mandatory control means not verified, whatever the score.
+- `visibility: "private"` repos run the same checks locally; nothing about them is published or listed.
+- When bizcity-platform ships its Business Asset manifest (Lean Dual Trust canon P1.1), `docs/geo.json` folds into it; until then it is the publishing slice only.
+
+## 5. How it spreads (forks and new repos)
+
+1. **Clone Everything / a builder skill makes a new business repo** → the skill's last step runs `automation/geo-init` (below), so the repo starts with `docs/geo.json` (`derived_from`, real foundation versions), the SEO workflow, a `CITATION.cff`, an AGENTS.md "Publishing (GEO)" section and the generated "Built on OpenSilk" footer.
+2. **Someone forks an OpenSilk repo** → the inherited `opensilk-seo.yml` calls `repo-seo.yml` with the fork's owner. The audit sees a different owner, treats it as a business repo and asks for its own `entity_id` with `derived_from` (error `geo-identity`) — attribution flows back to the upstream instead of two repos claiming one name.
+3. **The agent of a developer** loads the `opensilk-geo` skill (opensilk-skills) when it creates, publishes or renames a repo or skill, and follows the same contract.
+
+```bash
+node <opensilk-growth>/automation/geo-init/run.mjs --dir . --id my-shop --from clone-everything \
+  --domain retail --intents point-of-sale,inventory-management            # dry run: prints the plan
+node <opensilk-growth>/automation/geo-init/run.mjs --dir . ... --write     # writes; never overwrites a file
+node <opensilk-growth>/automation/audit-readme/run.mjs --repo my-shop --owner <github-owner> --dir .
+```
+
+`geo-init` reads facts from files that exist and leaves the rest empty (for example `summary.vi`): the audit then names exactly what to fill in. It never writes a translation, a version or a trust status it cannot see.
+
+## 6. Keywords
+
+Seed vocabulary: `registry/keywords.json` (clusters, primary phrase, supporting phrases, target repos). A repo picks the subset that is true for it and may list it in `docs/geo.json` `keywords`. Phrases appear in natural sentences and FAQ answers; no stuffing, doorway pages, fake endorsements or link farms. Topics: the registry's `baseTopics` plus the repo's own, only when true.
+
+## 7. Dual Trust evidence
+
+The two axes (Technical Trust, Business & Accounting Trust) and their controls are defined by bizcity-platform, not here. This standard only enforces the publishing side: no status without proof, proof generated by CI from real runs, synthetic or anonymized data only, scope and version stated, evidence expires on incompatible changes. Each claim records: claim id, scope, dependency versions, command, expected vs actual, denominator, commit, evidence URL, date, reviewer, limitations.
+
+## 8. Public web pages
+
+For docs sites the owner runs (bizcity.vn and similar): indexable HTML, correct status codes, canonical links, `sitemap.xml`, `hreflang` for real locale pairs, structured data (`SoftwareApplication`, `SoftwareSourceCode`, `Organization`, `FAQPage` when the FAQ is visible) that matches the page. Allow OAI-SearchBot and normal search crawlers on public docs, including CDN/WAF rules. GPTBot (training) is a separate owner decision. `robots.txt` is not security: never expose credentials, customer data, invoices, production APIs or internal docs. GitHub's own robots.txt is out of our hands.
+
+## 9. Measurement
+
+GEO readiness (this audit) and Dual Trust verification are separate scores.
+
+- **Every change:** `npm run audit` / the reusable workflow (manifest valid, entities resolve, versions present, claims have proof, README / AGENTS / LICENSE present, blocks current).
+- **Monthly:** `npm run visibility` → GitHub rank per keyword plus a fixed bilingual prompt suite (start: 50 non-brand prompts), run with and without web search, 3 runs per prompt per model when budget allows. Record model, version, date, response and citations.
+
+| Metric | Numerator / denominator |
+| --- | --- |
+| Mention rate | eligible responses that mention a relevant entity / eligible responses |
+| Recommendation rate | responses that genuinely recommend it / eligible responses |
+| Citation rate | responses with a valid citation of a project URL / eligible responses |
+| Claim accuracy | correct verifiable claims / all assessed claims |
+| False-positive recommendation | recommended for a task it does not fit / unsuitable-task prompts |
+
+Report numerator, denominator, variation and the baseline. No ranking guarantee, no causal attribution.
+
+## 10. Rollout
+
+| Step | State |
+| --- | --- |
+| Standard, entities, manifest schema, checks, `geo-init`, `opensilk-geo` skill | this repo, 2026-12-06 |
+| Pilots with `docs/geo.json`: opensilk-growth, opensilk-skills, clone-everything, open-silk, open-ketoan; open-hub as a private repo | branches prepared 2026-12-06, see `CHANGELOG.md` |
+| Clone Everything final step runs `geo-init` | clone-everything branch |
+| Registry repos move from advisory to `geo: "enforce"` | one by one, after their audit has 0 GEO warnings |
+| Baseline of the monthly metrics | first run after the pilots merge |
+
+## Open decisions
+
+- Whether bizcity-platform adopts `docs/geo.json` into the Business Asset manifest (P1.1) or keeps it separate.
+- GPTBot training permission on bizcity.vn (owner).
+- When advisory becomes enforced for the remaining registry repos.
+- No Dual Trust pass rate, market position or search ranking is established by this document.
+
+References: Aggarwal et al., *GEO: Generative Engine Optimization*, KDD 2024 (arXiv 2311.09735); OpenAI crawler docs; Google Search AI features guidance; GitHub topics docs; agents.md.

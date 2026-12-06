@@ -28,10 +28,12 @@ Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tớ
 | [`registry/repositories.json`](registry/repositories.json) | Mọi repo: vai trò, mô tả GitHub, topic, bộ file bắt buộc, từ khoá nhắm tới |
 | [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Start with 90% done" là từ khoá chính |
 | [`registry/skills.json`](registry/skills.json) | Mọi Agent Skill, repo gốc và bản sao |
+| [`registry/entities.json`](registry/entities.json) | Thực thể chuẩn (OpenSilk, Open-Kế Toán, Clone Everything, Dual Trust…): một id, một mô tả, cho công cụ tìm kiếm và AI |
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
 | [`docs/POSITIONING.vi.md`](docs/POSITIONING.vi.md) | Tầm nhìn, sứ mệnh, North Star, giá trị, con số được công bố (mục tiêu, chưa đo) và dự án nổi bật |
 | [`docs/STRATEGY.vi.md`](docs/STRATEGY.vi.md) | Định vị, phễu, bản đồ từ khoá, kế hoạch 90 ngày, chỉ số |
+| [`docs/GEO.vi.md`](docs/GEO.vi.md) | Chuẩn GEO: mỗi repo, bản fork và repo nghiệp vụ công bố gì (`docs/geo.json`), trạng thái tin cậy trung thực, cách lan toả |
 | [`docs/DISTRIBUTION.vi.md`](docs/DISTRIBUTION.vi.md) | Cẩm nang để developer dùng skill: luật ép bằng máy, checklist phát hành, kênh phân phối |
 | [`llms.txt`](llms.txt), [`ECOSYSTEM.md`](ECOSYSTEM.md) | Bản đồ hệ sinh thái sinh tự động cho AI search và cho người đọc |
 

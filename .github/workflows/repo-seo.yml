@@ -1,5 +1,5 @@
 # Reusable workflow: audit the calling repo against the OpenSilk standard
-# (required files, generated value/ecosystem blocks, 90% claims qualifier, skills frontmatter,
+# (required files, generated value/ecosystem blocks, 90% claims qualifier, skills frontmatter, GEO docs/geo.json,
 #  keywords, GitHub description and topics).
 #
 # Use it from any OpenSilk repo:
@@ -53,9 +53,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           REPO_NAME: ${{ inputs.repo || github.event.repository.name }}
+          REPO_OWNER: ${{ github.repository_owner }}
           STRICT: ${{ inputs.strict && '--strict' || '' }}
         run: |
-          node growth/automation/audit-readme/run.mjs --repo "$REPO_NAME" --dir target --meta $STRICT | tee audit.txt
+          node growth/automation/audit-readme/run.mjs --repo "$REPO_NAME" --owner "$REPO_OWNER" --dir target --meta $STRICT | tee audit.txt
           {
             echo '### OpenSilk SEO audit'
             echo '```'

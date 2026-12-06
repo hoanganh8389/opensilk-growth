@@ -32,9 +32,11 @@ const md = [
   '## GitHub search rank', '', '| Keyword | Cluster | Rank (top 100) | Repo | Results |', '| --- | --- | --- | --- | --- |',
   ...rows.map((r) => `| ${r.phrase} | ${r.cluster} | ${r.rank ?? '—'} | ${r.repo ?? ''} | ${r.total} |`), '',
   '## AI answer engines (fill in by hand)', '',
-  'Ask each prompt in a fresh chat with web search on. Mark ✓ when the answer names or links an OpenSilk repo.', '',
-  '| Prompt | ChatGPT | Claude | Perplexity | Gemini | Copilot |', '| --- | --- | --- | --- | --- | --- |',
-  ...rows.filter((r) => r.primary).map((r) => `| How do I ${r.phrase.charAt(0).toLowerCase() + r.phrase.slice(1)}? |  |  |  |  |  |`), '',
+  // [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — record per response so docs/GEO.md §9 rates (mention, recommendation, citation, claim accuracy) have a numerator and a denominator.
+  'Ask each prompt in a fresh chat, once with web search on and once off; 3 runs per prompt per model when budget allows. Per cell write `M` mentioned, `R` recommended, `C` cites a project URL, `x/y` correct claims / assessed claims, `-` not mentioned. Note model + version.', '',
+  '| Prompt | Search | ChatGPT | Claude | Perplexity | Gemini | Copilot |', '| --- | --- | --- | --- | --- | --- | --- |',
+  ...rows.filter((r) => r.primary).flatMap((r) => ['on', 'off'].map((s) => `| How do I ${r.phrase.charAt(0).toLowerCase() + r.phrase.slice(1)}? | ${s} |  |  |  |  |  |`)), '',
+  'Rates (docs/GEO.md §9): mention = M / eligible responses · recommendation = R / eligible · citation = C / eligible · claim accuracy = Σx / Σy. Report numerator, denominator and last month.', '',
 ].join('\n');
 writeFileSync(join(ROOT, 'reports', `visibility-${date}.md`), md);
 console.log(`\nwrote reports/visibility-${date}.md`);
