@@ -1,0 +1,114 @@
+{
+  "schema": "opensilk_entities@1",
+  "note": "Canonical entities for GEO (docs/GEO.md). One id, one name, one description per entity, quoted everywhere instead of restated. ids are stable: a rename adds the old name to aliases, never changes the id. url must be a real, public page; private entities have url null. Descriptions say what is shipped today; anything planned is labelled so. Private repositories are never listed here; they carry their own docs/geo.json with visibility private.",
+  "entities": [
+    {
+      "id": "bizcity",
+      "kind": "organization",
+      "name": "Bizcity",
+      "aliases": [
+        "Bizcity Open"
+      ],
+      "url": "https://bizcity.vn",
+      "description": {
+        "en": "Bizcity builds OpenSilk and Open-Kế Toán and publishes them as open source so businesses can build and own their software with AI.",
+        "vi": "Bizcity xây dựng OpenSilk và Open-Kế Toán, phát hành mã nguồn mở để doanh nghiệp tự xây và làm chủ phần mềm của mình bằng AI."
+      }
+    },
+    {
+      "id": "bizcity-platform",
+      "kind": "standard",
+      "name": "Bizcity Platform",
+      "aliases": [
+        "open-platform"
+      ],
+      "url": "https://github.com/hoanganh8389/bizcity-platform",
+      "description": {
+        "en": "Technical standards of the Bizcity ecosystem: app manifest (bizcity_app@1), spine contracts, Lean Dual Trust canon and conformance tooling.",
+        "vi": "Chuẩn kỹ thuật của hệ sinh thái Bizcity: manifest app (bizcity_app@1), hợp đồng spine, canon Lean Dual Trust và công cụ kiểm chuẩn."
+      }
+    },
+    {
+      "id": "opensilk",
+      "kind": "framework",
+      "name": "OpenSilk",
+      "aliases": [
+        "open-silk",
+        "Open Silk",
+        "open-core",
+        "@bizcity/*"
+      ],
+      "url": "https://github.com/hoanganh8389/open-silk",
+      "repo": "open-silk",
+      "description": {
+        "en": "OpenSilk is an open foundation for AI-assisted business software: master data, documents, sync, permissions and a module SDK in TypeScript, so coding agents build only the business-specific part.",
+        "vi": "OpenSilk là nền tảng mở cho phần mềm doanh nghiệp do AI hỗ trợ xây dựng: dữ liệu gốc, chứng từ, đồng bộ, phân quyền và SDK module bằng TypeScript, để agent chỉ xây phần nghiệp vụ riêng."
+      }
+    },
+    {
+      "id": "open-ketoan",
+      "kind": "accounting-engine",
+      "name": "Open-Kế Toán",
+      "aliases": [
+        "Open Ke Toan"
+      ],
+      "url": "https://github.com/hoanganh8389/open-ketoan",
+      "repo": "open-ketoan",
+      "description": {
+        "en": "Open-Kế Toán is an open-source Vietnamese accounting engine (TT99): sales, purchases and stock moves post to a double-entry ledger, with accounting rules checked inside its verified scope.",
+        "vi": "Open-Kế Toán là lõi kế toán Việt Nam mã nguồn mở (TT99): bán hàng, mua hàng và kho hạch toán vào sổ kép, quy tắc kế toán được kiểm trong phạm vi đã kiểm chứng."
+      }
+    },
+    {
+      "id": "clone-everything",
+      "kind": "method",
+      "name": "Clone Everything",
+      "aliases": [],
+      "url": "https://github.com/hoanganh8389/clone-everything",
+      "repo": "clone-everything",
+      "description": {
+        "en": "Clone Everything turns one business document into a working app on OpenSilk with a coding agent: one business document, one app, 10 minutes.",
+        "vi": "Clone Everything biến một tài liệu nghiệp vụ thành ứng dụng chạy được trên OpenSilk bằng agent lập trình: một tài liệu nghiệp vụ, một ứng dụng, 10 phút."
+      }
+    },
+    {
+      "id": "dual-trust",
+      "kind": "standard",
+      "name": "Bizcity Dual Trust",
+      "aliases": [
+        "Dual Trust",
+        "Lean Dual Trust"
+      ],
+      "url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/canon/LEAN-DUAL-TRUST-CANON.md",
+      "description": {
+        "en": "Bizcity's internal standard that combines Technical Trust and Business & Accounting Trust, each proven by evidence for a stated scope and version. It is not a legal audit or a third-party certification.",
+        "vi": "Chuẩn nội bộ của Bizcity kết hợp tin cậy kỹ thuật và tin cậy nghiệp vụ & kế toán, mỗi trục chứng minh bằng bằng chứng cho phạm vi và phiên bản đã nêu. Không phải kiểm toán pháp lý hay chứng nhận của bên thứ ba."
+      }
+    },
+    {
+      "id": "uar",
+      "kind": "standard",
+      "name": "Universal App Runner (UAR)",
+      "aliases": [
+        "universal-app-runner"
+      ],
+      "url": "https://github.com/hoanganh8389/open-silk/blob/main/docs/uar/20-HOP-DONG.md",
+      "description": {
+        "en": "The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the OpenSilk core as a dependency.",
+        "vi": "Hợp đồng cho một repo nghiệp vụ độc lập khai báo cách chạy (khoảng phiên bản lõi, module, migration) trong bizcity.app.json và chạy trên lõi OpenSilk như một dependency."
+      }
+    },
+    {
+      "id": "opensilk-skills",
+      "kind": "skill-pack",
+      "name": "OpenSilk Agent Skills",
+      "aliases": [],
+      "url": "https://github.com/hoanganh8389/opensilk-skills",
+      "repo": "opensilk-skills",
+      "description": {
+        "en": "Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on OpenSilk instead of rebuilding the infrastructure.",
+        "vi": "Agent Skills cho Claude Code, Cursor, Codex và Gemini CLI để xây ứng dụng doanh nghiệp trên OpenSilk thay vì xây lại hạ tầng."
+      }
+    }
+  ]
+}

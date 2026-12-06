@@ -39,6 +39,9 @@ test('claims: 90% needs a qualifier, forbidden phrases fail', () => {
   assert.equal(checkClaims('a.md', 'Targets 90% fewer tokens.').length, 0);
   assert.equal(checkClaims('a.md', 'Giảm 90% token — mục tiêu thiết kế.').length, 0);
   assert.ok(checkClaims('a.md', 'OpenSilk saves 90% of tokens, a target.').some((f) => f.id === 'claims-forbidden'));
+  // GEO-1: a style guide that lists what not to say quotes the phrase, it does not claim it
+  assert.equal(checkClaims('a.md', '**Không được nói:** "nhanh gấp 10 lần"').length, 0);
+  assert.equal(checkClaims('a.md', 'Never say "10x faster".').length, 0);
 });
 
 test('skill frontmatter', () => {
@@ -76,6 +79,9 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
   w('README.vi.md', '# OpenSilk CRM Kit\n\n[English](README.md) · **Tiếng Việt**\n\n## Giấy phép\n');
   for (const p of ['AGENTS.md', 'BENCHMARKS.md', 'CHANGELOG.md', 'LICENSE', 'CONTRIBUTING.md', 'examples/README.md', 'docs/README.md', '.github/workflows/opensilk-seo.yml']) w(p, 'x\n');
   w('skills/opensilk-crm/SKILL.md', '---\nname: opensilk-crm\ndescription: Build a CRM on OpenSilk. Use when the user wants contacts, inbox or customer care.\n---\n');
+  // GEO-1: a compliant repo also carries docs/geo.json and CITATION.cff
+  w('CITATION.cff', 'cff-version: 1.2.0\n');
+  w('docs/geo.json', JSON.stringify({ schema: 'opensilk_geo@1', entity_id: 'opensilk-crm-kit', kind: 'kit', name: 'OpenSilk CRM Kit', summary: { en: 'Build a CRM with AI agents on OpenSilk and open-cake.', vi: 'Xây CRM bằng agent AI trên OpenSilk và open-cake.' }, domain: 'crm', intents: ['customer-management'], foundations: [{ entity_id: 'opensilk', version: null }], trust: { standard: null, status: 'unverified', evidence_ref: null, scope: [] }, visibility: 'public' }));
   const before = await auditRepo({ name: 'opensilk-crm-kit', source: localSource(dir) });
   assert.ok(before.findings.some((f) => f.id === 'block-value'));
   for (const p of ['README.md', 'README.vi.md']) {
