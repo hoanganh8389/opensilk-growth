@@ -92,9 +92,10 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   }
 
   for (const p of readmes) {
-    for (const kind of isPrivate ? [] : profile.blocks) {
+    // [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — the owner contact is required in every README of the OWNER (registered repos, private ones included); a business repo made by someone else from a kit never carries it.
+    for (const kind of isPrivate ? (registered ? ['contact'] : []) : profile.blocks) {
       const have = readBlock(texts[p], kind);
-      const want = renderBlock(kind, kind === 'footer' && p === 'README.md' && !readmes.includes('README.vi.md') ? 'both' : langOf(p), name, { registry, messaging });
+      const want = renderBlock(kind, (kind === 'footer' || kind === 'contact') && p === 'README.md' && !readmes.includes('README.vi.md') ? 'both' : langOf(p), name, { registry, messaging });
       if (have == null) push({ level: 'error', id: `block-${kind}`, file: p, message: `missing generated "${kind}" block.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
       else if (have.replace(/\r\n/g, '\n') !== want) push({ level: 'error', id: `block-${kind}`, file: p, message: `"${kind}" block is out of date with brand/messaging.json or the registry.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
     }

@@ -31,7 +31,8 @@
         "value",
         "scoreboard",
         "ecosystem",
-        "footer"
+        "footer",
+        "contact"
       ]
     },
     "hub": {
@@ -51,7 +52,8 @@
         "value",
         "scoreboard",
         "ecosystem",
-        "footer"
+        "footer",
+        "contact"
       ]
     },
     "core": {
@@ -68,7 +70,8 @@
       ],
       "blocks": [
         "scoreboard",
-        "footer"
+        "footer",
+        "contact"
       ]
     },
     "business": {

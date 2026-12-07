@@ -23,7 +23,7 @@ for (const file of ['README.md', 'README.vi.md']) {
   if (!existsSync(p)) continue;
   const before = readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
   let after = before;
-  for (const kind of kinds) after = applyBlock(after, kind, renderBlock(kind, kind === 'footer' && file === 'README.md' && !hasVi ? 'both' : langOf(file), repo.name, { registry }));
+  for (const kind of kinds) after = applyBlock(after, kind, renderBlock(kind, (kind === 'footer' || kind === 'contact') && file === 'README.md' && !hasVi ? 'both' : langOf(file), repo.name, { registry }));
   if (after !== before) {
     changed++;
     console.log(`${args.write ? 'updated' : 'would update'} ${file}`);

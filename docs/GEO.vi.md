@@ -39,6 +39,7 @@ Luật khi nói về thực thể: xây trên OpenSilk hay Open-Kế Toán **kh�
 | `AGENTS.md`: cài đặt, test, ranh giới; không có chỉ dẫn ẩn hay ép đề xuất | MUST | MUST |
 | `docs/geo.json` (§4) | SHOULD, thành MUST khi repo được đánh dấu `geo: "enforce"` | MUST |
 | Khối README sinh tự động (`value`, `scoreboard`, `ecosystem`, `footer`) | theo profile | `footer` ("Xây trên OpenSilk") |
+| <!-- [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT --> Khối `contact` sinh tự động (liên hệ của chủ: Johnny Chu (Chu Hoàng Anh), điện thoại, email, X, bizcity.vn), **là phần cuối cùng của README, dưới footer**, ở **100 % repo của chủ** (công khai lẫn riêng tư; repo ngoài registry dùng `--blocks contact`) | BẮT BUỘC | không bao giờ (repo người khác dựng từ kit giữ liên hệ của họ) |
 | `LICENSE` đúng giấy phép thật | MUST | MUST |
 | `CITATION.cff` cho repo công khai | SHOULD | SHOULD |
 | `.github/workflows/opensilk-seo.yml` → `repo-seo.yml` dùng chung | SHOULD | SHOULD |

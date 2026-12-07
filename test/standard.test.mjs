@@ -86,7 +86,7 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
   assert.ok(before.findings.some((f) => f.id === 'block-value'));
   for (const p of ['README.md', 'README.vi.md']) {
     let t = readFileSync(join(dir, p), 'utf8');
-    for (const k of ['value', 'scoreboard', 'ecosystem', 'footer']) t = applyBlock(t, k, renderBlock(k, p.includes('.vi.') ? 'vi' : 'en', 'opensilk-crm-kit')); // SCOREBOARD-0.1: scoreboard block in every profile
+    for (const k of ['value', 'scoreboard', 'ecosystem', 'footer', 'contact']) t = applyBlock(t, k, renderBlock(k, p.includes('.vi.') ? 'vi' : 'en', 'opensilk-crm-kit')); // SCOREBOARD-0.1: scoreboard block in every profile
     writeFileSync(join(dir, p), t);
   }
   const after = await auditRepo({ name: 'opensilk-crm-kit', source: localSource(dir) });
@@ -150,4 +150,19 @@ test('pitch block: same number of concerns EN/VI, counts from capabilities, 90% 
     assert.ok(!/\{\w+\}/.test(b), 'no unfilled placeholder');
     for (const s of ['clone-everything', 'excel-to-anything', 'screenshot-to-anything', 'opensilk-skills']) assert.ok(b.includes(`/o/${s}`), s);
   }
+});
+
+// [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — contact block: name, phone, email, every link; last in the README, below the footer.
+test('contact block: owner contact, below the footer, EN / VI / both', async () => {
+  const { renderBlock, applyBlock, loadMessaging } = await import('../automation/lib/core.mjs');
+  const c = loadMessaging().contact;
+  for (const lang of ['en', 'vi', 'both']) {
+    const b = renderBlock('contact', lang, 'x');
+    for (const s of [c.name, c.phone, c.email, ...c.links]) assert.ok(b.includes(s), `${lang}: ${s}`);
+  }
+  let md = '# X\n\ntext\n';
+  md = applyBlock(md, 'contact', 'C');
+  md = applyBlock(md, 'footer', 'F');
+  assert.ok(md.indexOf('opensilk:footer:start') < md.indexOf('opensilk:contact:start'), 'footer above contact');
+  assert.ok(md.trimEnd().endsWith('<!-- opensilk:contact:end -->'), 'contact is last');
 });

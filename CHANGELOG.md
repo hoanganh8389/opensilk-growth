@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
+
+- 2026-12-07 <!-- [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT --> Owner rule: every README of the owner's repositories ends with the owner contact (generated block `contact`, `messaging.json › contact`) under the footer — 100 % of the repos, private ones included. Added to every profile except `business` (repos someone else made from a kit); the audit requires it in registered repos, private ones included.
 - 2026-12-07 <!-- [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 --> ADR-001 accepted (step 3–4): the generated README footer now carries one support line, `⭐ Star OpenSilk on GitHub · Report an issue`. Owner: every star points to **open-silk** (`support.starRepo`); the issue link stays on the repo itself. `docs/geo.json › support.repository` accepts open-silk; a README-only invitation (`surfaces: ["readme"]`) needs no off switch.
 
 - 2026-12-07 <!-- [2026-12-07 04:25 PM Johnny Chu - Chu Hoàng Anh] README-PITCH --> New opt-in README block `pitch` (`brand/messaging.json › pitch`, EN + VI): after the headline, plain words in order: the questions every project hits (running, users and permissions, extending, data, trustworthy figures, connecting and owning apps) → how the foundation answers them → measured numbers (capability counts computed from `capabilities`; core trust check and test files dated 2026-12-07) → skills and related projects. Not limited to ERP. Used by open-silk (`--blocks pitch`).

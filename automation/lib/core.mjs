@@ -133,6 +133,7 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
   if (kind === 'pitch') return renderPitch(vi, messaging, owner);
   if (kind === 'scoreboard') return renderScoreboard(vi, messaging);
   if (kind === 'footer') return renderFooter(lang, { owner, messaging, repo: repoName });
+  if (kind === 'contact') return renderContact(lang, messaging);
   throw new Error(`Unknown block ${kind}`);
 }
 
@@ -233,6 +234,14 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
   ].join('\n');
 }
 
+// [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — owner contact, the very last thing of every README of the owner (public and private). lang 'both' = README.md with no README.vi.md.
+export function renderContact(lang, messaging = loadMessaging()) {
+  const c = messaging.contact;
+  const label = lang === 'both' ? `${c.en.label} · ${c.vi.label}` : c[lang === 'vi' ? 'vi' : 'en'].label;
+  const site = (u) => u.replace(/^https:\/\//, '').replace(/\/$/, '');
+  return [`**${label}:** ${c.name}`, '', `📞 ${c.phone} · ✉️ [${c.email}](mailto:${c.email}) · ${c.links.map((u) => `[${site(u)}](${u})`).join(' · ')}`].join('\n');
+}
+
 // Footer for every README of the owner's repositories. lang 'both' (a README.md with no README.vi.md
 // beside it) renders English then Vietnamese.
 export function renderFooter(lang, { owner = loadRegistry().owner, messaging = loadMessaging(), repo = '' } = {}) {
@@ -286,8 +295,13 @@ export function applyBlock(text, kind, body) {
     lines.splice(at + 1, 0, '', wrapped);
     return lines.join('\n');
   }
-  // footer: always the last thing in the file
-  if (kind === 'footer') return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
+  // [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — contact: the very last thing; footer: last, but above contact when contact exists.
+  if (kind === 'contact') return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
+  if (kind === 'footer') {
+    const ci = text.indexOf(marker('contact', 'start'));
+    if (ci >= 0) return text.slice(0, ci).replace(/\s*$/, '\n\n') + wrapped + '\n\n' + text.slice(ci);
+    return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
+  }
   // scoreboard: right before the ecosystem block when present (SCOREBOARD-0.1)
   if (kind === 'scoreboard') {
     const eco = lines.findIndex((l) => l.includes(marker('ecosystem', 'start')));
