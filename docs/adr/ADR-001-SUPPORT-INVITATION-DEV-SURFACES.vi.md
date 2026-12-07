@@ -6,7 +6,7 @@
 
 | | |
 | --- | --- |
-| Trạng thái | Đề xuất (chờ chủ duyệt) |
+| Trạng thái | Đã duyệt (chủ, 2026-12-07) <!-- [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 --> |
 | Ngày | 2026-12-07 |
 | Chủ sở hữu | opensilk-growth (xuất bản). Kiểm tuân thủ lúc chạy thuộc bizcity-platform và từng repo sản phẩm. |
 | Nguồn | Bản nháp của chủ "BIZCITY OPEN GROWTH STANDARD v1.0" (2026-12-07); chỉ đạo của chủ: "tế nhị — chỉ hiện ở chỗ dev, IT làm việc: bàn soi, trace lỗi, phần kỹ thuật". |
@@ -58,6 +58,10 @@ Phần nghiên cứu của bản nháp:
 ```
 
 `<owner>/<repo>` là repo gốc theo `registry/repositories.json`; bản fork vẫn trỏ về repo gốc và có thể thêm dòng của mình bên dưới.
+
+### 2.3a Đích Star (bổ sung, chủ 2026-12-07) <!-- [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 -->
+
+Mọi lời mời Star, ở mọi repo và mọi màn, đều dẫn về **open-silk** (`brand/messaging.json › support.starRepo`): một chỗ để ủng hộ cả họ OpenSilk. "Báo lỗi" vẫn dẫn về chính repo người đọc đang xem, vì lỗi thuộc repo đó. Trong `docs/geo.json › support.repository` chấp nhận cả open-silk lẫn upstream chuẩn.
 
 ### 2.4 Dữ liệu nằm ở đâu (không thêm registry)
 

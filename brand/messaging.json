@@ -326,7 +326,8 @@
       "hide": "hide: OPENSILK_NO_SUPPORT=1",
       "star": "Star on GitHub",
       "issue": "Report an issue",
-      "thanks": "Thank you for supporting the project."
+      "thanks": "Thank you for supporting the project.",
+      "starOpenSilk": "Star OpenSilk on GitHub"
     },
     "vi": {
       "short": "Được xây dựng công khai bởi nhóm OpenSilk — tặng Star hoặc báo lỗi: https://github.com/{repo}",
@@ -334,8 +335,11 @@
       "hide": "ẩn: OPENSILK_NO_SUPPORT=1",
       "star": "Star trên GitHub",
       "issue": "Báo lỗi",
-      "thanks": "Cảm ơn bạn đã ủng hộ dự án."
-    }
+      "thanks": "Cảm ơn bạn đã ủng hộ dự án.",
+      "starOpenSilk": "Star OpenSilk trên GitHub"
+    },
+    "starRepo": "open-silk",
+    "starNote": "[2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — owner 2026-12-07: every star invitation (README footer, CLI, inspector…) points to open-silk; \"Report an issue\" stays on the repo the reader is in."
   },
   "corePoint": {
     "note": "[2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — owner direction 2026-12-07: OpenSilk is not limited to ERP; it is the Trust-First AI-Native Business Application Framework. The skills (Clone Everything, Excel to Anything, Screenshot to Anything) are how this reaches people.",
