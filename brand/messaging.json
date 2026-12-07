@@ -647,5 +647,173 @@
       },
       "status": "Niềm tin là bằng chứng, không phải huy hiệu: trạng thái sống của từng phép kiểm nằm ở Trust Scoreboard (tạm, không cấp chứng nhận)."
     }
+  },
+  "pitch": {
+    "_comment": "[2026-12-07 04:23 PM Johnny Chu - Chu Hoàng Anh] README-PITCH — owner 2026-12-07: short, plain words, not only ERP; after the headline go pain → solution bullets → measured numbers → links. Answers must match capabilities[].status; numbers must be measured (date + source) except the 90% target.",
+    "measuredAt": "2026-12-07",
+    "trust": {
+      "score": 97,
+      "passed": 26,
+      "total": 27,
+      "source": "docs/trust/TRUST-SCOREBOARD.md"
+    },
+    "tests": {
+      "files": 256,
+      "source": "open-silk tracked *.test.* files"
+    },
+    "en": {
+      "lead": "Open Silk is an open source business application framework for people and AI. Any business software (accounting, stores, inventory, CRM, HR, services, internal tools), not only ERP.",
+      "concernsTitle": "The questions every business app runs into",
+      "concerns": [
+        [
+          "How do I run it, fix it and update it later?",
+          "Health checks are built in, every error is recorded so it is not repeated, and upgrades are rehearsed before they run."
+        ],
+        [
+          "Who can sign in, and who can see and change what?",
+          "Sign-in, roles and per-company data separation are ready. You only decide who does what."
+        ],
+        [
+          "How do I add features later without breaking it?",
+          "Add modules and plugins with one standard kit. The core stays the same."
+        ],
+        [
+          "Will the data get scattered and bloated as the app grows?",
+          "One shared list of customers, items and documents for every app, every change is recorded, and the database is checked for size and integrity."
+        ],
+        [
+          "Can I trust the stock, revenue and profit figures?",
+          "Business documents post to a real double-entry ledger in Open-Kế Toán."
+        ],
+        [
+          "Will my apps talk to each other, and do I own them?",
+          "Apps exchange data through APIs, MCP and events without sharing databases. Open source and self-hosted: the code and the data are yours."
+        ]
+      ],
+      "solutionLine": "Open Silk answers these once, in a shared foundation, so neither you nor your AI starts from zero.",
+      "numbersTitle": "In numbers",
+      "numbers": [
+        "**{shipped} of {all}** foundation capabilities are ready ({partial} partial, {external} in its own repo). [See the list](#the-foundation-is-already-built-ai-does-not-rebuild-it).",
+        "**{score} / 100** on the core trust check: {passed} of {total} checks pass (provisional, not a certificate). [Trust Scoreboard]({trustUrl}).",
+        "**{tests}** automated test files.",
+        "**10 minutes** from one business document to a simple app with [Clone Everything](https://github.com/{owner}/clone-everything)."
+      ],
+      "measured": "Measured on {date}. 90% is our design target for the reusable foundation, not a measured result.",
+      "linksTitle": "Start from what you have",
+      "skills": [
+        [
+          "A business document",
+          "clone-everything",
+          "Clone Everything"
+        ],
+        [
+          "An Excel file",
+          "excel-to-anything",
+          "Excel to Anything"
+        ],
+        [
+          "A screenshot of software",
+          "screenshot-to-anything",
+          "Screenshot to Anything"
+        ]
+      ],
+      "skillsMore": "All skills",
+      "projectsLabel": "Related projects",
+      "projects": [
+        [
+          "open-ketoan",
+          "accounting"
+        ],
+        [
+          "open-cake",
+          "CRM"
+        ],
+        [
+          "open-kiot",
+          "POS"
+        ],
+        [
+          "opensilk-benchmarks",
+          "proof"
+        ]
+      ]
+    },
+    "vi": {
+      "lead": "Open Silk là framework mã nguồn mở để con người và AI xây phần mềm nghiệp vụ. Mọi loại phần mềm doanh nghiệp (kế toán, cửa hàng, kho, CRM, nhân sự, dịch vụ, công cụ nội bộ), không chỉ ERP.",
+      "concernsTitle": "Những câu hỏi dự án nào cũng gặp",
+      "concerns": [
+        [
+          "Vận hành, sửa lỗi và cập nhật sau này thế nào?",
+          "Có sẵn kiểm tra sức khoẻ, mỗi lỗi được ghi lại để không lặp lại, nâng cấp được chạy thử trước khi làm thật."
+        ],
+        [
+          "Ai được đăng nhập, ai được xem và sửa gì?",
+          "Đăng nhập, vai trò và tách dữ liệu theo từng công ty đã có sẵn. Bạn chỉ cần quyết ai làm việc gì."
+        ],
+        [
+          "Thêm tính năng về sau thế nào cho khỏi vỡ?",
+          "Thêm module, plugin bằng một bộ công cụ chuẩn. Phần lõi giữ nguyên."
+        ],
+        [
+          "Dữ liệu có bị rời rạc, càng làm càng phình không?",
+          "Một danh sách khách hàng, hàng hoá, chứng từ dùng chung cho mọi app, mọi thay đổi đều được ghi lại, cơ sở dữ liệu được kiểm tra dung lượng và tính toàn vẹn."
+        ],
+        [
+          "Số tồn kho, doanh thu, lợi nhuận có tin được không?",
+          "Chứng từ nghiệp vụ được ghi vào sổ kép thật ở Open-Kế Toán."
+        ],
+        [
+          "Các app có nói chuyện được với nhau không, có thuộc về mình không?",
+          "Các app trao đổi dữ liệu qua API, MCP và sự kiện, không dùng chung cơ sở dữ liệu. Mã nguồn mở, tự chạy trên máy chủ của bạn: mã và dữ liệu là của bạn."
+        ]
+      ],
+      "solutionLine": "Open Silk trả lời những câu này một lần, trong một nền móng dùng chung, để cả bạn và AI không phải bắt đầu từ số không.",
+      "numbersTitle": "Bằng con số",
+      "numbers": [
+        "**{shipped} / {all}** năng lực nền móng đã có ({partial} một phần, {external} ở repo riêng). [Xem danh sách](#nền-móng-có-sẵn-ai-không-cần-xây-lại).",
+        "**{score} / 100** điểm kiểm tra tin cậy của lõi: đạt {passed} / {total} phép kiểm (tạm tính, chưa phải chứng nhận). [Trust Scoreboard]({trustUrl}).",
+        "**{tests}** tệp kiểm thử tự động.",
+        "**10 phút** từ một tài liệu nghiệp vụ ra một ứng dụng đơn giản với [Clone Everything](https://github.com/{owner}/clone-everything)."
+      ],
+      "measured": "Đo ngày {date}. 90% là mục tiêu thiết kế cho phần nền móng dùng lại được, chưa phải kết quả đo.",
+      "linksTitle": "Bắt đầu từ thứ bạn đang có",
+      "skills": [
+        [
+          "Một tài liệu nghiệp vụ",
+          "clone-everything",
+          "Clone Everything"
+        ],
+        [
+          "Một file Excel",
+          "excel-to-anything",
+          "Excel to Anything"
+        ],
+        [
+          "Ảnh chụp một phần mềm",
+          "screenshot-to-anything",
+          "Screenshot to Anything"
+        ]
+      ],
+      "skillsMore": "Tất cả skill",
+      "projectsLabel": "Dự án liên quan",
+      "projects": [
+        [
+          "open-ketoan",
+          "kế toán"
+        ],
+        [
+          "open-cake",
+          "CRM"
+        ],
+        [
+          "open-kiot",
+          "bán hàng"
+        ],
+        [
+          "opensilk-benchmarks",
+          "bằng chứng"
+        ]
+      ]
+    }
   }
 }

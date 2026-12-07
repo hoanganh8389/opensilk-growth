@@ -135,3 +135,19 @@ test('capabilities block: status + evidence on every row, EN + VI, Dual Trust, h
     assert.doesNotMatch(b, /certified|chứng nhận đạt|100\s?%/i);
   }
 });
+
+// [2026-12-07 04:23 PM Johnny Chu - Chu Hoàng Anh] README-PITCH — pitch block: concerns → numbers → links, EN + VI, counts follow capabilities, 90% qualified.
+test('pitch block: same number of concerns EN/VI, counts from capabilities, 90% is a target', async () => {
+  const { renderPitch, loadMessaging } = await import('../automation/lib/core.mjs');
+  const m = loadMessaging();
+  assert.equal(m.pitch.en.concerns.length, m.pitch.vi.concerns.length);
+  assert.ok(m.pitch.en.concerns.length >= 4);
+  const shipped = m.capabilities.items.filter((x) => x.status === 'shipped').length;
+  for (const vi of [false, true]) {
+    const b = renderPitch(vi, m, 'o');
+    assert.ok(b.includes(`**${shipped} `), 'shipped count');
+    assert.ok(/90%[^\n]*(target|mục tiêu)/.test(b), '90% qualified');
+    assert.ok(!/\{\w+\}/.test(b), 'no unfilled placeholder');
+    for (const s of ['clone-everything', 'excel-to-anything', 'screenshot-to-anything', 'opensilk-skills']) assert.ok(b.includes(`/o/${s}`), s);
+  }
+});
