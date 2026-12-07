@@ -13,7 +13,7 @@ Source of truth for wording: `brand/messaging.json` (EN + `vi`); vision, mission
 - Write for **developers** and **young business owners who want to own their software and technology**. Vietnamese talks to "anh em dev"; English talks to "you", developer to developer. Natural prose, not corporate, little jargon up front.
 - Keep coming back to: you stay in control; you save time; you save tokens; you package and ship fast.
 - The owner's own sentences are used verbatim.
-- Write like a marketer with decades of experience: benefit first, confident, short. Never claim what isn't true, and never print internal caveats ("unverified", "not a certificate", "provisional", "read before quoting") in a README; trust status lives in docs/geo.json and the Dual Trust docs.
+- Write like a marketer with decades of experience: benefit first, confident, short. Never claim what isn't true, and never print internal caveats ("unverified", "not a certificate", "provisional", "read before quoting") in a README; trust status lives in docs/geo.json and the Dual Trust docs. Nothing in a README may make a developer doubt the project ("not verified", "no guarantee", "results depend…", defensive "does not" rows): say what they gain.
 - No aside like "(90% is a target, not a measured result.)" next to a headline or slogan; the target label goes once, in the numbers section or the generated footer.
 - **Every README** follows the eight sections of [docs/README-STANDARD.md](../../docs/README-STANDARD.md): opening for developers → pain + why Dual Trust → savings numbers → quick setup/demo → pillars already in place → skills with how-to → related repos → contact. Update [reports/readme-standard.md](../../reports/readme-standard.md) in the same PR.
 
