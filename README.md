@@ -14,11 +14,22 @@
 > <sub>The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation. Proof: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 <!-- opensilk:value:end -->
 
-### The distribution engine behind OpenSilk: one value statement, one keyword map, one repo standard, audited by GitHub Actions.
+<!-- [2026-12-07 11:57 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — growth README nói với anh em dev theo docs/README-STANDARD.md -->
+### Write your repo's pitch once. Let the checks keep it honest.
 
-Every OpenSilk and Bizcity Open repo describes the same promise and links the same proof. This repo is where that is written once and checked everywhere, so each product does not have to market itself to developers from scratch.
+If you build a repo in the OpenSilk ecosystem (a business app, a kit, a skill), you shouldn't spend your time, or your AI's tokens, writing the pitch, the keywords and the claims from scratch, then watching them drift from every other repo. This repo holds them once. You pull the generated blocks into your README, add one workflow file, and GitHub Actions tells you when something is out of date or promises more than the evidence shows.
+
+It's written for developers and for young business owners who want to own their software: one voice, one set of numbers, one place to change them.
+
+## Why it matters: trust is evidence
+
+AI can write a convincing README as fast as it writes an app. The risk is the same too: it sounds right but says more than the code proves. OpenSilk's promise is **Dual Trust**: technical trust from the OpenSilk core and business trust from Business Specs + Open-Kế Toán. This repo makes sure no README claims either one without evidence: the audit blocks a Dual Trust claim while a repo's `docs/geo.json` is not `verified`, and blocks savings percentages or speed multipliers.
 
 **Two directions, two repos.** This repo owns the **marketing direction**: vision, mission, values, value statement, keywords, claims policy and the numbers we may publish ([POSITIONING](docs/POSITIONING.md)). [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) owns the **technical direction**: standards, contract schemas and conformance checks. Product repos link to both instead of writing their own.
+
+## The numbers you may quote
+
+Time-to-working-version targets per kind of software, the measured numbers and the rules for quoting them live in one place: [POSITIONING › Numbers we may say](docs/POSITIONING.md#numbers-we-may-say-and-how). The live scoreboard is below. Every README follows the [README standard](docs/README-STANDARD.md) (eight sections, written for developers); status per repo: [reports/readme-standard.md](reports/readme-standard.md).
 
 ## What is here
 
@@ -68,6 +79,19 @@ npm run sitemap                                              # regenerate llms.t
 npm run discover                                             # public repos that look like OpenSilk but are unregistered
 npm run visibility                                           # GitHub search rank per keyword + AI-engine checklist
 ```
+
+## Skills for your agent
+
+| Skill | Use it when | Try |
+| --- | --- | --- |
+| [technical-content-writer](skills/technical-content-writer/SKILL.md) | writing a README, post or release note in the house voice | "Rewrite this README to the OpenSilk README standard" |
+| [github-repo-seo](skills/github-repo-seo/SKILL.md) | creating or polishing a repo's description, topics, README structure | "Make this repo rank for its primary keyword" |
+| [opensilk-geo](skills/opensilk-geo/SKILL.md) | publishing a repo so people and AI engines can find and verify it | "Add docs/geo.json with an honest trust status" |
+| [agent-skill-discovery](skills/agent-skill-discovery/SKILL.md) | you want coding agents to find and auto-load your skill | "Check why Claude Code doesn't load this skill" |
+| [skill-publishing](skills/skill-publishing/SKILL.md) | a SKILL.md is added, renamed or edited | "Release this skill and mirror it in opensilk-skills" |
+| [benchmark-publishing](skills/benchmark-publishing/SKILL.md) | a benchmark result lands and you want to quote it | "Can we publish this run?" |
+| [ai-search-optimization](skills/ai-search-optimization/SKILL.md) | you want AI assistants to answer with OpenSilk | "Update llms.txt for the new repo" |
+| [community-seeding](skills/community-seeding/SKILL.md) | introducing OpenSilk to a developer community without spam | "Draft a Viblo post for Clone Everything" |
 
 ## Change the message
 
