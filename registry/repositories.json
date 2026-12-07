@@ -305,6 +305,31 @@
       }
     },
     {
+      "name": "vibe-to-production",
+      "role": "kit",
+      "pin": 0,
+      "description": "Take the app you already built with AI to production: read-only audit, acceptance gates that run, a manual from real runs, a release passport. Keep what works; rebuild on OpenSilk only when it pays.",
+      "topics": [
+        "production-readiness",
+        "acceptance-testing",
+        "code-audit",
+        "agent-skills",
+        "vibe-coding"
+      ],
+      "keywords": [
+        "vibe-coding",
+        "agent-centric"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "The app you built with AI → evidence it is ready for production",
+        "vi": "Ứng dụng bạn đã làm cùng AI → bằng chứng sẵn sàng đưa vào sử dụng"
+      }
+    },
+    {
       "name": "opensilk-growth",
       "geo": "enforce",
       "role": "hub",
