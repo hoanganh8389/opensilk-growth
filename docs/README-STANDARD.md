@@ -19,6 +19,9 @@ Not investors, not press releases.
 - Always come back to four benefits: you **stay in control and own it**; you **save time**; you **save tokens**; you **package and ship fast**.
 - Keep jargon out of the opening. Kernel, contract, idempotency and the like belong in the technical part further down.
 - When the owner has written a sentence, use it verbatim.
+<!-- [2026-12-08 12:14 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-08: không đưa cảnh báo nội bộ lên README; growth viết như người làm marketing nhiều chục năm -->
+- **Write like a marketer with decades of experience.** Lead with what the reader gains, say it with confidence, keep it short. Honesty is kept by what we choose to say, not by printing caveats: never claim what isn't true (no "verified", no unshipped feature as shipped), and leave everything else out.
+- **No internal notes in a README.** No "real status, read before quoting", no `unverified`, no "not a certificate / provisional / internal standard, not a legal audit", no "using X does not make your app trustworthy on its own". Trust status lives in `docs/geo.json` and `docs/DUAL-TRUST.md`; rules for the team live in AGENTS.md and the rule docs.
 - No aside such as "(90% is a target, not a measured result.)" next to the headline or slogan. The "target / mục tiêu" label appears **once**, in the numbers section (section 3) or the generated footer. The audit still passes because it checks the whole file.
 - The claims policy still holds (`brand/messaging.json › claimsPolicy`): no savings percentage, no speed multiplier (the list is `claimsPolicy.forbidden`), no Dual Trust claim while `docs/geo.json` is not `verified`.
 
@@ -36,7 +39,7 @@ Both editions share the voice and the eight sections and change in the same PR.
 | # | Section | Must have | Must not |
 | --- | --- | --- | --- |
 | 1 | **Opening that talks to developers** | one positioning line (what this repo helps you do), 2–4 sentences of prose on the benefits: control, time, tokens, fast packaging; the "Start with 90% done" slogan where it fits | an aside next to the slogan, a long jargon paragraph |
-| 2 | **The pain, and why Dual Trust** | the developer's real pain (AI builds an app fast, but figures, permissions and upgrades are not necessarily right); how Dual Trust helps: technical standard (OpenSilk Core) + business standard (Business Specs + Open-Kế Toán); the two-axis table quoted from `brand/messaging.json › dualTrust`; the real status | claiming Dual Trust before `verified` |
+| 2 | **The pain, and why Dual Trust** | the developer's real pain (AI builds an app fast, but figures, permissions and upgrades are not necessarily right); how Dual Trust helps: technical standard (OpenSilk Core) + business standard (Business Specs + Open-Kế Toán); the two-axis table quoted from `brand/messaging.json › dualTrust` | claiming Dual Trust before `verified`; status notes or disclaimers |
 | 3 | **Savings numbers** | the time-to-working-version table (`timeTargets`, the whole table), measured numbers with date and source (e.g. Trust Scoreboard, test count), the "target" label once here | one cell alone, "% saved", numbers without a source |
 | 4 | **Quick setup, demo** | ≤ 3 commands that run today, or a demo link; say what is needed (Docker, Node…); mark anything not shipped "planned" | unreplaced placeholders, long instructions before anything runs |
 | 5 | **Framework pillars already in place** | the pillars / capabilities **that exist**, each with its real status (shipped / partial / planned) and a link to code or docs | presenting planned work as shipped |
@@ -57,7 +60,7 @@ Paste into the PR description when changing a README:
 
 ```text
 [ ] 1 Opening talks to developers (VI: anh em dev), little jargon, no aside next to the slogan
-[ ] 2 Pain + why Dual Trust, two-axis table, real status
+[ ] 2 Pain + why Dual Trust, two-axis table, no internal status notes or disclaimers
 [ ] 3 Savings numbers: full time table + "target" label once; measured numbers with date + source
 [ ] 4 Setup in ≤ 3 commands or a demo link
 [ ] 5 Pillars already in place, each with real status + link

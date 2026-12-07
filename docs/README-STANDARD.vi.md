@@ -19,6 +19,9 @@ Không viết cho nhà đầu tư, không viết kiểu thông cáo báo chí.
 - Luôn quay về bốn lợi ích: anh em **chủ động, tự chủ**; **tiết kiệm thời gian**; **tiết kiệm token**; **đóng gói và đưa lên chạy nhanh**.
 - Bớt thuật ngữ ở phần đầu. Thuật ngữ (kernel, contract, idempotency…) để ở phần kỹ thuật bên dưới.
 - Câu chủ dự án đã viết thì dùng nguyên văn, không viết lại.
+<!-- [2026-12-08 12:14 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-08: không đưa cảnh báo nội bộ lên README; growth viết như người làm marketing nhiều chục năm -->
+- **Viết như người làm marketing nhiều chục năm.** Mở bằng cái người đọc được, nói tự tin, ngắn gọn. Trung thực nằm ở chỗ chọn nói gì, không phải ở việc in lời cảnh báo: không bao giờ nói điều chưa đúng (không "đã kiểm chứng", không trình bày tính năng dự kiến như đã có), còn lại thì không nhắc.
+- **Không đưa ghi chú nội bộ lên README.** Không "trạng thái thật, đọc trước khi trích dẫn", không `unverified`, không "không phải chứng nhận / tạm tính / chuẩn nội bộ, không phải kiểm toán pháp lý", không "dùng X không tự biến app thành đáng tin". Trạng thái tin cậy nằm ở `docs/geo.json` và `docs/DUAL-TRUST.md`; luật cho đội nằm ở AGENTS.md và tài liệu luật.
 - Không chèn câu chú thích kiểu "(90% là mục tiêu, chưa phải kết quả đo.)" cạnh câu chính hay khẩu hiệu. Nhãn "mục tiêu / target" chỉ ghi **một lần** ở mục số liệu (mục 3) hoặc khối chân trang tự sinh. Audit vẫn đạt vì nó kiểm cả tệp.
 - Vẫn giữ chính sách số liệu (`brand/messaging.json › claimsPolicy`): không nêu phần trăm tiết kiệm, không nêu bội số tốc độ (danh sách ở `claimsPolicy.forbidden`), không nói đã đạt Dual Trust khi `docs/geo.json` chưa `verified`.
 
@@ -36,7 +39,7 @@ Hai bản cùng giọng, cùng tám mục, đổi cùng một PR.
 | # | Mục | Phải có | Không được |
 | --- | --- | --- | --- |
 | 1 | **Mở đầu nói với anh em dev** | một câu định vị (repo này giúp anh em làm gì), 2–4 câu văn xuôi về lợi ích: chủ động, tiết kiệm thời gian, tiết kiệm token, đóng gói nhanh; khẩu hiệu "Bắt đầu với 90% đã hoàn tất" nếu hợp | câu chú thích cạnh khẩu hiệu, đoạn văn dài đầy thuật ngữ |
-| 2 | **Nỗi đau và vì sao Dual Trust** | nỗi đau thật của anh em (AI viết app nhanh nhưng số liệu, quyền, nâng cấp chưa chắc đúng); Dual Trust: chuẩn kỹ thuật (OpenSilk Core) + chuẩn nghiệp vụ (Business Specs + Open-Kế Toán) giúp anh em thế nào; bảng hai trục trích `brand/messaging.json › dualTrust`; trạng thái thật | nói "đã đạt Dual Trust" khi chưa `verified` |
+| 2 | **Nỗi đau và vì sao Dual Trust** | nỗi đau thật của anh em (AI viết app nhanh nhưng số liệu, quyền, nâng cấp chưa chắc đúng); Dual Trust: chuẩn kỹ thuật (OpenSilk Core) + chuẩn nghiệp vụ (Business Specs + Open-Kế Toán) giúp anh em thế nào; bảng hai trục trích `brand/messaging.json › dualTrust` | khẳng định đã kiểm chứng khi chưa `verified`; ghi chú trạng thái, lời cảnh báo |
 | 3 | **Số liệu tiết kiệm** | bảng thời gian tới bản chạy được (`timeTargets`, trích cả bảng), số đo thật có ngày và nguồn (ví dụ Trust Scoreboard, số test), nhãn "mục tiêu / target" một lần ở đây | trích lẻ một ô, "% tiết kiệm", số không nguồn |
 | 4 | **Chạy thử nhanh, demo** | ≤ 3 lệnh chạy được hôm nay, hoặc link demo; ghi rõ cần gì (Docker, Node…); phần chưa có ghi "dự kiến" | lệnh có chỗ giữ chỗ chưa thay, hướng dẫn dài trước khi chạy được |
 | 5 | **Trụ cột đã có để anh em yên tâm** | danh sách trụ cột / năng lực **đã có**, mỗi cái kèm trạng thái thật (có / một phần / dự kiến) và link tới mã hoặc tài liệu | trình bày cái dự kiến như cái đã có |
@@ -57,7 +60,7 @@ Copy vào mô tả PR khi sửa README:
 
 ```text
 [ ] 1 Mở đầu nói với anh em dev (EN: developer to developer), bớt thuật ngữ, không câu chú thích cạnh khẩu hiệu
-[ ] 2 Nỗi đau + vì sao Dual Trust, bảng hai trục, trạng thái thật
+[ ] 2 Nỗi đau + vì sao Dual Trust, bảng hai trục, không ghi chú trạng thái hay lời cảnh báo nội bộ
 [ ] 3 Số liệu tiết kiệm: bảng thời gian đủ hàng + nhãn mục tiêu một lần; số đo có ngày + nguồn
 [ ] 4 Chạy thử ≤ 3 lệnh hoặc link demo
 [ ] 5 Trụ cột đã có, mỗi cái có trạng thái thật + link
