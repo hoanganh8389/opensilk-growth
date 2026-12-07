@@ -102,7 +102,9 @@ export function checkManifestFacts(m, { files, app, entities = loadEntities(), r
   if (typeof slug === 'string' && REPO_SLUG.test(slug)) {
     const upstream = (registered ? own : null) ?? (m.derived_from ? idx.get(m.derived_from.toLowerCase()) : null) ?? own;
     const gh = upstream?.repo && /^https:\/\/github\.com\/([^/]+\/[^/]+)\/?$/.exec(upstream.url ?? '');
-    if (gh && gh[1].toLowerCase() !== slug.toLowerCase()) add('error', 'geo-support', `support.repository "${slug}" is not the canonical upstream of ${upstream.name ?? upstream.id} (${gh[1]}); a fork keeps the upstream and may add its own line below.`);
+    // [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — owner: open-silk is the star target for every repo; the canonical upstream stays accepted.
+    const starTarget = gh ? `${gh[1].split('/')[0]}/open-silk` : '';
+    if (gh && gh[1].toLowerCase() !== slug.toLowerCase() && slug.toLowerCase() !== starTarget.toLowerCase()) add('error', 'geo-support', `support.repository "${slug}" is not the canonical upstream of ${upstream.name ?? upstream.id} (${gh[1]}); a fork keeps the upstream and may add its own line below.`);
   }
 
   const t = m.trust ?? {};
@@ -177,7 +179,10 @@ export async function checkGeo(source, { registered = false, enforce = false, fo
   }
 
   // [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — a repo that ships the invitation documents how to turn it off.
-  if (m?.support && typeof m.support === 'object') {
+  // [2026-12-07 08:18 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — the off switch only matters where the line is printed at run time (cli, inspector,
+  // error_details, selfcheck); a README line is static text a reader simply scrolls past, so surfaces ['readme'] alone need no off switch.
+  const runtime = Array.isArray(m?.support?.surfaces) && m.support.surfaces.some((x) => x !== 'readme');
+  if (m?.support && typeof m.support === 'object' && runtime) {
     let documented = false;
     for (const p of files.filter(OFF_SWITCH_DOCS)) if ((await source.read(p))?.includes(SUPPORT_OFF_SWITCH)) { documented = true; break; }
     if (!documented) f.push({ level, id: 'geo-support', file: GEO_FILE, message: `docs/geo.json declares a support invitation but no README / AGENTS / CONTRIBUTING / docs page documents the off switch ${SUPPORT_OFF_SWITCH}=1 (ADR-001).` });

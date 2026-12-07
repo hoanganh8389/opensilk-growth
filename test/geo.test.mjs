@@ -122,6 +122,22 @@ test('support: developer / IT surfaces only, canonical upstream, off switch docu
   assert.ok(without.findings.some((f) => f.id === 'geo-support' && /OPENSILK_NO_SUPPORT/.test(f.message)));
   const withSwitch = await auditRepo({ name: 'my-shop', source: localSource(repo({ ...base, 'README.md': '# My Shop\n\nHide the support line: `OPENSILK_NO_SUPPORT=1`.\n', 'docs/geo.json': s() })) });
   assert.ok(!withSwitch.findings.some((f) => f.id === 'geo-support'));
+  // [2026-12-07 08:18 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — a README-only invitation needs no off switch.
+  const readmeOnly = await auditRepo({ name: 'my-shop', source: localSource(repo({ ...base, 'README.md': '# My Shop\n', 'docs/geo.json': s({ surfaces: ['readme'] }) })) });
+  assert.ok(!readmeOnly.findings.some((f) => f.id === 'geo-support'));
+  assert.deepEqual(checkManifestFacts(s({ repository: 'hoanganh8389/open-silk' }), { files }).filter((f) => f.id === 'geo-support'), [], 'open-silk is always an accepted star target');
+});
+
+// [2026-12-07 08:18 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — footer support line: this repo's URL, en / vi wording, nothing without a repo name.
+test('footer support line points to the repo itself', async () => {
+  const { renderFooter, loadMessaging } = await import('../automation/lib/core.mjs');
+  const m = loadMessaging();
+  const en = renderFooter('en', { owner: 'o', messaging: m, repo: 'my-repo' });
+  assert.ok(en.includes(`[${m.support.en.starOpenSilk}](https://github.com/o/open-silk)`), 'star goes to open-silk');
+  assert.ok(en.includes('https://github.com/o/my-repo/issues'));
+  assert.ok(renderFooter('vi', { owner: 'o', messaging: m, repo: 'my-repo' }).includes(m.support.vi.starOpenSilk));
+  assert.ok(!/⭐/.test(renderFooter('en', { owner: 'o', messaging: m })));
+  assert.ok(!/\d+\s*(stars?|sao)/i.test(en), 'no star count');
 });
 
 test('support wording: en + vi, same surfaces as the checker, no counts, no gate', async () => {

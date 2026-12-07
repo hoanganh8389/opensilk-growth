@@ -6,7 +6,7 @@
 
 | | |
 | --- | --- |
-| Status | Proposed (owner approval pending) |
+| Status | Accepted (owner, 2026-12-07) <!-- [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 --> |
 | Date | 2026-12-07 |
 | Owner | opensilk-growth (publishing). Runtime conformance belongs to bizcity-platform and to each product repo. |
 | Source | Owner draft "BIZCITY OPEN GROWTH STANDARD v1.0" (2026-12-07); owner direction: "be discreet — show it only where developers and IT work: inspector, error trace, technical views". |
@@ -58,6 +58,10 @@ Research done for the draft:
 ```
 
 `<owner>/<repo>` is the canonical upstream from `registry/repositories.json`; forks keep pointing to the upstream and may add their own line below it.
+
+### 2.3a Star target (amendment, owner 2026-12-07) <!-- [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 -->
+
+Every star invitation, in every repo and on every surface, points to **open-silk** (`brand/messaging.json › support.starRepo`): one place to show support for the whole OpenSilk family. "Report an issue" stays on the repo the reader is in, because the issue belongs there. In `docs/geo.json › support.repository` both the open-silk slug and the canonical upstream are accepted.
 
 ### 2.4 Where the data lives (no new registry)
 

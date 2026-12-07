@@ -132,7 +132,7 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
   if (kind === 'capabilities') return renderCapabilities(vi, messaging, owner);
   if (kind === 'pitch') return renderPitch(vi, messaging, owner);
   if (kind === 'scoreboard') return renderScoreboard(vi, messaging);
-  if (kind === 'footer') return renderFooter(lang, { owner, messaging });
+  if (kind === 'footer') return renderFooter(lang, { owner, messaging, repo: repoName });
   throw new Error(`Unknown block ${kind}`);
 }
 
@@ -235,8 +235,17 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
 
 // Footer for every README of the owner's repositories. lang 'both' (a README.md with no README.vi.md
 // beside it) renders English then Vietnamese.
-export function renderFooter(lang, { owner = loadRegistry().owner, messaging = loadMessaging() } = {}) {
+export function renderFooter(lang, { owner = loadRegistry().owner, messaging = loadMessaging(), repo = '' } = {}) {
   const f = messaging.footer;
+  // [2026-12-07 08:18 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — step 3 "readme" surface: one quiet support line per README, pointing to THIS repo
+  // (canonical upstream); wording from messaging.json › support; no count, no benefit, no penalty.
+  const support = (l) => {
+    if (!repo) return [];
+    const s = messaging.support[l];
+    // [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — owner: the star always goes to open-silk; the issue link stays on this repo.
+    const star = GH(owner, messaging.support.starRepo);
+    return [`⭐ [${s.starOpenSilk}](${star}) · [${s.issue}](${GH(owner, repo)}/issues) — ${s.short.split(' — ')[0]}.`, ''];
+  };
   const one = (l) => {
     const t = f[l];
     return [
@@ -246,6 +255,7 @@ export function renderFooter(lang, { owner = loadRegistry().owner, messaging = l
       '',
       `**[${t.powered.replace(/\.$/, '')}](${GH(owner, f.poweredBy)}).**`,
       '',
+      ...support(l),
       `<sub>${t.qualifier}</sub>`,
     ].join('\n');
   };
