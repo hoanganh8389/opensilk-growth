@@ -10,10 +10,28 @@
     "vi": "Nguồn duy nhất về cách OpenSilk tự giới thiệu và cách các repo được tìm thấy: câu giá trị, thực thể, bản đồ từ khoá, sổ repo, chuẩn GEO và bộ kiểm."
   },
   "domain": "developer-relations",
-  "intents": ["repo-seo", "ai-search-visibility", "publish-agent-skills"],
+  "intents": [
+    "repo-seo",
+    "ai-search-visibility",
+    "publish-agent-skills"
+  ],
   "foundations": [],
-  "trust": { "standard": null, "status": "unverified", "evidence_ref": null, "scope": [] },
+  "trust": {
+    "standard": null,
+    "status": "unverified",
+    "evidence_ref": null,
+    "scope": []
+  },
   "visibility": "public",
-  "keywords": ["Start with 90% done", "build business software"],
-  "author": "Johnny Chu - Chu Hoàng Anh"
+  "keywords": [
+    "Start with 90% done",
+    "build business software"
+  ],
+  "author": "Johnny Chu - Chu Hoàng Anh",
+  "support": {
+    "repository": "hoanganh8389/open-silk",
+    "surfaces": [
+      "readme"
+    ]
+  }
 }
