@@ -94,7 +94,8 @@
         "opensilk-agent-kit",
         "opensilk-erp-kit",
         "opensilk-skills",
-        "clone-everything"
+        "clone-everything",
+        "vibe-to-production"
       ]
     },
     {
@@ -315,7 +316,8 @@
         "open-silk",
         "open-ketoan",
         "open-cake",
-        "open-kiot"
+        "open-kiot",
+        "vibe-to-production"
       ]
     }
   ]
