@@ -331,13 +331,15 @@
       "name": "open-silk",
       "role": "core",
       "pin": 0,
-      "description": "OpenSilk core (@bizcity/*): open source business application framework for AI agents — master data, documents, sync, permissions and module SDK in TypeScript. GPL-2.0-or-later.",
+      "description": "OpenSilk — the Trust-First AI-Native Business Application Framework. Start with 90% done (target). Build with Dual Trust. People and AI build business software on a trusted technical and accounting foundation. TypeScript, GPL-2.0-or-later.",
       "topics": [
         "typescript",
         "erp",
         "master-data",
         "business-framework",
-        "monorepo"
+        "monorepo",
+        "ai-native",
+        "dual-trust"
       ],
       "keywords": [
         "framework",
