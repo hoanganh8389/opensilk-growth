@@ -81,7 +81,7 @@ Link these when you show what has been built. Keep the status honest.
 
 - [open-ketoan](https://github.com/hoanganh8389/open-ketoan) — accounting source of truth (Vietnam TT99, double-entry)
 - [open-cake](https://github.com/hoanganh8389/open-cake) — web CRM, `contact_id` axis
-- [open-kiot](https://github.com/hoanganh8389/open-kiot) — retail POS for store chains (design phase, no code yet)
+- [open-kiot](https://github.com/hoanganh8389/open-kiot) — retail POS for store chains (API skeleton and pricing engine built; checkout and posting to open-ketoan planned)
 - Skills: [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills), [clone-everything](https://github.com/hoanganh8389/clone-everything), [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything), [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything), and the ERP, accounting and CRM kits
 
 New business-spec repositories are added to [`registry/repositories.json`](../registry/repositories.json) and to `showcase` in `brand/messaging.json`.

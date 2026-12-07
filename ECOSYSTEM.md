@@ -20,7 +20,7 @@
 | [open-silk](https://github.com/hoanganh8389/open-silk) | core | Core runtime `@bizcity/*`: master data, documents, sync |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) |
-| [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (P0: design, no code yet) |
+| [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) |
 
 ## What developers search for
 

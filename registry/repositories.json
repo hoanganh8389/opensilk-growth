@@ -479,8 +479,8 @@
         "topics": true
       },
       "short": {
-        "en": "Retail POS for store chains (P0: design, no code yet)",
-        "vi": "POS bán lẻ cho chuỗi cửa hàng (P0: thiết kế, chưa có mã)"
+        "en": "Retail POS for store chains (API skeleton and pricing engine; checkout planned)",
+        "vi": "POS bán lẻ cho chuỗi cửa hàng (đã có khung API, máy tính giá; màn bán hàng dự kiến)"
       }
     }
   ]

@@ -81,7 +81,7 @@ Gắn các liên kết này khi giới thiệu những gì đã xây. Ghi trạn
 
 - [open-ketoan](https://github.com/hoanganh8389/open-ketoan) — nguồn sự thật kế toán (Việt Nam TT99, sổ kép)
 - [open-cake](https://github.com/hoanganh8389/open-cake) — CRM web, trục `contact_id`
-- [open-kiot](https://github.com/hoanganh8389/open-kiot) — POS bán lẻ cho chuỗi cửa hàng (đang thiết kế, chưa có mã)
+- [open-kiot](https://github.com/hoanganh8389/open-kiot) — POS bán lẻ cho chuỗi cửa hàng (đã có khung API và máy tính giá; màn bán hàng và ghi sổ sang open-ketoan dự kiến)
 - Skill: [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills), [clone-everything](https://github.com/hoanganh8389/clone-everything), [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything), [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything), và các kit ERP, kế toán, CRM
 
 Repo đặc tả nghiệp vụ mới được thêm vào [`registry/repositories.json`](../registry/repositories.json) và `showcase` trong `brand/messaging.json`.
