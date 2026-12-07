@@ -1,6 +1,6 @@
 # OpenSilk
 
-> Stop wasting AI tokens rebuilding the same business infrastructure. OpenSilk is an open-source, AI-native foundation for business applications, with reusable Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents. The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation.
+> Stop wasting AI tokens rebuilding the same business infrastructure. OpenSilk is an open-source framework that helps people and AI build business software faster, on a trusted technical and accounting foundation, aiming to solve the reusable 90% of foundation work first (a target). Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents carry it into every project. The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation.
 
 Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
 

@@ -24,10 +24,18 @@ Machine copy: top-level `vision`, `mission`, `thesis`, `northStar`, `maxim` in `
 - **North Star:** Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. Metrics and targets: [scoreboard](../reports/scoreboard.md).
 - **Maxim:** Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.
 
+## Category and core point <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — chủ chốt 2026-12-07: OpenSilk không giới hạn ở ERP; định vị "The Trust-First AI-Native Business Application Framework" -->
+
+- Category: **The Trust-First AI-Native Business Application Framework.** Not limited to ERP: any business application (accounting, inventory, POS, CRM, HR, services, internal tools).
+- Headline: **Start with 90% done. Build with Dual Trust.** (90% is a target)
+- Description: OpenSilk is an open-source framework that helps people and AI build business software faster, on a trusted technical and accounting foundation, aiming to solve the reusable 90% of foundation work first (a target, not a measured result).
+- **Core point:** AI does not need to rebuild the foundation. People do not need to become technical experts. Both focus on the business, using ready-made skills: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**. The skills are how the value reaches people.
+- **Show the value in seconds:** every OpenSilk README opens with the framework capabilities and the two sides of Dual Trust, each with its real status (generated `capabilities` block from `brand/messaging.json › capabilities` / `dualTrust`). Never present a planned capability as shipped.
+
 ## Value statement
 
 - One-liner: **Stop wasting AI tokens rebuilding the same business infrastructure.**
-- Headline: **Start with 90% done. Just add your business document.** (target)
+- Headline: **Start with 90% done. Build with Dual Trust.** (target) · campaign line for developers: **Start with 90% done. Just add your business document.**
 - Product line: **One business document. One business application.**
 - Campaign: **Vibe Anything. Build with Trust.**
 - Closing: **Own your code. Own your data. Own your future.**
