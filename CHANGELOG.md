@@ -2,6 +2,8 @@
 
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
 
+- 2026-12-07 <!-- [2026-12-07 04:30 PM Johnny Chu - Chu Hoàng Anh] README-PITCH --> New opt-in README block `pitch` (`brand/messaging.json › pitch`, EN + VI): after the headline, plain words in order: the questions every project hits (running, users and permissions, extending, data, trustworthy figures, connecting and owning apps) → how the foundation answers them → measured numbers (capability counts computed from `capabilities`; core trust check and test files dated 2026-12-07) → skills and related projects. Not limited to ERP. Used by open-silk (`--blocks pitch`).
+
 - **Trust-First positioning** <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST -->: category "The Trust-First AI-Native Business Application Framework" (not limited to ERP); headline "Start with 90% done. Build with Dual Trust." (90% = target); new description and core point (AI does not rebuild the foundation, people do not need to be technical experts, skills carry it) in `brand/messaging.json` and `docs/POSITIONING.md` (+ VI). The value block of every README changes with `goals`.
 - `brand/messaging.json › capabilities` (20 framework capabilities, status checked against open-silk `3c79fa6`: 13 available, 6 partial, 1 in a separate repo) and `› dualTrust` (Technical Trust · Business Trust); new generated README block `capabilities` (`--blocks capabilities`).
 

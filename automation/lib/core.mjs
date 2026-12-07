@@ -130,6 +130,7 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
     return [title, '', head, ...rows, '', tail].join('\n');
   }
   if (kind === 'capabilities') return renderCapabilities(vi, messaging, owner);
+  if (kind === 'pitch') return renderPitch(vi, messaging, owner);
   if (kind === 'scoreboard') return renderScoreboard(vi, messaging);
   if (kind === 'footer') return renderFooter(lang, { owner, messaging });
   throw new Error(`Unknown block ${kind}`);
@@ -196,6 +197,39 @@ export function renderCapabilities(vi, messaging = loadMessaging(), owner = load
     ...pair,
     '',
     `<sub>${dt.status} [Trust Scoreboard](${messaging.dualTrust.scoreboard}).</sub>`,
+  ].join('\n');
+}
+
+// [2026-12-07 04:23 PM Johnny Chu - Chu Hoàng Anh] README-PITCH — owner 2026-12-07: right after the headline, plain words in this order:
+// the questions every project hits → how the foundation answers them → measured numbers → skills and related projects.
+// Capability counts are computed from capabilities[]; the other numbers carry the measurement date (messaging.json › pitch).
+export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistry().owner) {
+  const pt = messaging.pitch; const t = pt[vi ? 'vi' : 'en'];
+  const items = messaging.capabilities.items;
+  const count = (s) => items.filter((x) => x.status === s).length;
+  const vars = { shipped: count('shipped'), partial: count('partial'), external: count('external'), all: items.length, score: pt.trust.score,
+    passed: pt.trust.passed, total: pt.trust.total, tests: pt.tests.files, date: pt.measuredAt, owner,
+    trustUrl: `${GH(owner, messaging.capabilities.repo)}/blob/main/${pt.trust.source}` };
+  const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => { if (!(k in vars)) throw new Error(`pitch: unknown {${k}}`); return String(vars[k]); });
+  return [
+    t.lead,
+    '',
+    `### ${t.concernsTitle}`,
+    '',
+    ...t.concerns.map(([q, a]) => `- **${q}** ${a}`),
+    '',
+    `**${t.solutionLine}**`,
+    '',
+    `### ${t.numbersTitle}`,
+    '',
+    ...t.numbers.map((x) => `- ${fill(x)}`),
+    '',
+    `<sub>${fill(t.measured)}</sub>`,
+    '',
+    `### ${t.linksTitle}`,
+    '',
+    ...t.skills.map(([have, repo, name]) => `- ${have} → [${name}](${GH(owner, repo)})`),
+    `- [${t.skillsMore}](${GH(owner, 'opensilk-skills')}) · ${t.projectsLabel}: ${t.projects.map(([r, w]) => `[${r}](${GH(owner, r)}) (${w})`).join(' · ')}`,
   ].join('\n');
 }
 
