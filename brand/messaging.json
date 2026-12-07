@@ -3,20 +3,20 @@
   "brand": "OpenSilk",
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
-  "category": "AI-native, open-source foundation for business applications",
+  "category": "The Trust-First AI-Native Business Application Framework",
   "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
   "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
   "northStar": "Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.",
   "maxim": "Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.",
   "oneLiner": "Stop wasting AI tokens rebuilding the same business infrastructure.",
-  "tagline": "Start with 90% done. Just add your business document.",
+  "tagline": "Start with 90% done. Build with Dual Trust.",
   "problem": "Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations.",
   "question": "What if most of that foundation was already available?",
-  "solution": "OpenSilk is an open-source, AI-native foundation for business applications, with reusable Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents.",
+  "solution": "OpenSilk is an open-source framework that helps people and AI build business software faster, on a trusted technical and accounting foundation, aiming to solve the reusable 90% of foundation work first (a target). Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents carry it into every project.",
   "goals": [
-    "Start with 90% done. Just add your business document.",
-    "Focus AI on your unique business logic.",
+    "Start with 90% done. Build with Dual Trust.",
+    "AI does not rebuild the foundation. People do not need to become technical experts. Both focus on the business.",
     "Own your code and your data."
   ],
   "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on OpenSilk.",
@@ -76,18 +76,27 @@
     "northStar": "Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra.",
     "maxim": "Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.",
     "oneLiner": "Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.",
-    "tagline": "Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
+    "tagline": "Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.",
     "problem": "Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp.",
     "question": "Nếu phần lớn nền móng đó đã có sẵn thì sao?",
-    "solution": "OpenSilk là nền móng mã nguồn mở, AI-native cho ứng dụng doanh nghiệp, kèm Agent Skills dùng lại được cho Claude Code, Cursor, Codex, Gemini CLI và các coding agent khác.",
+    "solution": "OpenSilk là framework mã nguồn mở giúp con người và AI xây dựng phần mềm nghiệp vụ nhanh hơn, trên nền tảng kỹ thuật và kế toán tin cậy, hướng tới giải quyết trước 90% công việc nền móng có thể tái sử dụng (mục tiêu). Agent Skills cho Claude Code, Cursor, Codex, Gemini CLI và các coding agent khác đưa nền móng đó vào từng dự án.",
     "goals": [
-      "Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
-      "Dồn AI vào nghiệp vụ riêng của bạn.",
+      "Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.",
+      "AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ.",
       "Làm chủ mã nguồn và dữ liệu."
     ],
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
     "closing": "Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm chủ dữ liệu.",
-    "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
+    "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo.",
+    "category": "Framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước (Trust-First)",
+    "corePoint": {
+      "lines": [
+        "AI không cần xây lại nền móng.",
+        "Con người không cần trở thành chuyên gia kỹ thuật.",
+        "Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: Clone Everything, Excel to Anything, Screenshot to Anything."
+      ],
+      "scope": "Không chỉ ERP: mọi ứng dụng nghiệp vụ (kế toán, kho, bán lẻ, CRM, nhân sự, dịch vụ, công cụ nội bộ)."
+    }
   },
   "qualifier": "The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation.",
   "positioning": {
@@ -326,6 +335,317 @@
       "star": "Star trên GitHub",
       "issue": "Báo lỗi",
       "thanks": "Cảm ơn bạn đã ủng hộ dự án."
+    }
+  },
+  "corePoint": {
+    "note": "[2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — owner direction 2026-12-07: OpenSilk is not limited to ERP; it is the Trust-First AI-Native Business Application Framework. The skills (Clone Everything, Excel to Anything, Screenshot to Anything) are how this reaches people.",
+    "lines": [
+      "AI does not need to rebuild the foundation.",
+      "People do not need to become technical experts.",
+      "Both focus on the business, using ready-made skills: Clone Everything, Excel to Anything, Screenshot to Anything."
+    ],
+    "scope": "Not limited to ERP: any business application (accounting, inventory, POS, CRM, HR, services, internal tools)."
+  },
+  "capabilities": {
+    "note": "[2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — what AI usually rebuilds vs the OpenSilk capability that already exists (owner table 2026-12-07). Status checked against open-silk origin/main @ 3c79fa6 on 2026-12-07: shipped = code + tests; partial = code + tests with a named gap; external = lives in another repo. Never mark a capability shipped without code AND tests; re-check on every release. Evidence paths are in open-silk.",
+    "checkedAt": "2026-12-07",
+    "checkedCommit": "3c79fa6",
+    "repo": "open-silk",
+    "items": [
+      {
+        "id": 1,
+        "problem": {
+          "en": "Bootstrapping the application",
+          "vi": "Khởi tạo ứng dụng"
+        },
+        "name": "Universal App Runner",
+        "status": "partial",
+        "evidence": "packages/server/src/index.ts",
+        "note": {
+          "en": "runner and CLI exist; validate / plan / build / start still to come",
+          "vi": "đã có runner và CLI; còn thiếu validate / plan / build / start"
+        }
+      },
+      {
+        "id": 2,
+        "problem": {
+          "en": "Database",
+          "vi": "Database"
+        },
+        "name": "PostgreSQL Foundation",
+        "status": "shipped",
+        "evidence": "packages/platform/src/db/client.ts"
+      },
+      {
+        "id": 3,
+        "problem": {
+          "en": "Database change management",
+          "vi": "Quản lý thay đổi DB"
+        },
+        "name": "Safe Migration",
+        "status": "shipped",
+        "evidence": "packages/platform/src/db/migrate.ts"
+      },
+      {
+        "id": 4,
+        "problem": {
+          "en": "Sign-in and identity",
+          "vi": "Đăng nhập, định danh"
+        },
+        "name": "Identity Framework",
+        "status": "shipped",
+        "evidence": "packages/platform/src/core/auth.ts"
+      },
+      {
+        "id": 5,
+        "problem": {
+          "en": "Permissions",
+          "vi": "Phân quyền"
+        },
+        "name": "Permission Framework",
+        "status": "partial",
+        "evidence": "packages/platform/src/core/roles.ts",
+        "note": {
+          "en": "roles and row-level security enforced; new policy engine runs in shadow mode",
+          "vi": "vai trò và row-level security đã chạy; bộ máy chính sách mới đang chạy song song (shadow)"
+        }
+      },
+      {
+        "id": 6,
+        "problem": {
+          "en": "Multiple units and branches",
+          "vi": "Nhiều đơn vị, chi nhánh"
+        },
+        "name": "Multi-tenant / Multi-site",
+        "status": "partial",
+        "evidence": "packages/platform/src/db/site-provisioner.ts",
+        "note": {
+          "en": "isolation and backup / restore tested; multi-site migration not yet tested",
+          "vi": "cách ly và sao lưu / khôi phục đã có test; migration nhiều site chưa có test"
+        }
+      },
+      {
+        "id": 7,
+        "problem": {
+          "en": "Partner master data",
+          "vi": "Danh mục đối tác"
+        },
+        "name": "Contact Master",
+        "status": "shipped",
+        "evidence": "packages/catalog/src/partner.ts"
+      },
+      {
+        "id": 8,
+        "problem": {
+          "en": "Item and asset master data",
+          "vi": "Danh mục hàng hoá, tài sản"
+        },
+        "name": "Universal Item Framework",
+        "status": "shipped",
+        "evidence": "packages/platform/src/core/item-record.ts"
+      },
+      {
+        "id": 9,
+        "problem": {
+          "en": "Business documents",
+          "vi": "Chứng từ"
+        },
+        "name": "Universal Document Framework",
+        "status": "shipped",
+        "evidence": "packages/platform/src/core/document-spine.ts"
+      },
+      {
+        "id": 10,
+        "problem": {
+          "en": "Approval workflows",
+          "vi": "Quy trình phê duyệt"
+        },
+        "name": "Workflow Framework",
+        "status": "shipped",
+        "evidence": "packages/platform/src/core/workflow.ts"
+      },
+      {
+        "id": 11,
+        "problem": {
+          "en": "CRUD screens",
+          "vi": "Giao diện CRUD"
+        },
+        "name": "View Framework",
+        "status": "shipped",
+        "evidence": "packages/web-shell/src"
+      },
+      {
+        "id": 12,
+        "problem": {
+          "en": "Dashboards and lookup",
+          "vi": "Dashboard, tra cứu"
+        },
+        "name": "Reporting & Search",
+        "status": "partial",
+        "evidence": "packages/platform/src/core/report.ts",
+        "note": {
+          "en": "reports, search and dashboard exist; quick search (Ctrl K) and background reports still to come",
+          "vi": "đã có báo cáo, tìm kiếm, dashboard; còn thiếu tìm nhanh (Ctrl K) và chạy báo cáo nền"
+        }
+      },
+      {
+        "id": 13,
+        "problem": {
+          "en": "Modules and plugins",
+          "vi": "Module và plugin"
+        },
+        "name": "Module SDK",
+        "status": "shipped",
+        "evidence": "packages/module-sdk/src"
+      },
+      {
+        "id": 14,
+        "problem": {
+          "en": "Application integration",
+          "vi": "Tích hợp ứng dụng"
+        },
+        "name": "API / MCP Contracts",
+        "status": "shipped",
+        "evidence": "packages/contracts/src"
+      },
+      {
+        "id": 15,
+        "problem": {
+          "en": "Data sync",
+          "vi": "Đồng bộ dữ liệu"
+        },
+        "name": "Outbox / Inbox",
+        "status": "shipped",
+        "evidence": "packages/platform/src/core/sync-inbox.ts"
+      },
+      {
+        "id": 16,
+        "problem": {
+          "en": "Change history",
+          "vi": "Lịch sử thay đổi"
+        },
+        "name": "Audit & Traceability",
+        "status": "shipped",
+        "evidence": "packages/platform/src/core/audit.ts"
+      },
+      {
+        "id": 17,
+        "problem": {
+          "en": "Accounting entries",
+          "vi": "Ghi nhận kế toán"
+        },
+        "name": "Open-Kế Toán",
+        "status": "external",
+        "evidence": "packages/contracts/src/documents.ts",
+        "note": {
+          "en": "double-entry ledger lives in open-ketoan; OpenSilk holds the posting contract",
+          "vi": "sổ kép nằm ở open-ketoan; OpenSilk giữ hợp đồng ghi sổ"
+        }
+      },
+      {
+        "id": 18,
+        "problem": {
+          "en": "System health checks",
+          "vi": "Kiểm tra lỗi hệ thống"
+        },
+        "name": "SelfCheck / DB Doctor",
+        "status": "shipped",
+        "evidence": "packages/cli/src/doctor.mjs"
+      },
+      {
+        "id": 19,
+        "problem": {
+          "en": "Fixing errors and preventing repeats",
+          "vi": "Sửa lỗi và chống tái diễn"
+        },
+        "name": "SelfFix / Failure Ledger",
+        "status": "partial",
+        "evidence": "tools/kiem-loi-da-gap.mjs",
+        "note": {
+          "en": "failure ledger shipped; automatic repair has one recipe so far",
+          "vi": "sổ lỗi đã có; sửa tự động mới có một công thức"
+        }
+      },
+      {
+        "id": 20,
+        "problem": {
+          "en": "Upgrades without data loss",
+          "vi": "Nâng cấp không mất dữ liệu"
+        },
+        "name": "Compatibility & Data Continuity",
+        "status": "partial",
+        "evidence": "tools/kiem-ban-phat-hanh.mjs",
+        "note": {
+          "en": "release checks and upgrade drills exist; the cross-app release matrix still has failures and skips",
+          "vi": "đã có kiểm bản phát hành và diễn tập nâng cấp; ma trận nhiều app còn ca lỗi và ca bỏ qua"
+        }
+      }
+    ]
+  },
+  "dualTrust": {
+    "note": "[2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — the two sides of Dual Trust (owner card 2026-12-07). These are what each side covers, not a certificate: live status is the Trust Scoreboard (provisional, no certification).",
+    "scoreboard": "https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md",
+    "en": {
+      "title": "Dual Trust — the biggest difference",
+      "lead": "AI can build a sales app very fast. But an app that runs is not necessarily correct about stock, debt, cost of goods and profit.",
+      "technical": {
+        "name": "Technical Trust",
+        "source": "OpenSilk Core",
+        "items": [
+          "Security",
+          "Data integrity",
+          "Permissions",
+          "Transaction safety",
+          "Upgradability",
+          "System recovery",
+          "SelfCheck & SelfFix"
+        ]
+      },
+      "business": {
+        "name": "Business Trust",
+        "source": "Business Specs + Open-Kế Toán",
+        "items": [
+          "Business standards",
+          "Correct stock figures",
+          "Correct revenue and expenses",
+          "Document traceability",
+          "Ledger reconciliation",
+          "Accounting controls",
+          "Basis for tax reports"
+        ]
+      },
+      "status": "Trust is evidence, not a badge: the live status of every check is on the Trust Scoreboard (provisional, no certification)."
+    },
+    "vi": {
+      "title": "Dual Trust — giá trị khác biệt lớn nhất",
+      "lead": "AI hiện nay có thể tạo ra một ứng dụng bán hàng rất nhanh. Nhưng ứng dụng chạy được chưa chắc đã tính đúng tồn kho, công nợ, giá vốn và lợi nhuận.",
+      "technical": {
+        "name": "Technical Trust",
+        "source": "OpenSilk Core",
+        "items": [
+          "Bảo mật",
+          "Toàn vẹn dữ liệu",
+          "Phân quyền",
+          "An toàn giao dịch",
+          "Khả năng nâng cấp",
+          "Khôi phục hệ thống",
+          "SelfCheck & SelfFix"
+        ]
+      },
+      "business": {
+        "name": "Business Trust",
+        "source": "Business Specs + Open-Kế Toán",
+        "items": [
+          "Chuẩn nghiệp vụ",
+          "Đúng số liệu tồn kho",
+          "Đúng doanh thu, chi phí",
+          "Truy vết chứng từ",
+          "Đối soát sổ sách",
+          "Kiểm soát kế toán",
+          "Căn cứ báo cáo thuế"
+        ]
+      },
+      "status": "Niềm tin là bằng chứng, không phải huy hiệu: trạng thái sống của từng phép kiểm nằm ở Trust Scoreboard (tạm, không cấp chứng nhận)."
     }
   }
 }

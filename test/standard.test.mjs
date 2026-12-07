@@ -114,3 +114,24 @@ test('footer: Clone Everything block, English + Vietnamese when there is no READ
   assert.ok(text.trimEnd().endsWith('<!-- opensilk:footer:end -->'), 'footer is the last block');
   assert.equal(readBlock(text, 'footer'), en);
 });
+
+// [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — capabilities block: every row has a status and evidence; EN + VI render; Dual Trust both sides.
+test('capabilities block: status + evidence on every row, EN + VI, Dual Trust, honest counts', async () => {
+  const { renderCapabilities, CAPABILITY_STATUS } = await import('../automation/lib/core.mjs');
+  const m = loadMessaging();
+  assert.equal(m.capabilities.items.length, 20);
+  for (const x of m.capabilities.items) {
+    assert.ok(CAPABILITY_STATUS[x.status], `${x.id} status`);
+    assert.ok(x.evidence && !x.evidence.startsWith('/'), `${x.id} evidence`);
+    assert.ok(x.problem.en && x.problem.vi, `${x.id} problem`);
+    if (x.status !== 'shipped') assert.ok(x.note?.en && x.note?.vi, `${x.id}: a partial / external capability names its gap`);
+  }
+  for (const vi of [false, true]) {
+    const b = renderCapabilities(vi, m, 'hoanganh8389');
+    for (const x of m.capabilities.items) assert.ok(b.includes(x.name), x.name);
+    assert.match(b, /Technical Trust · OpenSilk Core/);
+    assert.match(b, /Business Trust · Business Specs \+ Open-Kế Toán/);
+    assert.match(b, /TRUST-SCOREBOARD\.md/);
+    assert.doesNotMatch(b, /certified|chứng nhận đạt|100\s?%/i);
+  }
+});

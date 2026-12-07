@@ -2,6 +2,9 @@
 
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
 
+- **Trust-First positioning** <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST -->: category "The Trust-First AI-Native Business Application Framework" (not limited to ERP); headline "Start with 90% done. Build with Dual Trust." (90% = target); new description and core point (AI does not rebuild the foundation, people do not need to be technical experts, skills carry it) in `brand/messaging.json` and `docs/POSITIONING.md` (+ VI). The value block of every README changes with `goals`.
+- `brand/messaging.json › capabilities` (20 framework capabilities, status checked against open-silk `3c79fa6`: 13 available, 6 partial, 1 in a separate repo) and `› dualTrust` (Technical Trust · Business Trust); new generated README block `capabilities` (`--blocks capabilities`).
+
 - ADR-001 (+ `.vi.md`): support invitation only on developer / IT surfaces (CLI, inspector, error details, self-check, README), a plain link, once, dismissible, off switch `OPENSILK_NO_SUPPORT=1`, no OAuth / star check / telemetry. <!-- [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 -->
 - `brand/messaging.json › support`: EN + VI wording (short, long, hide, star, issue, thanks) and the allowed surfaces.
 - `docs/geo.json › support` (schema + `automation/lib/geo.mjs`): surfaces limited to developer / IT, `repository` must be the canonical upstream, the off switch must be documented; never reads stars.

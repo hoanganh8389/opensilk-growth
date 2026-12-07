@@ -129,6 +129,7 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
       : `_${messaging.closing}_`;
     return [title, '', head, ...rows, '', tail].join('\n');
   }
+  if (kind === 'capabilities') return renderCapabilities(vi, messaging, owner);
   if (kind === 'scoreboard') return renderScoreboard(vi, messaging);
   if (kind === 'footer') return renderFooter(lang, { owner, messaging });
   throw new Error(`Unknown block ${kind}`);
@@ -151,6 +152,51 @@ export function renderScoreboard(vi, messaging = loadMessaging()) {
     : ['## Vision and scoreboard for AI-built business applications', '', `**Vision:** ${m.vision}`, '', `**Mission:** ${m.mission}`, '', `**North Star:** ${m.northStar}`, '',
       '| North Star metric | D90 target | D365 target |', '| --- | ---: | ---: |', ...rows, '',
       `<sub>These are R&D targets, not measured results; baselines are being measured. Live status, evidence and all ${tot.total} metrics: [OpenSilk Agent Adoption Scoreboard](${sb.report_url}) · strategy: [Bizcity Agent-Centric](${sb.strategy_url}).</sub>`].join('\n');
+}
+
+// [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — "see the value in seconds": core point, the framework capabilities with their REAL status
+// (brand/messaging.json › capabilities, checked against open-silk) and the two sides of Dual Trust. A capability is never shown as available without code + tests.
+export const CAPABILITY_STATUS = {
+  shipped: { en: '✅ Available', vi: '✅ Đã có' },
+  partial: { en: '🟡 Partial', vi: '🟡 Một phần' },
+  external: { en: '🔗 Separate repo', vi: '🔗 Repo riêng' },
+};
+export function renderCapabilities(vi, messaging = loadMessaging(), owner = loadRegistry().owner) {
+  const l = vi ? 'vi' : 'en';
+  const c = messaging.capabilities; const dt = messaging.dualTrust[l]; const core = (vi ? messaging.vi : messaging).corePoint;
+  const src = (p) => `${GH(owner, c.repo)}/blob/main/${p}`;
+  const rows = c.items.map((x) => {
+    const st = CAPABILITY_STATUS[x.status];
+    if (!st) throw new Error(`capability ${x.id}: unknown status ${x.status}`);
+    return `| ${x.id} | ${x.problem[l]} | [${x.name}](${src(x.evidence)}) | ${st[l]}${x.note ? ` — ${x.note[l]}` : ''} |`;
+  });
+  const count = (s) => c.items.filter((x) => x.status === s).length;
+  const tech = dt.technical; const biz = dt.business;
+  const n = Math.max(tech.items.length, biz.items.length);
+  const pair = Array.from({ length: n }, (_, i) => `| ${tech.items[i] ?? ''} | ${biz.items[i] ?? ''} |`);
+  return [
+    vi ? '## Nền móng có sẵn: AI không cần xây lại' : '## The foundation is already built: AI does not rebuild it',
+    '',
+    ...core.lines.map((x) => `- ${x}`),
+    '',
+    vi ? '| # | Việc AI thường phải xây lại | Năng lực OpenSilk | Trạng thái |' : '| # | What AI usually rebuilds | OpenSilk capability | Status |',
+    '| ---: | --- | --- | --- |',
+    ...rows,
+    '',
+    vi
+      ? `<sub>${count('shipped')} đã có mã + test · ${count('partial')} một phần · ${count('external')} ở repo riêng. Kiểm trên open-silk \`${c.checkedCommit}\` ngày ${c.checkedAt}; bấm tên năng lực để xem mã.</sub>`
+      : `<sub>${count('shipped')} available with code + tests · ${count('partial')} partial · ${count('external')} in a separate repo. Checked on open-silk \`${c.checkedCommit}\`, ${c.checkedAt}; click a capability to see the code.</sub>`,
+    '',
+    `### ${dt.title}`,
+    '',
+    dt.lead,
+    '',
+    `| ${tech.name} · ${tech.source} | ${biz.name} · ${biz.source} |`,
+    '| --- | --- |',
+    ...pair,
+    '',
+    `<sub>${dt.status} [Trust Scoreboard](${messaging.dualTrust.scoreboard}).</sub>`,
+  ].join('\n');
 }
 
 // Footer for every README of the owner's repositories. lang 'both' (a README.md with no README.vi.md

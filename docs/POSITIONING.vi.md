@@ -24,10 +24,18 @@ Bản máy đọc: các trường gốc `vision`, `mission`, `thesis`, `northSta
 - **North Star:** Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. Chỉ số và mục tiêu: [bảng chỉ số](../reports/scoreboard.vi.md).
 - **Châm ngôn:** Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.
 
+## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — chủ chốt 2026-12-07: OpenSilk không giới hạn ở ERP; định vị "The Trust-First AI-Native Business Application Framework" -->
+
+- Phân loại: **The Trust-First AI-Native Business Application Framework** (framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước). Không chỉ ERP: mọi ứng dụng nghiệp vụ (kế toán, kho, bán lẻ, CRM, nhân sự, dịch vụ, công cụ nội bộ).
+- Tiêu đề: **Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.** (90% là mục tiêu)
+- Mô tả: OpenSilk là framework mã nguồn mở giúp con người và AI xây dựng phần mềm nghiệp vụ nhanh hơn, trên nền tảng kỹ thuật và kế toán tin cậy, hướng tới giải quyết trước 90% công việc nền móng có thể tái sử dụng (mục tiêu, chưa phải kết quả đo).
+- **Điểm cốt lõi:** AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**. Skill là con đường đưa giá trị đến người dùng.
+- **Thấy giá trị trong vài giây:** README của mọi repo OpenSilk mở đầu bằng danh sách năng lực của framework và hai vế Dual Trust, kèm trạng thái thật của từng mục (khối `capabilities` sinh từ `brand/messaging.json › capabilities` / `dualTrust`). Không bao giờ ghi năng lực đang kế hoạch là đã có.
+
 ## Tuyên bố giá trị
 
 - Câu chính: **Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
-- Tiêu đề: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.** (mục tiêu)
+- Tiêu đề: **Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.** (mục tiêu) · câu chiến dịch cho dev: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
 - Dòng sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
 - Chiến dịch: **Vibe Anything. Build with Trust.**
 - Câu kết: **Làm chủ mã nguồn. Làm chủ dữ liệu. Làm chủ tương lai.**
