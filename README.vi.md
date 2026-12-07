@@ -14,11 +14,22 @@
 > <sub>Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo. Bằng chứng: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 <!-- opensilk:value:end -->
 
-### Bộ máy phân phối của OpenSilk: một tuyên bố giá trị, một bản đồ từ khoá, một chuẩn repo, được GitHub Actions kiểm.
+<!-- [2026-12-07 11:57 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — growth README nói với anh em dev theo docs/README-STANDARD.md -->
+### Viết lời giới thiệu repo một lần. Để bộ kiểm giữ nó trung thực.
 
-Mọi repo OpenSilk và Bizcity Open nói cùng một lời hứa và dẫn tới cùng một bằng chứng. Repo này là nơi viết điều đó một lần và kiểm ở mọi nơi, để mỗi sản phẩm không phải tự marketing tới developer từ đầu.
+Anh em làm một repo trong hệ sinh thái OpenSilk (app nghiệp vụ, kit hay skill) thì không nên mất thời gian, hay đốt token AI, tự viết lại lời giới thiệu, từ khoá và các con số từ đầu, rồi mỗi repo nói một kiểu. Repo này giữ sẵn những thứ đó. Anh em kéo các khối sinh tự động vào README, thêm một tệp workflow, GitHub Actions sẽ báo khi có chỗ lỗi thời hoặc hứa nhiều hơn bằng chứng.
+
+Viết cho anh em dev và chủ doanh nghiệp trẻ muốn tự chủ phần mềm: một giọng, một bộ số, một chỗ để sửa.
+
+## Vì sao quan trọng: tin cậy là bằng chứng
+
+AI viết một README nghe rất thuyết phục cũng nhanh như viết một app. Rủi ro cũng giống nhau: nghe thì đúng nhưng nói nhiều hơn mã chứng minh được. Lời hứa của OpenSilk là **Dual Trust**: tin cậy kỹ thuật từ lõi OpenSilk và tin cậy nghiệp vụ từ Business Specs + Open-Kế Toán. Repo này giữ cho không README nào tuyên bố một trong hai mà thiếu bằng chứng: audit chặn mọi lời khẳng định tin cậy khi `docs/geo.json` của repo chưa `verified`, chặn phần trăm tiết kiệm và bội số tốc độ.
 
 **Hai định hướng, hai repo.** Repo này giữ **định hướng marketing**: tầm nhìn, sứ mệnh, giá trị, tuyên bố giá trị, từ khoá, chính sách tuyên bố và các con số được phép công bố ([POSITIONING](docs/POSITIONING.vi.md)). [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) giữ **định hướng kỹ thuật**: chuẩn, schema hợp đồng và bộ kiểm tương thích. Repo sản phẩm trỏ về cả hai thay vì tự viết.
+
+## Các con số được trích
+
+Mục tiêu thời gian tới bản chạy được theo từng loại phần mềm, các số đã đo và luật trích dẫn nằm ở một chỗ: [POSITIONING › Các con số](docs/POSITIONING.vi.md). Bảng chỉ số sống ở bên dưới. Mọi README theo [chuẩn README](docs/README-STANDARD.vi.md) (tám mục, viết cho anh em dev); trạng thái từng repo: [reports/readme-standard.md](reports/readme-standard.md).
 
 ## Có gì ở đây
 
@@ -68,6 +79,19 @@ npm run sitemap                                              # sinh lại llms.t
 npm run discover                                             # repo công khai giống OpenSilk nhưng chưa đăng ký
 npm run visibility                                           # thứ hạng GitHub search theo từ khoá + bảng kiểm AI
 ```
+
+## Skill cho agent của anh em
+
+| Skill | Dùng khi | Thử |
+| --- | --- | --- |
+| [technical-content-writer](skills/technical-content-writer/SKILL.md) | viết README, bài đăng, release note đúng giọng | "Viết lại README này theo chuẩn README OpenSilk" |
+| [github-repo-seo](skills/github-repo-seo/SKILL.md) | tạo hoặc chỉnh mô tả, topic, bố cục README của repo | "Cho repo này lên top từ khoá chính" |
+| [opensilk-geo](skills/opensilk-geo/SKILL.md) | công bố repo để người và AI tìm, hiểu, kiểm được | "Thêm docs/geo.json với trạng thái tin cậy trung thực" |
+| [agent-skill-discovery](skills/agent-skill-discovery/SKILL.md) | muốn coding agent tìm và tự nạp skill của mình | "Vì sao Claude Code không nạp skill này?" |
+| [skill-publishing](skills/skill-publishing/SKILL.md) | thêm, đổi tên hay sửa một SKILL.md | "Phát hành skill này và chép sang opensilk-skills" |
+| [benchmark-publishing](skills/benchmark-publishing/SKILL.md) | có kết quả benchmark và muốn trích | "Lượt chạy này công bố được chưa?" |
+| [ai-search-optimization](skills/ai-search-optimization/SKILL.md) | muốn trợ lý AI trả lời bằng OpenSilk | "Cập nhật llms.txt cho repo mới" |
+| [community-seeding](skills/community-seeding/SKILL.md) | giới thiệu OpenSilk tới cộng đồng dev mà không spam | "Soạn bài Viblo cho Clone Everything" |
 
 ## Đổi thông điệp
 
