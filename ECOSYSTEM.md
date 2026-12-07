@@ -14,20 +14,22 @@
 | [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit) | kit | CRM: one contact_id across channels, inbox |
 | [clone-everything](https://github.com/hoanganh8389/clone-everything) | kit | One business document → one app in 10 minutes |
 | [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything) | kit | One Excel → one working app |
+| [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything) | kit | Screenshots of rented software → your own app |
+| [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production) | kit | The app you built with AI → evidence it is ready for production |
 | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) | hub | Distribution: value statement, keywords, SEO audit |
 | [open-silk](https://github.com/hoanganh8389/open-silk) | core | Core runtime `@bizcity/*`: master data, documents, sync |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) |
-| [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (P0: design, no code yet) |
+| [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) |
 
 ## What developers search for
 
 | Group | Primary keyword | Repos |
 | --- | --- | --- |
-| Business document to software / Từ tài liệu nghiệp vụ ra phần mềm | Start with 90% done | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything |
-| Clone Everything / Clone Everything | Clone Everything | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, opensilk-growth, open-silk, open-ketoan, open-cake, excel-to-anything |
+| Business document to software / Từ tài liệu nghiệp vụ ra phần mềm | Start with 90% done | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, screenshot-to-anything |
+| Clone Everything / Clone Everything | Clone Everything | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, opensilk-growth, open-silk, open-ketoan, open-cake, excel-to-anything, screenshot-to-anything |
 | Token savings / Tiết kiệm token | Reduce Claude Code token usage | opensilk-skills, opensilk-benchmarks |
-| Vibe coding / Vibe coding | Vibe coding business applications | opensilk-agent-kit, opensilk-erp-kit, opensilk-skills, clone-everything |
+| Vibe coding / Vibe coding | Vibe coding business applications | opensilk-agent-kit, opensilk-erp-kit, opensilk-skills, clone-everything, vibe-to-production |
 | ERP / ERP | Build ERP with AI | opensilk-erp-kit, open-silk |
 | Framework / Framework | Open source business application framework | open-silk, opensilk-agent-kit |
 | Accounting / Kế toán | Build accounting software with AI | opensilk-accounting-kit, open-ketoan |
@@ -39,7 +41,8 @@
 | CRM / CRM | Build a CRM with AI agents | opensilk-crm-kit, open-cake |
 | Proof / Bằng chứng | AI coding token benchmark | opensilk-benchmarks |
 | Excel to app / Từ Excel ra ứng dụng | Excel to app | excel-to-anything, clone-everything |
-| Agent-centric business software / Phần mềm doanh nghiệp lấy agent làm trung tâm | AI-built business applications | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, opensilk-growth, open-silk, open-ketoan, open-cake, open-kiot |
+| Screenshot to app / Từ ảnh chụp ra ứng dụng | Screenshot to app | screenshot-to-anything |
+| Agent-centric business software / Phần mềm doanh nghiệp lấy agent làm trung tâm | AI-built business applications | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, opensilk-growth, open-silk, open-ketoan, open-cake, open-kiot, vibe-to-production, screenshot-to-anything |
 
 _The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation._
 

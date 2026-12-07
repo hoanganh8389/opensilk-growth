@@ -305,6 +305,31 @@
       }
     },
     {
+      "name": "screenshot-to-anything",
+      "role": "kit",
+      "pin": 0,
+      "description": "Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your screenshots.",
+      "topics": [
+        "screenshot-to-app",
+        "screenshot-to-code",
+        "saas-alternative",
+        "app-generator",
+        "business-software"
+      ],
+      "keywords": [
+        "vibe-coding",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Screenshots of rented software → your own app",
+        "vi": "Ảnh chụp phần mềm đang thuê → ứng dụng của bạn"
+      }
+    },
+    {
       "name": "vibe-to-production",
       "role": "kit",
       "pin": 0,
@@ -454,8 +479,8 @@
         "topics": true
       },
       "short": {
-        "en": "Retail POS for store chains (P0: design, no code yet)",
-        "vi": "POS bán lẻ cho chuỗi cửa hàng (P0: thiết kế, chưa có mã)"
+        "en": "Retail POS for store chains (API skeleton and pricing engine; checkout planned)",
+        "vi": "POS bán lẻ cho chuỗi cửa hàng (đã có khung API, máy tính giá; màn bán hàng dự kiến)"
       }
     }
   ]

@@ -199,7 +199,7 @@
     "evidence": "https://github.com/hoanganh8389/opensilk-benchmarks"
   },
   "showcase": {
-    "note": "Projects and skills to link from READMEs, posts and landing pages. Status is honest: open-kiot is design phase only. Add new business-spec repos here and in registry/repositories.json.",
+    "note": "Projects and skills to link from READMEs, posts and landing pages. Status is honest: open-kiot has an API skeleton and pricing engine, no checkout yet (re-checked 2026-12-08). Add new business-spec repos here and in registry/repositories.json.",
     "projects": [
       {
         "repo": "open-ketoan",
@@ -212,7 +212,7 @@
       {
         "repo": "open-kiot",
         "role": "retail POS for store chains",
-        "status": "design phase, no code yet"
+        "status": "API skeleton and pricing engine built; checkout and posting to open-ketoan planned"
       }
     ],
     "skills": [
