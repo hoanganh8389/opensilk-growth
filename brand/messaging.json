@@ -618,7 +618,7 @@
           "Basis for tax reports"
         ]
       },
-      "status": "Trust is evidence, not a badge: the live status of every check is on the Trust Scoreboard (provisional, no certification)."
+      "status": "Every check runs in the open: see each one on the"
     },
     "vi": {
       "title": "Dual Trust — giá trị khác biệt lớn nhất",
@@ -649,7 +649,7 @@
           "Căn cứ báo cáo thuế"
         ]
       },
-      "status": "Niềm tin là bằng chứng, không phải huy hiệu: trạng thái sống của từng phép kiểm nằm ở Trust Scoreboard (tạm, không cấp chứng nhận)."
+      "status": "Mọi phép kiểm đều chạy công khai, anh em xem từng cái trên"
     }
   },
   "pitch": {
@@ -698,7 +698,7 @@
       "numbersTitle": "In numbers",
       "numbers": [
         "**{shipped} of {all}** foundation capabilities are ready ({partial} partial, {external} in its own repo). [See the list](#the-foundation-is-already-built-ai-does-not-rebuild-it).",
-        "**{score} / 100** on the core trust check: {passed} of {total} checks pass (provisional, not a certificate). [Trust Scoreboard]({trustUrl}).",
+        "**{score} / 100** on the core trust check: {passed} of {total} checks pass. [Trust Scoreboard]({trustUrl}).",
         "**{tests}** automated test files.",
         "**10 minutes** from one business document to a simple app with [Clone Everything](https://github.com/{owner}/clone-everything)."
       ],
@@ -775,7 +775,7 @@
       "numbersTitle": "Bằng con số",
       "numbers": [
         "**{shipped} / {all}** năng lực nền móng đã có ({partial} một phần, {external} ở repo riêng). [Xem danh sách](#nền-móng-có-sẵn-ai-không-cần-xây-lại).",
-        "**{score} / 100** điểm kiểm tra tin cậy của lõi: đạt {passed} / {total} phép kiểm (tạm tính, chưa phải chứng nhận). [Trust Scoreboard]({trustUrl}).",
+        "**{score} / 100** điểm kiểm tra tin cậy của lõi: đạt {passed} / {total} phép kiểm. [Trust Scoreboard]({trustUrl}).",
         "**{tests}** tệp kiểm thử tự động.",
         "**10 phút** từ một tài liệu nghiệp vụ ra một ứng dụng đơn giản với [Clone Everything](https://github.com/{owner}/clone-everything)."
       ],
