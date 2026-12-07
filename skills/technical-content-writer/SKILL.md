@@ -7,6 +7,15 @@ description: Write OpenSilk posts, READMEs, docs and release notes in the house 
 
 Source of truth for wording: `brand/messaging.json` (EN + `vi`); vision, mission, values and publishable numbers in readable form: `docs/POSITIONING.md`. Load it; do not paraphrase the one-liner or the goals.
 
+## Audience and voice (owner 2026-12-07)
+
+<!-- [2026-12-07 11:52 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — giọng nói với anh em dev, tám mục README -->
+- Write for **developers** and **young business owners who want to own their software and technology**. Vietnamese talks to "anh em dev"; English talks to "you", developer to developer. Natural prose, not corporate, little jargon up front.
+- Keep coming back to: you stay in control; you save time; you save tokens; you package and ship fast.
+- The owner's own sentences are used verbatim.
+- No aside like "(90% is a target, not a measured result.)" next to a headline or slogan; the target label goes once, in the numbers section or the generated footer.
+- **Every README** follows the eight sections of [docs/README-STANDARD.md](../../docs/README-STANDARD.md): opening for developers → pain + why Dual Trust → savings numbers → quick setup/demo → pillars already in place → skills with how-to → related repos → contact. Update [reports/readme-standard.md](../../reports/readme-standard.md) in the same PR.
+
 ## Shape of every piece
 
 1. **The reader's problem**, in their words: tokens burned regenerating master data, documents, permissions, integrations.

@@ -1,0 +1,73 @@
+# Chuẩn README cho mọi repo của Bizcity Open / OpenSilk
+
+[English](README-STANDARD.md) · **Tiếng Việt**
+
+<!-- [2026-12-07 11:52 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-07: mọi README nói với anh em dev và chủ doanh nghiệp trẻ muốn tự chủ phần mềm; tám mục cố định; bỏ câu chú thích "(90% là mục tiêu…)" cạnh câu chính -->
+
+Trang này là chuẩn bắt buộc cho README của **100% repo chủ dự án làm** (công khai lẫn riêng tư, trừ fork, repo lưu trữ, repo rỗng). Repo người khác dựng từ kit hay skill (profile `business`) không bắt buộc.
+
+## Mình viết cho ai
+
+- **Anh em dev** muốn viết phần mềm cho doanh nghiệp nhanh, có AI hỗ trợ, mà không phải tự dựng lại nền móng.
+- **Chủ doanh nghiệp trẻ** muốn tự chủ phần mềm, dữ liệu và công nghệ của mình, không bị khoá vào một nhà cung cấp.
+
+Không viết cho nhà đầu tư, không viết kiểu thông cáo báo chí.
+
+## Giọng văn
+
+- Nói chuyện với anh em dev như đồng nghiệp: câu ngắn, văn xuôi, tự nhiên. Tiếng Việt gọi "anh em"; tiếng Anh nói thẳng với "you", developer to developer.
+- Luôn quay về bốn lợi ích: anh em **chủ động, tự chủ**; **tiết kiệm thời gian**; **tiết kiệm token**; **đóng gói và đưa lên chạy nhanh**.
+- Bớt thuật ngữ ở phần đầu. Thuật ngữ (kernel, contract, idempotency…) để ở phần kỹ thuật bên dưới.
+- Câu chủ dự án đã viết thì dùng nguyên văn, không viết lại.
+- Không chèn câu chú thích kiểu "(90% là mục tiêu, chưa phải kết quả đo.)" cạnh câu chính hay khẩu hiệu. Nhãn "mục tiêu / target" chỉ ghi **một lần** ở mục số liệu (mục 3) hoặc khối chân trang tự sinh. Audit vẫn đạt vì nó kiểm cả tệp.
+- Vẫn giữ chính sách số liệu (`brand/messaging.json › claimsPolicy`): không nêu phần trăm tiết kiệm, không nêu bội số tốc độ (danh sách ở `claimsPolicy.forbidden`), không nói đã đạt Dual Trust khi `docs/geo.json` chưa `verified`.
+
+## Ngôn ngữ từng repo
+
+| Repo | README.md | Bản kia |
+| --- | --- | --- |
+| open-silk, opensilk-*, kit và skill quốc tế | tiếng Anh | `README.vi.md` |
+| open-ketoan, open-cake, open-kiot, open-hub (bản địa) | tiếng Việt | `README.en.md` |
+
+Hai bản cùng giọng, cùng tám mục, đổi cùng một PR.
+
+## Tám mục, theo thứ tự
+
+| # | Mục | Phải có | Không được |
+| --- | --- | --- | --- |
+| 1 | **Mở đầu nói với anh em dev** | một câu định vị (repo này giúp anh em làm gì), 2–4 câu văn xuôi về lợi ích: chủ động, tiết kiệm thời gian, tiết kiệm token, đóng gói nhanh; khẩu hiệu "Bắt đầu với 90% đã hoàn tất" nếu hợp | câu chú thích cạnh khẩu hiệu, đoạn văn dài đầy thuật ngữ |
+| 2 | **Nỗi đau và vì sao Dual Trust** | nỗi đau thật của anh em (AI viết app nhanh nhưng số liệu, quyền, nâng cấp chưa chắc đúng); Dual Trust: chuẩn kỹ thuật (OpenSilk Core) + chuẩn nghiệp vụ (Business Specs + Open-Kế Toán) giúp anh em thế nào; bảng hai trục trích `brand/messaging.json › dualTrust`; trạng thái thật | nói "đã đạt Dual Trust" khi chưa `verified` |
+| 3 | **Số liệu tiết kiệm** | bảng thời gian tới bản chạy được (`timeTargets`, trích cả bảng), số đo thật có ngày và nguồn (ví dụ Trust Scoreboard, số test), nhãn "mục tiêu / target" một lần ở đây | trích lẻ một ô, "% tiết kiệm", số không nguồn |
+| 4 | **Chạy thử nhanh, demo** | ≤ 3 lệnh chạy được hôm nay, hoặc link demo; ghi rõ cần gì (Docker, Node…); phần chưa có ghi "dự kiến" | lệnh có chỗ giữ chỗ chưa thay, hướng dẫn dài trước khi chạy được |
+| 5 | **Trụ cột đã có để anh em yên tâm** | danh sách trụ cột / năng lực **đã có**, mỗi cái kèm trạng thái thật (có / một phần / dự kiến) và link tới mã hoặc tài liệu | trình bày cái dự kiến như cái đã có |
+| 6 | **Skill đi kèm và cách dùng** | skill liên quan (Clone Everything, Excel to Anything, Screenshot to Anything, kit…), mỗi skill một dòng "dùng khi…" + một prompt hoặc lệnh mẫu | danh sách skill không có cách dùng |
+| 7 | **Các repo liên quan** | repo trong hệ sinh thái liên quan tới repo này (khối `ecosystem` sinh tự động, hoặc bảng tay ngắn) | link chết, repo chưa công khai |
+| 8 | **Liên hệ** | khối `<!-- opensilk:contact:start/end -->` sinh tự động, nằm dưới footer | viết tay trong marker |
+
+Phần kỹ thuật sâu (kiến trúc, hợp đồng, vận hành, đóng góp, giấy phép) đặt **sau mục 7**, trước footer và liên hệ. Mục 1–6 phải đọc xong trong khoảng 2 phút.
+
+## Khối sinh tự động
+
+Không sửa tay bên trong marker. Chạy `node automation/readme-blocks/run.mjs --repo <tên> --dir <repo> --write`:
+`value`, `pitch`, `capabilities` (mục 1–2, 5 với open-silk), `scoreboard` (mục 3), `ecosystem` (mục 7), `footer`, `contact` (mục 8).
+
+## Checklist cho mỗi repo
+
+Copy vào mô tả PR khi sửa README:
+
+```text
+[ ] 1 Mở đầu nói với anh em dev (EN: developer to developer), bớt thuật ngữ, không câu chú thích cạnh khẩu hiệu
+[ ] 2 Nỗi đau + vì sao Dual Trust, bảng hai trục, trạng thái thật
+[ ] 3 Số liệu tiết kiệm: bảng thời gian đủ hàng + nhãn mục tiêu một lần; số đo có ngày + nguồn
+[ ] 4 Chạy thử ≤ 3 lệnh hoặc link demo
+[ ] 5 Trụ cột đã có, mỗi cái có trạng thái thật + link
+[ ] 6 Skill đi kèm, mỗi skill "dùng khi…" + prompt/lệnh mẫu
+[ ] 7 Repo liên quan
+[ ] 8 Khối liên hệ dưới footer
+[ ] Bản tiếng Anh / tiếng Việt cùng giọng, cùng tám mục
+[ ] node automation/audit-readme/run.mjs --repo <tên> --dir <repo> --meta → 0 lỗi
+```
+
+## Trạng thái các repo
+
+Bảng sống: [reports/readme-standard.md](../reports/readme-standard.md). Cập nhật bảng đó trong cùng PR sửa README.
