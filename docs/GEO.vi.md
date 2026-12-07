@@ -56,6 +56,7 @@ Schema: [`schema/geo-manifest.schema.json`](../schema/geo-manifest.schema.json) 
 - `foundations` phải khớp `registry/entities.json`; phiên bản lấy từ lock file hay `package.json`; `null` = chưa biết, không bao giờ là "đã kiểm".
 - `trust.status`: `unverified` · `partial` · `verified` · `expired`. Khác `unverified` thì cần `evidence_ref` (tệp trong repo hoặc URL https của báo cáo sinh từ lượt chạy thật) và `scope` không rỗng; `verified` còn phải ghi `trust.version`. Một kiểm soát bắt buộc bị trượt thì không phải verified, bất kể điểm.
 - Repo `visibility: "private"` chạy cùng bộ kiểm ở máy; không công bố, không liệt kê gì về chúng.
+- `support` (tuỳ chọn, <!-- [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 -->): `{ "repository": "<owner>/<repo>", "surfaces": ["cli", "inspector", "error_details", "selfcheck", "readme"] }` khai lời mời ủng hộ theo [ADR-001](adr/ADR-001-SUPPORT-INVITATION-DEV-SURFACES.vi.md). Chỉ nhận màn dev / IT; `repository` là repo gốc (bản fork giữ nguyên); repo ghi công tắc tắt `OPENSILK_NO_SUPPORT=1`. Câu chữ: `brand/messaging.json › support`. Audit không bao giờ đọc Star của ai.
 - Khi bizcity-platform ra manifest Business Asset (canon Lean Dual Trust P1.1), `docs/geo.json` gộp vào đó; trước lúc ấy nó chỉ là phần phát hành.
 
 ## 5. Lan toả thế nào (fork và repo mới)

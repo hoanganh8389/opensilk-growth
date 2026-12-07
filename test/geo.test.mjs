@@ -104,3 +104,36 @@ test('geo-init: facts from existing files only, refuses a canonical id, idempote
   run('--write');
   assert.equal(readFileSync(join(dir, 'README.md'), 'utf8') + readFileSync(join(dir, 'AGENTS.md'), 'utf8'), before);
 });
+
+// [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — support invitation: dev / IT surfaces only, canonical upstream, documented off switch, honest wording.
+test('support: developer / IT surfaces only, canonical upstream, off switch documented', async () => {
+  const s = (over = {}) => manifest({ support: { repository: 'hoanganh8389/clone-everything', surfaces: ['cli', 'inspector'], ...over } });
+  assert.deepEqual(checkManifestShape(s()), []);
+  for (const bad of [{ surfaces: ['pos'] }, { surfaces: [] }, { repository: 'clone-everything' }, { issues_url: 'http://x' }, { stars: 10 }]) {
+    assert.ok(checkManifestShape(s(bad)).some((f) => f.id === 'geo-support'), JSON.stringify(bad));
+  }
+  const files = ['README.md'];
+  assert.deepEqual(checkManifestFacts(s(), { files }).filter((f) => f.id === 'geo-support'), [], 'a repo derived from clone-everything points to its upstream');
+  assert.ok(checkManifestFacts(s({ repository: 'someone/my-shop' }), { files }).some((f) => f.id === 'geo-support' && f.level === 'error'), 'a fork keeps the upstream');
+  assert.deepEqual(checkManifestFacts(manifest({ entity_id: 'open-ketoan', derived_from: null, support: { repository: 'hoanganh8389/open-ketoan', surfaces: ['cli'] } }), { files, registered: true }).filter((f) => f.id === 'geo-support'), []);
+
+  const base = { 'AGENTS.md': 'x\n', LICENSE: 'MIT\n', 'CITATION.cff': 'cff-version: 1.2.0\n' };
+  const without = await auditRepo({ name: 'my-shop', source: localSource(repo({ ...base, 'README.md': '# My Shop\n', 'docs/geo.json': s() })) });
+  assert.ok(without.findings.some((f) => f.id === 'geo-support' && /OPENSILK_NO_SUPPORT/.test(f.message)));
+  const withSwitch = await auditRepo({ name: 'my-shop', source: localSource(repo({ ...base, 'README.md': '# My Shop\n\nHide the support line: `OPENSILK_NO_SUPPORT=1`.\n', 'docs/geo.json': s() })) });
+  assert.ok(!withSwitch.findings.some((f) => f.id === 'geo-support'));
+});
+
+test('support wording: en + vi, same surfaces as the checker, no counts, no gate', async () => {
+  const { loadMessaging } = await import('../automation/lib/core.mjs');
+  const { SUPPORT_SURFACES, SUPPORT_OFF_SWITCH } = await import('../automation/lib/geo.mjs');
+  const sp = loadMessaging().support;
+  assert.deepEqual(sp.surfaces, SUPPORT_SURFACES);
+  assert.equal(sp.offSwitch, SUPPORT_OFF_SWITCH);
+  for (const l of ['en', 'vi']) {
+    for (const k of ['short', 'long', 'hide', 'star', 'issue', 'thanks']) assert.ok(sp[l][k], `${l}.${k}`);
+    const all = Object.entries(sp[l]).filter(([k]) => k !== 'hide').map(([, v]) => v).join('\n');
+    assert.match(sp[l].short, /\{repo\}/);
+    assert.doesNotMatch(all, /\d+\s*(stars?|sao)|90\s?%|trusted by|được tin dùng|unlock|mở khoá|required to|bắt buộc/i);
+  }
+});
