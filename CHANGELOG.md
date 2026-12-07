@@ -2,6 +2,10 @@
 
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
 
+- ADR-001 (+ `.vi.md`): support invitation only on developer / IT surfaces (CLI, inspector, error details, self-check, README), a plain link, once, dismissible, off switch `OPENSILK_NO_SUPPORT=1`, no OAuth / star check / telemetry. <!-- [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 -->
+- `brand/messaging.json › support`: EN + VI wording (short, long, hide, star, issue, thanks) and the allowed surfaces.
+- `docs/geo.json › support` (schema + `automation/lib/geo.mjs`): surfaces limited to developer / IT, `repository` must be the canonical upstream, the off switch must be documented; never reads stars.
+
 - GEO trust-claim check ignores link targets and inline code (a link to `docs/DUAL-TRUST.vi.md` next to `verified` is not a claim).
 - A Vietnamese-first repo may pair `README.md` with `README.en.md` instead of `README.vi.md`.
 

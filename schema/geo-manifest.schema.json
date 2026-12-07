@@ -48,6 +48,18 @@
     "visibility": { "enum": ["public", "private"] },
     "keywords": { "type": "array", "maxItems": 12, "uniqueItems": true, "items": { "type": "string", "maxLength": 60 }, "$comment": "phrases from registry/keywords.json that describe this repo truthfully" },
     "author": { "type": ["string", "null"], "maxLength": 120 },
-    "evidence": { "type": "array", "items": { "type": "string" }, "$comment": "other proof: test reports, benchmark runs, conformance reports" }
+    "evidence": { "type": "array", "items": { "type": "string" }, "$comment": "other proof: test reports, benchmark runs, conformance reports" },
+    "support": {
+      "type": "object",
+      "$comment": "[2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — optional support invitation (docs/adr/ADR-001-SUPPORT-INVITATION-DEV-SURFACES.md). Developer / IT surfaces only; a plain link, wording from brand/messaging.json › support; off switch OPENSILK_NO_SUPPORT documented in the repo. Never read anyone's stars.",
+      "required": ["repository", "surfaces"],
+      "additionalProperties": false,
+      "properties": {
+        "repository": { "type": "string", "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$", "$comment": "<owner>/<repo> of the canonical upstream; a fork keeps the upstream" },
+        "surfaces": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["cli", "inspector", "error_details", "selfcheck", "readme"] } },
+        "issues_url": { "type": "string", "pattern": "^https://" },
+        "contributing": { "type": "string", "$comment": "repo-relative path, usually CONTRIBUTING.md" }
+      }
+    }
   }
 }

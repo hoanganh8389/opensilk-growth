@@ -81,7 +81,7 @@ Audit không bao giờ đọc Star của ai và không bao giờ biến Star th�
 
 ## 5. Triển khai (bốn bước)
 
-1. **Hợp đồng** — ADR này, mục `support` trong `brand/messaging.json`, đối tượng `support` trong schema GEO, kiểm tra trong audit (opensilk-growth).
+1. **Hợp đồng** — xong 2026-12-07 (PR #16). ADR này, mục `support` trong `brand/messaging.json`, đối tượng `support` trong schema GEO, kiểm tra trong audit (opensilk-growth).
 2. **Thử ở một CLI** — dòng cuối lệnh `doctor` / health của một sản phẩm; bằng chứng: kết quả có và không có `OPENSILK_NO_SUPPORT`, kết quả khi `CI=1` (trống).
 3. **Mở sang bàn soi và self-check** — chân trang bàn soi, dòng cuối bảng self-check, phần "chi tiết kỹ thuật" thu gọn của lỗi; bằng chứng: ảnh chụp, và danh sách các màn người dùng cuối đã kiểm là không có gì.
 4. **Ghi nhận** — các repo sản phẩm khai `support` trong `docs/geo.json`; audit đạt; ADR này chuyển sang Accepted kèm link bằng chứng.

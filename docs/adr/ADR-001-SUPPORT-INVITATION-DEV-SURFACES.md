@@ -81,7 +81,7 @@ The audit never reads anyone's stars and never makes a star a release condition.
 
 ## 5. Rollout (four steps)
 
-1. **Contract** — this ADR, the `support` section in `brand/messaging.json`, the `support` object in the GEO schema, the audit check (opensilk-growth).
+1. **Contract** — done 2026-12-07 (PR #16). This ADR, the `support` section in `brand/messaging.json`, the `support` object in the GEO schema, the audit check (opensilk-growth).
 2. **Pilot on one CLI** — the final line of one product's `doctor` / health command; evidence: output with and without `OPENSILK_NO_SUPPORT`, output under `CI=1` (empty).
 3. **Extend to inspectors and self-checks** — inspector footer, last row of self-check tables, collapsed "technical details" of errors; evidence: screenshots, and a list of the end-user surfaces checked to carry nothing.
 4. **Record** — the product repos declare `support` in `docs/geo.json`; the audit passes; this ADR moves to Accepted with links to the evidence.

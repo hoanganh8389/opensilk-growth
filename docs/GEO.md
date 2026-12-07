@@ -72,6 +72,7 @@ Schema: [`schema/geo-manifest.schema.json`](../schema/geo-manifest.schema.json) 
 - `foundations` resolve to `registry/entities.json`; versions come from the lock file or `package.json`; `null` = unknown, never verified.
 - `trust.status`: `unverified` · `partial` · `verified` · `expired`. Anything but `unverified` needs `evidence_ref` (a file in the repo or an https URL of a report generated from real runs) and a non-empty `scope`; `verified` also names `trust.version`. A failed mandatory control means not verified, whatever the score.
 - `visibility: "private"` repos run the same checks locally; nothing about them is published or listed.
+- `support` (optional, <!-- [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 -->): `{ "repository": "<owner>/<repo>", "surfaces": ["cli", "inspector", "error_details", "selfcheck", "readme"] }` declares the support invitation of [ADR-001](adr/ADR-001-SUPPORT-INVITATION-DEV-SURFACES.md). Only developer / IT surfaces are allowed; `repository` is the canonical upstream (a fork keeps it); the repo documents the off switch `OPENSILK_NO_SUPPORT=1`. Wording: `brand/messaging.json › support`. The audit never reads anyone's stars.
 - When bizcity-platform ships its Business Asset manifest (Lean Dual Trust canon P1.1), `docs/geo.json` folds into it; until then it is the publishing slice only.
 
 ## 5. How it spreads (forks and new repos)

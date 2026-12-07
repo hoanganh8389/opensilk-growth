@@ -300,5 +300,32 @@
     "source": "bizcity-platform docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md",
     "version": "0.1.0",
     "confirmed": "2026-12-05"
+  },
+  "support": {
+    "note": "Support invitation wording (docs/adr/ADR-001-SUPPORT-INVITATION-DEV-SURFACES.md, 2026-12-07). Shown only on developer / IT surfaces, once per product, as a plain link; never on end-user screens, never with a benefit or a penalty, never with a star count. {repo} = <owner>/<name> of the canonical upstream.",
+    "offSwitch": "OPENSILK_NO_SUPPORT",
+    "surfaces": [
+      "cli",
+      "inspector",
+      "error_details",
+      "selfcheck",
+      "readme"
+    ],
+    "en": {
+      "short": "Built in the open by the OpenSilk maintainers — star it or report an issue: https://github.com/{repo}",
+      "long": "Built in the open by the OpenSilk maintainers so people can own their software and data. If it helped you, a GitHub star, an issue or a pull request helps us improve it: https://github.com/{repo}. Nothing here needs a star or a sign-in.",
+      "hide": "hide: OPENSILK_NO_SUPPORT=1",
+      "star": "Star on GitHub",
+      "issue": "Report an issue",
+      "thanks": "Thank you for supporting the project."
+    },
+    "vi": {
+      "short": "Được xây dựng công khai bởi nhóm OpenSilk — tặng Star hoặc báo lỗi: https://github.com/{repo}",
+      "long": "Được nhóm OpenSilk xây dựng công khai để mọi người tự làm chủ phần mềm và dữ liệu của mình. Nếu thấy hữu ích, một Star, một issue hay một pull request trên GitHub giúp dự án tốt hơn: https://github.com/{repo}. Không cần Star hay đăng nhập để dùng tiếp.",
+      "hide": "ẩn: OPENSILK_NO_SUPPORT=1",
+      "star": "Star trên GitHub",
+      "issue": "Báo lỗi",
+      "thanks": "Cảm ơn bạn đã ủng hộ dự án."
+    }
   }
 }

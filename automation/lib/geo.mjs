@@ -13,7 +13,14 @@ const KINDS = ['framework', 'accounting-engine', 'business-app', 'skill-pack', '
 const STATUSES = ['unverified', 'partial', 'verified', 'expired'];
 const ID = /^[a-z][a-z0-9-]{1,40}$/;
 const SLUG = /^[a-z][a-z0-9-]{1,50}$/;
-const ALLOWED = new Set(['$schema', 'schema', 'entity_id', 'derived_from', 'kind', 'name', 'summary', 'domain', 'intents', 'foundations', 'trust', 'visibility', 'keywords', 'author', 'evidence']);
+const ALLOWED = new Set(['$schema', 'schema', 'entity_id', 'derived_from', 'kind', 'name', 'summary', 'domain', 'intents', 'foundations', 'trust', 'visibility', 'keywords', 'author', 'evidence', 'support']);
+// [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — the support invitation may appear only on developer / IT surfaces.
+export const SUPPORT_SURFACES = ['cli', 'inspector', 'error_details', 'selfcheck', 'readme'];
+export const SUPPORT_OFF_SWITCH = 'OPENSILK_NO_SUPPORT';
+const REPO_SLUG = /^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/;
+const SUPPORT_KEYS = new Set(['repository', 'surfaces', 'issues_url', 'contributing']);
+// Where a repo may document the off switch.
+const OFF_SWITCH_DOCS = (p) => ['README.md', 'README.vi.md', 'AGENTS.md', 'CONTRIBUTING.md'].includes(p) || /^docs\/.+\.md$/.test(p);
 
 // Ids an entity answers to: its id plus its aliases (lower-case), so bizcity.app.json id "open-core" resolves to "opensilk".
 export function entityIndex(entities = loadEntities()) {
@@ -51,6 +58,18 @@ export function checkManifestShape(m, file = GEO_FILE) {
     if (!Array.isArray(t.scope)) err('geo-trust', 'trust.scope must be a list (empty when unverified).');
   }
   if (!['public', 'private'].includes(m.visibility)) err('geo-manifest', 'visibility must be "public" or "private".');
+  // [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — support shape: canonical repo slug, developer / IT surfaces only.
+  if (m.support !== undefined) {
+    const s = m.support;
+    if (!s || typeof s !== 'object' || Array.isArray(s)) err('geo-support', 'support must be an object { repository, surfaces }.');
+    else {
+      for (const k of Object.keys(s)) if (!SUPPORT_KEYS.has(k)) err('geo-support', `unknown support field "${k}".`);
+      if (!REPO_SLUG.test(s.repository ?? '')) err('geo-support', 'support.repository must be "<owner>/<repo>" of the canonical upstream.');
+      if (!Array.isArray(s.surfaces) || !s.surfaces.length) err('geo-support', `support.surfaces must list at least one of ${SUPPORT_SURFACES.join(', ')}.`);
+      else for (const x of s.surfaces) if (!SUPPORT_SURFACES.includes(x)) err('geo-support', `support surface "${x}" is not allowed: the invitation appears only on developer / IT surfaces (${SUPPORT_SURFACES.join(', ')}), never on end-user screens (ADR-001).`);
+      if (s.issues_url !== undefined && !/^https:\/\//.test(String(s.issues_url))) err('geo-support', 'support.issues_url must be an https URL.');
+    }
+  }
   return f;
 }
 
@@ -77,6 +96,14 @@ export function checkManifestFacts(m, { files, app, entities = loadEntities(), r
     if (typeof app.public === 'boolean' && app.public !== (m.visibility === 'public')) add('error', 'geo-visibility', `visibility "${m.visibility}" contradicts bizcity.app.json public=${app.public}.`);
     if (m.name) add('warn', 'geo-duplicate', 'name is already in bizcity.app.json; remove it from docs/geo.json (one source per fact).');
   } else if (!m.name) add('warn', 'geo-manifest', 'no bizcity.app.json here, so docs/geo.json should carry a name.');
+
+  // [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — the invitation points to the canonical upstream; a fork keeps the upstream.
+  const slug = m.support?.repository;
+  if (typeof slug === 'string' && REPO_SLUG.test(slug)) {
+    const upstream = (registered ? own : null) ?? (m.derived_from ? idx.get(m.derived_from.toLowerCase()) : null) ?? own;
+    const gh = upstream?.repo && /^https:\/\/github\.com\/([^/]+\/[^/]+)\/?$/.exec(upstream.url ?? '');
+    if (gh && gh[1].toLowerCase() !== slug.toLowerCase()) add('error', 'geo-support', `support.repository "${slug}" is not the canonical upstream of ${upstream.name ?? upstream.id} (${gh[1]}); a fork keeps the upstream and may add its own line below.`);
+  }
 
   const t = m.trust ?? {};
   if (t.status && t.status !== 'unverified') {
@@ -147,6 +174,13 @@ export async function checkGeo(source, { registered = false, enforce = false, fo
       const alwaysError = (x) => x.id === 'geo-trust-proof' || (x.id === 'geo-identity' && !registered);
       if (!shape.length) f.push(...checkManifestFacts(m, { files, app, entities, registered, fork }).map((x) => (x.level !== 'error' || alwaysError(x) ? x : { ...x, level })));
     }
+  }
+
+  // [2026-12-07 11:01 AM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — a repo that ships the invitation documents how to turn it off.
+  if (m?.support && typeof m.support === 'object') {
+    let documented = false;
+    for (const p of files.filter(OFF_SWITCH_DOCS)) if ((await source.read(p))?.includes(SUPPORT_OFF_SWITCH)) { documented = true; break; }
+    if (!documented) f.push({ level, id: 'geo-support', file: GEO_FILE, message: `docs/geo.json declares a support invitation but no README / AGENTS / CONTRIBUTING / docs page documents the off switch ${SUPPORT_OFF_SWITCH}=1 (ADR-001).` });
   }
 
   const status = m?.trust?.status ?? 'unverified';
