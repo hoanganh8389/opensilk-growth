@@ -305,6 +305,31 @@
       }
     },
     {
+      "name": "screenshot-to-anything",
+      "role": "kit",
+      "pin": 0,
+      "description": "Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your screenshots.",
+      "topics": [
+        "screenshot-to-app",
+        "screenshot-to-code",
+        "saas-alternative",
+        "app-generator",
+        "business-software"
+      ],
+      "keywords": [
+        "vibe-coding",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Screenshots of rented software → your own app",
+        "vi": "Ảnh chụp phần mềm đang thuê → ứng dụng của bạn"
+      }
+    },
+    {
       "name": "vibe-to-production",
       "role": "kit",
       "pin": 0,

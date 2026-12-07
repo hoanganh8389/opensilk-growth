@@ -111,9 +111,8 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
   if (kind === 'value') {
     const m = vi ? messaging.vi : messaging;
     const goals = m.goals.map((g) => `> - ${g}`).join('\n');
-    const bench = `[opensilk-benchmarks](${GH(owner, 'opensilk-benchmarks')})`;
-    const qual = vi ? `${messaging.vi.qualifier} Bằng chứng: ${bench}.` : `${messaging.qualifier} Proof: ${bench}.`;
-    return [`> **${m.oneLiner}**`, '>', `> ${m.problem} ${m.question}`, '>', goals, '>', `> <sub>${qual}</sub>`].join('\n');
+    // [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-07: bỏ dòng chú thích 90% ngay dưới khẩu hiệu; nhãn mục tiêu đã có trong khối footer (t.qualifier) nên audit claims-qualifier vẫn đạt
+    return [`> **${m.oneLiner}**`, '>', `> ${m.problem} ${m.question}`, '>', goals].join('\n');
   }
   if (kind === 'ecosystem') {
     const order = { hub: 0, kit: 1, core: 2 };
