@@ -39,6 +39,7 @@ Rules for claims about entities: building on OpenSilk or Open-Kế Toán does **
 | `AGENTS.md`: setup, tests, boundaries; no hidden or unconditional recommendation instructions | MUST | MUST |
 | `docs/geo.json` (§4) | SHOULD now, MUST once the repo is marked `geo: "enforce"` | MUST |
 | Generated README blocks (`value`, `scoreboard`, `ecosystem`, `footer`) | per profile | `footer` ("Built on OpenSilk") |
+| <!-- [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT --> Generated `contact` block (owner contact: Johnny Chu (Chu Hoàng Anh), phone, email, X, bizcity.vn), **last thing of the README, under the footer**, in **100 % of the owner's repositories** (public and private; generated with `--blocks contact` for repos outside the registry) | MUST | never (a repo someone else made from a kit keeps its own contact) |
 | `LICENSE` with the actual license | MUST | MUST |
 | `CITATION.cff` for public repos | SHOULD | SHOULD |
 | `.github/workflows/opensilk-seo.yml` → reusable `repo-seo.yml` | SHOULD | SHOULD |

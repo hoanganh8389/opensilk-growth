@@ -819,5 +819,22 @@
         ]
       ]
     }
+  },
+  "contact": {
+    "_comment": "[2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — owner 2026-12-07: 100% of the owner's repositories carry this contact under the README footer (generated block \"contact\", also in private repos).",
+    "name": "Johnny Chu (Chu Hoàng Anh)",
+    "phone": "0931576886",
+    "email": "hoanganh.itm@gmail.com",
+    "links": [
+      "https://x.com/hlvchu",
+      "https://x.com/johnnychubiz",
+      "https://bizcity.vn"
+    ],
+    "en": {
+      "label": "Contact"
+    },
+    "vi": {
+      "label": "Liên hệ"
+    }
   }
 }
