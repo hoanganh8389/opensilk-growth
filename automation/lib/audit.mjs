@@ -27,7 +27,8 @@ export function checkSkill(path, text) {
   const d = fm.description ?? '';
   if (d.length < 40) f.push({ level: 'error', id: 'skill-description', file: path, message: 'description is missing or shorter than 40 chars; agents pick skills by it.' });
   if (d.length > 1024) f.push({ level: 'error', id: 'skill-description', file: path, message: 'description is longer than 1024 chars.' });
-  if (d && !/\buse (it )?when\b/i.test(d)) f.push({ level: 'warn', id: 'skill-trigger', file: path, message: 'description should say "Use when …" so agents know when to load it.' });
+  // [2026-12-08 06:08 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — repo bản địa (open-ketoan…) viết skill tiếng Việt: nhận cả "Dùng khi / Dùng trước / Dùng sau"
+  if (d && !/\buse (it )?when\b/i.test(d) && !/(?<!\p{L})dùng (khi|trước|sau)(?!\p{L})/iu.test(d)) f.push({ level: 'warn', id: 'skill-trigger', file: path, message: 'description should say "Use when …" so agents know when to load it.' });
   if (d.length > 600) f.push({ level: 'warn', id: 'skill-description-long', file: path, message: `description is ${d.length} chars; skill lists truncate long ones, aim for ≤ 600.` });
   if (d && !/opensilk|open-silk|open-ketoan|open-cake|open-kiot|bizcity/i.test(d + (fm.name ?? ''))) f.push({ level: 'warn', id: 'skill-brand', file: path, message: 'description or name should name OpenSilk (or open-silk / open-ketoan / open-cake) so the skill is found by brand searches.' });
   return f;
