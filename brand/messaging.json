@@ -87,7 +87,7 @@
     ],
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
     "closing": "Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm chủ dữ liệu.",
-    "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo.",
+    "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
     "category": "Framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước (Trust-First)",
     "corePoint": {
       "lines": [
@@ -98,7 +98,7 @@
       "scope": "Không chỉ ERP: mọi ứng dụng nghiệp vụ (kế toán, kho, bán lẻ, CRM, nhân sự, dịch vụ, công cụ nội bộ)."
     }
   },
-  "qualifier": "The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation.",
+  "qualifier": "90% is our design target for the reusable foundation.",
   "positioning": {
     "note": "Values and principles for marketing and communication (technical direction lives in bizcity-platform). Vision, mission, thesis, northStar and maxim are the top-level fields of this file (owner-confirmed 2026-12-05). Human-readable page: docs/POSITIONING.md (+ .vi.md); change both in the same PR.",
     "values": [
@@ -194,8 +194,8 @@
       }
     ],
     "excludes": "staff training, initial data entry, bank/tax/shipping integrations, accountant review, server deployment, safety controls required before real operations",
-    "qualifier": "Design targets and reference estimates, not measured results and not a guarantee. Real results depend on scope, the business document and the implementation.",
-    "qualifierVi": "Mục tiêu thiết kế và ước tính tham chiếu, chưa phải kết quả đo, không phải cam kết. Kết quả thật phụ thuộc phạm vi, tài liệu nghiệp vụ và cách triển khai.",
+    "qualifier": "Targets for a typical scope.",
+    "qualifierVi": "Mục tiêu cho phạm vi thông thường.",
     "evidence": "https://github.com/hoanganh8389/opensilk-benchmarks"
   },
   "showcase": {
@@ -244,7 +244,7 @@
         "- Own your code. Own your data."
       ],
       "powered": "Powered by OpenSilk.",
-      "qualifier": "The 90% figure is a design target, not a measured result."
+      "qualifier": "90% is our design target for the reusable foundation."
     },
     "vi": {
       "heading": "Clone Everything",
@@ -258,7 +258,7 @@
         "Phát triển nhanh. Tin cậy. Kết nối xuyên suốt."
       ],
       "powered": "Powered by OpenSilk.",
-      "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
+      "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được."
     }
   },
   "campaigns": {
@@ -287,7 +287,7 @@
         "opensilk-benchmarks"
       ],
       "page": "https://bizcity.vn/vibe-anything/",
-      "qualifier": "The 90% figure is a design target, not a measured result.",
+      "qualifier": "90% is our design target for the reusable foundation.",
       "vi": {
         "headline": "Bắt đầu với 90% đã hoàn tất.",
         "sub": "Chỉ cần bổ sung thêm tài liệu nghiệp vụ.",
@@ -301,7 +301,7 @@
             "line": "Một file Excel. Một ứng dụng chạy được."
           }
         ],
-        "qualifier": "Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo."
+        "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được."
       }
     }
   },
@@ -702,7 +702,7 @@
         "**{tests}** automated test files.",
         "**10 minutes** from one business document to a simple app with [Clone Everything](https://github.com/{owner}/clone-everything)."
       ],
-      "measured": "Measured on {date}. 90% is our design target for the reusable foundation, not a measured result.",
+      "measured": "Measured on {date}. 90% is our design target for the reusable foundation.",
       "linksTitle": "Start from what you have",
       "skills": [
         [
@@ -779,7 +779,7 @@
         "**{tests}** tệp kiểm thử tự động.",
         "**10 phút** từ một tài liệu nghiệp vụ ra một ứng dụng đơn giản với [Clone Everything](https://github.com/{owner}/clone-everything)."
       ],
-      "measured": "Đo ngày {date}. 90% là mục tiêu thiết kế cho phần nền móng dùng lại được, chưa phải kết quả đo.",
+      "measured": "Đo ngày {date}. 90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
       "linksTitle": "Bắt đầu từ thứ bạn đang có",
       "skills": [
         [

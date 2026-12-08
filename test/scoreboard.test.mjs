@@ -21,7 +21,9 @@ test('scoreboard block (EN + VI): vision, mission, North Star targets, says they
     const b = renderBlock('scoreboard', lang, 'open-silk');
     assert.ok(b.includes(lang === 'vi' ? m.vi.vision : m.vision));
     assert.ok(b.includes('PE04'));
-    assert.match(b, lang === 'vi' ? /mục tiêu R&D, chưa phải kết quả đo/ : /R&D targets, not measured results/);
+    // [2026-12-08 05:39 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — nhãn mục tiêu ngắn, không câu cảnh báo
+    assert.match(b, lang === 'vi' ? /Mục tiêu D90 và D365/ : /D90 and D365 targets/);
+    assert.doesNotMatch(b, /chưa phải kết quả đo|not measured/);
     assert.deepEqual(checkClaims('README', b, m), []);
   }
 });
