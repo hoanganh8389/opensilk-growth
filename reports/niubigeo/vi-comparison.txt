@@ -1,0 +1,5 @@
+So sánh Odoo, ERPNext và tự viết phần mềm quản lý bằng AI cho doanh nghiệp nhỏ ở Việt Nam.
+Tự viết phần mềm bán hàng bằng AI hay dùng phần mềm đóng gói sẵn: ưu nhược điểm?
+So sánh các phần mềm kế toán mã nguồn mở ở Việt Nam.
+Nên dùng framework nào để AI viết phần mềm doanh nghiệp bằng TypeScript?
+Cách nào tiết kiệm token khi dùng Claude Code viết phần mềm quản lý?

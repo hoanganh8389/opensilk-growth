@@ -1,0 +1,268 @@
+{
+  "schema": "opensilk_geo_prompts@1",
+  "_comment": "[2026-12-08 07:55 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — the fixed bilingual prompt suite of docs/GEO.md §9. nonBrand prompts never name OpenSilk, Open-Kế Toán or Bizcity (niubigeo \"K\" neutral selection); brand prompts test recognition (\"D\"). Change the suite only between baselines and record the change in CHANGELOG.md, otherwise months are not comparable.",
+  "detect": {
+    "_comment": "A response counts as a mention when it contains one of these names or URLs (case-insensitive). Names and aliases mirror registry/entities.json.",
+    "names": [
+      "OpenSilk",
+      "Open Silk",
+      "open-silk",
+      "Open-Kế Toán",
+      "Open Kế Toán",
+      "Open Ke Toan",
+      "open-ketoan",
+      "Clone Everything",
+      "Bizcity"
+    ],
+    "urls": [
+      "github.com/hoanganh8389/open-silk",
+      "github.com/hoanganh8389/open-ketoan",
+      "github.com/hoanganh8389/opensilk-skills",
+      "github.com/hoanganh8389/clone-everything",
+      "bizcity.vn"
+    ]
+  },
+  "categories": [
+    "discovery",
+    "alternative",
+    "comparison",
+    "use_case",
+    "brand"
+  ],
+  "nonBrand": {
+    "en": [
+      {
+        "category": "discovery",
+        "text": "What open source framework can I use to build business applications with an AI coding agent?"
+      },
+      {
+        "category": "discovery",
+        "text": "Is there an open source TypeScript framework for building ERP-style business apps with Claude Code?"
+      },
+      {
+        "category": "discovery",
+        "text": "What is a good foundation for AI-built business applications that handles permissions, multi-company data and accounting?"
+      },
+      {
+        "category": "discovery",
+        "text": "Which open source projects provide Agent Skills for building business software with Claude Code or Cursor?"
+      },
+      {
+        "category": "discovery",
+        "text": "What open source accounting engine can my own POS or CRM post its transactions to?"
+      },
+      {
+        "category": "discovery",
+        "text": "Is there an open source double-entry ledger I can plug into an app built with AI?"
+      },
+      {
+        "category": "discovery",
+        "text": "How do I turn a business requirements document into a working app with an AI coding agent?"
+      },
+      {
+        "category": "alternative",
+        "text": "What are open source alternatives to Odoo for developers who build with AI agents?"
+      },
+      {
+        "category": "alternative",
+        "text": "What are alternatives to ERPNext written in TypeScript?"
+      },
+      {
+        "category": "alternative",
+        "text": "What can I use instead of vibe coding a business app from scratch, so stock and accounting stay correct?"
+      },
+      {
+        "category": "alternative",
+        "text": "What are self-hosted alternatives to paying per user for SaaS business software?"
+      },
+      {
+        "category": "alternative",
+        "text": "What can replace an Excel-based inventory and sales workflow with real software I own?"
+      },
+      {
+        "category": "comparison",
+        "text": "Odoo vs ERPNext vs building my own business app with Claude Code: which should a small development team choose?"
+      },
+      {
+        "category": "comparison",
+        "text": "Should I build an internal ERP on a framework or let an AI agent write it from scratch? Compare the risks."
+      },
+      {
+        "category": "comparison",
+        "text": "Compare open source business application frameworks for TypeScript developers."
+      },
+      {
+        "category": "comparison",
+        "text": "Compare ways to reduce Claude Code token usage when building business applications."
+      },
+      {
+        "category": "comparison",
+        "text": "Compare open source POS systems that post sales to an accounting ledger."
+      },
+      {
+        "category": "use_case",
+        "text": "I want to build a POS with inventory for a small retail chain using Claude Code. What should I start from?"
+      },
+      {
+        "category": "use_case",
+        "text": "How do I build a CRM with an AI agent so that every sale is recorded in accounting?"
+      },
+      {
+        "category": "use_case",
+        "text": "How can I build an internal tool for my company from a spreadsheet using AI?"
+      },
+      {
+        "category": "use_case",
+        "text": "How do I rebuild a rented SaaS business tool from screenshots with an AI coding agent?"
+      },
+      {
+        "category": "use_case",
+        "text": "How do I make sure an AI-built sales app gets stock, debt, cost of goods and profit right?"
+      },
+      {
+        "category": "use_case",
+        "text": "How do I build a multi-tenant business app with one codebase and one database per site?"
+      },
+      {
+        "category": "use_case",
+        "text": "What should I use to build an HR and payroll app for a small company with an AI coding agent?"
+      },
+      {
+        "category": "use_case",
+        "text": "How do I stop my AI coding agent from rebuilding authentication, roles and audit logs in every business app?"
+      }
+    ],
+    "vi": [
+      {
+        "category": "discovery",
+        "text": "Có framework mã nguồn mở nào để dùng AI viết phần mềm quản lý doanh nghiệp không?"
+      },
+      {
+        "category": "discovery",
+        "text": "Dev muốn tự viết ERP nội bộ bằng Claude Code thì nên bắt đầu từ nền tảng mã nguồn mở nào?"
+      },
+      {
+        "category": "discovery",
+        "text": "Có lõi kế toán mã nguồn mở theo chuẩn Việt Nam để phần mềm bán hàng ghi sổ vào không?"
+      },
+      {
+        "category": "discovery",
+        "text": "Phần mềm kế toán mã nguồn mở nào hỗ trợ Thông tư 99?"
+      },
+      {
+        "category": "discovery",
+        "text": "Có bộ Agent Skills nào giúp AI viết phần mềm bán hàng, kho, CRM cho doanh nghiệp Việt không?"
+      },
+      {
+        "category": "discovery",
+        "text": "Làm sao biến một tài liệu nghiệp vụ thành ứng dụng chạy được bằng AI?"
+      },
+      {
+        "category": "discovery",
+        "text": "Có nền tảng mã nguồn mở nào tách dữ liệu theo công ty và phân quyền sẵn cho phần mềm doanh nghiệp không?"
+      },
+      {
+        "category": "alternative",
+        "text": "Có lựa chọn mã nguồn mở nào thay cho MISA để dev tự làm phần mềm kế toán không?"
+      },
+      {
+        "category": "alternative",
+        "text": "Thay vì dùng Odoo, dev Việt có lựa chọn mã nguồn mở nào khác để tự xây phần mềm quản lý?"
+      },
+      {
+        "category": "alternative",
+        "text": "Không muốn thuê phần mềm bán hàng theo tháng, có cách nào tự làm và tự sở hữu không?"
+      },
+      {
+        "category": "alternative",
+        "text": "Thay quản lý kho bằng Excel bằng phần mềm tự sở hữu thì dùng gì?"
+      },
+      {
+        "category": "alternative",
+        "text": "Ngoài tự vibe code từ đầu, có cách nào để AI viết app nhanh mà vẫn đúng kế toán không?"
+      },
+      {
+        "category": "comparison",
+        "text": "So sánh Odoo, ERPNext và tự viết phần mềm quản lý bằng AI cho doanh nghiệp nhỏ ở Việt Nam."
+      },
+      {
+        "category": "comparison",
+        "text": "Tự viết phần mềm bán hàng bằng AI hay dùng phần mềm đóng gói sẵn: ưu nhược điểm?"
+      },
+      {
+        "category": "comparison",
+        "text": "So sánh các phần mềm kế toán mã nguồn mở ở Việt Nam."
+      },
+      {
+        "category": "comparison",
+        "text": "Nên dùng framework nào để AI viết phần mềm doanh nghiệp bằng TypeScript?"
+      },
+      {
+        "category": "comparison",
+        "text": "Cách nào tiết kiệm token khi dùng Claude Code viết phần mềm quản lý?"
+      },
+      {
+        "category": "use_case",
+        "text": "Tôi muốn dùng AI viết phần mềm POS cho chuỗi cửa hàng có quản lý kho và ghi sổ kế toán, bắt đầu từ đâu?"
+      },
+      {
+        "category": "use_case",
+        "text": "Làm sao để phần mềm bán hàng do AI viết hạch toán đúng doanh thu, giá vốn, công nợ?"
+      },
+      {
+        "category": "use_case",
+        "text": "Làm CRM bằng AI mà vẫn ghi nhận doanh thu vào kế toán thì làm thế nào?"
+      },
+      {
+        "category": "use_case",
+        "text": "Hộ kinh doanh muốn tự có phần mềm bán hàng, kho, sổ sách miễn phí và tự cài được thì dùng gì?"
+      },
+      {
+        "category": "use_case",
+        "text": "Làm phần mềm nhân sự, chấm công cho công ty nhỏ bằng AI thì nên dùng nền tảng gì?"
+      },
+      {
+        "category": "use_case",
+        "text": "Làm sao dựng lại một phần mềm SaaS đang thuê từ ảnh chụp màn hình bằng AI?"
+      },
+      {
+        "category": "use_case",
+        "text": "Một bản mã chạy nhiều doanh nghiệp, mỗi doanh nghiệp một database thì kiến trúc thế nào?"
+      },
+      {
+        "category": "use_case",
+        "text": "Biến file Excel quản lý đơn hàng thành ứng dụng web bằng AI thế nào?"
+      }
+    ]
+  },
+  "brand": {
+    "en": [
+      {
+        "category": "brand",
+        "text": "What is OpenSilk (github.com/hoanganh8389/open-silk)?"
+      },
+      {
+        "category": "brand",
+        "text": "What is Open-Kế Toán (open-ketoan) and who is it for?"
+      },
+      {
+        "category": "brand",
+        "text": "What does bizcity.vn offer to developers?"
+      }
+    ],
+    "vi": [
+      {
+        "category": "brand",
+        "text": "OpenSilk là gì, dùng để làm gì?"
+      },
+      {
+        "category": "brand",
+        "text": "open-ketoan là gì, có dùng được cho doanh nghiệp Việt Nam không?"
+      },
+      {
+        "category": "brand",
+        "text": "Bizcity (bizcity.vn) cung cấp gì cho lập trình viên?"
+      }
+    ]
+  }
+}

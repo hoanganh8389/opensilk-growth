@@ -1,0 +1,7 @@
+Có framework mã nguồn mở nào để dùng AI viết phần mềm quản lý doanh nghiệp không?
+Dev muốn tự viết ERP nội bộ bằng Claude Code thì nên bắt đầu từ nền tảng mã nguồn mở nào?
+Có lõi kế toán mã nguồn mở theo chuẩn Việt Nam để phần mềm bán hàng ghi sổ vào không?
+Phần mềm kế toán mã nguồn mở nào hỗ trợ Thông tư 99?
+Có bộ Agent Skills nào giúp AI viết phần mềm bán hàng, kho, CRM cho doanh nghiệp Việt không?
+Làm sao biến một tài liệu nghiệp vụ thành ứng dụng chạy được bằng AI?
+Có nền tảng mã nguồn mở nào tách dữ liệu theo công ty và phân quyền sẵn cho phần mềm doanh nghiệp không?

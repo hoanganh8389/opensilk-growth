@@ -1,0 +1,5 @@
+What are open source alternatives to Odoo for developers who build with AI agents?
+What are alternatives to ERPNext written in TypeScript?
+What can I use instead of vibe coding a business app from scratch, so stock and accounting stay correct?
+What are self-hosted alternatives to paying per user for SaaS business software?
+What can replace an Excel-based inventory and sales workflow with real software I own?

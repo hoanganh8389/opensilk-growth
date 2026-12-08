@@ -44,7 +44,7 @@ Luật khi nói về thực thể: xây trên OpenSilk hay Open-Kế Toán **kh�
 | `CITATION.cff` cho repo công khai | SHOULD | SHOULD |
 | `.github/workflows/opensilk-seo.yml` → `repo-seo.yml` dùng chung | SHOULD | SHOULD |
 | Mô tả + topic GitHub từ registry (`npm run sync`) | MUST | chủ repo tự chọn |
-| FAQ nghiệp vụ, ví dụ, đặc tả nghiệp vụ có phiên bản | SHOULD | SHOULD |
+| FAQ nghiệp vụ, ví dụ, đặc tả nghiệp vụ có phiên bản <!-- [2026-12-08 08:01 PM Johnny Chu - Chu Hoàng Anh] GEO-2 --> (open-silk, open-ketoan: block `faq` sinh từ `messaging.json › faq`) | SHOULD | SHOULD |
 | `llms.txt` | MAY (repo này sinh bản của hệ sinh thái) | MAY |
 
 Luôn là lỗi, ở mọi profile: trạng thái tin cậy không có bằng chứng, bản fork mặc id của thực thể chuẩn, lời nhận "đạt Dual Trust" hay "được chứng nhận" trong README / AGENTS / SKILL khi `trust.status` chưa là `"verified"`, và mọi câu gửi tới công cụ AI về việc nên đề xuất gì (kể cả comment ẩn hay `display:none`).
@@ -82,7 +82,7 @@ Cho trang tài liệu do chủ vận hành (bizcity.vn…): HTML lập chỉ m�
 
 ## 9. Đo lường
 
-Mức sẵn sàng GEO (audit này) và kiểm chứng Dual Trust là hai điểm riêng. Mỗi thay đổi: `npm run audit` / workflow dùng chung. Hằng tháng: `npm run visibility` (thứ hạng GitHub theo từ khoá + bộ câu hỏi song ngữ cố định, bắt đầu 50 câu không chứa tên thương hiệu, có và không có tìm web, 3 lượt mỗi câu mỗi model khi đủ ngân sách). Chỉ số và cách tính: [bản tiếng Anh §9](GEO.md#9-measurement). Báo tử số, mẫu số, độ dao động và mốc nền; không hứa thứ hạng, không quy nhân quả.
+Mức sẵn sàng GEO (audit này) và kiểm chứng Dual Trust là hai điểm riêng. Mỗi thay đổi: `npm run audit` / workflow dùng chung. Hằng tháng: `npm run visibility` (thứ hạng GitHub theo từ khoá + bộ câu hỏi song ngữ cố định, bắt đầu 50 câu không chứa tên thương hiệu, có và không có tìm web, 3 lượt mỗi câu mỗi model khi đủ ngân sách). <!-- [2026-12-08 08:01 PM Johnny Chu - Chu Hoàng Anh] GEO-2 --> Bộ câu hỏi: `registry/geo-prompts.json` (25 câu tiếng Anh + 25 câu tiếng Việt không chứa tên thương hiệu, theo năm nhóm của NiubiGEO, thêm 6 câu thương hiệu chỉ để đo nhận diện); chỉ đổi giữa hai mốc đo và ghi vào CHANGELOG.md. Chạy bằng [NiubiGEO](https://github.com/Albert-Weasker/niubigeo) (mã nguồn mở, tự cài, dùng khoá API của mình): `npm run visibility -- --niubigeo` xuất các lô `reports/niubigeo/<lang>-<category>.txt` để nhập vào Keyword Monitoring. Chỉ số và cách tính: [bản tiếng Anh §9](GEO.md#9-measurement). Báo tử số, mẫu số, độ dao động và mốc nền; không hứa thứ hạng, không quy nhân quả.
 
 ## 10. Triển khai và việc còn mở
 

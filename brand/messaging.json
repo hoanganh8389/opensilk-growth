@@ -836,5 +836,74 @@
     "vi": {
       "label": "Liên hệ"
     }
+  },
+  "faq": {
+    "_comment": "[2026-12-08 07:55 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — domain FAQ (docs/GEO.md §3 SHOULD). One answer per question people ask AI engines (niubigeo categories: discovery, alternative, comparison, use case). Generated into READMEs by the faq block; facts must match registry/entities.json and capabilities[].status. No ranking or \"best\" claims.",
+    "en": {
+      "title": "Frequently asked questions",
+      "items": [
+        [
+          "What is OpenSilk?",
+          "OpenSilk is the Trust-First AI-Native Business Application Framework: an open source TypeScript foundation on which people and AI agents build business software, with technical and accounting trust built in. It is not limited to ERP."
+        ],
+        [
+          "What can I build with it?",
+          "Any business software: accounting, stores and POS, inventory, CRM, HR, services and internal tools. Sign-in, roles, per-company data separation, master data, documents and sync are already there, so your agent writes only your business logic."
+        ],
+        [
+          "How is it different from Odoo or ERPNext?",
+          "Odoo and ERPNext are complete ERP products written in Python: you install them, then configure and extend them inside their own platform. OpenSilk is a TypeScript foundation you build your own app on, together with an AI agent; you own the code of the app you ship. Accounting lives in a separate engine, Open-Kế Toán, that your app posts to."
+        ],
+        [
+          "Why not just let an AI agent write the whole app from scratch?",
+          "An agent can write a sales or inventory app in an afternoon. The hard part comes after it runs: who may see and change what, whether stock, debt, cost of goods and profit add up, and whether the next upgrade breaks it. OpenSilk ships those foundations ready (Dual Trust: Technical Trust plus Business & Accounting Trust), so the agent spends its tokens on what is unique to your business."
+        ],
+        [
+          "Does it handle Vietnamese accounting?",
+          "Yes, through Open-Kế Toán, an open source Vietnamese accounting engine (TT99): every sale, purchase and stock move posts to a double-entry ledger."
+        ],
+        [
+          "Which AI coding agents work with it?",
+          "Claude Code, Cursor, Codex and Gemini CLI, through the OpenSilk Agent Skills. Clone Everything turns one business document into a working app; Excel to Anything and Screenshot to Anything start from a spreadsheet or from screenshots."
+        ],
+        [
+          "What does it cost, and what is the license?",
+          "The software is free and open source under GPL-2.0-or-later. You can self-host it on your own server or run it on the Bizcity cloud."
+        ]
+      ]
+    },
+    "vi": {
+      "title": "Câu hỏi thường gặp",
+      "items": [
+        [
+          "OpenSilk là gì?",
+          "OpenSilk là framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước (Trust-First): nền móng mã nguồn mở TypeScript để con người và trợ lý AI xây phần mềm nghiệp vụ, có sẵn tin cậy kỹ thuật và kế toán. Không chỉ ERP."
+        ],
+        [
+          "Làm được phần mềm gì?",
+          "Mọi phần mềm nghiệp vụ: kế toán, cửa hàng và POS, kho, CRM, nhân sự, dịch vụ, công cụ nội bộ. Đăng nhập, phân quyền, tách dữ liệu theo công ty, dữ liệu gốc, chứng từ và đồng bộ đã có sẵn, nên AI chỉ viết phần nghiệp vụ riêng của anh em."
+        ],
+        [
+          "Khác gì Odoo hay ERPNext?",
+          "Odoo và ERPNext là sản phẩm ERP hoàn chỉnh viết bằng Python: cài về rồi cấu hình, mở rộng bên trong nền tảng của chúng. OpenSilk là nền móng TypeScript để anh em cùng AI xây ứng dụng của chính mình; mã của ứng dụng là của anh em. Kế toán nằm ở một lõi riêng là Open-Kế Toán, ứng dụng ghi sổ vào đó."
+        ],
+        [
+          "Sao không để AI tự viết cả ứng dụng từ đầu?",
+          "AI viết một app bán hàng hay quản lý kho trong một buổi chiều. Cái khó đến sau khi app chạy: ai được xem, được sửa gì; tồn kho, công nợ, giá vốn, lãi lỗ có khớp không; lần nâng cấp sau có làm hỏng không. OpenSilk có sẵn những nền móng đó (Dual Trust: tin cậy kỹ thuật và tin cậy nghiệp vụ, kế toán), để AI dồn token vào phần nghiệp vụ riêng."
+        ],
+        [
+          "Có làm được kế toán Việt Nam không?",
+          "Có, qua Open-Kế Toán: lõi kế toán Việt Nam mã nguồn mở (TT99), mọi nghiệp vụ bán hàng, mua hàng, xuất nhập kho đều ghi vào sổ kép."
+        ],
+        [
+          "Dùng được với trợ lý AI nào?",
+          "Claude Code, Cursor, Codex và Gemini CLI, qua bộ OpenSilk Agent Skills. Clone Everything biến một tài liệu nghiệp vụ thành ứng dụng chạy được; Excel to Anything và Screenshot to Anything bắt đầu từ file Excel hoặc ảnh chụp màn hình."
+        ],
+        [
+          "Giá bao nhiêu, giấy phép gì?",
+          "Phần mềm miễn phí, mã nguồn mở theo GPL-2.0-or-later. Anh em tự cài trên máy chủ của mình hoặc chạy trên đám mây Bizcity."
+        ]
+      ]
+    }
   }
 }

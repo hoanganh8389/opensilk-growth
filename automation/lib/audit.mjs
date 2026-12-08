@@ -1,6 +1,6 @@
 // The OpenSilk repo standard as code. Each check returns findings:
 // { level: 'error' | 'warn', id, file?, message, fix? }
-import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, langOf } from './core.mjs';
+import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor } from './core.mjs';
 import { checkGeo, GEO_FILE } from './geo.mjs';
 
 const lower = (s) => (s ?? '').toLowerCase();
@@ -92,11 +92,14 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
     if (repo.role === 'kit' && !/```text/.test(en) && !/try this prompt/i.test(en)) push({ level: 'warn', id: 'agent-prompt', file: 'README.md', message: 'no copy-paste prompt for coding agents ("Try this prompt" + ```text block).' });
   }
 
-  for (const p of readmes) {
+  // [2026-12-08 07:55 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — same README files and languages as readme-blocks (registry › readme when declared).
+  for (const target of readmeTargets(repo, (f) => files.includes(f))) {
+    const p = target.file;
+    if (texts[p] == null) texts[p] = await source.read(p);
     // [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — the owner contact is required in every README of the OWNER (registered repos, private ones included); a business repo made by someone else from a kit never carries it.
-    for (const kind of isPrivate ? (registered ? ['contact'] : []) : profile.blocks) {
+    for (const kind of isPrivate ? (registered ? ['contact'] : []) : blocksFor(repo, registry)) {
       const have = readBlock(texts[p], kind);
-      const want = renderBlock(kind, (kind === 'footer' || kind === 'contact') && p === 'README.md' && !readmes.includes('README.vi.md') ? 'both' : langOf(p), name, { registry, messaging });
+      const want = renderBlock(kind, blockLang(kind, target), name, { registry, messaging });
       if (have == null) push({ level: 'error', id: `block-${kind}`, file: p, message: `missing generated "${kind}" block.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
       else if (have.replace(/\r\n/g, '\n') !== want) push({ level: 'error', id: `block-${kind}`, file: p, message: `"${kind}" block is out of date with brand/messaging.json or the registry.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
     }
@@ -111,9 +114,11 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   push(...await checkGeo(source, { registered: Boolean(registered), enforce: repo.community || repo.geo === 'enforce', fork }));
 
   const meta = repo.community ? null : await source.metadata();
-  const haystack = lower([en, meta?.description ?? repo.description].join('\n'));
+  // [2026-12-08 08:01 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — English keywords are looked up in the English README (README.en.md on a Vietnamese-first repo).
+  const enFile = readmeTargets(repo, (f) => files.includes(f)).find((t) => t.lang === 'en')?.file ?? 'README.md';
+  const haystack = lower([texts[enFile] ?? en, meta?.description ?? repo.description].join('\n'));
   for (const c of keywords.clusters.filter((k) => !repo.community && k.targets.includes(name))) {
-    if (!haystack.includes(lower(c.primary))) push({ level: 'warn', id: 'keyword', message: `primary keyword "${c.primary}" (${c.id}) is not in README.md or the description.` });
+    if (!haystack.includes(lower(c.primary))) push({ level: 'warn', id: 'keyword', message: `primary keyword "${c.primary}" (${c.id}) is not in ${enFile} or the description.` });
   }
 
   if (meta) {

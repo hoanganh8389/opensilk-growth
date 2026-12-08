@@ -133,7 +133,31 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
   if (kind === 'scoreboard') return renderScoreboard(vi, messaging);
   if (kind === 'footer') return renderFooter(lang, { owner, messaging, repo: repoName });
   if (kind === 'contact') return renderContact(lang, messaging);
+  if (kind === 'faq') return renderFaq(vi, messaging);
   throw new Error(`Unknown block ${kind}`);
+}
+
+// [2026-12-08 07:55 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — domain FAQ (docs/GEO.md §3): question as a heading, answer as one paragraph, so
+// people, search engines and AI engines can quote one answer at a time. Text lives in brand/messaging.json › faq.
+export function renderFaq(vi, messaging = loadMessaging()) {
+  const t = messaging.faq[vi ? 'vi' : 'en'];
+  return [`## ${t.title}`, '', ...t.items.flatMap(([q, a]) => [`### ${q}`, '', a, ''])].join('\n').replace(/\n+$/, '');
+}
+
+// [2026-12-08 07:55 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — which README files get blocks, in which language. A repo may declare
+// registry › readme (open-ketoan: README.md = vi, README.en.md = en); otherwise README.md = en, README.vi.md = vi.
+// footer / contact render both languages when the repo has only one README.
+export function readmeTargets(repo, has) {
+  const declared = repo?.readme ? Object.entries(repo.readme) : [['README.md', 'en'], ['README.vi.md', 'vi']];
+  const present = declared.filter(([f]) => has(f));
+  return present.map(([file, lang]) => ({ file, lang, single: present.length === 1 }));
+}
+// Profile blocks plus the repo's own extraBlocks (registry › extraBlocks, e.g. faq on open-silk and open-ketoan).
+export function blocksFor(repo, registry = loadRegistry()) {
+  return [...registry.profiles[repo.role].blocks, ...(repo.extraBlocks ?? [])];
+}
+export function blockLang(kind, target) {
+  return (kind === 'footer' || kind === 'contact') && target.single ? 'both' : target.lang;
 }
 
 // [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 — vision + North Star targets + link to the live scoreboard. Built from brand/messaging.json and
@@ -301,6 +325,15 @@ export function applyBlock(text, kind, body) {
     const ci = text.indexOf(marker('contact', 'start'));
     if (ci >= 0) return text.slice(0, ci).replace(/\s*$/, '\n\n') + wrapped + '\n\n' + text.slice(ci);
     return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
+  }
+  // [2026-12-08 07:55 PM Johnny Chu - Chu Hoàng Anh] GEO-2 — faq: before the scoreboard block, else before License, else above the footer / contact.
+  if (kind === 'faq') {
+    let at = lines.findIndex((l) => l.includes(marker('scoreboard', 'start')));
+    if (at < 0) at = lines.findIndex((l) => /^## (License|Giấy phép)/.test(l));
+    if (at < 0) at = lines.findIndex((l) => l.includes(marker('footer', 'start')) || l.includes(marker('contact', 'start')));
+    if (at < 0) return text.replace(/\s*$/, '\n\n') + wrapped + '\n';
+    lines.splice(at, 0, wrapped, '');
+    return lines.join('\n');
   }
   // scoreboard: right before the ecosystem block when present (SCOREBOARD-0.1)
   if (kind === 'scoreboard') {

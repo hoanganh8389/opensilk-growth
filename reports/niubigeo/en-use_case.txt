@@ -1,0 +1,8 @@
+I want to build a POS with inventory for a small retail chain using Claude Code. What should I start from?
+How do I build a CRM with an AI agent so that every sale is recorded in accounting?
+How can I build an internal tool for my company from a spreadsheet using AI?
+How do I rebuild a rented SaaS business tool from screenshots with an AI coding agent?
+How do I make sure an AI-built sales app gets stock, debt, cost of goods and profit right?
+How do I build a multi-tenant business app with one codebase and one database per site?
+What should I use to build an HR and payroll app for a small company with an AI coding agent?
+How do I stop my AI coding agent from rebuilding authentication, roles and audit logs in every business app?
