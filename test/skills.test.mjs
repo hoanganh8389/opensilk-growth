@@ -24,3 +24,12 @@ test('brand and length warnings', () => {
   const long = checkSkill('skills/x/SKILL.md', fm('x', 'OpenSilk ' + 'word '.repeat(130) + 'Use when asked.'));
   assert.ok(long.some((f) => f.id === 'skill-description-long'));
 });
+
+// [2026-12-08 06:08 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — skill tiếng Việt: "Dùng khi" đạt như "Use when"
+test('trigger phrase in English or Vietnamese', () => {
+  const fm = (d) => `---\nname: x\ndescription: ${d}\n---\n`;
+  const vi = checkSkill('skills/x/SKILL.md', fm('Kiểm chứng từ OpenSilk trước khi nộp vào sổ. Dùng khi app sắp nộp chứng từ.'));
+  assert.ok(!vi.some((f) => f.id === 'skill-trigger'));
+  const none = checkSkill('skills/x/SKILL.md', fm('Kiểm chứng từ OpenSilk trước khi nộp vào sổ kế toán của doanh nghiệp.'));
+  assert.ok(none.some((f) => f.id === 'skill-trigger'));
+});
