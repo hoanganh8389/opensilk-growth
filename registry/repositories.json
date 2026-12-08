@@ -407,7 +407,10 @@
       "short": {
         "en": "Core runtime `@bizcity/*`: master data, documents, sync",
         "vi": "Lõi `@bizcity/*`: dữ liệu gốc, chứng từ, đồng bộ"
-      }
+      },
+      "extraBlocks": [
+        "faq"
+      ]
     },
     {
       "name": "open-ketoan",
@@ -432,6 +435,13 @@
       "short": {
         "en": "Accounting engine (Vietnam, double-entry ledger)",
         "vi": "Lõi kế toán (Việt Nam, sổ kép)"
+      },
+      "extraBlocks": [
+        "faq"
+      ],
+      "readme": {
+        "README.md": "vi",
+        "README.en.md": "en"
       }
     },
     {

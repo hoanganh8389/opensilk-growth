@@ -1,0 +1,7 @@
+What open source framework can I use to build business applications with an AI coding agent?
+Is there an open source TypeScript framework for building ERP-style business apps with Claude Code?
+What is a good foundation for AI-built business applications that handles permissions, multi-company data and accounting?
+Which open source projects provide Agent Skills for building business software with Claude Code or Cursor?
+What open source accounting engine can my own POS or CRM post its transactions to?
+Is there an open source double-entry ledger I can plug into an app built with AI?
+How do I turn a business requirements document into a working app with an AI coding agent?

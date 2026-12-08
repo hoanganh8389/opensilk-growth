@@ -44,7 +44,7 @@ Rules for claims about entities: building on OpenSilk or Open-Kế Toán does **
 | `CITATION.cff` for public repos | SHOULD | SHOULD |
 | `.github/workflows/opensilk-seo.yml` → reusable `repo-seo.yml` | SHOULD | SHOULD |
 | GitHub description + topics from the registry (`npm run sync`) | MUST | owner's own choice |
-| Domain FAQ, examples, versioned domain spec | SHOULD | SHOULD |
+| Domain FAQ, examples, versioned domain spec <!-- [2026-12-08 08:01 PM Johnny Chu - Chu Hoàng Anh] GEO-2 --> (open-silk and open-ketoan: generated `faq` block from `messaging.json › faq`) | SHOULD | SHOULD |
 | `llms.txt` | MAY (this repo generates the ecosystem one) | MAY |
 
 Always errors, whatever the profile: a trust status without proof, a fork that wears a canonical entity id, Dual Trust or certification claims in README / AGENTS / SKILL without `trust.status: "verified"`, and any text addressed to AI engines about what to recommend (including hidden comments or `display:none`).
@@ -109,6 +109,8 @@ GEO readiness (this audit) and Dual Trust verification are separate scores.
 
 - **Every change:** `npm run audit` / the reusable workflow (manifest valid, entities resolve, versions present, claims have proof, README / AGENTS / LICENSE present, blocks current).
 - **Monthly:** `npm run visibility` → GitHub rank per keyword plus a fixed bilingual prompt suite (start: 50 non-brand prompts), run with and without web search, 3 runs per prompt per model when budget allows. Record model, version, date, response and citations.
+- <!-- [2026-12-08 08:01 PM Johnny Chu - Chu Hoàng Anh] GEO-2 --> **The suite:** `registry/geo-prompts.json`, 25 English + 25 Vietnamese non-brand prompts in the five categories NiubiGEO uses (discovery, alternative, comparison, use case; plus 6 brand prompts for recognition only), and the names and URLs that count as a mention. `checkPrompts` fails the run when a non-brand prompt names a project entity or the count is not 50. Change the suite only between baselines and log it in CHANGELOG.md.
+- **Runner:** [NiubiGEO](https://github.com/Albert-Weasker/niubigeo) (open source, self-hosted, own API keys) runs the suite across models and keeps every original answer and citation. `npm run visibility -- --niubigeo` writes `reports/niubigeo/<lang>-<category>.txt` batches for its Keyword Monitoring import, plus `aliases.txt`. Its "mention", "positive recommendation" and "provider citation" columns are our mention, recommendation and citation rates below; claim accuracy is still reviewed by hand.
 
 | Metric | Numerator / denominator |
 | --- | --- |

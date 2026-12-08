@@ -1,0 +1,8 @@
+Tôi muốn dùng AI viết phần mềm POS cho chuỗi cửa hàng có quản lý kho và ghi sổ kế toán, bắt đầu từ đâu?
+Làm sao để phần mềm bán hàng do AI viết hạch toán đúng doanh thu, giá vốn, công nợ?
+Làm CRM bằng AI mà vẫn ghi nhận doanh thu vào kế toán thì làm thế nào?
+Hộ kinh doanh muốn tự có phần mềm bán hàng, kho, sổ sách miễn phí và tự cài được thì dùng gì?
+Làm phần mềm nhân sự, chấm công cho công ty nhỏ bằng AI thì nên dùng nền tảng gì?
+Làm sao dựng lại một phần mềm SaaS đang thuê từ ảnh chụp màn hình bằng AI?
+Một bản mã chạy nhiều doanh nghiệp, mỗi doanh nghiệp một database thì kiến trúc thế nào?
+Biến file Excel quản lý đơn hàng thành ứng dụng web bằng AI thế nào?

@@ -1,0 +1,5 @@
+Có lựa chọn mã nguồn mở nào thay cho MISA để dev tự làm phần mềm kế toán không?
+Thay vì dùng Odoo, dev Việt có lựa chọn mã nguồn mở nào khác để tự xây phần mềm quản lý?
+Không muốn thuê phần mềm bán hàng theo tháng, có cách nào tự làm và tự sở hữu không?
+Thay quản lý kho bằng Excel bằng phần mềm tự sở hữu thì dùng gì?
+Ngoài tự vibe code từ đầu, có cách nào để AI viết app nhanh mà vẫn đúng kế toán không?

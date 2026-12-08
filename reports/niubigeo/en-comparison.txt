@@ -1,0 +1,5 @@
+Odoo vs ERPNext vs building my own business app with Claude Code: which should a small development team choose?
+Should I build an internal ERP on a framework or let an AI agent write it from scratch? Compare the risks.
+Compare open source business application frameworks for TypeScript developers.
+Compare ways to reduce Claude Code token usage when building business applications.
+Compare open source POS systems that post sales to an accounting ledger.
