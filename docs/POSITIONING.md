@@ -14,6 +14,8 @@ This is the canonical **marketing and communication direction** for OpenSilk and
 
 A product repo does not invent its own vision or numbers: it links here for the message and to bizcity-platform for the technical rules.
 
+<!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: OpenSilk is the foundation, open-ketoan is where Dual Trust becomes real.
+
 ## Vision, mission, thesis, North Star (owner-confirmed 2026-12-05; vision updated 2026-12-06)
 
 Machine copy: top-level `vision`, `mission`, `thesis`, `northStar`, `maxim` in `brand/messaging.json`. The full agent-centric strategy behind them is in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).

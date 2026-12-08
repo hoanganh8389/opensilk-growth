@@ -143,7 +143,14 @@
       "supporting": [
         "post POS sales to a ledger",
         "double-entry ledger for AI-built apps",
-        "Vietnamese accounting open source"
+        "Vietnamese accounting open source",
+        "phần mềm kế toán mã nguồn mở",
+        "phần mềm kế toán miễn phí tự cài",
+        "phần mềm kế toán Thông tư 99",
+        "sổ sách kế toán hộ kinh doanh bỏ thuế khoán",
+        "phần mềm bán hàng liên thông kế toán",
+        "open source accounting software Vietnam",
+        "append-only ledger for AI agents"
       ],
       "targets": [
         "opensilk-accounting-kit",

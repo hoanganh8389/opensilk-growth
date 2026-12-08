@@ -905,5 +905,67 @@
         ]
       ]
     }
+  },
+  "redThread": {
+    "_comment": "[2026-12-08 08:16 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD — the reason behind the headline; human page docs/RED-THREAD.md (+ .vi.md) with the sourced pain map. OpenSilk = the foundation framework; open-ketoan = where Dual Trust becomes real (owner 2026-12-08). Every claim must match capabilities[].status.",
+    "page": "docs/RED-THREAD.md",
+    "en": {
+      "line": "Every piece of software that sells, buys or moves stock must post to books that are correct by accounting standards, and those books must belong to the business itself.",
+      "short": "Correct books. Your own data.",
+      "roles": {
+        "opensilk": "The foundation framework of every Bizcity repository: it owns no business domain.",
+        "open-ketoan": "Open, self-owned accounting software: correct books, your own data. Where Dual Trust becomes real."
+      },
+      "pillars": [
+        [
+          "Correct books",
+          "Every transaction posts to a double-entry ledger; mistakes are reversed, never deleted; AI only proposes drafts that wait for approval."
+        ],
+        [
+          "Your own data",
+          "Open source, self-hosted, data in your own database; changing provider does not lose your data."
+        ],
+        [
+          "Build fast with AI",
+          "Start with 90% done (target); AI writes only your own business logic."
+        ]
+      ],
+      "test": [
+        "Touches a sourced pain?",
+        "Comes back to correct books or your own data?",
+        "Every capability shipped or marked planned?",
+        "Every number sourced and dated, targets labelled?",
+        "Links open-ketoan and OpenSilk?"
+      ]
+    },
+    "vi": {
+      "line": "Mọi phần mềm bán hàng, mua hàng, xuất nhập kho đều phải ghi vào một bộ sổ đúng chuẩn kế toán, và bộ sổ đó phải thuộc về chính doanh nghiệp.",
+      "short": "Sổ đúng. Dữ liệu của mình.",
+      "roles": {
+        "opensilk": "Framework nền cho mọi repo của Bizcity: không làm chủ nghiệp vụ nào.",
+        "open-ketoan": "Phần mềm kế toán mở, tự chủ: sổ đúng, dữ liệu của mình. Nơi Dual Trust thành sự thật."
+      },
+      "pillars": [
+        [
+          "Sổ đúng",
+          "Mọi nghiệp vụ ghi vào sổ kép; sai thì đảo, không xoá; AI chỉ đề xuất nháp, chờ người duyệt."
+        ],
+        [
+          "Dữ liệu của mình",
+          "Mã nguồn mở, tự cài, dữ liệu trong CSDL của chính doanh nghiệp; đổi nhà cung cấp không mất dữ liệu."
+        ],
+        [
+          "Xây nhanh với AI",
+          "Bắt đầu với 90% đã hoàn tất (mục tiêu); AI chỉ viết phần nghiệp vụ riêng."
+        ]
+      ],
+      "test": [
+        "Chạm một nỗi đau có nguồn?",
+        "Quay về sổ đúng hoặc dữ liệu của mình?",
+        "Năng lực nhắc tới đã có, hoặc ghi rõ dự kiến?",
+        "Con số có nguồn, ngày; mục tiêu ghi \"mục tiêu\"?",
+        "Có liên kết open-ketoan và OpenSilk?"
+      ]
+    }
   }
 }
