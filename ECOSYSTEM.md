@@ -44,7 +44,7 @@
 | Screenshot to app / Từ ảnh chụp ra ứng dụng | Screenshot to app | screenshot-to-anything |
 | Agent-centric business software / Phần mềm doanh nghiệp lấy agent làm trung tâm | AI-built business applications | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, opensilk-growth, open-silk, open-ketoan, open-cake, open-kiot, vibe-to-production, screenshot-to-anything |
 
-_The 90% figure is a design target, not a measured result. Actual results depend on scope and implementation._
+_90% is our design target for the reusable foundation._
 
 ---
 
@@ -62,4 +62,4 @@ One Business Document. One App. 10 Minutes.
 
 **[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
 
-<sub>The 90% figure is a design target, not a measured result.</sub>
+<sub>90% is our design target for the reusable foundation.</sub>
