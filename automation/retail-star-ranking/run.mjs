@@ -5,11 +5,12 @@
 //   node automation/retail-star-ranking/run.mjs                 print the snapshot (no files written)
 //   node automation/retail-star-ranking/run.mjs --write         write reports/retail-star-ranking/snapshot-<date>.json + README.md (owner approval first: it is public)
 //   node automation/retail-star-ranking/run.mjs --discover      list repos found by the cohort's discovery queries that are not in the cohort yet
-// A snapshot is a DRAFT unless the cohort is reviewed and coverage is complete; a draft never changes retailLeadership status.
+// A snapshot is a DRAFT while the cohort is not reviewed or any repo needs review; a draft never changes retailLeadership status.
+//   node automation/retail-star-ranking/run.mjs --check         offline: the published rank in messaging matches its snapshot and is not stale
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { parseArgs, ROOT } from '../lib/core.mjs';
+import { parseArgs, ROOT, loadMessaging } from '../lib/core.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 export const loadCohort = (root = ROOT) => JSON.parse(readFileSync(join(root, 'registry', 'retail-star-cohort.json'), 'utf8'));
@@ -37,7 +38,41 @@ export function rank(cohort, starsOf) {
   return { methodologyVersion: cohort.methodologyVersion, coverage: cohort.coverage, draft, pending, ranked: rows.filter((r) => r.rank).length, rows };
 }
 
+// [2026-12-09 11:55 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-RANK — a published rank must match its snapshot and stay fresh.
+// Pure: state = retailLeadership.differentiators.githubSectorStarsRank, snapshot = parsed snapshot JSON (or null). Exported for tests.
+export const WARN_DAYS = 15;
+export function checkPublished(state, snapshot, today = new Date()) {
+  const errors = [], warnings = [];
+  if (state?.status !== 'verified') return { errors, warnings };
+  if (!state.evidenceRef || !state.snapshotDate) errors.push('verified needs evidenceRef and snapshotDate');
+  if (!snapshot) { errors.push(`snapshot ${state.evidenceRef ?? '(none)'} is missing`); return { errors, warnings }; }
+  if (snapshot.draft) errors.push('the cited snapshot is a draft: a draft is never a ranking');
+  if (snapshot.snapshotAt?.slice(0, 10) !== state.snapshotDate) errors.push(`snapshotDate ${state.snapshotDate} ≠ snapshot ${snapshot.snapshotAt?.slice(0, 10)}`);
+  const row = snapshot.rows?.find((r) => r.owner === state.owner);
+  if (!row) errors.push(`owner ${state.owner} not in the snapshot`);
+  else {
+    const r = state.result ?? {};
+    if (r.rank !== row.rank || r.stars !== row.total) errors.push(`messaging says rank ${r.rank} / ${r.stars} stars, snapshot says rank ${row.rank} / ${row.total}`);
+    if (r.owners !== snapshot.ranked) errors.push(`messaging says ${r.owners} ranked owners, snapshot says ${snapshot.ranked}`);
+    if (state.topGroupSize && row.rank > state.topGroupSize) errors.push(`rank ${row.rank} is outside the top ${state.topGroupSize}: the pillar headline no longer holds; tell the owner`);
+  }
+  const left = (state.maxAgeDays ?? 90) - Math.floor((today - new Date(state.snapshotDate)) / 86400000);
+  if (left < 0) errors.push(`snapshot ${state.snapshotDate} is ${-left} days past maxAgeDays: run npm run retail:ranking -- --write and update githubSectorStarsRank`);
+  else if (left <= WARN_DAYS) warnings.push(`snapshot ${state.snapshotDate} expires in ${left} days: refresh it`);
+  return { errors, warnings };
+}
+
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '/').split('/').slice(-2).join('/'))) {
+  if (args.check) {
+    const state = loadMessaging().retailLeadership?.differentiators?.githubSectorStarsRank;
+    let snap = null;
+    try { snap = state?.evidenceRef ? JSON.parse(readFileSync(join(ROOT, state.evidenceRef), 'utf8')) : null; } catch { snap = null; }
+    const { errors, warnings } = checkPublished(state, snap);
+    for (const w of warnings) console.warn(`WARN  ${w}`);
+    for (const e of errors) console.error(`ERROR ${e}`);
+    console.log(errors.length ? `retail star ranking: ${errors.length} error(s)` : `retail star ranking: ok (${state?.status ?? 'none'})`);
+    process.exit(errors.length ? 1 : 0);
+  }
   const cohort = loadCohort();
   if (args.discover) {
     const known = new Set(cohort.owners.flatMap((o) => o.repos.map((r) => `${o.owner}/${r.repo}`.toLowerCase())));

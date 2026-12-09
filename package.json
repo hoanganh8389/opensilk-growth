@@ -21,7 +21,8 @@
     "retail:ranking": "node automation/retail-star-ranking/run.mjs",
     "retail:license": "node automation/license-scope/run.mjs",
     "retail:scoreboard": "node automation/retail-scoreboard/run.mjs",
-    "retail:scoreboard:check": "node automation/retail-scoreboard/run.mjs --check"
+    "retail:scoreboard:check": "node automation/retail-scoreboard/run.mjs --check",
+    "retail:ranking:check": "node automation/retail-star-ranking/run.mjs --check"
   },
   "engines": {
     "node": ">=22.12"
