@@ -112,10 +112,10 @@ Thực thể (`registry/entities.json`, PR B): `johnny-chu` (Johnny Chu (Chu Ho�
 
 | Bước | Nội dung | Trạng thái |
 | --- | --- | --- |
-| PR A — bộ nhớ | `retailLeadership`, trang này, liên kết POSITIONING / STRATEGY / RED-THREAD, luật AGENTS, test | PR #38 |
-| PR B — thực thể, SEO / GEO | Thực thể `bizcity-open`, `johnny-chu`; năm cụm từ khoá bán lẻ gắn theo vai trò repo; bộ prompt GEO bán lẻ v1 (`registry/geo-prompts.json › suites.retail`, batch riêng, 50 prompt lõi giữ nguyên); topic bán lẻ cho open-ketoan, open-kiot, kit kế toán; mẫu profile; skill | PR #39 |
-| PR C — bằng chứng và cổng tuyên bố | Loại tuyên bố trong `claimsPolicy.retail`, kiểm từng dòng (`automation/lib/retail-claims.mjs`) với fixture AT04–AT18; cohort và công cụ xếp hạng star; danh mục case; báo cáo giấy phép; [Bảng chỉ số Retail Leadership](../reports/retail-scoreboard.vi.md) RL01–RL13 (chưa đo ≠ 0); định vị chuyên gia (`retailLeadership.expert`) | PR #40 |
-| PR D — nội dung và triển khai | [Kế hoạch nội dung 12 tuần](../content/retail/CONTENT-PLAN.vi.md), [mẫu case study](../content/retail/CASE-STUDY-TEMPLATE.vi.md), [checklist pilot](../content/retail/PILOT-CHECKLIST.vi.md), [trang bán lẻ và hồ sơ chuyên gia](../content/retail/LANDING-AND-PROFILE.vi.md) (bản nháp; đăng cần chủ duyệt); từ khoá bán lẻ trong README của open-ketoan, open-kiot, kit kế toán (PR riêng từng repo) | Thay đổi này <!-- [2026-12-10 12:30 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-D --> |
+| PR A — bộ nhớ | `retailLeadership`, trang này, liên kết POSITIONING / STRATEGY / RED-THREAD, luật AGENTS, test | Đã merge #38 |
+| PR B — thực thể, SEO / GEO | Thực thể `bizcity-open`, `johnny-chu`; năm cụm từ khoá bán lẻ gắn theo vai trò repo; bộ prompt GEO bán lẻ v1 (`registry/geo-prompts.json › suites.retail`, batch riêng, 50 prompt lõi giữ nguyên); topic bán lẻ cho open-ketoan, open-kiot, kit kế toán; mẫu profile; skill | Đã merge #39 |
+| PR C — bằng chứng và cổng tuyên bố | Loại tuyên bố trong `claimsPolicy.retail`, kiểm từng dòng (`automation/lib/retail-claims.mjs`) với fixture AT04–AT18; cohort và công cụ xếp hạng star; danh mục case; báo cáo giấy phép; [Bảng chỉ số Retail Leadership](../reports/retail-scoreboard.vi.md) RL01–RL13 (chưa đo ≠ 0); định vị chuyên gia (`retailLeadership.expert`) | Đã merge #40 |
+| PR D — nội dung và triển khai | [Kế hoạch nội dung 12 tuần](../content/retail/CONTENT-PLAN.vi.md), [mẫu case study](../content/retail/CASE-STUDY-TEMPLATE.vi.md), [checklist pilot](../content/retail/PILOT-CHECKLIST.vi.md), [trang bán lẻ và hồ sơ chuyên gia](../content/retail/LANDING-AND-PROFILE.vi.md) (bản nháp; đăng cần chủ duyệt); từ khoá bán lẻ trong README của open-ketoan, open-kiot, kit kế toán (PR riêng từng repo) | Đã merge #41; README: open-kiot #20, opensilk-accounting-kit #16, open-ketoan #1193 <!-- [2026-12-10 12:55 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> |
 
 ## 10. Luật cho agent
 
