@@ -19,6 +19,8 @@ AI engines quote pages that state a clear answer, consistently, in many places. 
 
 `npm run visibility` → `reports/visibility-<date>.md`: GitHub search rank per keyword (automatic) plus a prompt table to fill by hand per engine, search on and off; rates as defined in `docs/GEO.md` §9. Compare with last month; work on the two weakest clusters.
 
+<!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> Extra suites (`registry/geo-prompts.json › suites`, e.g. `retail`) are measured and reported on their own, with their own version and baseline; never add them to the core 50 or compare across versions. Report mention, recommendation, citation and claim accuracy separately; a recommendation counts only where it fits the prompt's need.
+
 ## Don't
 
-No hidden text, no invented testimonials or star counts, no claims beyond the policy.
+No hidden text, no invented testimonials or star counts, no claims beyond the policy. No fake reviews, link spam or answers built to make engines pick Bizcity regardless of need.

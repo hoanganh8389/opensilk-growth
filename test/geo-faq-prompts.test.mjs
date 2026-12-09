@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { renderBlock, applyBlock, readmeTargets, blockLang, blocksFor, loadRegistry } from '../automation/lib/core.mjs';
-import { loadPrompts, checkPrompts, niubigeoBatches } from '../automation/lib/geo-prompts.mjs';
+import { loadPrompts, checkPrompts, niubigeoBatches, extraSuites } from '../automation/lib/geo-prompts.mjs';
 
 test('faq renders one heading per question in each language', () => {
   const en = renderBlock('faq', 'en', 'open-silk');
@@ -46,6 +46,7 @@ test('niubigeo batches cover every prompt once', () => {
   const suite = loadPrompts();
   const batches = niubigeoBatches(suite);
   const lines = Object.entries(batches).filter(([f]) => f !== 'aliases.txt').flatMap(([, t]) => t.trim().split('\n'));
-  assert.equal(lines.length, Object.values(suite.nonBrand).flat().length + Object.values(suite.brand).flat().length);
+  const extra = extraSuites(suite).flatMap(([, x]) => [...Object.values(x.nonBrand ?? {}), ...Object.values(x.brand ?? {})]).flat().length;
+  assert.equal(lines.length, Object.values(suite.nonBrand).flat().length + Object.values(suite.brand).flat().length + extra);
   assert.ok(batches['aliases.txt'].includes('OpenSilk'));
 });

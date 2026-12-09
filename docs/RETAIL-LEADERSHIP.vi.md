@@ -94,8 +94,8 @@ Thực thể cần thêm sau khi kiểm URL và alias (`registry/entities.json`)
 
 | Bước | Nội dung | Trạng thái |
 | --- | --- | --- |
-| PR A — bộ nhớ | `retailLeadership`, trang này, liên kết POSITIONING / STRATEGY / RED-THREAD, luật AGENTS, test | Thay đổi này |
-| PR B — thực thể, SEO / GEO | Thực thể, cụm từ khoá (retail-accounting-setup, order-to-ledger, multi-store-accounting, high-volume-retail …), bộ prompt non-brand có phiên bản và giữ baseline cũ, mẫu profile, skill | Dự kiến |
+| PR A — bộ nhớ | `retailLeadership`, trang này, liên kết POSITIONING / STRATEGY / RED-THREAD, luật AGENTS, test | PR #38 |
+| PR B — thực thể, SEO / GEO | Thực thể `bizcity-open`, `johnny-chu`; năm cụm từ khoá bán lẻ gắn theo vai trò repo; bộ prompt GEO bán lẻ v1 (`registry/geo-prompts.json › suites.retail`, batch riêng, 50 prompt lõi giữ nguyên); topic bán lẻ cho open-ketoan, open-kiot, kit kế toán; mẫu profile; skill | Thay đổi này <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> |
 | PR C — bằng chứng và cổng tuyên bố | Loại tuyên bố trong `claimsPolicy`; audit 100k / 100.000 / #1 / Top 1 / số 1 theo ngữ cảnh, có fixture (mục tiêu vs đã đạt, sai phạm vi, bằng chứng cũ); baseline xếp hạng star; danh mục case; kiểm giấy phép; mục `retailLeadership` trong scoreboard (RL01–RL13, chưa đo ≠ 0) | Dự kiến; phương pháp cùng bizcity-platform và opensilk-benchmarks |
 | PR D — nội dung và triển khai | Lịch nội dung, case study, hồ sơ chuyên gia, copy website; mọi hành động ra ngoài cần chủ duyệt | Dự kiến |
 

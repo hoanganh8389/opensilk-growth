@@ -214,11 +214,15 @@
         "ledger",
         "double-entry",
         "pos",
-        "erp"
+        "erp",
+        "retail-accounting",
+        "order-to-ledger"
       ],
       "keywords": [
         "accounting",
-        "retail"
+        "retail",
+        "retail-accounting-automation",
+        "order-to-ledger"
       ],
       "manage": {
         "description": true,
@@ -369,7 +373,9 @@
       ],
       "keywords": [
         "token-saving",
-        "skills"
+        "skills",
+        "retail-accounting-setup",
+        "high-volume-retail"
       ],
       "manage": {
         "description": true,
@@ -423,10 +429,15 @@
         "vietnam",
         "erp",
         "ledger",
-        "typescript"
+        "typescript",
+        "retail-accounting",
+        "order-to-ledger"
       ],
       "keywords": [
-        "accounting"
+        "accounting",
+        "retail-accounting-automation",
+        "order-to-ledger",
+        "open-retail-accounting-vn"
       ],
       "manage": {
         "description": false,
@@ -479,10 +490,13 @@
         "point-of-sale",
         "retail",
         "multi-store",
-        "typescript"
+        "typescript",
+        "order-to-ledger"
       ],
       "keywords": [
-        "retail"
+        "retail",
+        "order-to-ledger",
+        "open-retail-accounting-vn"
       ],
       "manage": {
         "description": false,

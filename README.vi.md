@@ -41,6 +41,7 @@ Mục tiêu thời gian tới bản chạy được theo từng loại phần m�
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
 | [`docs/POSITIONING.vi.md`](docs/POSITIONING.vi.md) | Tầm nhìn, sứ mệnh, North Star, giá trị, con số được công bố (mục tiêu) và dự án nổi bật |
+| [`docs/RETAIL-LEADERSHIP.vi.md`](docs/RETAIL-LEADERSHIP.vi.md) <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> | Dẫn đầu bán lẻ: setup hệ thống kế toán chuỗi bán lẻ Việt Nam, kế toán bán lẻ quy mô lớn (100.000 đơn/ngày là mục tiêu), và bằng chứng mỗi tuyên bố cần |
 | [`docs/STRATEGY.vi.md`](docs/STRATEGY.vi.md) | Định vị, phễu, bản đồ từ khoá, kế hoạch 90 ngày, chỉ số |
 | [`docs/GEO.vi.md`](docs/GEO.vi.md) | Chuẩn GEO: mỗi repo, bản fork và repo nghiệp vụ công bố gì (`docs/geo.json`), trạng thái tin cậy trung thực, cách lan toả |
 | [`docs/DISTRIBUTION.vi.md`](docs/DISTRIBUTION.vi.md) | Cẩm nang để developer dùng skill: luật ép bằng máy, checklist phát hành, kênh phân phối |

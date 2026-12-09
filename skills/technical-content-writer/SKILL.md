@@ -31,3 +31,4 @@ Source of truth for wording: `brand/messaging.json` (EN + `vi`); vision, mission
 - One keyword cluster per piece (`registry/keywords.json`); its primary phrase in the title or first paragraph.
 - Vietnamese edition: natural developer Vietnamese (kế toán, chứng từ, danh mục, kho), not machine translation.
 - Accountant-facing text uses accounting terms, never internal jargon.
+- <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> **Retail pieces** (chain owners, CFOs, chief accountants, operations): read `brand/messaging.json › retailLeadership` and `docs/RETAIL-LEADERSHIP.md`. Speak in business results and control, not jargon. Use each pillar's `publicForm` until its evidence exists; "100,000 orders per day" is always a target; "0 VND" covers license fees only; never name a client, sector rank or figure without a reviewed case file. Non-retail pieces do not carry the retail line.

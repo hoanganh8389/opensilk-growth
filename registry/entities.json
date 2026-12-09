@@ -6,13 +6,41 @@
       "id": "bizcity",
       "kind": "organization",
       "name": "Bizcity",
-      "aliases": [
-        "Bizcity Open"
-      ],
+      "aliases": [],
       "url": "https://bizcity.vn",
       "description": {
-        "en": "Bizcity builds OpenSilk and Open-Kế Toán and publishes them as open source so businesses can build and own their software with AI.",
-        "vi": "Bizcity xây dựng OpenSilk và Open-Kế Toán, phát hành mã nguồn mở để doanh nghiệp tự xây và làm chủ phần mềm của mình bằng AI."
+        "en": "Bizcity consults on, designs, sets up and integrates business systems, and builds OpenSilk and Open-Kế Toán, published as open source so businesses can build and own their software with AI.",
+        "vi": "Bizcity tư vấn, thiết kế, setup và tích hợp hệ thống doanh nghiệp; xây dựng OpenSilk và Open-Kế Toán, phát hành mã nguồn mở để doanh nghiệp tự xây và làm chủ phần mềm của mình bằng AI."
+      }
+    },
+    {
+      "id": "bizcity-open",
+      "kind": "ecosystem",
+      "name": "Bizcity Open",
+      "aliases": [
+        "Bizcity Open",
+        "Bizcity Open ecosystem"
+      ],
+      "url": "https://github.com/hoanganh8389/opensilk-growth/blob/main/ECOSYSTEM.md",
+      "description": {
+        "en": "The open-source ecosystem Bizcity publishes: OpenSilk (framework), Open-Kế Toán (accounting), CRM, POS, kits and Agent Skills. Its first sector is retail-chain accounting and automation in Vietnam, with 100,000 orders per day as a scale target, not a measured result.",
+        "vi": "Hệ sinh thái mã nguồn mở do Bizcity phát hành: OpenSilk (framework), Open-Kế Toán (kế toán), CRM, POS, kit và Agent Skills. Ngành đầu tiên là kế toán và tự động hóa chuỗi bán lẻ tại Việt Nam, với 100.000 đơn/ngày là mục tiêu quy mô, chưa phải kết quả đo."
+      }
+    },
+    {
+      "id": "johnny-chu",
+      "kind": "person",
+      "name": "Johnny Chu (Chu Hoàng Anh)",
+      "aliases": [
+        "Johnny Chu",
+        "Chu Hoàng Anh",
+        "Chu Hoang Anh",
+        "hoanganh8389"
+      ],
+      "url": "https://github.com/hoanganh8389",
+      "description": {
+        "en": "Founder of Bizcity and maintainer of OpenSilk and Open-Kế Toán; retail accounting system setup expert, working on setup method, data standardization and order-to-ledger automation for retail chains.",
+        "vi": "Người sáng lập Bizcity, duy trì OpenSilk và Open-Kế Toán; chuyên gia setup hệ thống kế toán bán lẻ, tập trung vào phương pháp setup, chuẩn hóa dữ liệu và tự động hóa từ đơn hàng đến sổ cái cho chuỗi bán lẻ."
       }
     },
     {

@@ -68,3 +68,40 @@ test('agents load the strategic memory', () => {
   assert.ok(agents.includes('retailLeadership') && agents.includes('docs/RETAIL-LEADERSHIP.md'));
   assert.match(read('CLAUDE.md'), /@AGENTS\.md/);
 });
+
+// [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B — entities, keywords and the retail GEO suite (PR B).
+test('entities: Bizcity Open and Johnny Chu are their own entities, Bizcity is not doubled', async () => {
+  const { loadEntities, entityIndex } = await import('../automation/lib/geo.mjs');
+  const idx = entityIndex(loadEntities());
+  assert.equal(idx.get('bizcity open').id, 'bizcity-open');
+  assert.equal(idx.get('bizcity').id, 'bizcity');
+  assert.equal(idx.get('chu hoàng anh').id, 'johnny-chu');
+  // Entity descriptions say what is shipped; a scale figure is labelled as a target.
+  for (const e of loadEntities().entities) {
+    if (/100[.,]000/.test(e.description.en)) assert.match(e.description.en, /target/i, e.id);
+    if (/100[.,]000/.test(e.description.vi)) assert.match(e.description.vi, /mục tiêu/i, e.id);
+  }
+});
+
+test('retail keyword clusters target repos by role, never the general framework', async () => {
+  const { loadKeywords } = await import('../automation/lib/core.mjs');
+  const retail = loadKeywords().clusters.filter((c) => ['retail-accounting-setup', 'retail-accounting-automation', 'order-to-ledger', 'high-volume-retail', 'open-retail-accounting-vn'].includes(c.id));
+  assert.equal(retail.length, 5);
+  for (const c of retail) for (const t of ['open-silk', 'opensilk-skills', 'open-cake', 'opensilk-crm-kit']) assert.ok(!c.targets.includes(t), `${c.id} must not target ${t}`);
+  for (const c of retail) for (const p of [c.primary, ...c.supporting]) if (/100[.,]000/.test(p)) assert.match(p, /target|mục tiêu/i, p);
+});
+
+test('retail GEO suite: versioned, separate from the core 50, non-brand stays non-brand', async () => {
+  const { loadPrompts, checkPrompts, extraSuites } = await import('../automation/lib/geo-prompts.mjs');
+  const suite = loadPrompts();
+  assert.deepEqual(checkPrompts(suite), []);
+  const retail = Object.fromEntries(extraSuites(suite)).retail;
+  assert.ok(retail && retail.version >= 1 && retail.since);
+  assert.equal(retail.nonBrand.en.length, retail.nonBrand.vi.length, 'EN and VI carry the same number of prompts');
+  const branded = structuredClone(suite);
+  branded.suites.retail.nonBrand.vi[0] = { category: 'discovery', text: 'Bizcity Open có tốt không?' };
+  assert.ok(checkPrompts(branded).some((p) => p.includes('names a project entity')));
+  const unversioned = structuredClone(suite);
+  delete unversioned.suites.retail.version;
+  assert.ok(checkPrompts(unversioned).some((p) => p.includes('version')));
+});

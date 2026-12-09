@@ -6,18 +6,30 @@ import { ROOT } from './core.mjs';
 
 export const loadPrompts = (root = ROOT) => JSON.parse(readFileSync(join(root, 'registry', 'geo-prompts.json'), 'utf8'));
 
+// [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B — extra suites (suite.suites.<name>) are measured next to the core 50
+// with their own version and start date, so adding one never breaks the core baseline.
+export const extraSuites = (suite) => Object.entries(suite.suites ?? {}).filter(([k]) => !k.startsWith('_'));
+
 // Every suite rule that makes months comparable. Returns a list of problems (empty = ok).
 export function checkPrompts(suite) {
   const problems = [];
   const names = [...suite.detect.names, ...suite.detect.urls].map((s) => s.toLowerCase());
   const seen = new Set();
-  for (const [group, langs] of [['nonBrand', suite.nonBrand], ['brand', suite.brand]]) {
+  const groups = [['nonBrand', suite.nonBrand], ['brand', suite.brand]];
+  for (const [name, x] of extraSuites(suite)) {
+    if (!Number.isInteger(x.version) || x.version < 1) problems.push(`suites.${name} needs an integer version`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(x.since ?? '')) problems.push(`suites.${name} needs since (YYYY-MM-DD)`);
+    if (!Object.values(x.nonBrand ?? {}).flat().length) problems.push(`suites.${name} has no nonBrand prompts`);
+    groups.push([`suites.${name}.nonBrand`, x.nonBrand ?? {}], [`suites.${name}.brand`, x.brand ?? {}]);
+  }
+  for (const [group, langs] of groups) {
+    const nonBrand = group.endsWith('nonBrand');
     for (const [lang, list] of Object.entries(langs)) {
       for (const p of list) {
         const where = `${group}.${lang}: "${p.text.slice(0, 60)}"`;
         if (!suite.categories.includes(p.category)) problems.push(`${where} has unknown category ${p.category}`);
-        if (group === 'nonBrand' && p.category === 'brand') problems.push(`${where} is a brand prompt inside nonBrand`);
-        if (group === 'nonBrand' && names.some((n) => p.text.toLowerCase().includes(n))) problems.push(`${where} names a project entity`);
+        if (nonBrand && p.category === 'brand') problems.push(`${where} is a brand prompt inside nonBrand`);
+        if (nonBrand && names.some((n) => p.text.toLowerCase().includes(n))) problems.push(`${where} names a project entity`);
         const key = p.text.trim().toLowerCase();
         if (seen.has(key)) problems.push(`${where} is a duplicate`);
         seen.add(key);
@@ -37,6 +49,17 @@ export function niubigeoBatches(suite) {
       for (const p of list) {
         const file = `${lang}-${p.category}.txt`;
         out[file] = (out[file] ?? '') + p.text + '\n';
+      }
+    }
+  }
+  // Extra suites go to their own files (<suite>-<lang>-<category>.txt) so each keeps its own baseline in NiubiGEO.
+  for (const [name, x] of extraSuites(suite)) {
+    for (const langs of [x.nonBrand ?? {}, x.brand ?? {}]) {
+      for (const [lang, list] of Object.entries(langs)) {
+        for (const p of list) {
+          const file = `${name}-${lang}-${p.category}.txt`;
+          out[file] = (out[file] ?? '') + p.text + '\n';
+        }
       }
     }
   }

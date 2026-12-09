@@ -19,3 +19,5 @@ The only source of numbers is `opensilk-benchmarks`. Its `METHODOLOGY.md` define
 1. Quote the **median** with task, model and link, e.g. "On task `crm-contacts`, median tokens were 71% lower (N=5, <model>) — [run](…)". Never generalize one task to "90% for every app".
 2. Until a task supports it, keep the 90% wording as a target. If results contradict the target, say so in BENCHMARKS.md.
 3. If the claims policy changes, edit `brand/messaging.json` `claimsPolicy`, regenerate README blocks in every repo (`npm run blocks -- --repo <name> --dir <path> --write`) and re-run the audit.
+
+<!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> **Throughput (100,000 orders per day) is a different profile.** The token A/B gate above does not apply. Follow `docs/RETAIL-LEADERSHIP.md` §4: a defined 24-hour window, valid unique orders, failures reported, correctness and reconciliation checked, tier T1–T4 stated, owner approval. A component (T1) result never becomes "the system does 100k". Thresholds come from bizcity-platform and the owner before anything is published as met.

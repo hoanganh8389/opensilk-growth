@@ -1,0 +1,2 @@
+Làm sao setup hệ thống kế toán cho chuỗi 500 cửa hàng, tự động hạch toán từ POS?
+Cần kiến trúc gì để xử lý 100.000 đơn hàng/ngày mà vẫn đối soát được tồn kho, công nợ?
