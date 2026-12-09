@@ -8,8 +8,11 @@ import { checkRetailScoreboard, loadRetailScoreboard } from '../automation/retai
 import { rank, loadCohort } from '../automation/retail-star-ranking/run.mjs';
 
 const m = loadMessaging();
-const ids = (text, opts = {}) => checkRetailClaims('x.md', text, { retail: m.retailLeadership, cases: [], prohibition: /không được nói|never say/i, ...opts }).map((f) => f.id);
-const state = (patch) => structuredClone({ ...m.retailLeadership, ...patch });
+// The unverified path is tested on a pinned owner_reported state; the live (verified) state has its own test below.
+const pre = structuredClone(m.retailLeadership);
+pre.differentiators.githubSectorStarsRank = { ...pre.differentiators.githubSectorStarsRank, status: 'owner_reported', snapshotDate: null, evidenceRef: null };
+const ids = (text, opts = {}) => checkRetailClaims('x.md', text, { retail: pre, cases: [], prohibition: /không được nói|never say/i, ...opts }).map((f) => f.id);
+const state = (patch) => structuredClone({ ...pre, ...patch });
 
 test('AT04 / AT05: 100k as achieved fails, as a target passes; a qualifier elsewhere does not cover it', () => {
   assert.ok(ids('Bizcity Open đã xử lý 100.000 đơn/ngày.').includes('claims-throughput'));
@@ -100,7 +103,10 @@ test('AT15: one rule set for every owner; only eligible repos count; pending rev
   assert.equal(r.draft, false);
   cohort.owners[1].repos.push({ repo: 'maybe', eligible: 'needs_review' });
   assert.equal(rank(cohort, (o, x) => stars[`${o}/${x}`] ?? 0).draft, true);
-  assert.equal(rank(loadCohort(), () => 0).draft, true, 'the current cohort is a draft until reviewed');
+  const live = loadCohort();
+  assert.equal(live.reviewed, true);
+  assert.equal(rank(live, () => 0).draft, false, 'the published cohort has nothing pending');
+  assert.ok(live.owners.every((o) => o.repos.every((r) => typeof r.eligible === 'boolean')), 'no needs_review left');
 });
 
 // [2026-12-09 11:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP — owner 2026-12-09: "Top 1 Việt Nam" → "Top đầu Việt Nam". The top group is still a scoped star claim.
@@ -124,4 +130,21 @@ test('the claim change is recorded and no pillar still says #1', () => {
 
 test('a zero-priced line in a data model is not a price claim', () => {
   assert.deepEqual(ids('open-kiot P1: `kiot_sale`, `kiot_sale_line` (chụp giá / thuế / ĐVT; SL quy đổi = SL × tỉ lệ; quà 0 đồng), `kiot_sale_payment`, `kiot_stock_move` (có dấu, không trùng theo chứng từ + dòng + lý do)'), []);
+});
+
+// [2026-12-09 11:40 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-RANK — the published (verified, surveyed-set) rank.
+test('published star rank: link, "surveyed set" and a fresh snapshot on the same line', () => {
+  const live = m.retailLeadership.differentiators.githubSectorStarsRank;
+  assert.equal(live.status, 'verified');
+  assert.equal(live.coverage, 'surveyed-set');
+  assert.ok(live.evidenceRef.startsWith('reports/retail-star-ranking/'));
+  assert.ok(live.result.rank <= live.topGroupSize, 'top đầu = within the top group');
+  const opts = { retail: m.retailLeadership, today: new Date(live.snapshotDate) };
+  const on = (t) => checkRetailClaims('x.md', t, opts).map((f) => f.id);
+  assert.deepEqual(on('Top đầu Việt Nam: hạng 2/7 trong tập khảo sát theo GitHub stars repo bán lẻ/kế toán ([link](reports/retail-star-ranking)).'), []);
+  assert.ok(on('Top đầu Việt Nam theo GitHub stars repo bán lẻ/kế toán ([link](reports/retail-star-ranking)).').includes('claims-scope'), 'surveyed set must be said');
+  assert.ok(on('Among the top in Vietnam by GitHub stars of retail/accounting repos in the surveyed set.').includes('claims-star-rank'), 'link required');
+  const late = new Date(new Date(live.snapshotDate).getTime() + 91 * 86400000);
+  assert.ok(checkRetailClaims('x.md', 'Top đầu Việt Nam trong tập khảo sát theo GitHub stars repo bán lẻ/kế toán (reports/retail-star-ranking).', { ...opts, today: late }).map((f) => f.id).includes('claims-stale'));
+  for (const lang of ['en', 'vi']) assert.deepEqual(on(m.retailLeadership[lang].pillars[0].publicForm), [], lang);
 });

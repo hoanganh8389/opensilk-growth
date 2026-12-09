@@ -1,0 +1,92 @@
+{
+  "snapshotAt": "2026-12-09T16:45:43.988Z",
+  "methodologyVersion": "0.1.0",
+  "coverage": "surveyed-set",
+  "draft": false,
+  "pending": 0,
+  "ranked": 7,
+  "rows": [
+    {
+      "owner": "diginno-net",
+      "total": 120,
+      "counted": [
+        "opc-vn-business-law"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 1
+    },
+    {
+      "owner": "hoanganh8389",
+      "total": 74,
+      "counted": [
+        "open-ketoan",
+        "open-kiot",
+        "opensilk-accounting-kit",
+        "open-ketoan-bridge",
+        "opensilk-erp-kit",
+        "open-silk"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 2
+    },
+    {
+      "owner": "parkviet",
+      "total": 34,
+      "counted": [
+        "parkviet"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 3
+    },
+    {
+      "owner": "Openroadvietnam",
+      "total": 29,
+      "counted": [
+        "openaccounting"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 4
+    },
+    {
+      "owner": "aodieu",
+      "total": 7,
+      "counted": [
+        "quanlyviet"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 5
+    },
+    {
+      "owner": "fanha99",
+      "total": 6,
+      "counted": [
+        "odoo-ce-vas"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 6
+    },
+    {
+      "owner": "dang-06",
+      "total": 5,
+      "counted": [
+        "POS"
+      ],
+      "pending": [],
+      "missing": [],
+      "rank": 7
+    },
+    {
+      "owner": "mochistudio-vn",
+      "total": 0,
+      "counted": [],
+      "pending": [],
+      "missing": []
+    }
+  ]
+}

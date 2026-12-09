@@ -18,7 +18,7 @@ Nút: **Đặt lịch tư vấn setup** · **Xem mã nguồn trên GitHub**
 
 | | |
 | --- | --- |
-| **Top đầu Việt Nam về mã nguồn mở bán lẻ, kế toán** | Theo tổng GitHub stars của các repo mã nguồn mở bán lẻ và kế toán (chủ cung cấp, đang xác minh; [phương pháp](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/RETAIL-LEADERSHIP.vi.md)). |
+| **Top đầu Việt Nam về mã nguồn mở bán lẻ, kế toán** | Hạng 2/7 trong tập khảo sát theo tổng GitHub stars của các repo mã nguồn mở bán lẻ và kế toán, 2026-12-09 ([bảng xếp hạng](https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking)). Đây là số star, không phải thị phần. |
 | **Hướng tới 100.000 đơn/ngày** | Mục tiêu quy mô, chưa phải kết quả đo. Tự động hóa · Tối ưu hóa · Chuẩn hóa · Hệ thống hóa. 0 đồng bản quyền cho các thành phần mã nguồn mở; hạ tầng, tích hợp và dịch vụ tính riêng. |
 | **Từ kinh nghiệm triển khai thực tế** | Kinh nghiệm tại các chuỗi bán lẻ dẫn đầu ngành (chủ cung cấp; hồ sơ case đang chuẩn bị). Nghiệp vụ, phương pháp setup và bài học được chuyển thành tài sản mã nguồn mở. |
 

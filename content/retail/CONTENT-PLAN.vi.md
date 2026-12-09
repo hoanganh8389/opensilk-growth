@@ -47,7 +47,7 @@ Mục tiêu: xây niềm tin vào Johnny Chu (Chu Hoàng Anh), chuyên gia setup
 ## Luật cho mọi bài
 
 - Mỗi bài một cụm từ khoá; cụm đó nằm ở tiêu đề hoặc đoạn đầu. Không nhồi.
-- Dùng `publicForm` của từng trụ cột trong `brand/messaging.json › retailLeadership` cho tới khi có bằng chứng. Hạng chỉ nói "top đầu" kèm phạm vi và "chủ cung cấp" cho tới khi cohort được duyệt.
+- Dùng `publicForm` của từng trụ cột trong `brand/messaging.json › retailLeadership` cho tới khi có bằng chứng. Hạng star đã công bố cho tập khảo sát (2026-12-09): trích kèm phạm vi, chữ "tập khảo sát", ngày và link reports/retail-star-ranking, làm mới trong 90 ngày.
 - Không nêu tên khách, hạng ngành hay số liệu khi chưa có hồ sơ case được phép công bố.
 - Tiếng Việt viết tự nhiên, không dịch máy. Bài cho kế toán dùng thuật ngữ kế toán.
 - Chạy phép thử sợi chỉ đỏ (RED-THREAD §7) và cổng tuyên bố trước khi xin duyệt; ghi mỗi lần đăng vào `reports/seeding.md`.

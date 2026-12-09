@@ -18,7 +18,7 @@ Buttons: **Book a setup consultation** · **See the code on GitHub**
 
 | | |
 | --- | --- |
-| **Among the top in Vietnam for open-source retail and accounting** | By total GitHub stars of open-source retail and accounting repositories (owner-reported, under verification; [method](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/RETAIL-LEADERSHIP.md)). |
+| **Among the top in Vietnam for open-source retail and accounting** | Rank 2 of 7 in the surveyed set by total GitHub stars of open-source retail and accounting repositories, 2026-12-09 ([ranking](https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking)). A star count, not a market rank. |
 | **Aiming for 100,000 orders per day** | A scale target, not a measured result. Automation · Optimization · Standardization · Systemization. Zero license fees for the open-source components; hosting, integration and services are priced separately. |
 | **Built from real deployments** | Experience at sector-leading retail chains (owner-reported; case studies in preparation). Business know-how, setup method and lessons turned into open-source assets. |
 

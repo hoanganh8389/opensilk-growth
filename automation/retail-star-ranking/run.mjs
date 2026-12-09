@@ -29,10 +29,12 @@ export function rank(cohort, starsOf) {
     };
   }).sort((a, b) => b.total - a.total || a.owner.localeCompare(b.owner));
   let last = null, place = 0;
-  rows.forEach((r, i) => { if (r.total !== last) { place = i + 1; last = r.total; } r.rank = place; });
+  // An owner with no eligible repo is listed but not ranked, so it never pads the field ("rank N of M" counts ranked owners only).
+  rows.filter((r) => r.counted.length || r.pending.length).forEach((r, i) => { if (r.total !== last) { place = i + 1; last = r.total; } r.rank = place; });
   const pending = rows.reduce((n, r) => n + r.pending.length, 0);
-  const draft = !cohort.reviewed || cohort.coverage !== 'complete' || pending > 0;
-  return { methodologyVersion: cohort.methodologyVersion, draft, pending, rows };
+  // [2026-12-09 11:40 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP — reviewed + nothing pending = a ranking; coverage decides the wording (surveyed set vs Vietnam).
+  const draft = !cohort.reviewed || pending > 0;
+  return { methodologyVersion: cohort.methodologyVersion, coverage: cohort.coverage, draft, pending, ranked: rows.filter((r) => r.rank).length, rows };
 }
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '/').split('/').slice(-2).join('/'))) {
@@ -55,11 +57,12 @@ if (process.argv[1] && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '
     try { stars.set(`${o.owner}/${r.repo}`, gh('api', `repos/${o.owner}/${r.repo}`).stargazers_count); } catch { stars.set(`${o.owner}/${r.repo}`, null); }
   }
   const result = { snapshotAt: at, ...rank(cohort, (o, r) => stars.get(`${o}/${r}`)) };
-  const label = result.draft ? `DRAFT (${result.pending} repos need review; cohort reviewed: ${cohort.reviewed}, coverage: ${cohort.coverage})` : 'reviewed';
+  const label = result.draft ? `DRAFT (${result.pending} repos need review; cohort reviewed: ${cohort.reviewed}, coverage: ${cohort.coverage})` : `reviewed (${cohort.review?.date ?? ''}), coverage: ${cohort.coverage}`;
   const lines = [`# Retail / accounting GitHub star ranking — ${at.slice(0, 10)} — ${label}`, '', `Method ${result.methodologyVersion}: docs/RETAIL-LEADERSHIP.md §5 · cohort registry/retail-star-cohort.json · snapshot ${at}`, '', '| Rank | Owner | Eligible stars | Counted repos | Needs review |', '| --- | --- | --- | --- | --- |',
     // A draft shows no rank number, so it cannot be quoted as one.
-    ...result.rows.map((r) => `| ${result.draft ? "—" : r.rank} | ${r.owner} | ${r.total} | ${r.counted.join(', ') || '—'} | ${r.pending.join(', ') || '—'} |`), '',
-    result.draft ? 'A draft is not a ranking: no public rank claim may cite it, and retailLeadership stays owner_reported.' : 'Reviewed snapshot: cite it with its date and link (docs/RETAIL-LEADERSHIP.md §5).'];
+    ...result.rows.map((r) => `| ${result.draft || !r.rank ? "—" : r.rank} | ${r.owner} | ${r.total} | ${r.counted.join(', ') || '—'} | ${r.pending.join(', ') || '—'} |`), '',
+    result.draft ? 'A draft is not a ranking: no public rank claim may cite it, and retailLeadership stays owner_reported.' : `Reviewed snapshot: cite it with its date and link (docs/RETAIL-LEADERSHIP.md §5).${cohort.coverage === 'complete' ? '' : ' Coverage is the surveyed set, not every Vietnamese account: say "in the surveyed set" / "trong tập khảo sát".'}`,
+    ...(cohort.review ? ['', `Review: ${cohort.review.mode}`, '', `Coverage: ${cohort.review.coverage}`] : [])];
   console.log(lines.join('\n'));
   if (args.write) {
     const dir = join(ROOT, 'reports', 'retail-star-ranking');

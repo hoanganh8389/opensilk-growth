@@ -1,9 +1,9 @@
 {
   "schema": "opensilk_retail_star_cohort@1",
-  "_comment": "[2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — cohort for the GitHub sector star ranking (docs/RETAIL-LEADERSHIP.md §5). eligible: true | false | \"needs_review\". Classifications marked \"proposed:\" were made by an agent from public descriptions on 2026-12-09 and need human review; the same rules apply to every owner. Only eligible: true repos are summed. Until reviewed is true and coverage is complete, any snapshot is a DRAFT and the rank stays owner_reported.",
+  "_comment": "[2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — cohort for the GitHub sector star ranking (docs/RETAIL-LEADERSHIP.md §5). eligible: true | false | \"needs_review\". Classifications marked \"proposed:\" were made by an agent from public descriptions on 2026-12-09 and need human review; the same rules apply to every owner. Only eligible: true repos are summed. A snapshot is a DRAFT while any repo is needs_review or the cohort is not reviewed. With coverage \"surveyed-set\" a published rank always says \"in the surveyed set\" (claim gate).",
   "methodologyVersion": "0.1.0",
-  "reviewed": false,
-  "coverage": "incomplete",
+  "reviewed": true,
+  "coverage": "surveyed-set",
   "rules": {
     "include": "Public repositories whose own function directly serves retail or accounting: POS, retail / sales management, retail ERP, order-to-ledger, accounting, e-invoice or payment integration for accounting.",
     "exclude": "Purely technical repositories, general frameworks and libraries, general task or project management, general AI assistants, forks without independent work, course exercises, unrelated repositories.",
@@ -62,13 +62,13 @@
         },
         {
           "repo": "tgs-viettel-invoice",
-          "eligible": "needs_review",
-          "reason": "proposed: e-invoice integration; no public description"
+          "eligible": false,
+          "reason": "owner accepted 2026-12-09: not counted (undecided own repo, resolved against us)"
         },
         {
           "repo": "thanh-toan-chuyen-khoan",
-          "eligible": "needs_review",
-          "reason": "proposed: bank-transfer payment; no public description"
+          "eligible": false,
+          "reason": "owner accepted 2026-12-09: not counted (undecided own repo, resolved against us)"
         },
         {
           "repo": "twin-brain",
@@ -93,8 +93,8 @@
       "repos": [
         {
           "repo": "openaccounting",
-          "eligible": "needs_review",
-          "reason": "proposed: open-source Vietnamese accounting software — likely eligible"
+          "eligible": true,
+          "reason": "owner accepted 2026-12-09: open-source Vietnamese accounting software"
         }
       ]
     },
@@ -104,8 +104,8 @@
       "repos": [
         {
           "repo": "parkviet",
-          "eligible": "needs_review",
-          "reason": "proposed: free sales management software for Vietnamese users — likely eligible"
+          "eligible": true,
+          "reason": "owner accepted 2026-12-09: free sales management software for Vietnamese users"
         }
       ]
     },
@@ -115,8 +115,8 @@
       "repos": [
         {
           "repo": "opc-vn-business-law",
-          "eligible": "needs_review",
-          "reason": "proposed: legal / tax / accounting reference skill for businesses — accounting reference, not accounting software; decide"
+          "eligible": true,
+          "reason": "owner accepted 2026-12-09: counted (in doubt: accounting reference, resolved in the competitor's favour)"
         }
       ]
     },
@@ -126,8 +126,8 @@
       "repos": [
         {
           "repo": "quanlyviet",
-          "eligible": "needs_review",
-          "reason": "proposed: free open-source web accounting / ERP — likely eligible"
+          "eligible": true,
+          "reason": "owner accepted 2026-12-09: free open-source web accounting / ERP"
         }
       ]
     },
@@ -137,8 +137,8 @@
       "repos": [
         {
           "repo": "odoo-ce-vas",
-          "eligible": "needs_review",
-          "reason": "proposed: Odoo modules for Vietnamese accounting standards — likely eligible"
+          "eligible": true,
+          "reason": "owner accepted 2026-12-09: Odoo modules for Vietnamese accounting standards"
         }
       ]
     },
@@ -148,8 +148,8 @@
       "repos": [
         {
           "repo": "kitviet",
-          "eligible": "needs_review",
-          "reason": "proposed: AI agents for 20 professions including accounting — general, likely excluded"
+          "eligible": false,
+          "reason": "owner accepted 2026-12-09: general AI agents for 20 professions, not retail or accounting software"
         }
       ]
     },
@@ -159,10 +159,16 @@
       "repos": [
         {
           "repo": "POS",
-          "eligible": "needs_review",
-          "reason": "proposed: POS sales management system — likely eligible"
+          "eligible": true,
+          "reason": "owner accepted 2026-12-09: POS sales management system"
         }
       ]
     }
-  ]
+  ],
+  "review": {
+    "by": "Johnny Chu (Chu Hoàng Anh)",
+    "date": "2026-12-09",
+    "mode": "The owner accepted the proposed classifications without a repo-by-repo review. Open questions were resolved against us: a competitor repository in doubt is counted, an undecided repository of our own is not.",
+    "coverage": "The surveyed set is the owners found by the discovery queries in this file on 2026-12-09 plus the owners listed; it is not every Vietnamese account. Public wording says \"in the surveyed set\"."
+  }
 }

@@ -1053,8 +1053,9 @@
           "headline": "Among the top in Vietnam",
           "scope": "Within open-source retail and accounting repositories.",
           "body": "Build and hold the position of github.com/hoanganh8389 by the total GitHub stars of its repositories in this field, kept apart from purely technical or task-management repositories.",
-          "status": "owner_reported",
-          "publicForm": "Open-source retail and accounting repositories by github.com/hoanganh8389 (star ranking under verification)."
+          "status": "verified",
+          "publicForm": "Top three (rank 2 of 7) in a surveyed set of Vietnamese open-source retail and accounting GitHub owners, by total stars on 2026-12-09 (https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking). A star count, not a market rank.",
+          "evidenceRef": "reports/retail-star-ranking/snapshot-2026-12-09.json"
         },
         {
           "id": "business-value",
@@ -1102,8 +1103,9 @@
           "headline": "Top đầu Việt Nam",
           "scope": "Trong phạm vi mã nguồn mở bán lẻ và kế toán.",
           "body": "Xây dựng và củng cố vị thế của github.com/hoanganh8389 dựa trên tổng GitHub stars của các repo thuộc lĩnh vực này, phân biệt với những repo thuần kỹ thuật hoặc quản lý công việc.",
-          "status": "owner_reported",
-          "publicForm": "Các repo mã nguồn mở bán lẻ và kế toán của github.com/hoanganh8389 (bảng xếp hạng star đang xác minh)."
+          "status": "verified",
+          "publicForm": "Top đầu (hạng 2/7) trong tập khảo sát các chủ repo GitHub mã nguồn mở bán lẻ và kế toán Việt Nam, theo tổng star ngày 2026-12-09 (https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking). Đây là số star, không phải thị phần.",
+          "evidenceRef": "reports/retail-star-ranking/snapshot-2026-12-09.json"
         },
         {
           "id": "business-value",
@@ -1160,14 +1162,22 @@
         "market": "VN",
         "scope": "retail/accounting open-source repositories",
         "metric": "sum of stargazers_count of eligible repositories per owner, one snapshot",
-        "status": "owner_reported",
+        "status": "verified",
         "methodologyRef": "docs/RETAIL-LEADERSHIP.md#5-github-sector-star-ranking-method-to-build",
-        "evidenceRef": null,
-        "snapshotDate": null,
+        "evidenceRef": "reports/retail-star-ranking/snapshot-2026-12-09.json",
+        "snapshotDate": "2026-12-09",
         "maxAgeDays": 90,
         "tier": "top-group",
         "topGroupSize": 3,
-        "topGroupSizeStatus": "confirmed"
+        "topGroupSizeStatus": "confirmed",
+        "coverage": "surveyed-set",
+        "result": {
+          "rank": 2,
+          "owners": 7,
+          "stars": 74,
+          "note": "owners with at least one eligible repository; owners with none are listed but not ranked"
+        },
+        "review": "Owner accepted the proposed classifications without a repo-by-repo review on 2026-12-09; doubts resolved against us (registry/retail-star-cohort.json › review)."
       },
       "openSourceLicenseFee": {
         "value": 0,
@@ -1254,6 +1264,13 @@
         "approvedBy": "Johnny Chu (Chu Hoàng Anh)",
         "change": "\"Top đầu\" means the top 3 of a reviewed snapshot; open-silk counts as an eligible repository.",
         "reason": "Owner decision."
+      },
+      {
+        "version": 3,
+        "date": "2026-12-09",
+        "approvedBy": "Johnny Chu (Chu Hoàng Anh)",
+        "change": "GitHub sector star rank published as verified for the surveyed set: rank 2 of 7 owners (74 stars, open-silk counted), reports/retail-star-ranking/snapshot-2026-12-09.json.",
+        "reason": "Owner: publish without reviewing competitor repositories one by one. Doubts resolved against us: a competitor repo in doubt counts, an undecided repo of ours does not."
       }
     ]
   }
