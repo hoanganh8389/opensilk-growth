@@ -1,0 +1,6 @@
+{
+  "schema": "opensilk_retail_evidence@1",
+  "_comment": "[2026-12-10 12:20 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-EVIDENCE — public references to throughput evidence for the 100,000 orders/day target (docs/RETAIL-LEADERSHIP.md §4). Summaries and links only: raw ledgers, personal data, secrets and unapproved client data stay in the producing repo (opensilk-benchmarks, bizcity-platform). Shape: schema/retail-evidence.schema.json; rules: automation/lib/retail-evidence.mjs (npm run retail:evidence:check). Empty until a run exists: nothing here is ever estimated.",
+  "tiers": ["T1", "T2", "T3", "T4"],
+  "records": []
+}
