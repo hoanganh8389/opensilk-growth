@@ -177,6 +177,101 @@
       ]
     },
     {
+      "id": "retail-accounting-setup",
+      "_comment": "[2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B — owner decision 2026-12-09 (docs/RETAIL-LEADERSHIP.md). Keyword hypotheses: no search volume or ranking data yet.",
+      "group": {
+        "en": "Retail accounting setup",
+        "vi": "Setup kế toán chuỗi bán lẻ"
+      },
+      "primary": "retail accounting system setup",
+      "supporting": [
+        "retail chain system standardization",
+        "retail accounting setup expert",
+        "retail system implementation expert",
+        "setup hệ thống kế toán chuỗi bán lẻ",
+        "chuẩn hóa hệ thống chuỗi bán lẻ",
+        "chuyên gia setup hệ thống kế toán bán lẻ",
+        "chuyên gia triển khai hệ thống chuỗi bán lẻ"
+      ],
+      "targets": [
+        "opensilk-growth"
+      ]
+    },
+    {
+      "id": "retail-accounting-automation",
+      "group": {
+        "en": "Retail accounting automation",
+        "vi": "Tự động hóa kế toán bán lẻ"
+      },
+      "primary": "retail accounting automation",
+      "supporting": [
+        "retail operations automation",
+        "ecommerce accounting automation",
+        "multi-store retail accounting",
+        "tự động hóa kế toán bán lẻ",
+        "tự động hóa tối ưu vận hành chuỗi",
+        "kế toán thương mại điện tử, đối soát sàn",
+        "kế toán chuỗi nhiều cửa hàng"
+      ],
+      "targets": [
+        "open-ketoan",
+        "opensilk-accounting-kit"
+      ]
+    },
+    {
+      "id": "order-to-ledger",
+      "group": {
+        "en": "Order to ledger",
+        "vi": "Từ đơn hàng đến sổ cái"
+      },
+      "primary": "order-to-ledger",
+      "supporting": [
+        "order-to-ledger automation",
+        "order-to-ledger reconciliation",
+        "từ đơn hàng đến sổ cái",
+        "hạch toán tự động từ POS"
+      ],
+      "targets": [
+        "open-ketoan",
+        "opensilk-accounting-kit",
+        "open-kiot"
+      ]
+    },
+    {
+      "id": "high-volume-retail",
+      "group": {
+        "en": "High-volume retail accounting",
+        "vi": "Kế toán bán lẻ quy mô lớn"
+      },
+      "primary": "high-volume retail accounting",
+      "supporting": [
+        "100,000 orders per day (target)",
+        "hệ thống kế toán 100.000 đơn/ngày (mục tiêu)",
+        "retail accounting benchmark methodology"
+      ],
+      "targets": [
+        "opensilk-growth"
+      ]
+    },
+    {
+      "id": "open-retail-accounting-vn",
+      "group": {
+        "en": "Open source retail accounting, Vietnam",
+        "vi": "Kế toán bán lẻ mã nguồn mở Việt Nam"
+      },
+      "primary": "open source retail accounting",
+      "supporting": [
+        "open source retail accounting Vietnam",
+        "free open source retail chain software Vietnam",
+        "phần mềm kế toán bán lẻ mã nguồn mở Việt Nam",
+        "phần mềm quản lý chuỗi bán lẻ mã nguồn mở miễn phí"
+      ],
+      "targets": [
+        "open-ketoan",
+        "open-kiot"
+      ]
+    },
+    {
       "id": "master-data",
       "group": {
         "en": "Data",

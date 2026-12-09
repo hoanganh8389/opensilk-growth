@@ -21,3 +21,4 @@ Goal: the right developers meet OpenSilk when they have the problem. Draft; the 
 - One post per channel per release; follow each community's self-promotion rules; disclose authorship.
 - Lead with something useful (a tutorial, a methodology), not the brand.
 - Log each placement in `reports/seeding.md` (date, channel, link, outcome). Feed the questions people ask back into README FAQ sections.
+- <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> Retail-chain channels (owner, CFO, accountant communities): lead with a setup checklist or an order-to-ledger lesson, not with rank claims. Top 1 / Top 3 / 100k follow `docs/RETAIL-LEADERSHIP.md`; posting needs owner approval.

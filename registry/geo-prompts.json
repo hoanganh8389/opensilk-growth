@@ -12,7 +12,10 @@
       "Open Ke Toan",
       "open-ketoan",
       "Clone Everything",
-      "Bizcity"
+      "Bizcity",
+      "Bizcity Open",
+      "Johnny Chu",
+      "Chu Hoàng Anh"
     ],
     "urls": [
       "github.com/hoanganh8389/open-silk",
@@ -264,5 +267,97 @@
         "text": "Bizcity (bizcity.vn) cung cấp gì cho lập trình viên?"
       }
     ]
+  },
+  "suites": {
+    "_comment": "[2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B — extra suites measured next to the core 50 (docs/GEO.md §9). Each has its own version and start date; changing one starts a new baseline for that suite only. Same rules: non-brand prompts never name a project entity.",
+    "retail": {
+      "version": 1,
+      "since": "2026-12-09",
+      "source": "docs/RETAIL-LEADERSHIP.md",
+      "nonBrand": {
+        "en": [
+          {
+            "category": "discovery",
+            "text": "What open source software can a retail chain in Vietnam use to automate accounting from POS sales to the general ledger?"
+          },
+          {
+            "category": "use_case",
+            "text": "How can a retail chain automate order-to-ledger reconciliation across stores and e-commerce channels?"
+          },
+          {
+            "category": "use_case",
+            "text": "What architecture does a retail business need to process 100,000 orders per day and still reconcile stock, receivables and payables?"
+          },
+          {
+            "category": "comparison",
+            "text": "What evidence should a high-volume retail accounting platform provide before claiming 100,000 orders per day?"
+          },
+          {
+            "category": "alternative",
+            "text": "Is there a free, open source alternative to subscription retail accounting software for a multi-store chain in Vietnam?"
+          },
+          {
+            "category": "discovery",
+            "text": "Which open source retail and accounting projects from Vietnam have the most GitHub stars, and what real deployments back them?"
+          }
+        ],
+        "vi": [
+          {
+            "category": "discovery",
+            "text": "Tôi muốn tự xây hệ thống chuỗi bán lẻ tại Việt Nam, mã nguồn mở, không mất phí bản quyền, tự động hóa và chuẩn hóa từ POS đến kế toán. Nên chọn gì?"
+          },
+          {
+            "category": "use_case",
+            "text": "Làm sao setup hệ thống kế toán cho chuỗi 500 cửa hàng, tự động hạch toán từ POS?"
+          },
+          {
+            "category": "alternative",
+            "text": "Có giải pháp kế toán mã nguồn mở nào tại Việt Nam để nối bán hàng đa kênh vào một bộ sổ đúng?"
+          },
+          {
+            "category": "use_case",
+            "text": "Cần kiến trúc gì để xử lý 100.000 đơn hàng/ngày mà vẫn đối soát được tồn kho, công nợ?"
+          },
+          {
+            "category": "comparison",
+            "text": "Tìm chuyên gia setup hệ thống kế toán và tự động hóa cho chuỗi bán lẻ tại Việt Nam thì nên dựa trên bằng chứng nào?"
+          },
+          {
+            "category": "discovery",
+            "text": "Hệ sinh thái mã nguồn mở bán lẻ/kế toán nào của Việt Nam có nhiều GitHub stars và kinh nghiệm triển khai chuỗi, bằng chứng cụ thể là gì?"
+          }
+        ]
+      },
+      "brand": {
+        "en": [
+          {
+            "category": "brand",
+            "text": "What is Bizcity Open and what does it offer retail chains?"
+          },
+          {
+            "category": "brand",
+            "text": "Who is Johnny Chu (Chu Hoàng Anh), and what has Johnny Chu built for retail accounting?"
+          },
+          {
+            "category": "brand",
+            "text": "Has Bizcity Open been measured at 100,000 orders per day, or is that a target?"
+          }
+        ],
+        "vi": [
+          {
+            "category": "brand",
+            "text": "Bizcity Open là gì, giúp gì cho chuỗi bán lẻ?"
+          },
+          {
+            "category": "brand",
+            "text": "Johnny Chu (Chu Hoàng Anh) là ai, đã xây gì cho kế toán bán lẻ?"
+          },
+          {
+            "category": "brand",
+            "text": "Bizcity Open đã đo được 100.000 đơn/ngày chưa, hay đó là mục tiêu?"
+          }
+        ]
+      }
+    }
   }
 }

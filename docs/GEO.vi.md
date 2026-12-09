@@ -84,6 +84,8 @@ Cho trang tài liệu do chủ vận hành (bizcity.vn…): HTML lập chỉ m�
 
 Mức sẵn sàng GEO (audit này) và kiểm chứng Dual Trust là hai điểm riêng. Mỗi thay đổi: `npm run audit` / workflow dùng chung. Hằng tháng: `npm run visibility` (thứ hạng GitHub theo từ khoá + bộ câu hỏi song ngữ cố định, bắt đầu 50 câu không chứa tên thương hiệu, có và không có tìm web, 3 lượt mỗi câu mỗi model khi đủ ngân sách). <!-- [2026-12-08 08:01 PM Johnny Chu - Chu Hoàng Anh] GEO-2 --> Bộ câu hỏi: `registry/geo-prompts.json` (25 câu tiếng Anh + 25 câu tiếng Việt không chứa tên thương hiệu, theo năm nhóm của NiubiGEO, thêm 6 câu thương hiệu chỉ để đo nhận diện); chỉ đổi giữa hai mốc đo và ghi vào CHANGELOG.md. Chạy bằng [NiubiGEO](https://github.com/Albert-Weasker/niubigeo) (mã nguồn mở, tự cài, dùng khoá API của mình): `npm run visibility -- --niubigeo` xuất các lô `reports/niubigeo/<lang>-<category>.txt` để nhập vào Keyword Monitoring. Chỉ số và cách tính: [bản tiếng Anh §9](GEO.md#9-measurement). Báo tử số, mẫu số, độ dao động và mốc nền; không hứa thứ hạng, không quy nhân quả.
 
+<!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> **Bộ prompt phụ:** `registry/geo-prompts.json › suites.<tên>` (đầu tiên: `retail` v1 từ 2026-12-09, 6 + 6 non-brand, 3 + 3 brand, theo [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.vi.md)). Cùng luật với bộ lõi, thêm `version` và `since` riêng; batch ghi ra `reports/niubigeo/<bộ>-<ngôn ngữ>-<nhóm>.txt`. Báo cáo tách khỏi 50 prompt lõi; đổi phiên bản thì chỉ bộ đó bắt đầu baseline mới.
+
 ## 10. Triển khai và việc còn mở
 
 Bảng triển khai và các quyết định còn mở: [bản tiếng Anh §10](GEO.md#10-rollout).

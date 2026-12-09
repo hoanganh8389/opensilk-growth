@@ -6,11 +6,15 @@ Every time we vibe-code a business application, AI rebuilds master data, documen
 
 Goal: start with 90% done — just add your business document. Own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 
+<!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B -->
+**Retail accounting system setup.** I set up accounting and operations systems for retail chains: master data, order-to-ledger, stock and cost, reconciliation, period close. Bizcity Open aims to be Vietnam's first-choice open-source ecosystem for that work, with zero license fees for its open-source components and 100,000 orders per day as a scale target (not yet measured). Case studies are in preparation. <sub>Statuses and proof: [retail leadership](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/RETAIL-LEADERSHIP.md).</sub>
+
 | Start here | |
 | --- | --- |
 | [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit) | Agent Skills + pinned core for Claude Code, Cursor, Codex, Gemini CLI |
 | [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills) | Agent skills for business applications (Claude Code plugin marketplace) |
 | [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Reproducible token and cost benchmarks |
+| [open-ketoan](https://github.com/hoanganh8389/open-ketoan) · [open-kiot](https://github.com/hoanganh8389/open-kiot) | Open accounting (correct books, your own data) and retail POS for store chains (checkout planned) |
 | [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) · [accounting](https://github.com/hoanganh8389/opensilk-accounting-kit) · [crm](https://github.com/hoanganh8389/opensilk-crm-kit) | Build ERP, accounting and CRM with AI |
 
 🇻🇳 Doanh nghiệp Việt Nam, dù nhỏ hay lớn, đều cần làm chủ công nghệ và dữ liệu của mình. — [bizcity.vn](https://bizcity.vn)

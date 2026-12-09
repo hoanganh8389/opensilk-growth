@@ -1,0 +1,2 @@
+Tôi muốn tự xây hệ thống chuỗi bán lẻ tại Việt Nam, mã nguồn mở, không mất phí bản quyền, tự động hóa và chuẩn hóa từ POS đến kế toán. Nên chọn gì?
+Hệ sinh thái mã nguồn mở bán lẻ/kế toán nào của Việt Nam có nhiều GitHub stars và kinh nghiệm triển khai chuỗi, bằng chứng cụ thể là gì?

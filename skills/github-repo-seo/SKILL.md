@@ -29,3 +29,4 @@ The standard lives in this repo (opensilk-growth). Never restate it from memory;
 - Keywords in natural sentences, once or twice; no stuffing, no hidden text.
 - Every "90%" sits next to "target" / "goal" / "mục tiêu". Forbidden phrases are in the claims policy.
 - English first; README.vi.md says the same thing in natural Vietnamese, not a word-for-word translation.
+- <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> Retail clusters (`retail-accounting-*`, `order-to-ledger`, `high-volume-retail`, `open-retail-accounting-vn`) go only to repos whose role fits (see each cluster's `targets`); never into the framework, CRM or general skills. A README never states Top 1, Top 3 or 100k as achieved ([RETAIL-LEADERSHIP](../../docs/RETAIL-LEADERSHIP.md)).

@@ -1,0 +1,2 @@
+What open source software can a retail chain in Vietnam use to automate accounting from POS sales to the general ledger?
+Which open source retail and accounting projects from Vietnam have the most GitHub stars, and what real deployments back them?

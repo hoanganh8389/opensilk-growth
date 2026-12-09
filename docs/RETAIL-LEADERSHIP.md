@@ -94,8 +94,8 @@ Entities to add after checking URLs and aliases (`registry/entities.json`): John
 
 | Step | Content | State |
 | --- | --- | --- |
-| PR A — memory | `retailLeadership`, this page, POSITIONING / STRATEGY / RED-THREAD links, AGENTS rule, tests | This change |
-| PR B — entities, SEO / GEO | Entities, keyword clusters (retail-accounting-setup, order-to-ledger, multi-store-accounting, high-volume-retail …), versioned non-brand prompts with the old baseline kept, profile template, skills | Planned |
+| PR A — memory | `retailLeadership`, this page, POSITIONING / STRATEGY / RED-THREAD links, AGENTS rule, tests | PR #38 |
+| PR B — entities, SEO / GEO | Entities `bizcity-open`, `johnny-chu`; five retail keyword clusters targeted by role; retail GEO suite v1 (`registry/geo-prompts.json › suites.retail`, own batches, core 50 untouched); retail topics for open-ketoan, open-kiot, accounting kit; profile template; skills | This change <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> |
 | PR C — evidence and claim gate | Claim types in `claimsPolicy`; audit for 100k / 100.000 / #1 / Top 1 / số 1 in context with fixtures (target vs achieved, cross-scope, stale evidence); star ranking baseline; case catalog; license check; `retailLeadership` section in the scoreboard (RL01–RL13, unknown ≠ 0) | Planned; method owned with bizcity-platform and opensilk-benchmarks |
 | PR D — content and rollout | Content calendar, case studies, expert profile, website copy; outward actions only with owner approval | Planned |
 

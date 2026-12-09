@@ -34,6 +34,11 @@
 | Framework / Framework | Open source business application framework | open-silk, opensilk-agent-kit |
 | Accounting / Kế toán | Build accounting software with AI | opensilk-accounting-kit, open-ketoan |
 | Retail / Bán lẻ | Build a POS system with Claude Code | opensilk-erp-kit, opensilk-accounting-kit, open-kiot |
+| Retail accounting setup / Setup kế toán chuỗi bán lẻ | retail accounting system setup | opensilk-growth |
+| Retail accounting automation / Tự động hóa kế toán bán lẻ | retail accounting automation | open-ketoan, opensilk-accounting-kit |
+| Order to ledger / Từ đơn hàng đến sổ cái | order-to-ledger | open-ketoan, opensilk-accounting-kit, open-kiot |
+| High-volume retail accounting / Kế toán bán lẻ quy mô lớn | high-volume retail accounting | opensilk-growth |
+| Open source retail accounting, Vietnam / Kế toán bán lẻ mã nguồn mở Việt Nam | open source retail accounting | open-ketoan, open-kiot |
 | Data / Dữ liệu | Master data framework for TypeScript | open-silk, opensilk-agent-kit |
 | Architecture / Kiến trúc | Multi-tenant ERP starter kit | opensilk-erp-kit, open-silk |
 | Skills / Skill | Agent skills for business applications | opensilk-skills, opensilk-agent-kit |
