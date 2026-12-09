@@ -21,7 +21,7 @@ Không thu hẹp OpenSilk thành framework POS. Không để CRM, skill hay fram
 
 | Trụ cột | Thẻ của chủ | Trạng thái | Nói công khai lúc này | Điều gì mở khóa câu chữ trên thẻ |
 | --- | --- | --- | --- | --- |
-| 01 · Open source leadership | **TOP 1 Việt Nam** trong phạm vi mã nguồn mở bán lẻ và kế toán, theo tổng GitHub stars của repo đủ điều kiện | `owner_reported` | `publicForm` của trụ cột | Bảng xếp hạng star theo phân khúc tái lập được (§5) |
+| 01 · Open source leadership | **Top đầu Việt Nam** <!-- [2026-12-09 11:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP --> trong phạm vi mã nguồn mở bán lẻ và kế toán, theo tổng GitHub stars của repo đủ điều kiện | `owner_reported` | `publicForm` của trụ cột | Bảng xếp hạng star theo phân khúc tái lập được (§5) |
 | 02 · Business value | **100.000 đơn/ngày**; lựa chọn mã nguồn mở số 1 cho hệ thống chuỗi bán lẻ; 0 đồng phí bản quyền; 100% tự chủ mã nguồn và dữ liệu (mục tiêu) | `target` | "Hướng tới 100.000 đơn/ngày" + phạm vi giấy phép | Bằng chứng bậc T2 trở lên (§4); kiểm giấy phép từng repo (§7) |
 | 03 · Production experience | Các chuỗi có quy mô **TOP 3** trong từng ngành sử dụng | `owner_reported` | `publicForm` của trụ cột | Hồ sơ case đã duyệt, có quyền công bố (§6) |
 
@@ -50,7 +50,7 @@ Bằng chứng: Kinh nghiệm triển khai tại các chuỗi bán lẻ Việt N
 
 | Tuyên bố | Loại | Chứng minh bằng |
 | --- | --- | --- |
-| Số 1 theo GitHub stars trong phân khúc bán lẻ/kế toán | Xếp hạng có phạm vi | Snapshot bảng xếp hạng star (§5) |
+| Top đầu theo GitHub stars trong phân khúc bán lẻ/kế toán | Xếp hạng có phạm vi (nhóm đầu) | Snapshot bảng xếp hạng star (§5) |
 | Lựa chọn mã nguồn mở số 1 | Định vị chiến lược | Giá trị và tiêu chí so sánh; không phải xếp hạng thị trường |
 | 0 đồng bản quyền | Phạm vi giấy phép | Kiểm giấy phép từng repo, phụ thuộc, edition (§7) |
 | Chuỗi TOP 3 ngành | Tham chiếu khách hàng | Hồ sơ case (§6) |
@@ -82,7 +82,7 @@ Hiện tại: **T0**. Bằng chứng throughput đến từ opensilk-benchmarks 
 - **Một bộ luật cho mọi người:** loại repo kỹ thuật thuần túy, quản lý task chung, fork không có đóng góp độc lập và repo không liên quan, áp dụng y hệt cho mình và cho mọi owner khác.
 - **Chỉ số:** tổng `stargazers_count` của các repo đủ điều kiện theo owner tại cùng một snapshot (không phải số người star duy nhất).
 - **Lưu lại:** owner, repo, lý do include/exclude, star, nguồn API, snapshot UTC, query, phiên bản phương pháp, cách xử lý hòa, dữ liệu thiếu, kết quả sort; có review thủ công; công bố giới hạn. Nơi dự kiến: `reports/retail-star-ranking/`.
-- **Câu được phép khi đã xác minh** (trước đó hạng này là thông tin chủ cung cấp): "Top 1 Việt Nam theo tổng GitHub stars của các repo mã nguồn mở bán lẻ/kế toán trong tập khảo sát [phương pháp], tính đến [ngày], [link]." Coverage chưa đủ thì nói "đứng đầu trong tập khảo sát".
+- **Câu được phép khi đã xác minh** (trước đó hạng này là thông tin chủ cung cấp): "Top đầu Việt Nam (top [N]) theo tổng GitHub stars của các repo mã nguồn mở bán lẻ/kế toán trong tập khảo sát [phương pháp], tính đến [ngày], [link]." Coverage chưa đủ thì nói "top đầu trong tập khảo sát". "Top đầu" là top 3 của snapshot đã duyệt (đề xuất, `topGroupSize`, chờ chủ xác nhận). Chủ đổi "Top 1" thành "top đầu" ngày 2026-12-09 (`retailLeadership.changes`).
 - Star không chứng minh thị phần, chất lượng hay doanh thu. Không mua, ép hay thao túng star.
 - <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Công cụ:** cohort `registry/retail-star-cohort.json` (luật, owner, repo kèm lý do include / exclude; `eligible: "needs_review"` cho tới khi người duyệt quyết); `npm run retail:ranking` đọc mọi repo trong một snapshot và in ra, `-- --discover` liệt kê ứng viên do truy vấn tìm thấy, `-- --write` công bố `reports/retail-star-ranking/` (cần chủ duyệt). Khi cohort chưa duyệt và chưa đủ, snapshot là BẢN NHÁP, không có số hạng, và `githubSectorStarsRank` giữ `owner_reported`.
 

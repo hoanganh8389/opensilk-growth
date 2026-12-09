@@ -21,7 +21,7 @@ Do not narrow OpenSilk into a POS framework. Do not make a CRM, a skill or the g
 
 | Pillar | Owner card | Status | Say this in public now | What unlocks the card wording |
 | --- | --- | --- | --- | --- |
-| 01 · Open source leadership | **#1 in Vietnam** within open-source retail and accounting, by total GitHub stars of eligible repositories | `owner_reported` | `publicForm` of the pillar | A reproducible sector star ranking (§5) |
+| 01 · Open source leadership | **Among the top in Vietnam** <!-- [2026-12-09 11:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP --> within open-source retail and accounting, by total GitHub stars of eligible repositories | `owner_reported` | `publicForm` of the pillar | A reproducible sector star ranking (§5) |
 | 02 · Business value | **100,000 orders/day**; first-choice open-source option for retail-chain systems; 0 VND license fee; 100% ownership of code and data (target) | `target` | "Aiming for 100,000 orders per day" + license scope | T2 or higher evidence (§4); license check per repo (§7) |
 | 03 · Production experience | Used by chains in the **top three** of their sector | `owner_reported` | `publicForm` of the pillar | Reviewed case files with publication approval (§6) |
 
@@ -50,7 +50,7 @@ Proof: Implementation experience at retail chains in Vietnam (owner-reported; ca
 
 | Claim | Kind | Proved by |
 | --- | --- | --- |
-| #1 by GitHub stars in the retail/accounting sector | Scoped ranking | Sector star ranking snapshot (§5) |
+| Among the top by GitHub stars in the retail/accounting sector | Scoped ranking (top group) | Sector star ranking snapshot (§5) |
 | First-choice open-source option | Strategic positioning | Value and comparison criteria; never a market ranking |
 | 0 VND license fee | License scope | License check per repo, dependency and edition (§7) |
 | Top-three sector chains | Customer references | Case files (§6) |
@@ -82,7 +82,7 @@ Today: **T0**. Throughput evidence comes from opensilk-benchmarks and bizcity-pl
 - **Same rules for everyone:** exclude purely technical repos, general task management, forks without independent work and unrelated repos, for us and for every other owner alike.
 - **Metric:** sum of `stargazers_count` of the eligible repositories per owner at one snapshot (not unique stargazers).
 - **Record:** owners, repos, include/exclude reason, stars, API source, UTC snapshot, query, methodology version, ties, missing data, sort; manual review; limits published. Planned home: `reports/retail-star-ranking/`.
-- **Allowed sentence once verified** (until then the rank is owner-reported): "#1 in Vietnam by total GitHub stars of open-source retail/accounting repositories in the surveyed set [method], as of [date], [link]." If coverage is thin: "first in the surveyed set".
+- **Allowed sentence once verified** (until then the rank is owner-reported): "Among the top in Vietnam (top [N]) by total GitHub stars of open-source retail/accounting repositories in the surveyed set [method], as of [date], [link]." If coverage is thin: "among the top of the surveyed set". "Top group" means the top 3 of a reviewed snapshot (proposal, `topGroupSize`, owner to confirm). The owner replaced "#1" with "among the top" on 2026-12-09 (`retailLeadership.changes`).
 - Stars never prove market rank, quality or revenue. No bought, forced or manipulated stars.
 - <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Tooling:** cohort `registry/retail-star-cohort.json` (rules, owners, repos with include / exclude reasons; `eligible: "needs_review"` until a person decides); `npm run retail:ranking` reads every listed repo in one snapshot and prints it, `-- --discover` lists candidates the discovery queries find, `-- --write` publishes `reports/retail-star-ranking/` (owner approval first). Until the cohort is reviewed and complete, a snapshot is a DRAFT with no rank numbers, and `githubSectorStarsRank` stays `owner_reported`.
 

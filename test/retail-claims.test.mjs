@@ -102,3 +102,21 @@ test('AT15: one rule set for every owner; only eligible repos count; pending rev
   assert.equal(rank(cohort, (o, x) => stars[`${o}/${x}`] ?? 0).draft, true);
   assert.equal(rank(loadCohort(), () => 0).draft, true, 'the current cohort is a draft until reviewed');
 });
+
+// [2026-12-09 11:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP — owner 2026-12-09: "Top 1 Việt Nam" → "Top đầu Việt Nam". The top group is still a scoped star claim.
+test('top đầu: same rules as a rank — scope, owner-reported, never a market rank', () => {
+  assert.ok(ids('Bizcity Open: top đầu Việt Nam.').includes('claims-market-rank'));
+  assert.ok(ids('Among the top in Vietnam by GitHub stars of retail/accounting repos.').includes('claims-star-rank'));
+  assert.deepEqual(ids('Top đầu Việt Nam theo tổng GitHub stars repo bán lẻ/kế toán (chủ cung cấp, đang xác minh).'), []);
+  assert.ok(ids('Hàng đầu Việt Nam theo GitHub stars repo bán lẻ/kế toán (chủ cung cấp), dẫn đầu thị trường.').includes('claims-scope'));
+  assert.deepEqual(ids('Vietnamese phone numbers: a lost leading zero restored.'), [], 'a leading zero is not a rank');
+});
+
+test('the claim change is recorded and no pillar still says #1', () => {
+  const rl = m.retailLeadership;
+  assert.ok(rl.version >= 3);
+  assert.ok(rl.changes.some((c) => c.version === 3 && c.date && c.approvedBy && c.reason));
+  for (const p of [...rl.en.pillars, ...rl.vi.pillars]) assert.doesNotMatch(p.headline, /#\s?1|top\s?1\b|số\s?1/i, p.headline);
+  assert.equal(rl.differentiators.githubSectorStarsRank.tier, 'top-group');
+  assert.equal(rl.differentiators.githubSectorStarsRank.topGroupSizeStatus, 'proposed');
+});

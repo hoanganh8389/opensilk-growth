@@ -13,7 +13,7 @@ const QUALIFIER = /\b(targets?|goals?|aim(s|ing|ed)?|aspir\w*|not (yet )?measure
 const ORDERS_100K = /(\b100\s?k\b|\b100[.,\s]000\b)/i;
 const ORDERS = /\borders?\b|đơn/i;
 const E2E = /end[- ]to[- ]end|\be2e\b|xuyên suốt|toàn hệ thống|the (whole |entire )?system\b/i;
-const RANK_ONE = /\btop\s?-?1\b|#\s?1\b|\bno\.?\s?1\b|\bnumber one\b|số\s?1\b|\bhạng nhất\b|đứng đầu|\bfirst in\b/i;
+const RANK_ONE = /\btop\s?-?1\b|#\s?1\b|\bno\.?\s?1\b|\bnumber one\b|số\s?1\b|\bhạng nhất\b|đứng đầu|\bfirst in\b|top đầu|hàng đầu|nhóm (dẫn )?đầu|\bamong the (top|leading)\b|\btop[- ]tier\b/i;
 const VIETNAM = /việt nam|vietnam|\bvn\b/i;
 const FIRST_CHOICE = /first[- ]choice|lựa chọn( mã nguồn mở)?( ưu tiên)? số\s?1/i;
 const POSITIONING = /\baim(s|ing)?\b|\baspir\w*|\btoward|hướng tới|mục tiêu|định vị|positioning/i;
@@ -68,7 +68,7 @@ export function checkRetailClaims(path, text, { retail, cases = [], prohibition,
       if (proven && E2E.test(line) && TIER(orders.evidenceTier) < 2) add('claims-scope', n, `end-to-end wording on a ${orders.evidenceTier} (component) result; a component benchmark never proves the whole system.`);
     }
 
-    // 2. "#1 in Vietnam": first-choice positioning, GitHub sector star rank, or (unsupported) market rank.
+    // 2. "#1 / top đầu in Vietnam" ([2026-12-09 11:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP: the top group is the same kind of claim): first-choice positioning, GitHub sector star rank, or (unsupported) market rank.
     if ((RANK_ONE.test(line) || FIRST_CHOICE.test(line)) && (VIETNAM.test(line) || FIRST_CHOICE.test(line))) {
       if (FIRST_CHOICE.test(line)) {
         if (!POSITIONING.test(line)) add('claims-first-choice', n, 'first choice is a strategic positioning, not a ranking: write "aims to be" / "hướng tới trở thành".');
@@ -84,7 +84,7 @@ export function checkRetailClaims(path, text, { retail, cases = [], prohibition,
           add('claims-star-rank', n, `the GitHub sector star rank is ${rank.status ?? 'unverified'}: say "owner-reported" / "đang xác minh" on the same line, or verify it first (reports/retail-star-ranking).`);
         }
       } else if (!POSITIONING.test(line) && !QUALIFIER.test(line)) {
-        add('claims-market-rank', n, '"#1 / Top 1 in Vietnam" with no scope reads as a market rank, which has no evidence. Scope it (GitHub stars of retail/accounting repos, owner-reported) or phrase it as an aim.');
+        add('claims-market-rank', n, '"#1 / Top 1 / top đầu / hàng đầu in Vietnam" with no scope reads as a market rank, which has no evidence. Scope it (GitHub stars of retail/accounting repos, owner-reported) or phrase it as an aim.');
       }
     }
 
