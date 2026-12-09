@@ -100,8 +100,8 @@ export function checkRetailClaims(path, text, { retail, cases = [], prohibition,
     const free = FREE.exec(line);
     const loose = free && /miễn phí|free of charge/i.test(free[0]);
     // "0 đồng" as an amount (an empty money cell becomes 0 đồng) is not a price claim: only a line about cost counts.
-    const aboutCost = /phí|\bfees?\b|\bprice|\bgiá\b|\bcost|bản quyền|licen[cs]e|miễn phí|\bfree\b/i.test(line);
-    if (free && (loose ? OURS.test(line) : aboutCost || OURS.test(line))) {
+    const aboutCost = free && near(line, /phí|\bfees?\b|\bprice|\bgiá\b|\bcost|bản quyền|licen[cs]e|miễn phí|\bfree\b/i, free.index, 30, 40);
+    if (free && (loose ? OURS.test(line) : aboutCost || near(line, OURS, free.index, 60, 30))) {
       if (ALL_FREE.test(line)) add('claims-license-scope', n, '"completely free" is not allowed: only open-source license fees are zero.');
       else if (!loose && !near(line, LICENSE, free.index, 20, 40)) add('claims-license-scope', n, '"0 VND / zero" must say it is the software license fee (bản quyền / license).');
       if (near(line, NOT_LICENSE, free.index) && !COSTS_SEPARATE.test(line)) add('claims-license-scope', n, 'free / 0 VND next to hosting, integration, services or operations: say those cost extra (tính riêng / separate).');
