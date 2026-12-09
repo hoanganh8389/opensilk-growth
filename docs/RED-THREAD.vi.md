@@ -35,6 +35,8 @@ Mọi nội dung đi theo một mạch: **nỗi đau thật (có nguồn) → v�
 
 Quy tắc kể chuyện: **nói về OpenSilk bằng open-ketoan.** Một framework khó hình dung; một bộ sổ kế toán đúng, mở, tự cài được thì ai cũng hiểu. Khi giới thiệu OpenSilk, đưa open-ketoan ra làm ví dụ đầu tiên của những gì nền móng làm được.
 
+<!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> **Dẫn đầu ở đâu trước:** chuỗi bán lẻ. Sợi chỉ đỏ là lý do; [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.vi.md) là ngành, ba trụ cột và bằng chứng mỗi tuyên bố cần.
+
 ## 3. Bản đồ nỗi đau (nghiên cứu 2026-12-08)
 
 Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** của chúng ta, và phần **chưa có** (không được nói là có).

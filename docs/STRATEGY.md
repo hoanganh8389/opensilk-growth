@@ -24,6 +24,8 @@ The full strategy (agent-centric architecture, context as an asset, tool contrac
 
 Values, publishable numbers (time-to-app targets) and showcase: [POSITIONING.md](POSITIONING.md). This repo owns marketing direction; bizcity-platform owns technical direction.
 
+<!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> **Retail Leadership North Star (2026-12-09):** the sector where Bizcity Open leads first (retail, trading, e-commerce in Vietnam; 100,000 orders per day as a target), its three pillars and its proof tiers: [RETAIL-LEADERSHIP.md](RETAIL-LEADERSHIP.md).
+
 ### Zero Friction, eight levels
 
 | Level | Friction removed | First small win (D90 target) |

@@ -26,6 +26,14 @@ Machine copy: top-level `vision`, `mission`, `thesis`, `northStar`, `maxim` in `
 - **North Star:** Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. Metrics and targets: [scoreboard](../reports/scoreboard.md).
 - **Maxim:** Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.
 
+## Retail Leadership North Star (owner decision 2026-12-09) <!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP -->
+
+A second tier under the platform North Star above, which stays as it is. Machine copy: `brand/messaging.json › retailLeadership`; playbook, proof tiers and allowed sentences: [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.md).
+
+- **Positioning:** Bizcity Open aims to be Vietnam's first-choice open-source ecosystem for retail-chain setup, automation, optimization, standardization and systemization, with zero software license fees for its open-source components and a scale target of 100,000 orders per day.
+- **Three pillars:** (1) #1 in Vietnam by total GitHub stars of open-source retail/accounting repositories (owner-reported until a reproducible ranking exists); (2) first-choice positioning, zero applicable license fees, 100,000 orders per day (target, not measured); (3) implementation experience at chains in the top three of their sector (owner-reported until case files are reviewed).
+- **Rule:** star rank, first-choice positioning, license fees, customer cases and the 100k target are five separate claims; one never proves another. OpenSilk stays multi-sector; repos outside retail do not carry the 100k line.
+
 ## Category and core point <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — chủ chốt 2026-12-07: OpenSilk không giới hạn ở ERP; định vị "The Trust-First AI-Native Business Application Framework" -->
 
 - Category: **The Trust-First AI-Native Business Application Framework.** Not limited to ERP: any business application (accounting, inventory, POS, CRM, HR, services, internal tools).
