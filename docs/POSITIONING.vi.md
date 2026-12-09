@@ -26,6 +26,14 @@ Bản máy đọc: các trường gốc `vision`, `mission`, `thesis`, `northSta
 - **North Star:** Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. Chỉ số và mục tiêu: [bảng chỉ số](../reports/scoreboard.vi.md).
 - **Châm ngôn:** Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.
 
+## Retail Leadership North Star (chủ quyết định 2026-12-09) <!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP -->
+
+Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. Bản máy đọc: `brand/messaging.json › retailLeadership`; sổ tay, bậc bằng chứng và câu được phép: [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.vi.md).
+
+- **Định vị:** Bizcity Open — lựa chọn mã nguồn mở số 1 tại Việt Nam cho setup, tự động hóa, tối ưu hóa, chuẩn hóa và hệ thống hóa chuỗi bán lẻ, hướng tới 100.000 đơn/ngày; 0 đồng bản quyền phần mềm mở.
+- **Ba trụ cột:** (1) Top 1 Việt Nam theo tổng GitHub stars của repo mã nguồn mở bán lẻ/kế toán (chủ cung cấp, chờ bảng xếp hạng tái lập được); (2) định vị lựa chọn số 1, 0 đồng bản quyền áp dụng, 100.000 đơn/ngày (mục tiêu, chưa đo); (3) kinh nghiệm triển khai tại các chuỗi TOP 3 ngành (chủ cung cấp, chờ hồ sơ case được duyệt).
+- **Luật:** hạng star, định vị lựa chọn số 1, phí bản quyền, case khách hàng và mục tiêu 100k là năm tuyên bố riêng; cái này không chứng minh cái kia. OpenSilk vẫn đa ngành; repo ngoài bán lẻ không mang câu 100k.
+
 ## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — chủ chốt 2026-12-07: OpenSilk không giới hạn ở ERP; định vị "The Trust-First AI-Native Business Application Framework" -->
 
 - Phân loại: **The Trust-First AI-Native Business Application Framework** (framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước). Không chỉ ERP: mọi ứng dụng nghiệp vụ (kế toán, kho, bán lẻ, CRM, nhân sự, dịch vụ, công cụ nội bộ).

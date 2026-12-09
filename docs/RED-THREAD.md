@@ -35,6 +35,8 @@ Every piece of content follows one arc: **a real pain (sourced) → why the old 
 
 Storytelling rule: **talk about OpenSilk through open-ketoan.** A framework is hard to picture; correct, open, self-hostable books are not. When introducing OpenSilk, show open-ketoan as the first example of what the foundation makes possible.
 
+<!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> **Where it leads first:** retail chains. The red thread is the reason; [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.md) is the sector, the three pillars and the proof each claim needs.
+
 ## 3. Pain map (research 2026-12-08)
 
 Each pain lists the evidence, who feels it, what we **already have**, and what we **do not have** (never claim it).

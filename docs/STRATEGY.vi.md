@@ -24,6 +24,8 @@ Bản đầy đủ (kiến trúc lấy agent làm trung tâm, ngữ cảnh là t
 
 Giá trị, con số được công bố (mục tiêu thời gian ra ứng dụng) và dự án nổi bật: [POSITIONING.vi.md](POSITIONING.vi.md). Repo này giữ định hướng marketing; bizcity-platform giữ định hướng kỹ thuật.
 
+<!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> **Retail Leadership North Star (2026-12-09):** ngành Bizcity Open dẫn đầu trước (bán lẻ, thương mại, e-commerce tại Việt Nam; 100.000 đơn/ngày là mục tiêu), ba trụ cột và các bậc bằng chứng: [RETAIL-LEADERSHIP.vi.md](RETAIL-LEADERSHIP.vi.md).
+
 ### Zero Friction tám cấp
 
 | Cấp | Ma sát cần bỏ | Small win đầu (mục tiêu D90) |

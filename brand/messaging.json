@@ -967,5 +967,195 @@
         "Có liên kết open-ketoan và OpenSilk?"
       ]
     }
+  },
+  "retailLeadership": {
+    "_comment": "[2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP — owner decision 2026-12-09 (spec GROWTH-RETAIL-100K rev 2). A second North Star for retail, trading and e-commerce; the platform North Star (top-level northStar) stays. Human page docs/RETAIL-LEADERSHIP.md (+ .vi.md). Status words: owner_reported = the owner said it, not independently verified; strategic_positioning = a stance we argue with value, not a ranking; target = not measured; evidence_reviewed / publication_approved / achieved need an evidenceRef. Agents never raise a status or lower a target on their own: change it in a PR with date, reason and owner approval.",
+    "id": "retail-accounting-automation-100k",
+    "version": 2,
+    "decisionDate": "2026-12-09",
+    "decisionOwner": "Johnny Chu (Chu Hoàng Anh)",
+    "status": "owner_defined_positioning",
+    "marketPriority": "VN",
+    "page": "docs/RETAIL-LEADERSHIP.md",
+    "sectors": [
+      "retail",
+      "trading",
+      "ecommerce"
+    ],
+    "audiences": [
+      "retail-chain-owners",
+      "cfo-accountants",
+      "operations-leaders",
+      "ecommerce-operators",
+      "business-setup-experts",
+      "developers"
+    ],
+    "en": {
+      "positioning": "Retail Accounting & Automation Infrastructure",
+      "ambition": "Bizcity Open aims to be Vietnam’s first-choice open-source ecosystem for retail-chain setup, automation, optimization, standardization and systemization, with zero software license fees for its open-source components and a scale target of 100,000 orders per day.",
+      "qualifier": "First choice is our strategic positioning and 100,000 orders per day is a scale target, not a measured result; rank and deployment claims need scoped evidence.",
+      "campaignLine": "Open source. Zero license fees. Correct books. Your own data.",
+      "message": [
+        "Bizcity Open aims to become Vietnam’s first-choice open-source option for businesses that want retail-chain management and accounting systems that are automated, optimized, standardized and systematized.",
+        "Drawing on real implementation experience at sector-leading retail chains, Bizcity Open turns that knowledge and delivery capability into open-source platforms, so businesses own their technology, data and software, with a scale target of 100,000 orders per day."
+      ],
+      "pillars": [
+        {
+          "id": "open-source-leadership",
+          "label": "Open source leadership",
+          "headline": "#1 in Vietnam",
+          "scope": "Within open-source retail and accounting repositories.",
+          "body": "Build and hold the position of github.com/hoanganh8389 by the total GitHub stars of its repositories in this field, kept apart from purely technical or task-management repositories.",
+          "status": "owner_reported",
+          "publicForm": "Open-source retail and accounting repositories by github.com/hoanganh8389 (star ranking under verification)."
+        },
+        {
+          "id": "business-value",
+          "label": "Business value",
+          "headline": "100,000 orders/day",
+          "scope": "The first-choice open-source option for retail-chain systems.",
+          "body": "Automation · Optimization · Standardization · Systemization.",
+          "stats": [
+            [
+              "0 VND",
+              "open-source software license fee"
+            ],
+            [
+              "100%",
+              "target: you own the source code and the data"
+            ]
+          ],
+          "status": "target",
+          "publicForm": "Aiming for 100,000 orders per day (target, not yet measured). Zero license fees for the open-source components; hosting, integration and services are separate."
+        },
+        {
+          "id": "production-experience",
+          "label": "Production experience",
+          "headline": "Top-3 chains",
+          "scope": "Used by chains that rank in the top three of their sector.",
+          "body": "Real implementation experience at several leading retail chains in Vietnam, turned into open-source assets: business know-how, setup method, operating experience and lessons learned.",
+          "status": "owner_reported",
+          "publicForm": "Built from implementation experience at retail chains in Vietnam (case studies in preparation)."
+        }
+      ]
+    },
+    "vi": {
+      "positioning": "Setup hệ thống kế toán và tự động hóa vận hành bán lẻ",
+      "ambition": "Bizcity Open — lựa chọn mã nguồn mở số 1 tại Việt Nam cho setup, tự động hóa, tối ưu hóa, chuẩn hóa và hệ thống hóa chuỗi bán lẻ, hướng tới 100.000 đơn/ngày; 0 đồng bản quyền phần mềm mở.",
+      "qualifier": "Lựa chọn số 1 là định vị chiến lược; 100.000 đơn/ngày là mục tiêu năng lực, chưa phải kết quả đo; claim xếp hạng và triển khai phải có bằng chứng đúng phạm vi.",
+      "campaignLine": "Mã nguồn mở. 0 đồng bản quyền. Sổ đúng. Dữ liệu của mình.",
+      "message": [
+        "Bizcity Open hướng tới trở thành lựa chọn mã nguồn mở số 1 Việt Nam cho doanh nghiệp muốn xây dựng hệ thống quản trị và kế toán chuỗi bán lẻ được tự động hóa, tối ưu hóa, chuẩn hóa và hệ thống hóa.",
+        "Từ kinh nghiệm triển khai thực tế tại các chuỗi bán lẻ dẫn đầu ngành, Bizcity Open chuyển hóa tri thức và năng lực triển khai thành những nền tảng mã nguồn mở, giúp doanh nghiệp tự chủ công nghệ, dữ liệu và phần mềm, hướng tới quy mô xử lý 100.000 đơn hàng mỗi ngày."
+      ],
+      "pillars": [
+        {
+          "id": "open-source-leadership",
+          "label": "Open source leadership",
+          "headline": "TOP 1 Việt Nam",
+          "scope": "Trong phạm vi mã nguồn mở bán lẻ và kế toán.",
+          "body": "Xây dựng và củng cố vị thế của github.com/hoanganh8389 dựa trên tổng GitHub stars của các repo thuộc lĩnh vực này, phân biệt với những repo thuần kỹ thuật hoặc quản lý công việc.",
+          "status": "owner_reported",
+          "publicForm": "Các repo mã nguồn mở bán lẻ và kế toán của github.com/hoanganh8389 (bảng xếp hạng star đang xác minh)."
+        },
+        {
+          "id": "business-value",
+          "label": "Business value",
+          "headline": "100.000 đơn/ngày",
+          "scope": "Lựa chọn mã nguồn mở số 1 cho hệ thống chuỗi bán lẻ.",
+          "body": "Tự động hóa · Tối ưu hóa · Chuẩn hóa · Hệ thống hóa.",
+          "stats": [
+            [
+              "0 đồng",
+              "phí bản quyền mã nguồn mở"
+            ],
+            [
+              "100%",
+              "mục tiêu tự chủ mã nguồn và dữ liệu"
+            ]
+          ],
+          "status": "target",
+          "publicForm": "Hướng tới 100.000 đơn/ngày (mục tiêu, chưa đo). 0 đồng bản quyền cho các thành phần mã nguồn mở; hạ tầng, tích hợp và dịch vụ tính riêng."
+        },
+        {
+          "id": "production-experience",
+          "label": "Production experience",
+          "headline": "Chuỗi TOP 3",
+          "scope": "Các chuỗi có quy mô TOP 3 trong từng ngành sử dụng.",
+          "body": "Kinh nghiệm triển khai thực tế tại nhiều chuỗi bán lẻ dẫn đầu Việt Nam. Tích lũy nghiệp vụ, phương pháp setup, kinh nghiệm vận hành và bài học thực tế thành tài sản mã nguồn mở.",
+          "status": "owner_reported",
+          "publicForm": "Xây từ kinh nghiệm triển khai tại các chuỗi bán lẻ Việt Nam (hồ sơ case đang chuẩn bị)."
+        }
+      ]
+    },
+    "targets": {
+      "firstChoice": {
+        "value": 1,
+        "status": "strategic_positioning",
+        "market": "VN"
+      },
+      "ordersPerDay": {
+        "value": 100000,
+        "status": "target",
+        "evidenceRef": null,
+        "definition": "docs/RETAIL-LEADERSHIP.md#4-100000-orders-per-day-what-counts"
+      },
+      "dataOwnership": {
+        "value": 100,
+        "unit": "percent",
+        "status": "target"
+      }
+    },
+    "differentiators": {
+      "githubSectorStarsRank": {
+        "value": 1,
+        "market": "VN",
+        "scope": "retail/accounting open-source repositories",
+        "metric": "sum of stargazers_count of eligible repositories per owner, one snapshot",
+        "status": "owner_reported",
+        "methodologyRef": null,
+        "evidenceRef": null
+      },
+      "openSourceLicenseFee": {
+        "value": 0,
+        "currency": "VND",
+        "scope": "applicable open-source software license fees only; not hosting, integration, consulting, deployment or operations",
+        "status": "license_scope_required",
+        "evidenceRef": null
+      },
+      "productionExperience": {
+        "status": "owner_reported",
+        "description": "Multiple retail chains ranked among the top three in their respective sectors in Vietnam",
+        "caseEvidenceRefs": []
+      }
+    },
+    "evidenceTiers": [
+      [
+        "T0",
+        "Target",
+        "Aiming for 100,000 orders per day."
+      ],
+      [
+        "T1",
+        "Component benchmark",
+        "Component X handled Y under workload Z; never “the system does 100k”."
+      ],
+      [
+        "T2",
+        "End-to-end benchmark",
+        "The benchmark processed X orders in 24 h in the stated environment and scope."
+      ],
+      [
+        "T3",
+        "Pilot",
+        "A pilot processed X over Y days in scope Z."
+      ],
+      [
+        "T4",
+        "Production verified",
+        "The system processed X orders per day in a stated scope, period and configuration."
+      ]
+    ],
+    "evidencePolicy": "Keep scoped GitHub star rank, strategic first choice, license fees, production references and the 100k throughput target separate. One piece of evidence never unlocks another claim. No achieved claim without suitable evidence; when the canonical source is unavailable, make no new claim."
   }
 }
