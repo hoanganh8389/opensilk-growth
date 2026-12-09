@@ -1156,7 +1156,7 @@
     },
     "differentiators": {
       "githubSectorStarsRank": {
-        "_comment": "[2026-12-09 11:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP — owner 2026-12-09: the claim is the top group (\"top đầu\"), not #1. topGroupSize is a proposal until the owner confirms it.",
+        "_comment": "[2026-12-10 12:10 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP — owner 2026-12-09: the claim is the top group (\"top đầu\" = top 3 of a reviewed snapshot, confirmed), not #1.",
         "market": "VN",
         "scope": "retail/accounting open-source repositories",
         "metric": "sum of stargazers_count of eligible repositories per owner, one snapshot",
@@ -1167,7 +1167,7 @@
         "maxAgeDays": 90,
         "tier": "top-group",
         "topGroupSize": 3,
-        "topGroupSizeStatus": "proposed"
+        "topGroupSizeStatus": "confirmed"
       },
       "openSourceLicenseFee": {
         "value": 0,
@@ -1247,6 +1247,13 @@
         "approvedBy": "Johnny Chu (Chu Hoàng Anh)",
         "change": "Pillar 01: \"Top 1 Việt Nam\" / \"#1 in Vietnam\" replaced by \"Top đầu Việt Nam\" / \"Among the top in Vietnam\".",
         "reason": "A first draft of the sector star snapshot (method 0.1.0, 2026-12-09) did not support #1 under the strict eligibility rules; the owner chose the top-group claim."
+      },
+      {
+        "version": 3,
+        "date": "2026-12-09",
+        "approvedBy": "Johnny Chu (Chu Hoàng Anh)",
+        "change": "\"Top đầu\" means the top 3 of a reviewed snapshot; open-silk counts as an eligible repository.",
+        "reason": "Owner decision."
       }
     ]
   }

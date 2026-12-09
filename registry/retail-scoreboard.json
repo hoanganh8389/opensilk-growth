@@ -132,16 +132,16 @@
       "id": "RL10",
       "en": "GitHub sector star rank (VN, retail / accounting)",
       "vi": "Hạng GitHub star phân khúc (VN, bán lẻ / kế toán)",
-      "target": "in the top group (top 3, proposed) by eligible-repo stars in a reviewed snapshot",
+      "target": "in the top 3 by eligible-repo stars in a reviewed snapshot",
       "actual": null,
       "status": "owner_reported",
       "scope": "registry/retail-star-cohort.json (method 0.1.0)",
       "measuredAt": null,
       "evidenceRef": null,
       "owner": "opensilk-growth",
-      "note": "Owner claim changed 2026-12-09 from #1 to top group. Cohort and tool exist; the first draft has 10 repos awaiting review and is not a ranking.",
-      "target_vi": "thuộc nhóm top đầu (top 3, đề xuất) theo star repo đủ điều kiện trong snapshot đã duyệt",
-      "note_vi": "Chủ đổi tuyên bố ngày 2026-12-09 từ số 1 sang top đầu. Đã có cohort và công cụ; bản nháp đầu còn 10 repo chờ duyệt, chưa phải bảng xếp hạng."
+      "note": "Owner claim changed 2026-12-09 from #1 to top 3; open-silk counts (owner decision). The draft still has competitor repos awaiting review and is not a ranking.",
+      "target_vi": "thuộc top 3 theo star repo đủ điều kiện trong snapshot đã duyệt",
+      "note_vi": "Chủ đổi tuyên bố ngày 2026-12-09 từ số 1 sang top 3; open-silk được tính (chủ quyết). Bản nháp còn repo đối thủ chờ duyệt, chưa phải bảng xếp hạng."
     },
     {
       "id": "RL11",

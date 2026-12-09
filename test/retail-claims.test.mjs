@@ -118,5 +118,6 @@ test('the claim change is recorded and no pillar still says #1', () => {
   assert.ok(rl.changes.some((c) => c.version === 3 && c.date && c.approvedBy && c.reason));
   for (const p of [...rl.en.pillars, ...rl.vi.pillars]) assert.doesNotMatch(p.headline, /#\s?1|top\s?1\b|số\s?1/i, p.headline);
   assert.equal(rl.differentiators.githubSectorStarsRank.tier, 'top-group');
-  assert.equal(rl.differentiators.githubSectorStarsRank.topGroupSizeStatus, 'proposed');
+  assert.equal(rl.differentiators.githubSectorStarsRank.topGroupSizeStatus, 'confirmed');
+  assert.equal(rl.differentiators.githubSectorStarsRank.topGroupSize, 3);
 });
