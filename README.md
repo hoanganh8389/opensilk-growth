@@ -41,7 +41,7 @@ Time-to-working-version targets per kind of software, the measured numbers and t
 | [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
 | [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
 | [`docs/POSITIONING.md`](docs/POSITIONING.md) | Vision, mission, North Star, values, publishable numbers (targets) and showcase |
-| [`docs/RETAIL-LEADERSHIP.md`](docs/RETAIL-LEADERSHIP.md) <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> | Retail leadership: retail accounting system setup for Vietnamese chains, high-volume retail accounting (100,000 orders per day is a target), and the proof each claim needs |
+| [`docs/RETAIL-LEADERSHIP.md`](docs/RETAIL-LEADERSHIP.md) <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> | Retail leadership: retail accounting system setup for Vietnamese chains, high-volume retail accounting (100,000 orders per day is a target), and the proof each claim needs; drafts in [`content/retail/`](content/retail/CONTENT-PLAN.md) <!-- [2026-12-10 12:30 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-D --> |
 | [`docs/STRATEGY.md`](docs/STRATEGY.md) | Positioning, funnel, keyword map, 90-day plan, metrics |
 | [`docs/GEO.md`](docs/GEO.md) | GEO standard: what every repo, fork and business repo publishes (`docs/geo.json`), honest trust status, how it spreads |
 | [`docs/DISTRIBUTION.md`](docs/DISTRIBUTION.md) | Playbook to get developers using the skills: enforced rules, release checklist, channels |
