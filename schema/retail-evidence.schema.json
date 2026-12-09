@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hoanganh8389/opensilk-growth/blob/main/schema/retail-evidence.schema.json",
+  "title": "opensilk_retail_evidence@1 — registry/retail-evidence.json, throughput evidence references (docs/RETAIL-LEADERSHIP.md §4)",
+  "$comment": "[2026-12-10 12:20 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-EVIDENCE — growth-side reference format. bizcity-platform owns the full contract; opensilk-benchmarks and the Trust Engine produce runs. Checked in code by automation/lib/retail-evidence.mjs (no schema library).",
+  "type": "object",
+  "required": ["schema", "tiers", "records"],
+  "properties": {
+    "schema": { "const": "opensilk_retail_evidence@1" },
+    "_comment": { "type": "string" },
+    "tiers": { "type": "array", "items": { "enum": ["T1", "T2", "T3", "T4"] } },
+    "records": { "type": "array", "items": { "$ref": "#/$defs/record" } }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["evidenceId", "tier", "sourceRepo", "commit", "runId", "date", "scope", "environment", "methodologyVersion", "window", "orders", "result", "artifactUrl"],
+      "properties": {
+        "evidenceId": { "type": "string", "pattern": "^ev-[a-z0-9-]+$" },
+        "tier": { "enum": ["T1", "T2", "T3", "T4"] },
+        "component": { "type": "string", "description": "T1 only: the one component measured" },
+        "sourceRepo": { "type": "string" },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
+        "runId": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "scope": { "type": "string", "description": "what an order went through: record, stock, cost, journal, reconciliation" },
+        "dataset": { "type": ["string", "null"] },
+        "environment": { "type": "string" },
+        "methodologyVersion": { "type": "string" },
+        "window": {
+          "type": "object", "additionalProperties": false, "required": ["start", "hours", "timezone"],
+          "properties": { "start": { "type": "string", "format": "date-time" }, "hours": { "type": "number", "exclusiveMinimum": 0 }, "timezone": { "type": "string" } }
+        },
+        "orders": {
+          "type": "object", "additionalProperties": false, "required": ["attempted", "accepted", "completed", "failed", "quarantined"],
+          "properties": {
+            "attempted": { "type": "integer", "minimum": 0 }, "accepted": { "type": "integer", "minimum": 0 }, "completed": { "type": "integer", "minimum": 0 },
+            "failed": { "type": "integer", "minimum": 0 }, "quarantined": { "type": "integer", "minimum": 0 }, "duplicates": { "type": "integer", "minimum": 0 },
+            "reconciliationUnexplained": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "latencyMs": { "type": "object", "properties": { "p50": { "type": "number" }, "p95": { "type": "number" }, "p99": { "type": "number" } } },
+        "backlog": { "type": ["integer", "null"] },
+        "result": { "enum": ["pass", "fail"] },
+        "artifactUrl": { "type": "string", "format": "uri" },
+        "reviewer": { "type": ["string", "null"] },
+        "publicationApproval": { "type": ["object", "null"], "properties": { "by": { "type": "string" }, "date": { "type": "string", "format": "date" } } }
+      }
+    }
+  }
+}

@@ -33,5 +33,5 @@ This repo is the single source of truth for how OpenSilk describes itself and ho
 ## Before you finish
 
 ```bash
-npm test && npm run sitemap -- --check && node automation/validate-skills/run.mjs && node automation/audit-readme/run.mjs --repo opensilk-growth --dir . && npm run retail:scoreboard:check && npm run retail:ranking:check
+npm test && npm run sitemap -- --check && node automation/validate-skills/run.mjs && node automation/audit-readme/run.mjs --repo opensilk-growth --dir . && npm run retail:scoreboard:check && npm run retail:ranking:check && npm run retail:evidence:check
 ```
