@@ -2,6 +2,7 @@
 // { level: 'error' | 'warn', id, file?, message, fix? }
 import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor } from './core.mjs';
 import { checkGeo, GEO_FILE } from './geo.mjs';
+import { checkRetailClaims, loadCases } from './retail-claims.mjs';
 
 const lower = (s) => (s ?? '').toLowerCase();
 
@@ -45,7 +46,7 @@ export function checkBuilderSkill(path, text) {
 }
 
 // [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — a line that lists phrases NOT to say (style guides, claims policies) quotes them; it does not claim them.
-const PROHIBITION = /không (được )?(nói|dùng|viết)|never (say|use|write)|do not (say|use|write)|don't (say|use|write)|forbidden|(^|\s)cấm(\s|:|$)/i;
+const PROHIBITION = /không (được )?(nói|dùng|viết)|never (say|use|write|conflate)|do not (say|use|write)|don't (say|use|write)|forbidden|(^|\s)cấm(\s|:|$)/i;
 
 export function checkClaims(path, text, messaging = loadMessaging()) {
   const f = [];
@@ -56,6 +57,8 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
   if (/\b90\s?%/.test(t) && !messaging.claimsPolicy.qualifiers.some((q) => lower(text).includes(lower(q)))) {
     f.push({ level: 'error', id: 'claims-qualifier', file: path, message: 'mentions 90% without saying it is a target/goal (mục tiêu).', fix: messaging.qualifier });
   }
+  // [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — retail claim types, line by line.
+  f.push(...checkRetailClaims(path, text, { retail: messaging.retailLeadership, cases: loadCases().cases, prohibition: PROHIBITION }));
   return f;
 }
 

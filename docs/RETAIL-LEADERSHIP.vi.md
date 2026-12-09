@@ -11,7 +11,7 @@ Quyết định chiến lược của chủ ngày **2026-12-09** (revision 2): B
 | Tầng | Nội dung |
 | --- | --- |
 | **Platform North Star** (giữ nguyên, [POSITIONING](POSITIONING.vi.md)) | Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được. OpenSilk vẫn là framework đa ngành. |
-| **Retail Leadership North Star** (mới) | Bizcity Open là lựa chọn mã nguồn mở ưu tiên số 1 tại Việt Nam cho setup, tự động hóa, tối ưu hóa, chuẩn hóa và hệ thống hóa chuỗi bán lẻ, thương mại, e-commerce; mục tiêu quy mô 100.000 đơn hợp lệ/ngày, xuyên suốt. |
+| **Retail Leadership North Star** (mới) | Bizcity Open hướng tới là lựa chọn mã nguồn mở ưu tiên số 1 tại Việt Nam cho setup, tự động hóa, tối ưu hóa, chuẩn hóa và hệ thống hóa chuỗi bán lẻ, thương mại, e-commerce; mục tiêu quy mô 100.000 đơn hợp lệ/ngày, xuyên suốt. |
 | **USP** | Dual Trust: OpenSilk cho Technical Trust; open-ketoan cho Business & Financial Trust trong phạm vi đã kiểm chứng. |
 | **Câu chuyện** | Sổ đúng. Dữ liệu của mình. Nỗi đau thật → setup hệ thống → luồng vận hành thật → bằng chứng → tự chủ. |
 
@@ -35,6 +35,17 @@ Thẻ là ý định của chủ. Tiêu đề trên thẻ chỉ xuất hiện c�
 
 Câu chiến dịch: **Mã nguồn mở. 0 đồng bản quyền. Sổ đúng. Dữ liệu của mình.** Sợi chỉ đỏ: [Sổ đúng. Dữ liệu của mình.](RED-THREAD.vi.md)
 
+### Chuyên gia: Johnny Chu (Chu Hoàng Anh) <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C -->
+
+**Chuyên gia setup hệ thống kế toán bán lẻ.** Johnny Chu (Chu Hoàng Anh) là chuyên gia setup hệ thống kế toán bán lẻ: làm chủ nghiệp vụ trước, rồi setup hệ thống để mọi đơn bán, xuất nhập kho và thanh toán đều ghi vào một bộ sổ đúng, thuộc về chính doanh nghiệp. Bản máy đọc: `retailLeadership.expert`; thực thể `johnny-chu`.
+
+- Phương pháp setup cho chuỗi bán lẻ: dữ liệu gốc, hệ thống tài khoản, quy tắc hạch toán, khoá sổ
+- Từ đơn hàng đến sổ cái: đơn POS, sàn TMĐT, OMS đi vào tồn kho, giá vốn, công nợ và sổ cái
+- Chuẩn hóa và đối soát giữa cửa hàng, kênh bán, thanh toán / COD
+- Bàn giao để doanh nghiệp tự làm chủ hệ thống, mã nguồn và dữ liệu (Bizcity Open)
+
+Bằng chứng: Kinh nghiệm triển khai tại các chuỗi bán lẻ Việt Nam (chủ cung cấp; hồ sơ case đang chuẩn bị). Danh xưng là định vị của chủ; tên khách, hạng ngành và số liệu chỉ xuất hiện khi hồ sơ case đã duyệt và được phép công bố (§6).
+
 ## 3. Năm loại tuyên bố, không trộn lẫn
 
 | Tuyên bố | Loại | Chứng minh bằng |
@@ -47,11 +58,11 @@ Câu chiến dịch: **Mã nguồn mở. 0 đồng bản quyền. Sổ đúng. D
 
 Một bằng chứng không mở khóa tuyên bố khác: benchmark E2E không chứng minh hạng GitHub, bảng star không chứng minh vị trí thị trường, một case không chứng minh 100k.
 
-## 4. 100.000 đơn/ngày: tính thế nào
+## 4. Mục tiêu 100.000 đơn/ngày: tính thế nào
 
 Một **ngày** là cửa sổ 24 giờ ghi rõ, có múi giờ. Một **đơn** là mã đơn nghiệp vụ duy nhất, hợp lệ, không phải API request, event hay retry. Đếm đơn đã hoàn tất phạm vi định nghĩa: ghi nhận nghiệp vụ, tồn kho và giá vốn nếu áp dụng, bút toán đã commit và đối soát theo tiêu chí nghiệm thu. Ghi riêng đơn huỷ, hoàn, lỗi, quarantine; không bỏ lỗi khỏi mẫu để làm đẹp tỷ lệ.
 
-100.000 / 86.400 ≈ 1,16 đơn/giây trung bình. Con số đó không nói gì về tải đỉnh, độ trễ hay tính đúng, nên lượt chạy công bố phải ghi phân bố theo giờ, số dòng/đơn, kênh, cửa hàng, tenant, số bút toán, retry, lỗi, hoàn trả, cấu hình, phiên bản, dataset, độ trễ p50/p95/p99 và backlog. Không suy diễn phép test một phút thành năng lực 24 giờ.
+Mục tiêu 100.000 / 86.400 ≈ 1,16 đơn/giây trung bình. Con số đó không nói gì về tải đỉnh, độ trễ hay tính đúng, nên lượt chạy công bố phải ghi phân bố theo giờ, số dòng/đơn, kênh, cửa hàng, tenant, số bút toán, retry, lỗi, hoàn trả, cấu hình, phiên bản, dataset, độ trễ p50/p95/p99 và backlog. Không suy diễn phép test một phút thành năng lực 24 giờ.
 
 | Bậc | Ý nghĩa | Câu được phép |
 | --- | --- | --- |
@@ -63,22 +74,29 @@ Một **ngày** là cửa sổ 24 giờ ghi rõ, có múi giờ. Một **đơn**
 
 Hiện tại: **T0**. Bằng chứng throughput đến từ opensilk-benchmarks và bizcity-platform (chủ của phương pháp đo); repo này chỉ giữ tham chiếu và tóm tắt đã duyệt, không chép sổ cái thô.
 
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Bản ghi bằng chứng** (đề xuất; bizcity-platform giữ hợp đồng, opensilk-benchmarks và Trust Engine tạo ra): `evidenceId`, `sourceRepo`, `commit`, `runId`, `date`, `scope`, `dataset`, `environment`, `methodologyVersion`, `ordersAttempted`, `ordersAccepted`, `ordersCompleted`, `ordersFailed`, `ordersQuarantined`, `duplicates`, `reconciliationUnexplained`, `duration`, `latency`, `backlog`, `result`, `artifactUrl`, `reviewer`, `publicationApproval`. Không chứa dữ liệu cá nhân, bí mật hay dữ liệu khách chưa được phép. Repo này chỉ giữ tham chiếu (`retailLeadership.targets.ordersPerDay.evidenceRef`, `evidenceTier`).
+
 ## 5. Bảng xếp hạng GitHub star theo phân khúc (phương pháp cần dựng)
 
 - **Tập khảo sát:** tài khoản và tổ chức Việt Nam có repo mã nguồn mở phục vụ trực tiếp bán lẻ hoặc kế toán (POS, retail ERP, order-to-ledger, kế toán), xét theo chức năng repo, không theo tên. Nhận diện Việt Nam chỉ từ thông tin công khai; trường hợp chưa phân loại được ghi rõ.
 - **Một bộ luật cho mọi người:** loại repo kỹ thuật thuần túy, quản lý task chung, fork không có đóng góp độc lập và repo không liên quan, áp dụng y hệt cho mình và cho mọi owner khác.
 - **Chỉ số:** tổng `stargazers_count` của các repo đủ điều kiện theo owner tại cùng một snapshot (không phải số người star duy nhất).
 - **Lưu lại:** owner, repo, lý do include/exclude, star, nguồn API, snapshot UTC, query, phiên bản phương pháp, cách xử lý hòa, dữ liệu thiếu, kết quả sort; có review thủ công; công bố giới hạn. Nơi dự kiến: `reports/retail-star-ranking/`.
-- **Câu được phép khi đã xác minh:** "Top 1 Việt Nam theo tổng GitHub stars của các repo mã nguồn mở bán lẻ/kế toán trong tập khảo sát [phương pháp], tính đến [ngày], [link]." Coverage chưa đủ thì nói "đứng đầu trong tập khảo sát".
+- **Câu được phép khi đã xác minh** (trước đó hạng này là thông tin chủ cung cấp): "Top 1 Việt Nam theo tổng GitHub stars của các repo mã nguồn mở bán lẻ/kế toán trong tập khảo sát [phương pháp], tính đến [ngày], [link]." Coverage chưa đủ thì nói "đứng đầu trong tập khảo sát".
 - Star không chứng minh thị phần, chất lượng hay doanh thu. Không mua, ép hay thao túng star.
+- <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Công cụ:** cohort `registry/retail-star-cohort.json` (luật, owner, repo kèm lý do include / exclude; `eligible: "needs_review"` cho tới khi người duyệt quyết); `npm run retail:ranking` đọc mọi repo trong một snapshot và in ra, `-- --discover` liệt kê ứng viên do truy vấn tìm thấy, `-- --write` công bố `reports/retail-star-ranking/` (cần chủ duyệt). Khi cohort chưa duyệt và chưa đủ, snapshot là BẢN NHÁP, không có số hạng, và `githubSectorStarsRank` giữ `owner_reported`.
 
-## 6. Case triển khai (chuỗi TOP 3 ngành)
+## 6. Case triển khai: chuỗi TOP 3 ngành (chủ cung cấp)
 
 Mỗi triển khai chủ xác nhận có một hồ sơ: mã case, ngành, tên khách hoặc mã ẩn danh, thời kỳ, căn cứ "TOP 3" (chỉ tiêu, thị trường, kỳ, nguồn), quy mô được phép công bố, module và luồng đã dùng, vai trò Bizcity / Johnny Chu, phiên bản hoặc giải pháp tiền thân, kết quả trước/sau nếu có, evidence ref, quyền công bố. Trạng thái: `owner_reported` → `evidence_reviewed` → `publication_approved`. Triển khai trước đây của đội ngũ không phải triển khai của repo hiện hành. Chưa có hồ sơ thì không nêu tên khách, ngành, xếp hạng hay số liệu.
+
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> Danh mục: `registry/retail-cases.json` (công khai). `checkCases` giữ tên khách, số liệu, hạng ngành ngoài file cho tới `publication_approved`, và đòi căn cứ TOP 3 cùng bằng chứng khi case đã được duyệt.
 
 ## 7. "0 đồng" chỉ là phí bản quyền
 
 Kiểm giấy phép từng repo, phụ thuộc và edition trước khi nói "0 đồng bản quyền". Luôn nói rõ hạ tầng, vận hành, tích hợp, tư vấn và triển khai có thể tốn chi phí. Không hứa mọi nghiệp vụ đã tự động hóa 100% khi chưa có phạm vi kiểm chứng.
+
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> `npm run retail:license` đọc giấy phép mọi repo đã đăng ký (`-- --write` → [reports/license-scope.md](../reports/license-scope.md)). 2026-12-09: 15 / 15 repo dùng giấy phép mã nguồn mở (MIT, GPL-2.0-or-later; open-cake và open-kiot đọc tay vì GitHub không nhận ra phần đầu LICENSE). Chưa kiểm phụ thuộc và edition, nên trạng thái giữ `license_scope_required`.
 
 ## 8. Thông điệp đi đến đâu
 
@@ -88,17 +106,19 @@ Kiểm giấy phép từng repo, phụ thuộc và edition trước khi nói "0 
 | open-silk, opensilk-skills, skill chung | Platform North Star; tối đa một liên kết về đây |
 | CRM, ngành khác | Vai trò riêng; không có câu 100k |
 
-Thực thể cần thêm sau khi kiểm URL và alias (`registry/entities.json`): Johnny Chu (Chu Hoàng Anh) — chuyên gia setup hệ thống kế toán bán lẻ; Bizcity Open. Không bịa repo, không đưa dữ liệu khách lên sitemap công khai.
+Thực thể (`registry/entities.json`, PR B): `johnny-chu` (Johnny Chu (Chu Hoàng Anh), chuyên gia setup hệ thống kế toán bán lẻ) và `bizcity-open`. Không bịa repo, không đưa dữ liệu khách lên sitemap công khai.
 
 ## 9. Kế hoạch sau trang này
 
 | Bước | Nội dung | Trạng thái |
 | --- | --- | --- |
 | PR A — bộ nhớ | `retailLeadership`, trang này, liên kết POSITIONING / STRATEGY / RED-THREAD, luật AGENTS, test | PR #38 |
-| PR B — thực thể, SEO / GEO | Thực thể `bizcity-open`, `johnny-chu`; năm cụm từ khoá bán lẻ gắn theo vai trò repo; bộ prompt GEO bán lẻ v1 (`registry/geo-prompts.json › suites.retail`, batch riêng, 50 prompt lõi giữ nguyên); topic bán lẻ cho open-ketoan, open-kiot, kit kế toán; mẫu profile; skill | Thay đổi này <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> |
-| PR C — bằng chứng và cổng tuyên bố | Loại tuyên bố trong `claimsPolicy`; audit 100k / 100.000 / #1 / Top 1 / số 1 theo ngữ cảnh, có fixture (mục tiêu vs đã đạt, sai phạm vi, bằng chứng cũ); baseline xếp hạng star; danh mục case; kiểm giấy phép; mục `retailLeadership` trong scoreboard (RL01–RL13, chưa đo ≠ 0) | Dự kiến; phương pháp cùng bizcity-platform và opensilk-benchmarks |
+| PR B — thực thể, SEO / GEO | Thực thể `bizcity-open`, `johnny-chu`; năm cụm từ khoá bán lẻ gắn theo vai trò repo; bộ prompt GEO bán lẻ v1 (`registry/geo-prompts.json › suites.retail`, batch riêng, 50 prompt lõi giữ nguyên); topic bán lẻ cho open-ketoan, open-kiot, kit kế toán; mẫu profile; skill | PR #39 |
+| PR C — bằng chứng và cổng tuyên bố | Loại tuyên bố trong `claimsPolicy.retail`, kiểm từng dòng (`automation/lib/retail-claims.mjs`) với fixture AT04–AT18; cohort và công cụ xếp hạng star; danh mục case; báo cáo giấy phép; [Bảng chỉ số Retail Leadership](../reports/retail-scoreboard.vi.md) RL01–RL13 (chưa đo ≠ 0); định vị chuyên gia (`retailLeadership.expert`) | Thay đổi này <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> |
 | PR D — nội dung và triển khai | Lịch nội dung, case study, hồ sơ chuyên gia, copy website; mọi hành động ra ngoài cần chủ duyệt | Dự kiến |
 
 ## 10. Luật cho agent
+
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Bảng chỉ số:** [reports/retail-scoreboard.vi.md](../reports/retail-scoreboard.vi.md) sinh từ `registry/retail-scoreboard.json` (`npm run retail:scoreboard`), tách khỏi bảng adoption; không có số thực tế nếu thiếu phạm vi, ngày và bằng chứng.
 
 Trước mọi việc định vị, thương hiệu, SEO / GEO, profile, chiến dịch, nội dung, từ khoá, đăng ký repo hay công bố benchmark: đọc `retailLeadership` và trang này ([AGENTS.md](../AGENTS.md)). Nguồn không truy cập được thì không tạo tuyên bố mới; việc kỹ thuật không liên quan vẫn tiếp tục.

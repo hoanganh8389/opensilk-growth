@@ -11,7 +11,7 @@ The owner's strategic decision of **2026-12-09** (revision 2): where Bizcity Ope
 | Tier | What it says |
 | --- | --- |
 | **Platform North Star** (unchanged, [POSITIONING](POSITIONING.md)) | Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result. OpenSilk stays a multi-sector framework. |
-| **Retail Leadership North Star** (new) | Bizcity Open as Vietnam's first-choice open-source ecosystem for setting up, automating, optimizing, standardizing and systemizing retail, trading and e-commerce chains; scale target 100,000 valid orders per day, end to end. |
+| **Retail Leadership North Star** (new) | Bizcity Open aims to be Vietnam's first-choice open-source ecosystem for setting up, automating, optimizing, standardizing and systemizing retail, trading and e-commerce chains; scale target 100,000 valid orders per day, end to end. |
 | **USP** | Dual Trust: OpenSilk gives Technical Trust; open-ketoan gives Business & Financial Trust within its verified scope. |
 | **Narrative** | Correct books. Your own data. Real pain → system setup → a real operating flow → evidence → ownership. |
 
@@ -35,6 +35,17 @@ The card is the owner's intent. Its headlines may appear in public only next to 
 
 Campaign line: **Open source. Zero license fees. Correct books. Your own data.** Red thread: [Correct books. Your own data.](RED-THREAD.md)
 
+### The expert: Johnny Chu (Chu Hoàng Anh) <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C -->
+
+**Retail Accounting System Setup Expert.** Johnny Chu (Chu Hoàng Anh) is a retail accounting system setup expert who masters the business first, then sets up the system so every sale, stock move and payment posts to correct books the business owns. Machine copy: `retailLeadership.expert`; entity `johnny-chu`.
+
+- Setup method for retail chains: master data, chart of accounts, posting rules, period close
+- Order-to-ledger: POS, e-commerce and OMS orders to stock, cost of goods, receivables and the general ledger
+- Standardization and reconciliation across stores, channels and payment / COD
+- Handover so the business owns its system, code and data (Bizcity Open)
+
+Proof: Implementation experience at retail chains in Vietnam (owner-reported; case studies in preparation). The title is the owner's positioning; client names, sector ranks and figures appear only from reviewed, approved case files (§6).
+
 ## 3. Five claims, never mixed
 
 | Claim | Kind | Proved by |
@@ -47,11 +58,11 @@ Campaign line: **Open source. Zero license fees. Correct books. Your own data.**
 
 One piece of evidence never unlocks another claim: an end-to-end benchmark does not prove a GitHub rank, a star ranking does not prove a market position, a case does not prove 100k.
 
-## 4. 100,000 orders per day: what counts
+## 4. The 100,000 orders per day target: what counts
 
 A **day** is a stated 24-hour window with a timezone. An **order** is a unique, valid business order ID, not an API request, an event or a retry. Count orders that completed the defined scope: business record, stock and cost where they apply, committed journal entries and reconciliation by the acceptance criteria. Report cancelled, returned, failed and quarantined orders separately; never drop failures to improve a rate.
 
-100,000 / 86,400 ≈ 1.16 orders per second on average. That says nothing about peak load, latency or correctness, so a published run states the hourly shape, lines per order, channels, stores, tenants, journal entries, retries, failures, returns, configuration, version, dataset, p50/p95/p99 latency and backlog. A one-minute test is never extrapolated to 24 hours.
+The 100,000 target / 86,400 ≈ 1.16 orders per second on average. That says nothing about peak load, latency or correctness, so a published run states the hourly shape, lines per order, channels, stores, tenants, journal entries, retries, failures, returns, configuration, version, dataset, p50/p95/p99 latency and backlog. A one-minute test is never extrapolated to 24 hours.
 
 | Tier | Meaning | Allowed sentence |
 | --- | --- | --- |
@@ -63,22 +74,29 @@ A **day** is a stated 24-hour window with a timezone. An **order** is a unique, 
 
 Today: **T0**. Throughput evidence comes from opensilk-benchmarks and bizcity-platform (owners of the method); this repo keeps only approved references and summaries, never raw ledgers.
 
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Evidence record** (proposal; bizcity-platform owns the contract, opensilk-benchmarks and the Trust Engine produce it): `evidenceId`, `sourceRepo`, `commit`, `runId`, `date`, `scope`, `dataset`, `environment`, `methodologyVersion`, `ordersAttempted`, `ordersAccepted`, `ordersCompleted`, `ordersFailed`, `ordersQuarantined`, `duplicates`, `reconciliationUnexplained`, `duration`, `latency`, `backlog`, `result`, `artifactUrl`, `reviewer`, `publicationApproval`. No personal data, secrets or unapproved client data. This repo keeps only the reference (`retailLeadership.targets.ordersPerDay.evidenceRef`, `evidenceTier`).
+
 ## 5. GitHub sector star ranking (method to build)
 
 - **Cohort:** Vietnamese accounts and organizations with open-source repositories that directly serve retail or accounting (POS, retail ERP, order-to-ledger, accounting), judged by what the repository does, not by its name. Vietnamese identity from public information only; uncovered cases are listed.
 - **Same rules for everyone:** exclude purely technical repos, general task management, forks without independent work and unrelated repos, for us and for every other owner alike.
 - **Metric:** sum of `stargazers_count` of the eligible repositories per owner at one snapshot (not unique stargazers).
 - **Record:** owners, repos, include/exclude reason, stars, API source, UTC snapshot, query, methodology version, ties, missing data, sort; manual review; limits published. Planned home: `reports/retail-star-ranking/`.
-- **Allowed sentence once verified:** "#1 in Vietnam by total GitHub stars of open-source retail/accounting repositories in the surveyed set [method], as of [date], [link]." If coverage is thin: "first in the surveyed set".
+- **Allowed sentence once verified** (until then the rank is owner-reported): "#1 in Vietnam by total GitHub stars of open-source retail/accounting repositories in the surveyed set [method], as of [date], [link]." If coverage is thin: "first in the surveyed set".
 - Stars never prove market rank, quality or revenue. No bought, forced or manipulated stars.
+- <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Tooling:** cohort `registry/retail-star-cohort.json` (rules, owners, repos with include / exclude reasons; `eligible: "needs_review"` until a person decides); `npm run retail:ranking` reads every listed repo in one snapshot and prints it, `-- --discover` lists candidates the discovery queries find, `-- --write` publishes `reports/retail-star-ranking/` (owner approval first). Until the cohort is reviewed and complete, a snapshot is a DRAFT with no rank numbers, and `githubSectorStarsRank` stays `owner_reported`.
 
-## 6. Production cases (top-three sector chains)
+## 6. Production cases: top-three sector chains (owner-reported)
 
 One case file per deployment the owner confirms: case id, sector, client name or anonymous code, period, basis for "top three" (metric, market, period, source), publishable scale, modules and flows used, the role of Bizcity / Johnny Chu, version or predecessor solution, before/after results if any, evidence ref, publication rights. Status: `owner_reported` → `evidence_reviewed` → `publication_approved`. A team's past deployment is not a deployment of today's repositories. Without a file: no client name, sector, rank or figure.
+
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> Catalog: `registry/retail-cases.json` (public). `checkCases` keeps client names, figures and sector ranks out until `publication_approved`, and asks for the top-three basis and evidence once a case is reviewed.
 
 ## 7. "0 VND" means license fees only
 
 Check the license of each repository, dependency and edition before saying "zero license fees". Always say that hosting, operations, integration, consulting and deployment may cost money. Never promise that every business process is 100% automated without a verified scope.
+
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> `npm run retail:license` reads the license of every registered repository (`-- --write` → [reports/license-scope.md](../reports/license-scope.md)). 2026-12-09: 15 of 15 under open-source licenses (MIT, GPL-2.0-or-later; open-cake and open-kiot read by hand because GitHub does not detect their LICENSE header). Dependencies and editions are not checked yet, so the status stays `license_scope_required`.
 
 ## 8. Where the message goes
 
@@ -88,17 +106,19 @@ Check the license of each repository, dependency and edition before saying "zero
 | open-silk, opensilk-skills, general skills | Platform North Star; at most a link here |
 | CRM, other sectors | Their own role; no 100k line |
 
-Entities to add after checking URLs and aliases (`registry/entities.json`): Johnny Chu (Chu Hoàng Anh) as retail accounting system setup expert; Bizcity Open. No invented repos, no client data in public sitemaps.
+Entities (`registry/entities.json`, PR B): `johnny-chu` (Johnny Chu (Chu Hoàng Anh), retail accounting system setup expert) and `bizcity-open`. No invented repos, no client data in public sitemaps.
 
 ## 9. Plan after this page
 
 | Step | Content | State |
 | --- | --- | --- |
 | PR A — memory | `retailLeadership`, this page, POSITIONING / STRATEGY / RED-THREAD links, AGENTS rule, tests | PR #38 |
-| PR B — entities, SEO / GEO | Entities `bizcity-open`, `johnny-chu`; five retail keyword clusters targeted by role; retail GEO suite v1 (`registry/geo-prompts.json › suites.retail`, own batches, core 50 untouched); retail topics for open-ketoan, open-kiot, accounting kit; profile template; skills | This change <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B --> |
-| PR C — evidence and claim gate | Claim types in `claimsPolicy`; audit for 100k / 100.000 / #1 / Top 1 / số 1 in context with fixtures (target vs achieved, cross-scope, stale evidence); star ranking baseline; case catalog; license check; `retailLeadership` section in the scoreboard (RL01–RL13, unknown ≠ 0) | Planned; method owned with bizcity-platform and opensilk-benchmarks |
+| PR B — entities, SEO / GEO | Entities `bizcity-open`, `johnny-chu`; five retail keyword clusters targeted by role; retail GEO suite v1 (`registry/geo-prompts.json › suites.retail`, own batches, core 50 untouched); retail topics for open-ketoan, open-kiot, accounting kit; profile template; skills | PR #39 |
+| PR C — evidence and claim gate | Claim types in `claimsPolicy.retail`, checked line by line (`automation/lib/retail-claims.mjs`) with fixtures AT04–AT18; star-ranking cohort and tool; case catalog; license report; [Retail Leadership Scoreboard](../reports/retail-scoreboard.md) RL01–RL13 (unknown ≠ 0); expert positioning (`retailLeadership.expert`) | This change <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> |
 | PR D — content and rollout | Content calendar, case studies, expert profile, website copy; outward actions only with owner approval | Planned |
 
 ## 10. Rules for agents
+
+<!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C --> **Scoreboard:** [reports/retail-scoreboard.md](../reports/retail-scoreboard.md) from `registry/retail-scoreboard.json` (`npm run retail:scoreboard`), separate from the adoption scoreboard; no actual without scope, date and evidence.
 
 Before any positioning, brand, SEO / GEO, profile, campaign, content, keyword, repository onboarding or benchmark-publishing task, read `retailLeadership` and this page ([AGENTS.md](../AGENTS.md)). If the source is unavailable, make no new claim; unrelated technical work goes on.

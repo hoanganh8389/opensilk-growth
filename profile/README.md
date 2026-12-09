@@ -1,4 +1,4 @@
-### Hi, I'm Johnny Chu — building OpenSilk
+### Hi, I'm Johnny Chu (Chu Hoàng Anh) — retail accounting system setup expert, building OpenSilk <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C -->
 
 **Stop wasting AI tokens rebuilding the same business infrastructure.**
 

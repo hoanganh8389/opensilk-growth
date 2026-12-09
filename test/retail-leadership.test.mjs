@@ -105,3 +105,20 @@ test('retail GEO suite: versioned, separate from the core 50, non-brand stays no
   delete unversioned.suites.retail.version;
   assert.ok(checkPrompts(unversioned).some((p) => p.includes('version')));
 });
+
+// [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — Johnny Chu (Chu Hoàng Anh) is positioned as the retail accounting system setup expert.
+test('expert positioning: one title, EN + VI, tied to the entity, proof stays owner-reported', async () => {
+  const { loadEntities } = await import('../automation/lib/geo.mjs');
+  const x = rl.expert;
+  assert.equal(x.entity, 'johnny-chu');
+  assert.equal(x.en.title, 'Retail Accounting System Setup Expert');
+  assert.equal(x.vi.title, 'Chuyên gia setup hệ thống kế toán bán lẻ');
+  assert.equal(x.en.focus.length, x.vi.focus.length);
+  assert.match(x.en.proof, /owner-reported/);
+  assert.match(x.vi.proof, /chủ cung cấp/);
+  const e = loadEntities().entities.find((y) => y.id === 'johnny-chu');
+  assert.deepEqual(e.title, { en: x.en.title, vi: x.vi.title });
+  assert.match(e.description.vi, /^Chuyên gia setup hệ thống kế toán bán lẻ/);
+  assert.match(read('profile/README.md'), /retail accounting system setup expert/i);
+  for (const p of ['docs/RETAIL-LEADERSHIP.md', 'docs/RETAIL-LEADERSHIP.vi.md']) assert.ok(read(p).includes(x.name), p);
+});

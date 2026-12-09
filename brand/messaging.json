@@ -45,7 +45,54 @@
       "10x faster",
       "nhanh gấp 10 lần"
     ],
-    "unlockWhen": "A result in opensilk-benchmarks/results with N >= 5 runs per arm and passing acceptance tests; then quote the median with a link to the run."
+    "unlockWhen": "A result in opensilk-benchmarks/results with N >= 5 runs per arm and passing acceptance tests; then quote the median with a link to the run.",
+    "retail": {
+      "_comment": "[2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — claim types for retail leadership, checked line by line by automation/lib/retail-claims.mjs (wired into checkClaims). One piece of evidence never unlocks another type. Regex is not proof: sensitive claims also get human review; when a quality rule (short, benefit first) conflicts with this policy, this policy wins.",
+      "types": [
+        {
+          "id": "throughput",
+          "claim": "100,000 orders per day",
+          "state": "retailLeadership.targets.ordersPerDay",
+          "rule": "Stated with target / goal / aim / mục tiêu / hướng tới on the same line until status is achieved with an evidenceRef (tier T2+) linked on that line. End-to-end wording needs tier T2 or higher.",
+          "error": "claims-throughput, claims-scope"
+        },
+        {
+          "id": "github-sector-star-rank",
+          "claim": "#1 in Vietnam by GitHub stars (retail / accounting)",
+          "state": "retailLeadership.differentiators.githubSectorStarsRank",
+          "rule": "Names its scope (retail / accounting open-source repositories). Until verified: owner-reported / đang xác minh on the same line. Once verified: link reports/retail-star-ranking; snapshot no older than maxAgeDays. Never next to market, market share or revenue.",
+          "error": "claims-star-rank, claims-scope, claims-stale"
+        },
+        {
+          "id": "first-choice",
+          "claim": "first-choice open-source option",
+          "state": "retailLeadership.targets.firstChoice",
+          "rule": "Strategic positioning: aims to be / hướng tới / positioning on the same line; never a market rank.",
+          "error": "claims-first-choice, claims-scope"
+        },
+        {
+          "id": "market-rank",
+          "claim": "#1 / Top 1 in Vietnam with no scope",
+          "state": null,
+          "rule": "No evidence path yet: an unscoped rank is an error unless phrased as an aim.",
+          "error": "claims-market-rank"
+        },
+        {
+          "id": "license-fee",
+          "claim": "0 VND / zero license fees",
+          "state": "retailLeadership.differentiators.openSourceLicenseFee",
+          "rule": "Says license (bản quyền) next to the figure; hosting, integration, services and operations are said to cost extra; never \"completely free\".",
+          "error": "claims-license-scope"
+        },
+        {
+          "id": "production-cases",
+          "claim": "used by chains in the top three of their sector",
+          "state": "registry/retail-cases.json",
+          "rule": "owner-reported / case files in preparation on the same line, or cite a case id with status publication_approved.",
+          "error": "claims-case"
+        }
+      ]
+    }
   },
   "vocabulary": {
     "use": [
@@ -1098,7 +1145,8 @@
         "value": 100000,
         "status": "target",
         "evidenceRef": null,
-        "definition": "docs/RETAIL-LEADERSHIP.md#4-100000-orders-per-day-what-counts"
+        "definition": "docs/RETAIL-LEADERSHIP.md#4-the-100000-orders-per-day-target-what-counts",
+        "evidenceTier": "T0"
       },
       "dataOwnership": {
         "value": 100,
@@ -1113,15 +1161,19 @@
         "scope": "retail/accounting open-source repositories",
         "metric": "sum of stargazers_count of eligible repositories per owner, one snapshot",
         "status": "owner_reported",
-        "methodologyRef": null,
-        "evidenceRef": null
+        "methodologyRef": "docs/RETAIL-LEADERSHIP.md#5-github-sector-star-ranking-method-to-build",
+        "evidenceRef": null,
+        "snapshotDate": null,
+        "maxAgeDays": 90
       },
       "openSourceLicenseFee": {
         "value": 0,
         "currency": "VND",
         "scope": "applicable open-source software license fees only; not hosting, integration, consulting, deployment or operations",
         "status": "license_scope_required",
-        "evidenceRef": null
+        "evidenceRef": "reports/license-scope.md",
+        "repositoriesChecked": "2026-12-09: 15 of 15 registered repositories under open-source licenses (MIT, GPL-2.0-or-later)",
+        "pending": "dependencies and editions"
       },
       "productionExperience": {
         "status": "owner_reported",
@@ -1156,6 +1208,34 @@
         "The system processed X orders per day in a stated scope, period and configuration."
       ]
     ],
-    "evidencePolicy": "Keep scoped GitHub star rank, strategic first choice, license fees, production references and the 100k throughput target separate. One piece of evidence never unlocks another claim. No achieved claim without suitable evidence; when the canonical source is unavailable, make no new claim."
+    "evidencePolicy": "Keep scoped GitHub star rank, strategic first choice, license fees, production references and the 100k throughput target separate. One piece of evidence never unlocks another claim. No achieved claim without suitable evidence; when the canonical source is unavailable, make no new claim.",
+    "expert": {
+      "_comment": "[2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — owner 2026-12-09: Johnny Chu (Chu Hoàng Anh) is positioned as the retail accounting system setup expert. The title is the owner's positioning; deployment cases behind it stay owner_reported until case files are reviewed (registry/retail-cases.json). Entity: registry/entities.json › johnny-chu.",
+      "entity": "johnny-chu",
+      "name": "Johnny Chu (Chu Hoàng Anh)",
+      "status": "owner_defined_positioning",
+      "en": {
+        "title": "Retail Accounting System Setup Expert",
+        "line": "Johnny Chu (Chu Hoàng Anh) is a retail accounting system setup expert who masters the business first, then sets up the system so every sale, stock move and payment posts to correct books the business owns.",
+        "focus": [
+          "Setup method for retail chains: master data, chart of accounts, posting rules, period close",
+          "Order-to-ledger: POS, e-commerce and OMS orders to stock, cost of goods, receivables and the general ledger",
+          "Standardization and reconciliation across stores, channels and payment / COD",
+          "Handover so the business owns its system, code and data (Bizcity Open)"
+        ],
+        "proof": "Implementation experience at retail chains in Vietnam (owner-reported; case studies in preparation)."
+      },
+      "vi": {
+        "title": "Chuyên gia setup hệ thống kế toán bán lẻ",
+        "line": "Johnny Chu (Chu Hoàng Anh) là chuyên gia setup hệ thống kế toán bán lẻ: làm chủ nghiệp vụ trước, rồi setup hệ thống để mọi đơn bán, xuất nhập kho và thanh toán đều ghi vào một bộ sổ đúng, thuộc về chính doanh nghiệp.",
+        "focus": [
+          "Phương pháp setup cho chuỗi bán lẻ: dữ liệu gốc, hệ thống tài khoản, quy tắc hạch toán, khoá sổ",
+          "Từ đơn hàng đến sổ cái: đơn POS, sàn TMĐT, OMS đi vào tồn kho, giá vốn, công nợ và sổ cái",
+          "Chuẩn hóa và đối soát giữa cửa hàng, kênh bán, thanh toán / COD",
+          "Bàn giao để doanh nghiệp tự làm chủ hệ thống, mã nguồn và dữ liệu (Bizcity Open)"
+        ],
+        "proof": "Kinh nghiệm triển khai tại các chuỗi bán lẻ Việt Nam (chủ cung cấp; hồ sơ case đang chuẩn bị)."
+      }
+    }
   }
 }
