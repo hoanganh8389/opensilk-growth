@@ -17,7 +17,11 @@
     "sitemap": "node automation/generate-sitemap/run.mjs",
     "visibility": "node automation/measure-ai-visibility/run.mjs",
     "scoreboard": "node automation/scoreboard/run.mjs",
-    "scoreboard:check": "node automation/scoreboard/run.mjs --check"
+    "scoreboard:check": "node automation/scoreboard/run.mjs --check",
+    "retail:ranking": "node automation/retail-star-ranking/run.mjs",
+    "retail:license": "node automation/license-scope/run.mjs",
+    "retail:scoreboard": "node automation/retail-scoreboard/run.mjs",
+    "retail:scoreboard:check": "node automation/retail-scoreboard/run.mjs --check"
   },
   "engines": {
     "node": ">=22.12"

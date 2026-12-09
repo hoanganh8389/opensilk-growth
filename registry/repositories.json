@@ -477,6 +477,10 @@
       "short": {
         "en": "Customer framework (web CRM)",
         "vi": "Khung khách hàng (CRM web)"
+      },
+      "license": {
+        "spdx": "GPL-2.0-or-later",
+        "source": "LICENSE read by hand 2026-12-09; GitHub does not detect it (custom header)"
       }
     },
     {
@@ -505,6 +509,10 @@
       "short": {
         "en": "Retail POS for store chains (API skeleton and pricing engine; checkout planned)",
         "vi": "POS bán lẻ cho chuỗi cửa hàng (đã có khung API, máy tính giá; màn bán hàng dự kiến)"
+      },
+      "license": {
+        "spdx": "GPL-2.0-or-later",
+        "source": "LICENSE read by hand 2026-12-09; GitHub does not detect it (custom header)"
       }
     }
   ]

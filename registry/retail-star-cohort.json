@@ -1,0 +1,168 @@
+{
+  "schema": "opensilk_retail_star_cohort@1",
+  "_comment": "[2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — cohort for the GitHub sector star ranking (docs/RETAIL-LEADERSHIP.md §5). eligible: true | false | \"needs_review\". Classifications marked \"proposed:\" were made by an agent from public descriptions on 2026-12-09 and need human review; the same rules apply to every owner. Only eligible: true repos are summed. Until reviewed is true and coverage is complete, any snapshot is a DRAFT and the rank stays owner_reported.",
+  "methodologyVersion": "0.1.0",
+  "reviewed": false,
+  "coverage": "incomplete",
+  "rules": {
+    "include": "Public repositories whose own function directly serves retail or accounting: POS, retail / sales management, retail ERP, order-to-ledger, accounting, e-invoice or payment integration for accounting.",
+    "exclude": "Purely technical repositories, general frameworks and libraries, general task or project management, general AI assistants, forks without independent work, course exercises, unrelated repositories.",
+    "vietnam": "The owner is Vietnamese by public information only (profile location, organization, Vietnamese-language product for the Vietnamese market). Never guessed from a name.",
+    "metric": "Sum of stargazers_count of eligible repositories per owner, read in one snapshot (UTC). Not unique stargazers.",
+    "ties": "Equal totals share a rank; listed by owner name.",
+    "foundation": "A framework counts when its owner publishes it as the declared foundation of that owner's own retail or accounting product (owner decision 2026-12-09, first applied to open-silk as the foundation of open-ketoan). The same rule applies to every owner in the cohort."
+  },
+  "discovery": [
+    "kế toán",
+    "ke toan",
+    "phần mềm kế toán",
+    "accounting vietnam",
+    "phần mềm bán hàng",
+    "quan ly ban hang",
+    "pos vietnam",
+    "hóa đơn điện tử",
+    "erp vietnam",
+    "odoo vietnam",
+    "erpnext vietnam"
+  ],
+  "owners": [
+    {
+      "owner": "hoanganh8389",
+      "vietnam": "Bizcity (bizcity.vn), Vietnamese products and documentation",
+      "repos": [
+        {
+          "repo": "open-ketoan",
+          "eligible": true,
+          "reason": "accounting engine (Vietnam, double-entry)"
+        },
+        {
+          "repo": "open-kiot",
+          "eligible": true,
+          "reason": "retail POS for store chains"
+        },
+        {
+          "repo": "opensilk-accounting-kit",
+          "eligible": true,
+          "reason": "accounting kit; posts POS / shop sales to a ledger"
+        },
+        {
+          "repo": "open-ketoan-bridge",
+          "eligible": true,
+          "reason": "POS ⇄ accounting bridge"
+        },
+        {
+          "repo": "opensilk-erp-kit",
+          "eligible": true,
+          "reason": "proposed: ERP kit for sales, purchasing, inventory, accounting (retail ERP)"
+        },
+        {
+          "repo": "open-silk",
+          "eligible": true,
+          "reason": "owner decision 2026-12-09: the declared foundation of open-ketoan (rules.foundation)"
+        },
+        {
+          "repo": "tgs-viettel-invoice",
+          "eligible": "needs_review",
+          "reason": "proposed: e-invoice integration; no public description"
+        },
+        {
+          "repo": "thanh-toan-chuyen-khoan",
+          "eligible": "needs_review",
+          "reason": "proposed: bank-transfer payment; no public description"
+        },
+        {
+          "repo": "twin-brain",
+          "eligible": false,
+          "reason": "Zalo / WordPress personal assistant, not retail or accounting"
+        },
+        {
+          "repo": "open-cake",
+          "eligible": false,
+          "reason": "proposed: CRM; supports commerce but is not retail or accounting itself"
+        },
+        {
+          "repo": "clone-everything",
+          "eligible": false,
+          "reason": "general method: business document to app"
+        }
+      ]
+    },
+    {
+      "owner": "Openroadvietnam",
+      "vietnam": "proposed: Vietnamese organization name and product",
+      "repos": [
+        {
+          "repo": "openaccounting",
+          "eligible": "needs_review",
+          "reason": "proposed: open-source Vietnamese accounting software — likely eligible"
+        }
+      ]
+    },
+    {
+      "owner": "parkviet",
+      "vietnam": "proposed: Vietnamese product for Vietnamese users",
+      "repos": [
+        {
+          "repo": "parkviet",
+          "eligible": "needs_review",
+          "reason": "proposed: free sales management software for Vietnamese users — likely eligible"
+        }
+      ]
+    },
+    {
+      "owner": "diginno-net",
+      "vietnam": "proposed: Vietnamese-language content",
+      "repos": [
+        {
+          "repo": "opc-vn-business-law",
+          "eligible": "needs_review",
+          "reason": "proposed: legal / tax / accounting reference skill for businesses — accounting reference, not accounting software; decide"
+        }
+      ]
+    },
+    {
+      "owner": "aodieu",
+      "vietnam": "proposed: Vietnamese-language product",
+      "repos": [
+        {
+          "repo": "quanlyviet",
+          "eligible": "needs_review",
+          "reason": "proposed: free open-source web accounting / ERP — likely eligible"
+        }
+      ]
+    },
+    {
+      "owner": "fanha99",
+      "vietnam": "proposed: Vietnamese-language content",
+      "repos": [
+        {
+          "repo": "odoo-ce-vas",
+          "eligible": "needs_review",
+          "reason": "proposed: Odoo modules for Vietnamese accounting standards — likely eligible"
+        }
+      ]
+    },
+    {
+      "owner": "mochistudio-vn",
+      "vietnam": "proposed: -vn organization, Vietnamese-language",
+      "repos": [
+        {
+          "repo": "kitviet",
+          "eligible": "needs_review",
+          "reason": "proposed: AI agents for 20 professions including accounting — general, likely excluded"
+        }
+      ]
+    },
+    {
+      "owner": "dang-06",
+      "vietnam": "proposed: Vietnamese-language description",
+      "repos": [
+        {
+          "repo": "POS",
+          "eligible": "needs_review",
+          "reason": "proposed: POS sales management system — likely eligible"
+        }
+      ]
+    }
+  ]
+}

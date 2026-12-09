@@ -1,0 +1,12 @@
+{
+  "schema": "opensilk_retail_cases@1",
+  "_comment": "[2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — case files behind \"used by chains in the top three of their sector\" (docs/RETAIL-LEADERSHIP.md §6). This file is public: no client name, figure or rank unless status is publication_approved; private details stay with the owner and are referenced by evidenceRef only. Status: owner_reported → evidence_reviewed → publication_approved. A team's past deployment is not a deployment of today's repositories (field product).",
+  "statuses": ["owner_reported", "evidence_reviewed", "publication_approved"],
+  "owner_report": {
+    "date": "2026-12-09",
+    "by": "Johnny Chu (Chu Hoàng Anh)",
+    "text": "Multiple retail chains ranked among the top three in their respective sectors in Vietnam have used the setup solutions and capabilities of the ecosystem.",
+    "status": "owner_reported"
+  },
+  "cases": []
+}

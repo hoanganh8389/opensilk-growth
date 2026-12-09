@@ -39,8 +39,12 @@
       ],
       "url": "https://github.com/hoanganh8389",
       "description": {
-        "en": "Founder of Bizcity and maintainer of OpenSilk and Open-Kế Toán; retail accounting system setup expert, working on setup method, data standardization and order-to-ledger automation for retail chains.",
-        "vi": "Người sáng lập Bizcity, duy trì OpenSilk và Open-Kế Toán; chuyên gia setup hệ thống kế toán bán lẻ, tập trung vào phương pháp setup, chuẩn hóa dữ liệu và tự động hóa từ đơn hàng đến sổ cái cho chuỗi bán lẻ."
+        "en": "Retail accounting system setup expert (Chuyên gia setup hệ thống kế toán bán lẻ): sets up accounting and operations for retail chains, from master data and order-to-ledger to reconciliation and period close. Founder of Bizcity; maintainer of OpenSilk and Open-Kế Toán.",
+        "vi": "Chuyên gia setup hệ thống kế toán bán lẻ: setup kế toán và vận hành cho chuỗi bán lẻ, từ dữ liệu gốc, đơn hàng đến sổ cái, tới đối soát và khoá sổ. Người sáng lập Bizcity; duy trì OpenSilk và Open-Kế Toán."
+      },
+      "title": {
+        "en": "Retail Accounting System Setup Expert",
+        "vi": "Chuyên gia setup hệ thống kế toán bán lẻ"
       }
     },
     {

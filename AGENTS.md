@@ -26,12 +26,12 @@ This repo is the single source of truth for how OpenSilk describes itself and ho
 | Visibility in ChatGPT / Claude / Perplexity answers, llms.txt | `skills/ai-search-optimization` |
 | Publish a repo, fork or skill the GEO way (docs/geo.json, entity ids, trust status) | `skills/opensilk-geo` · standard `docs/GEO.md` <!-- [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 --> |
 | Quote or publish a benchmark number | `skills/benchmark-publishing` |
-| Retail positioning, 100k orders/day, Top 1 / #1, 0 VND, customer cases | `docs/RETAIL-LEADERSHIP.md` + `brand/messaging.json › retailLeadership` |
+| Retail positioning and its claims (star rank, first choice, license fees, customer cases, throughput target) | `docs/RETAIL-LEADERSHIP.md` + `brand/messaging.json › retailLeadership` |
 | Any public text (post, README section, release note) | `skills/technical-content-writer` |
 | Launch plan, where to submit | `skills/community-seeding` |
 
 ## Before you finish
 
 ```bash
-npm test && npm run sitemap -- --check && node automation/validate-skills/run.mjs && node automation/audit-readme/run.mjs --repo opensilk-growth --dir .
+npm test && npm run sitemap -- --check && node automation/validate-skills/run.mjs && node automation/audit-readme/run.mjs --repo opensilk-growth --dir . && npm run retail:scoreboard:check
 ```
