@@ -1161,6 +1161,7 @@
         "_comment": "[2026-12-10 12:10 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-TOP — owner 2026-12-09: the claim is the top group (\"top đầu\" = top 3 of a reviewed snapshot, confirmed), not #1.",
         "market": "VN",
         "scope": "retail/accounting open-source repositories",
+        "owner": "hoanganh8389",
         "metric": "sum of stargazers_count of eligible repositories per owner, one snapshot",
         "status": "verified",
         "methodologyRef": "docs/RETAIL-LEADERSHIP.md#5-github-sector-star-ranking-method-to-build",

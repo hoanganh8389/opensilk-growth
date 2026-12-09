@@ -148,3 +148,20 @@ test('published star rank: link, "surveyed set" and a fresh snapshot on the same
   assert.ok(checkRetailClaims('x.md', 'Top đầu Việt Nam trong tập khảo sát theo GitHub stars repo bán lẻ/kế toán (reports/retail-star-ranking).', { ...opts, today: late }).map((f) => f.id).includes('claims-stale'));
   for (const lang of ['en', 'vi']) assert.deepEqual(on(m.retailLeadership[lang].pillars[0].publicForm), [], lang);
 });
+
+// [2026-12-09 11:55 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-RANK — a published rank matches its snapshot and stays fresh.
+test('published rank: matches its snapshot, warns before 90 days, fails after', async () => {
+  const { checkPublished } = await import('../automation/retail-star-ranking/run.mjs');
+  const { readFileSync } = await import('node:fs');
+  const st = m.retailLeadership.differentiators.githubSectorStarsRank;
+  const snap = JSON.parse(readFileSync(new URL(`../${st.evidenceRef}`, import.meta.url), 'utf8'));
+  const day = (n) => new Date(new Date(st.snapshotDate).getTime() + n * 86400000);
+  assert.deepEqual(checkPublished(st, snap, day(1)), { errors: [], warnings: [] });
+  assert.equal(checkPublished(st, snap, day(80)).warnings.length, 1);
+  assert.ok(checkPublished(st, snap, day(91)).errors.some((e) => /maxAgeDays/.test(e)));
+  assert.ok(checkPublished({ ...st, result: { ...st.result, rank: 1 } }, snap, day(1)).errors.some((e) => /rank 1/.test(e)), 'a rank that differs from the snapshot fails');
+  assert.ok(checkPublished(st, { ...snap, draft: true }, day(1)).errors.some((e) => /draft/.test(e)));
+  assert.ok(checkPublished(st, null, day(1)).errors.length);
+  assert.ok(checkPublished({ ...st, topGroupSize: 1 }, snap, day(1)).errors.some((e) => /outside the top/.test(e)));
+  assert.deepEqual(checkPublished({ status: 'owner_reported' }, null), { errors: [], warnings: [] });
+});
