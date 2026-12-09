@@ -2,6 +2,8 @@
 
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
 
+- 2026-12-10 <!-- [2026-12-10 12:40 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-SYNC --> Owner approved `npm run sync -- --apply`: GitHub topics `retail-accounting` and `order-to-ledger` added to opensilk-accounting-kit and open-ketoan, `order-to-ledger` to open-kiot (additions only; a new dry run plans nothing).
+
 - 2026-12-10 <!-- [2026-12-10 12:20 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-EVIDENCE --> Throughput evidence references: `registry/retail-evidence.json` (empty), `schema/retail-evidence.schema.json`, `automation/lib/retail-evidence.mjs` and `npm run retail:evidence:check` (added to the AGENTS finish command). The 100,000 orders/day target stays `target` / T0 until a passing, reviewed, end-to-end (T2+) record of at least 24 hours reaches it; component results, short windows, failed runs, mismatched tiers and personal data are rejected. Playbook §4 (EN/VI).
 
 - 2026-12-09 <!-- [2026-12-09 11:55 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-RANK --> `npm run retail:ranking:check`: offline check that the published star rank (`githubSectorStarsRank`: owner, rank, stars, ranked owners, date) matches its snapshot, the snapshot is not a draft, is within `maxAgeDays` (warning 15 days before) and still inside the top group. Added to the AGENTS finish command.
