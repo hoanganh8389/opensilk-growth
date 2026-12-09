@@ -112,10 +112,10 @@ Entities (`registry/entities.json`, PR B): `johnny-chu` (Johnny Chu (Chu Hoàng 
 
 | Step | Content | State |
 | --- | --- | --- |
-| PR A — memory | `retailLeadership`, this page, POSITIONING / STRATEGY / RED-THREAD links, AGENTS rule, tests | PR #38 |
-| PR B — entities, SEO / GEO | Entities `bizcity-open`, `johnny-chu`; five retail keyword clusters targeted by role; retail GEO suite v1 (`registry/geo-prompts.json › suites.retail`, own batches, core 50 untouched); retail topics for open-ketoan, open-kiot, accounting kit; profile template; skills | PR #39 |
-| PR C — evidence and claim gate | Claim types in `claimsPolicy.retail`, checked line by line (`automation/lib/retail-claims.mjs`) with fixtures AT04–AT18; star-ranking cohort and tool; case catalog; license report; [Retail Leadership Scoreboard](../reports/retail-scoreboard.md) RL01–RL13 (unknown ≠ 0); expert positioning (`retailLeadership.expert`) | PR #40 |
-| PR D — content and rollout | [Content plan, 12 weeks](../content/retail/CONTENT-PLAN.md), [case study template](../content/retail/CASE-STUDY-TEMPLATE.md), [pilot checklist](../content/retail/PILOT-CHECKLIST.md), [retail page and expert profile](../content/retail/LANDING-AND-PROFILE.md) (drafts; publishing needs owner approval); retail keywords in the open-ketoan, open-kiot and accounting-kit READMEs (their own PRs) | This change <!-- [2026-12-10 12:30 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-D --> |
+| PR A — memory | `retailLeadership`, this page, POSITIONING / STRATEGY / RED-THREAD links, AGENTS rule, tests | Merged #38 |
+| PR B — entities, SEO / GEO | Entities `bizcity-open`, `johnny-chu`; five retail keyword clusters targeted by role; retail GEO suite v1 (`registry/geo-prompts.json › suites.retail`, own batches, core 50 untouched); retail topics for open-ketoan, open-kiot, accounting kit; profile template; skills | Merged #39 |
+| PR C — evidence and claim gate | Claim types in `claimsPolicy.retail`, checked line by line (`automation/lib/retail-claims.mjs`) with fixtures AT04–AT18; star-ranking cohort and tool; case catalog; license report; [Retail Leadership Scoreboard](../reports/retail-scoreboard.md) RL01–RL13 (unknown ≠ 0); expert positioning (`retailLeadership.expert`) | Merged #40 |
+| PR D — content and rollout | [Content plan, 12 weeks](../content/retail/CONTENT-PLAN.md), [case study template](../content/retail/CASE-STUDY-TEMPLATE.md), [pilot checklist](../content/retail/PILOT-CHECKLIST.md), [retail page and expert profile](../content/retail/LANDING-AND-PROFILE.md) (drafts; publishing needs owner approval); retail keywords in the open-ketoan, open-kiot and accounting-kit READMEs (their own PRs) | Merged #41; README: open-kiot #20, opensilk-accounting-kit #16, open-ketoan #1193 <!-- [2026-12-10 12:55 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> |
 
 ## 10. Rules for agents
 
