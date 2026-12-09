@@ -21,7 +21,8 @@ const STAR = /github|\bstars?\b|stargazers/i;
 const STAR_SCOPE = /retail|accounting|bán lẻ|kế toán/i;
 const MARKET = /\bmarket\b|thị trường|thị phần|doanh thu|revenue|market share/i;
 const UNVERIFIED = /owner[-_ ]reported|under verification|being verified|unverified|not (yet )?verified|đang xác minh|chưa (được )?xác minh|chủ cung cấp|theo thông tin (của )?chủ/i;
-const TOP3 = /\btop\s?-?3\b|\btop three\b|\btop-three\b/i;
+const SURVEYED = /surveyed set|survey(ed)? of|tập khảo sát|trong (số|nhóm) (các )?(repo|chủ)[^.]{0,40}khảo sát/i;
+const TOP3 =/\btop\s?-?3\b|\btop three\b|\btop-three\b/i;
 const CASE_CONTEXT = /chain|chuỗi|sector|ngành/i;
 const CASE_PENDING = /owner[-_ ]reported|in preparation|being prepared|đang chuẩn bị|chủ cung cấp|chủ xác nhận|theo thông tin (của )?chủ|case files?|hồ sơ case|retail-cases/i;
 const FREE = /\b0\s?(đ|đồng|vnd)\b|\bzero (software )?licen[cs]e|miễn phí|free of charge/i;
@@ -80,6 +81,8 @@ export function checkRetailClaims(path, text, { retail, cases = [], prohibition,
           if (!l.includes('retail-star-ranking')) add('claims-star-rank', n, 'link the ranking snapshot (reports/retail-star-ranking) on the same line.');
           const age = rank.snapshotDate ? (today - new Date(rank.snapshotDate)) / 86400000 : Infinity;
           if (age > (rank.maxAgeDays ?? 90)) add('claims-stale', n, `the star-ranking snapshot (${rank.snapshotDate ?? 'none'}) is older than ${rank.maxAgeDays ?? 90} days; refresh it before quoting the rank.`);
+          // [2026-12-09 11:40 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-RANK — a surveyed set is not all of Vietnam: the line says so.
+          if (rank.coverage !== 'complete' && !SURVEYED.test(line)) add('claims-scope', n, 'the star ranking covers a surveyed set, not every Vietnamese account: say "in the surveyed set" / "trong tập khảo sát" on the same line.');
         } else if (!UNVERIFIED.test(line)) {
           add('claims-star-rank', n, `the GitHub sector star rank is ${rank.status ?? 'unverified'}: say "owner-reported" / "đang xác minh" on the same line, or verify it first (reports/retail-star-ranking).`);
         }

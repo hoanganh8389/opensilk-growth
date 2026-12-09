@@ -47,7 +47,7 @@ Goal: build trust in Johnny Chu (Chu Hoàng Anh), retail accounting system setup
 ## Rules for every piece
 
 - One keyword cluster per piece; its phrase in the title or first paragraph. No stuffing.
-- Use each pillar's `publicForm` from `brand/messaging.json › retailLeadership` until its evidence exists. The rank is "among the top" only with scope and "owner-reported" until the cohort is reviewed.
+- Use each pillar's `publicForm` from `brand/messaging.json › retailLeadership` until its evidence exists. The star rank is published for the surveyed set (2026-12-09): quote it with its scope, "surveyed set", the date and the reports/retail-star-ranking link, and refresh it within 90 days.
 - No client name, sector rank or figure without a case file approved for publication.
 - Vietnamese is written natively, not translated. Accountant-facing text uses accounting terms.
 - Run the red-thread test (RED-THREAD §7) and the claim gate before asking for approval; log each placement in `reports/seeding.md`.
