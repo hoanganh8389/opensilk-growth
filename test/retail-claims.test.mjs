@@ -121,3 +121,7 @@ test('the claim change is recorded and no pillar still says #1', () => {
   assert.equal(rl.differentiators.githubSectorStarsRank.topGroupSizeStatus, 'confirmed');
   assert.equal(rl.differentiators.githubSectorStarsRank.topGroupSize, 3);
 });
+
+test('a zero-priced line in a data model is not a price claim', () => {
+  assert.deepEqual(ids('open-kiot P1: `kiot_sale`, `kiot_sale_line` (chụp giá / thuế / ĐVT; SL quy đổi = SL × tỉ lệ; quà 0 đồng), `kiot_sale_payment`, `kiot_stock_move` (có dấu, không trùng theo chứng từ + dòng + lý do)'), []);
+});
