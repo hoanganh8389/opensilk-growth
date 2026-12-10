@@ -50,6 +50,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.
 - [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks): AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.
 - [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
+- [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan): null
 
 ## Optional
 - [open-silk](https://github.com/hoanganh8389/open-silk): OpenSilk — the Trust-First AI-Native, open source business application framework. Start with 90% done (target). Build with Dual Trust. People and AI build business software on a trusted technical and accounting foundation. TypeScript, GPL-2.0-or-later.

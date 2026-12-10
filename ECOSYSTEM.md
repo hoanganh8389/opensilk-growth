@@ -21,6 +21,7 @@
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) |
+| [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan) | hub | AI skills for Vietnamese accounting (retail focus), with tests and evidence |
 
 ## What developers search for
 
