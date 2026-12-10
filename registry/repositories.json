@@ -514,6 +514,39 @@
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE read by hand 2026-12-09; GitHub does not detect it (custom header)"
       }
+    },
+    {
+      "name": "awesome-ke-toan",
+      "role": "hub",
+      "pin": 0,
+      "description": null,
+      "proposedDescription": "Awesome Kế Toán: open AI skills for Vietnamese accountants and retail business owners — e-invoice reading, bank reconciliation, Tết gift-box costing; tested, with an Evidence Ledger. MIT.",
+      "topics": [
+        "awesome",
+        "accounting",
+        "vietnam",
+        "agent-skills",
+        "retail-accounting",
+        "bank-reconciliation",
+        "e-invoice"
+      ],
+      "keywords": [
+        "accounting",
+        "retail-accounting-automation",
+        "skills"
+      ],
+      "manage": {
+        "description": false,
+        "topics": false
+      },
+      "short": {
+        "en": "AI skills for Vietnamese accounting (retail focus), with tests and evidence",
+        "vi": "AI skill cho kế toán Việt Nam (trọng tâm bán lẻ), có kiểm thử và bằng chứng"
+      },
+      "readme": {
+        "README.md": "vi",
+        "README.en.md": "en"
+      }
     }
   ]
 }
