@@ -514,6 +514,36 @@
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE read by hand 2026-12-09; GitHub does not detect it (custom header)"
       }
+    },
+    {
+      "name": "tracking-open-library",
+      "role": "core",
+      "pin": 0,
+      "description": "Tracking Open Library: WordPress plugin for Bizcity Open Library community tracking. Read-only GitHub webhook intake, verified sync from bizcity-platform, rebuildable CPT projection. PHP, GPL-2.0-or-later.",
+      "topics": [
+        "wordpress-plugin",
+        "github-webhooks",
+        "php",
+        "developer-community",
+        "open-library",
+        "event-sourcing"
+      ],
+      "keywords": [
+        "framework",
+        "self-hosted"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "WordPress plugin: community tracking for the Bizcity Open Library (read-only webhook, verified sync, CPT projection)",
+        "vi": "Plugin WordPress: theo dõi cộng đồng của Bizcity Open Library (webhook chỉ đọc, đồng bộ có kiểm, CPT projection)"
+      },
+      "license": {
+        "spdx": "GPL-2.0-or-later",
+        "source": "LICENSE read by hand 2026-12-11; custom first line, GPL-2.0 text"
+      }
     }
   ]
 }
