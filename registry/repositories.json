@@ -334,6 +334,31 @@
       }
     },
     {
+      "name": "html-to-anything",
+      "role": "kit",
+      "pin": 0,
+      "description": "Paste a link, get a web page that works: run a Claude artifact or any one-page HTML with its own address, data that stays, and a link to share. Grows into business software with Clone Everything on OpenSilk.",
+      "topics": [
+        "html-to-app",
+        "claude-artifacts",
+        "self-hosted",
+        "no-code",
+        "app-generator"
+      ],
+      "keywords": [
+        "vibe-coding",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "A Claude artifact link → a web page that remembers and shares",
+        "vi": "Link artifact Claude → trang web nhớ dữ liệu, gửi được bạn bè"
+      }
+    },
+    {
       "name": "vibe-to-production",
       "role": "kit",
       "pin": 0,
