@@ -569,6 +569,38 @@
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE read by hand 2026-12-11; custom first line, GPL-2.0 text"
       }
+    },
+    {
+      "name": "opensilk-pilot-dieu-chuyen",
+      "role": "business",
+      "pin": 0,
+      "description": "Pilot of the Business App Starter: stock transfer between two stores on the OpenSilk Universal App Runner. Describe the business with numbers, reuse the core, write only the business part, prove it with tests.",
+      "topics": [
+        "opensilk",
+        "business-app",
+        "inventory-management",
+        "stock-transfer",
+        "typescript"
+      ],
+      "keywords": [
+        "framework",
+        "self-hosted"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Pilot: stock transfer between two stores, built with the Business App Starter",
+        "vi": "Pilot: điều chuyển hàng giữa hai cửa hàng, dựng bằng Business App Starter"
+      },
+      "license": {
+        "spdx": "GPL-2.0-or-later",
+        "source": "LICENSE copied from open-silk (GPL-2.0 text) 2026-12-11"
+      },
+      "extraBlocks": [
+        "contact"
+      ]
     }
   ]
 }

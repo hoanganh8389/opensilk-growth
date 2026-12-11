@@ -115,7 +115,7 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
     return [`> **${m.oneLiner}**`, '>', `> ${m.problem} ${m.question}`, '>', goals].join('\n');
   }
   if (kind === 'ecosystem') {
-    const order = { hub: 0, kit: 1, core: 2 };
+    const order = { hub: 0, kit: 1, core: 2, business: 3 }; // business (pilot / app repos of the owner): last
     const repos = [...registry.repositories].sort((a, b) => order[a.role] - order[b.role] || (a.pin || 99) - (b.pin || 99));
     const head = vi ? '| Repo | Vai trò |\n| --- | --- |' : '| Repo | Role |\n| --- | --- |';
     const rows = repos.map((r) => {
