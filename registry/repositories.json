@@ -571,6 +571,34 @@
       }
     },
     {
+      "name": "open-agent",
+      "role": "hub",
+      "pin": 0,
+      "description": "Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.",
+      "topics": [
+        "nodejs",
+        "cli",
+        "ed25519",
+        "provenance"
+      ],
+      "keywords": [
+        "framework",
+        "self-hosted"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Thin bridge for AI agents: local identity and signed work receipts, no account, no telemetry (experimental)",
+        "vi": "Cầu nối mỏng cho agent AI: danh tính trên máy và biên nhận có chữ ký, không tài khoản, không gửi dữ liệu (thử nghiệm)"
+      },
+      "license": {
+        "spdx": "GPL-2.0-or-later",
+        "source": "LICENSE copied from tracking-open-library 2026-12-12; custom first line, GPL-2.0 text"
+      }
+    },
+    {
       "name": "opensilk-pilot-dieu-chuyen",
       "role": "business",
       "pin": 0,
