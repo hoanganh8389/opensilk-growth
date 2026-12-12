@@ -599,7 +599,7 @@
       }
     },
     {
-      "name": "opensilk-pilot-dieu-chuyen",
+      "name": "opensilk-pilot",
       "role": "business",
       "pin": 0,
       "description": "Pilot of the Business App Starter: stock transfer between two stores on the OpenSilk Universal App Runner. Describe the business with numbers, reuse the core, write only the business part, prove it with tests.",
