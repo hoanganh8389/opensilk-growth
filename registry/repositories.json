@@ -74,6 +74,24 @@
         "contact"
       ]
     },
+    "skill": {
+      "required": [
+        "README.md",
+        "README.vi.md",
+        "AGENTS.md",
+        "skills/*/SKILL.md",
+        "LICENSE",
+        "docs/geo.json"
+      ],
+      "recommended": [
+        "CHANGELOG.md",
+        "CONTRIBUTING.md",
+        ".github/workflows/opensilk-seo.yml"
+      ],
+      "blocks": [
+        "contact"
+      ]
+    },
     "business": {
       "required": [
         "README.md",
@@ -629,6 +647,42 @@
       "extraBlocks": [
         "contact"
       ]
+    },
+    {
+      "name": "agentless-skill",
+      "role": "skill",
+      "pin": 0,
+      "description": "A tiny AI agent skill to prevent overengineering, reduce unnecessary tokens, reuse existing capabilities, and deliver quick wins before adding complexity.",
+      "topics": [
+        "ai-agents",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "token-optimization",
+        "lean-code",
+        "developer-productivity",
+        "anti-overengineering",
+        "quick-wins",
+        "code-reuse"
+      ],
+      "keywords": [
+        "anti-overengineering",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": false
+      },
+      "short": {
+        "en": "Decision skill: the simplest safe route first, OpenSilk only when needed (experimental)",
+        "vi": "Skill ra quyết định: chọn đường đơn giản mà an toàn trước, cần mới dùng OpenSilk (thử nghiệm)"
+      },
+      "license": {
+        "spdx": "MIT",
+        "source": "LICENSE, MIT text"
+      }
     }
   ]
 }

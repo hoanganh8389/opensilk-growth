@@ -20,6 +20,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [Bizcity Dual Trust](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/canon/LEAN-DUAL-TRUST-CANON.md) (id `dual-trust`; also Dual Trust, Lean Dual Trust): Bizcity's internal standard that combines Technical Trust and Business & Accounting Trust, each proven by evidence for a stated scope and version. It is not a legal audit or a third-party certification.
 - [Universal App Runner (UAR)](https://github.com/hoanganh8389/open-silk/blob/main/docs/uar/20-HOP-DONG.md) (id `uar`; also universal-app-runner): The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the OpenSilk core as a dependency.
 - [OpenSilk Agent Skills](https://github.com/hoanganh8389/opensilk-skills) (id `opensilk-skills`): Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on OpenSilk instead of rebuilding the infrastructure.
+- [AgentLess Skill](https://github.com/hoanganh8389/agentless-skill) (id `agentless-skill`; also agentless): A small open-source Agent Skill that tells AI agents to choose the simplest safe route to a result before adding code, agents or a framework. Independent of the Agentless research project.
 - Publishing standard for every repo and fork: [OpenSilk GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md).
 
 ## Clone Everything
@@ -33,6 +34,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [clone-everything](https://github.com/hoanganh8389/clone-everything): One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done (target), just add your business document.
 - [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything): Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your Excel.
 - [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything): Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your screenshots.
+- [html-to-anything](https://github.com/hoanganh8389/html-to-anything): Paste a link, get a web page that works: run a Claude artifact or any one-page HTML with its own address, data that stays, and a link to share. Grows into business software with Clone Everything on OpenSilk.
 - [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production): Take the app you already built with AI to production: read-only audit, acceptance gates that run, a manual from real runs, a release passport. Keep what works; rebuild on OpenSilk only when it pays.
 
 ## Agent Skills
@@ -45,14 +47,17 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything/blob/main/skills/excel-to-anything/SKILL.md): skill for business-apps
 - [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything/blob/main/skills/screenshot-to-anything/SKILL.md): skill for business-apps
 - [opensilk-geo](https://github.com/hoanganh8389/opensilk-growth/blob/main/skills/opensilk-geo/SKILL.md): skill for publishing, geo
+- [agentless](https://github.com/hoanganh8389/agentless-skill/blob/main/skills/agentless/SKILL.md): skill for solution-choice
 
 ## Proof and distribution
 - [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.
 - [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks): AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.
 - [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
+- [open-agent](https://github.com/hoanganh8389/open-agent): Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.
 
 ## Optional
 - [open-silk](https://github.com/hoanganh8389/open-silk): OpenSilk — the Trust-First AI-Native, open source business application framework. Start with 90% done (target). Build with Dual Trust. People and AI build business software on a trusted technical and accounting foundation. TypeScript, GPL-2.0-or-later.
 - [open-ketoan](https://github.com/hoanganh8389/open-ketoan): Open-source Vietnamese accounting engine (TT99) for AI-built ERP, POS and CRM: every sale, purchase and stock move posts to a real double-entry ledger. GPL-2.0-or-later.
 - [open-cake](https://github.com/hoanganh8389/open-cake): Open Customer Framework: web CRM on the open-ketoan stack, one codebase and one database per site; contact_id is the axis across every channel. GPL-2.0-or-later.
 - [open-kiot](https://github.com/hoanganh8389/open-kiot): Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit; order requests come from open-cake. GPL-2.0-or-later.
+- [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library): Tracking Open Library: WordPress plugin for Bizcity Open Library community tracking. Read-only GitHub webhook intake, verified sync from bizcity-platform, rebuildable CPT projection. PHP, GPL-2.0-or-later.

@@ -15,12 +15,17 @@
 | [clone-everything](https://github.com/hoanganh8389/clone-everything) | kit | One business document → one app in 10 minutes |
 | [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything) | kit | One Excel → one working app |
 | [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything) | kit | Screenshots of rented software → your own app |
+| [html-to-anything](https://github.com/hoanganh8389/html-to-anything) | kit | A Claude artifact link → a web page that remembers and shares |
 | [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production) | kit | The app you built with AI → evidence it is ready for production |
 | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) | hub | Distribution: value statement, keywords, SEO audit |
 | [open-silk](https://github.com/hoanganh8389/open-silk) | core | Core runtime `@bizcity/*`: master data, documents, sync |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) |
+| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | core | WordPress plugin: community tracking for the Bizcity Open Library (read-only webhook, verified sync, CPT projection) |
+| [open-agent](https://github.com/hoanganh8389/open-agent) | hub | Thin bridge for AI agents: local identity and signed work receipts, no account, no telemetry (experimental) |
+| [opensilk-pilot](https://github.com/hoanganh8389/opensilk-pilot) | business | Pilot: stock transfer between two stores, built with the Business App Starter |
+| [agentless-skill](https://github.com/hoanganh8389/agentless-skill) | skill | Decision skill: the simplest safe route first, OpenSilk only when needed (experimental) |
 
 ## What developers search for
 
@@ -48,6 +53,7 @@
 | Excel to app / Từ Excel ra ứng dụng | Excel to app | excel-to-anything, clone-everything |
 | Screenshot to app / Từ ảnh chụp ra ứng dụng | Screenshot to app | screenshot-to-anything |
 | Agent-centric business software / Phần mềm doanh nghiệp lấy agent làm trung tâm | AI-built business applications | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, opensilk-growth, open-silk, open-ketoan, open-cake, open-kiot, vibe-to-production, screenshot-to-anything |
+| Less unnecessary agent work / Agent bớt làm việc thừa | anti-overengineering skill for AI agents | agentless-skill |
 
 _90% is our design target for the reusable foundation._
 

@@ -141,6 +141,20 @@
         "en": "Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on OpenSilk instead of rebuilding the infrastructure.",
         "vi": "Agent Skills cho Claude Code, Cursor, Codex và Gemini CLI để xây ứng dụng doanh nghiệp trên OpenSilk thay vì xây lại hạ tầng."
       }
+    },
+    {
+      "id": "agentless-skill",
+      "kind": "skill-pack",
+      "name": "AgentLess Skill",
+      "aliases": [
+        "agentless"
+      ],
+      "url": "https://github.com/hoanganh8389/agentless-skill",
+      "repo": "agentless-skill",
+      "description": {
+        "en": "A small open-source Agent Skill that tells AI agents to choose the simplest safe route to a result before adding code, agents or a framework. Independent of the Agentless research project.",
+        "vi": "Một Agent Skill nhỏ, mã nguồn mở, dặn agent AI chọn đường đơn giản nhất mà an toàn trước khi thêm mã, agent hay framework. Không liên quan dự án nghiên cứu Agentless."
+      }
     }
   ]
 }
