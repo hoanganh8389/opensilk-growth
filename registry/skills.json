@@ -11,6 +11,7 @@
     { "name": "excel-to-anything", "audience": "builder", "home": "excel-to-anything", "path": "skills/excel-to-anything/SKILL.md", "mirrors": [], "needs": ["business-apps"] },
     { "name": "screenshot-to-anything", "audience": "builder", "home": "screenshot-to-anything", "path": "skills/screenshot-to-anything/SKILL.md", "mirrors": [], "needs": ["business-apps"] },
     { "name": "opensilk-geo", "audience": "builder", "home": "opensilk-growth", "path": "skills/opensilk-geo/SKILL.md", "mirrors": ["opensilk-skills"], "needs": ["publishing", "geo"] },
+    { "name": "agentless", "audience": "builder", "home": "agentless-skill", "path": "skills/agentless/SKILL.md", "mirrors": [], "needs": ["solution-choice"] },
     { "name": "github-repo-seo", "audience": "growth", "home": "opensilk-growth", "path": "skills/github-repo-seo/SKILL.md", "mirrors": [] },
     { "name": "agent-skill-discovery", "audience": "growth", "home": "opensilk-growth", "path": "skills/agent-skill-discovery/SKILL.md", "mirrors": [] },
     { "name": "skill-publishing", "audience": "growth", "home": "opensilk-growth", "path": "skills/skill-publishing/SKILL.md", "mirrors": [] },

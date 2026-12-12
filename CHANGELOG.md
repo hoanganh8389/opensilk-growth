@@ -2,6 +2,8 @@
 
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
 
+- 2026-12-12 <!-- [2026-12-12 10:15 PM Johnny Chu - Chu Hoàng Anh] AGENTLESS --> Registered **agentless-skill** (repository, skill, entity, keyword cluster `anti-overengineering`) under a new profile `skill`: a standalone Agent Skill that is not built on OpenSilk. It carries the contact block only, because the generated footer says "Powered by OpenSilk", which is not true for it.
+
 - 2026-12-10 <!-- [2026-12-10 12:40 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-SYNC --> Owner approved `npm run sync -- --apply`: GitHub topics `retail-accounting` and `order-to-ledger` added to opensilk-accounting-kit and open-ketoan, `order-to-ledger` to open-kiot (additions only; a new dry run plans nothing).
 
 - 2026-12-10 <!-- [2026-12-10 12:20 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-EVIDENCE --> Throughput evidence references: `registry/retail-evidence.json` (empty), `schema/retail-evidence.schema.json`, `automation/lib/retail-evidence.mjs` and `npm run retail:evidence:check` (added to the AGENTS finish command). The 100,000 orders/day target stays `target` / T0 until a passing, reviewed, end-to-end (T2+) record of at least 24 hours reaches it; component results, short windows, failed runs, mismatched tiers and personal data are rejected. Playbook §4 (EN/VI).

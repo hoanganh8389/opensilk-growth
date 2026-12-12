@@ -441,6 +441,25 @@
         "vibe-to-production",
         "screenshot-to-anything"
       ]
+    },
+    {
+      "id": "anti-overengineering",
+      "group": {
+        "en": "Less unnecessary agent work",
+        "vi": "Agent bớt làm việc thừa"
+      },
+      "primary": "anti-overengineering skill for AI agents",
+      "supporting": [
+        "AI agent skill",
+        "avoid overengineering with AI",
+        "reduce unnecessary tokens",
+        "lean AI coding",
+        "code reuse for AI agents",
+        "skills over swarms"
+      ],
+      "targets": [
+        "agentless-skill"
+      ]
     }
   ]
 }
