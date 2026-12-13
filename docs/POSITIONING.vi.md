@@ -16,6 +16,27 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
+## Điểm mạnh duy nhất: Agent Less <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — chủ chốt 2026-12-13: Agent Less và ba Less dẫn đầu mọi truyền thông -->
+
+**Agent Less. Build More.** — *Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?*
+
+Ba lợi thế, luôn đủ cả ba và đúng thứ tự:
+
+| | Dùng lại cái gì | Tầng | Nơi giữ nguồn |
+| --- | --- | --- | --- |
+| **Less Rebuilding** | Nền tảng | OpenSilk Framework | open-silk |
+| **Less Rewriting** | Mã và năng lực | Open Library | repo chủ, lập chỉ mục ở bizcity-platform |
+| **Less Rediscovery** | Tri thức nghiệp vụ | Silk Thread | repo nghiệp vụ |
+
+- **Thứ tự một trang công khai:** điểm mạnh → ba Less → Business Silks → quick start → bằng chứng → ứng dụng nghiệp vụ → Dual Trust và kiểm chứng nhanh → năng lực → kiến trúc → đóng góp → tầm nhìn.
+- Dual Trust, test runner, UAR, UIF, chứng từ, màn hình… là phần **hỗ trợ**: không đứng ngang hàng với ba Less ở tiêu đề.
+- **Không dùng "Less Discovery":** khám phá điều mới là tốt; Rediscovery là khám phá lại.
+- **Business Silks:** số đếm lấy từ [`registry/silk-inventory.json`](../registry/silk-inventory.json) (`node automation/silk-inventory/run.mjs`). "Hàng nghìn" là **mục tiêu** và phải ghi ngay trên cùng dòng; function, test, file không phải Silk.
+- **Tri thức cộng dồn:** chi phí nghiên cứu lại giảm dần qua mỗi vòng là giả thuyết cho tới khi opensilk-benchmarks đo được.
+- AgentLess là cửa vào, không phải cổng chặn: kết quả đầu tiên không đòi framework, tài khoản, star hay chia sẻ.
+
+Bản cho máy: `brand/messaging.json › agentLess`.
+
 ## Tầm nhìn, sứ mệnh, luận điểm, North Star (chủ xác nhận 2026-12-05; tầm nhìn đổi 2026-12-06)
 
 Bản máy đọc: các trường gốc `vision`, `mission`, `thesis`, `northStar`, `maxim` trong `brand/messaging.json` (bản `vi`). Chiến lược đầy đủ lấy agent làm trung tâm ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).
@@ -44,11 +65,12 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 
 ## Tuyên bố giá trị
 
-- Câu chính: **Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
-- Tiêu đề: **Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.** (mục tiêu) · câu chiến dịch cho dev: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
-- Dòng sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
+- Câu chính: **Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?**
+- Điểm mạnh: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
+- Câu nền tảng: **Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.** (mục tiêu) · câu chiến dịch cho dev: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
+- Câu sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
 - Chiến dịch: **Vibe Anything. Build with Trust.**
-- Câu kết: **Làm chủ mã nguồn. Làm chủ dữ liệu. Làm chủ tương lai.**
+- Câu kết: **Càng xây nhiều, càng ít phải xây lại.**
 
 ## Giá trị
 

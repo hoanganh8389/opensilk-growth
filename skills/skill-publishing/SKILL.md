@@ -5,6 +5,9 @@ description: Release a new or changed OpenSilk Agent Skill - home repo, mirror i
 
 # Publishing an OpenSilk skill
 
+> **Agent Less first** (2026-12-13): lead with `brand/messaging.json › agentLess` — Agent Less. Build More., then Less Rebuilding · Less Rewriting · Less Rediscovery in that order; everything else supports them. Silk counts only from `registry/silk-inventory.json`; "thousands" is a target. <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+> A released skill states its pinned version and which agents were actually tested.
+
 0. New skill: scaffold with `npm run new-skill -- --name … --home <kit> --needs … --job … --uses … --when …` (compliant draft + registration), then fill the TODO.
 1. Edit the skill in its **home** repo only (`registry/skills.json` → `home`). Kit skills depend on the kit's `opensilk.json` and `tools/opensilk.mjs`, so the kit is home.
 2. Validate: `node automation/validate-skills/run.mjs --dir <home checkout>`.

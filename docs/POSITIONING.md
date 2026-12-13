@@ -16,6 +16,27 @@ A product repo does not invent its own vision or numbers: it links here for the 
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: OpenSilk is the foundation, open-ketoan is where Dual Trust becomes real.
 
+## The one strong point: Agent Less <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+
+**Agent Less. Build More.** — *Why pay AI to solve the same problem twice?*
+
+Three advantages, always all three and always in this order:
+
+| | What is reused | Layer | Owner of the source |
+| --- | --- | --- | --- |
+| **Less Rebuilding** | Foundation | OpenSilk Framework | open-silk |
+| **Less Rewriting** | Code and capabilities | Open Library | the owning repo, indexed in bizcity-platform |
+| **Less Rediscovery** | Business knowledge | Silk Thread | the business repo |
+
+- **The order of a public page:** strong point → three Less → Business Silks → quick start → proof → business applications → Dual Trust and faster verification → capabilities → architecture → contributing → vision.
+- Dual Trust, the test runner, UAR, UIF, documents, views and the rest are **support**: they never sit beside the three Less as equal headlines.
+- **Not "Less Discovery":** finding something new is valuable; Rediscovery is finding it again.
+- **Business Silks:** counts come from [`registry/silk-inventory.json`](../registry/silk-inventory.json) (`node automation/silk-inventory/run.mjs`). "Thousands" is a **target** and the same line says so; functions, tests and files are not Silks.
+- **Compounding:** that rediscovery cost falls round after round is a hypothesis until opensilk-benchmarks measures it.
+- AgentLess is the way in, never a gate: no framework, account, star or share is required for a first result.
+
+Machine copy: `brand/messaging.json › agentLess`.
+
 ## Vision, mission, thesis, North Star (owner-confirmed 2026-12-05; vision updated 2026-12-06)
 
 Machine copy: top-level `vision`, `mission`, `thesis`, `northStar`, `maxim` in `brand/messaging.json`. The full agent-centric strategy behind them is in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).
@@ -44,11 +65,12 @@ A second tier under the platform North Star above, which stays as it is. Machine
 
 ## Value statement
 
-- One-liner: **Stop wasting AI tokens rebuilding the same business infrastructure.**
-- Headline: **Start with 90% done. Build with Dual Trust.** (target) · campaign line for developers: **Start with 90% done. Just add your business document.**
+- One-liner: **Why pay AI to solve the same problem twice?**
+- Strong point: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
+- Foundation line: **Start with 90% done. Build with Dual Trust.** (target) · campaign line for developers: **Start with 90% done. Just add your business document.**
 - Product line: **One business document. One business application.**
 - Campaign: **Vibe Anything. Build with Trust.**
-- Closing: **Own your code. Own your data. Own your future.**
+- Closing: **The more we build, the less we need to build again.**
 
 ## Values
 

@@ -5,6 +5,9 @@ description: Plan and draft where and how OpenSilk is introduced to developer co
 
 # Community seeding
 
+> **Agent Less first** (2026-12-13): lead with `brand/messaging.json › agentLess` — Agent Less. Build More., then Less Rebuilding · Less Rewriting · Less Rediscovery in that order; everything else supports them. Silk counts only from `registry/silk-inventory.json`; "thousands" is a target. <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+> Sharing, starring and contributing a Silk are always optional and come after the reader has a result.
+
 Goal: the right developers meet OpenSilk when they have the problem. Draft; the user posts. Never post, comment, open PRs on other people's repos or send messages on the user's behalf without explicit approval for each one.
 
 ## Channels by intent

@@ -57,6 +57,12 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
   if (/\b90\s?%/.test(t) && !messaging.claimsPolicy.qualifiers.some((q) => lower(text).includes(lower(q)))) {
     f.push({ level: 'error', id: 'claims-qualifier', file: path, message: 'mentions 90% without saying it is a target/goal (mục tiêu).', fix: messaging.qualifier });
   }
+  // [2026-12-14 12:12 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — "thousands of Silks" is a target: the same line must say so.
+  const silk = messaging.claimsPolicy.silkCount;
+  if (silk) for (const line of (text ?? '').split('\n')) {
+    if (!/(thousands of|hàng nghìn)[^.\n]*silk/i.test(line) || PROHIBITION.test(line)) continue;
+    if (!silk.qualifiers.some((q) => lower(line).includes(lower(q)))) f.push({ level: 'error', id: 'claims-silk-count', file: path, message: `Silk count stated as fact. ${silk.rule}` });
+  }
   // [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C — retail claim types, line by line.
   f.push(...checkRetailClaims(path, text, { retail: messaging.retailLeadership, cases: loadCases().cases, prohibition: PROHIBITION }));
   return f;

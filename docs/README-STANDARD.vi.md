@@ -13,6 +13,13 @@ Trang này là chuẩn bắt buộc cho README của **100% repo chủ dự án 
 
 Không viết cho nhà đầu tư, không viết kiểu thông cáo báo chí.
 
+
+## Agent Less đi đầu <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — chủ chốt 2026-12-13: Agent Less và ba Less dẫn đầu mọi truyền thông -->
+
+- Mọi README trong hệ sinh thái có khối sinh `value` ở gần đầu: tagline, ba Less, và dòng **"Repo này — Less …"** nói repo góp gì (`registry/repositories.json › agentLess`). Nỗi đau và sản phẩm riêng của repo vẫn đi trước bằng lời của repo; repo nghiệp vụ không chép lại open-silk.
+- **open-silk là ngoại lệ**: mở đầu bằng hero (khối `pitch`), rồi `capabilities`, rồi kiến trúc, đóng góp, tầm nhìn. Tám phần bên dưới vẫn áp dụng cho mọi repo khác.
+- Fork và repo nghiệp vụ người khác dựng từ kit không bị chèn thông điệp.
+
 ## Giọng văn
 
 - Nói chuyện với anh em dev như đồng nghiệp: câu ngắn, văn xuôi, tự nhiên. Tiếng Việt gọi "anh em"; tiếng Anh nói thẳng với "you", developer to developer.

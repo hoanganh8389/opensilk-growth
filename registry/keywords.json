@@ -460,6 +460,88 @@
       "targets": [
         "agentless-skill"
       ]
+    },
+    {
+      "id": "agent-less",
+      "group": {
+        "en": "Agent Less",
+        "vi": "Agent Less"
+      },
+      "primary": "Agent Less",
+      "supporting": [
+        "Agent Less. Build More.",
+        "why pay AI to solve the same problem twice",
+        "how to reduce AI coding tokens",
+        "AI coding token optimization"
+      ],
+      "targets": [
+        "open-silk",
+        "opensilk-growth"
+      ]
+    },
+    {
+      "id": "less-rebuilding",
+      "group": {
+        "en": "Less Rebuilding",
+        "vi": "Less Rebuilding"
+      },
+      "primary": "Less Rebuilding",
+      "supporting": [
+        "build business applications without starting from scratch",
+        "reusable business application infrastructure"
+      ],
+      "targets": [
+        "open-silk"
+      ]
+    },
+    {
+      "id": "less-rewriting",
+      "group": {
+        "en": "Less Rewriting",
+        "vi": "Less Rewriting"
+      },
+      "primary": "Less Rewriting",
+      "supporting": [
+        "how to stop AI from rewriting existing code",
+        "reusable business functions for AI agents"
+      ],
+      "targets": [
+        "open-silk"
+      ]
+    },
+    {
+      "id": "less-rediscovery",
+      "group": {
+        "en": "Less Rediscovery",
+        "vi": "Less Rediscovery"
+      },
+      "primary": "Less Rediscovery",
+      "supporting": [
+        "how to reuse business knowledge across AI agents",
+        "how to avoid AI rediscovering business logic",
+        "AI coding context optimization",
+        "compounding intelligence"
+      ],
+      "targets": [
+        "open-silk"
+      ]
+    },
+    {
+      "id": "business-silks",
+      "group": {
+        "en": "Business Silks",
+        "vi": "Business Silks"
+      },
+      "primary": "Business Silk",
+      "supporting": [
+        "Silk Thread",
+        "business knowledge reuse",
+        "business rules for AI agents",
+        "how to make AI-generated business software trustworthy"
+      ],
+      "targets": [
+        "open-silk"
+      ]
     }
   ]
 }

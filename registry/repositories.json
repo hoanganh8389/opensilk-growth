@@ -138,6 +138,11 @@
       "short": {
         "en": "Start here: skills + pinned core + `plan/fetch/verify` tool",
         "vi": "Bắt đầu ở đây: skill + lõi ghim + công cụ `plan/fetch/verify`"
+      },
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "pinned core and a fetch / verify tool for your app",
+        "vi": "lõi ghim phiên bản và công cụ lấy / kiểm cho app"
       }
     },
     {
@@ -166,6 +171,11 @@
       "short": {
         "en": "Agent Skills catalog and Claude Code plugin marketplace",
         "vi": "Danh mục Agent Skills và plugin marketplace cho Claude Code"
+      },
+      "agentLess": {
+        "less": "rewriting",
+        "en": "ready-made skills, so agents do not re-invent the steps",
+        "vi": "skill làm sẵn để agent khỏi nghĩ lại các bước"
       }
     },
     {
@@ -191,6 +201,11 @@
       "short": {
         "en": "Proof: reproducible token and cost benchmarks",
         "vi": "Bằng chứng: benchmark token và chi phí tái lập được"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "evidence of what reuse saves, so you do not have to measure it from nothing",
+        "vi": "bằng chứng dùng lại tiết kiệm được gì"
       }
     },
     {
@@ -220,6 +235,11 @@
       "short": {
         "en": "ERP: sales, purchasing, inventory, accounting, customers",
         "vi": "ERP: bán hàng, mua hàng, kho, kế toán, khách hàng"
+      },
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "an ERP starting point on the core",
+        "vi": "điểm xuất phát ERP trên lõi"
       }
     },
     {
@@ -249,6 +269,11 @@
       "short": {
         "en": "Accounting software, or post any app to a real ledger",
         "vi": "Phần mềm kế toán, hoặc ghi sổ mọi ứng dụng vào sổ cái thật"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "how to post any app into a real ledger",
+        "vi": "cách ghi mọi app vào sổ cái thật"
       }
     },
     {
@@ -272,6 +297,11 @@
       "short": {
         "en": "CRM: one contact_id across channels, inbox",
         "vi": "CRM: một contact_id xuyên kênh, hộp thư"
+      },
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "a CRM starting point on the core",
+        "vi": "điểm xuất phát CRM trên lõi"
       }
     },
     {
@@ -298,6 +328,11 @@
       "short": {
         "en": "One business document → one app in 10 minutes",
         "vi": "Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút"
+      },
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "one business document becomes an app on a ready foundation",
+        "vi": "một tài liệu nghiệp vụ thành app trên nền có sẵn"
       }
     },
     {
@@ -324,6 +359,11 @@
       "short": {
         "en": "One Excel → one working app",
         "vi": "Một file Excel → một ứng dụng chạy được"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "rules already inside your Excel formulas, recovered and confirmed once",
+        "vi": "quy tắc đã nằm trong công thức Excel, rút ra và xác nhận một lần"
       }
     },
     {
@@ -349,6 +389,11 @@
       "short": {
         "en": "Screenshots of rented software → your own app",
         "vi": "Ảnh chụp phần mềm đang thuê → ứng dụng của bạn"
+      },
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "screens you already know become your own app",
+        "vi": "màn hình quen thuộc thành app của mình"
       }
     },
     {
@@ -374,6 +419,11 @@
       "short": {
         "en": "A Claude artifact link → a web page that remembers and shares",
         "vi": "Link artifact Claude → trang web nhớ dữ liệu, gửi được bạn bè"
+      },
+      "agentLess": {
+        "less": "rewriting",
+        "en": "a page you already have keeps working and gains storage and sharing",
+        "vi": "trang đã có được giữ nguyên, thêm lưu và chia sẻ"
       }
     },
     {
@@ -399,6 +449,11 @@
       "short": {
         "en": "The app you built with AI → evidence it is ready for production",
         "vi": "Ứng dụng bạn đã làm cùng AI → bằng chứng sẵn sàng đưa vào sử dụng"
+      },
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "acceptance gates for an app you already built",
+        "vi": "cổng nghiệm thu cho app anh em đã xây"
       }
     },
     {
@@ -427,14 +482,21 @@
       "short": {
         "en": "Distribution: value statement, keywords, SEO audit",
         "vi": "Phân phối: tuyên bố giá trị, từ khoá, audit SEO"
+      },
+      "agentLess": {
+        "less": "rewriting",
+        "en": "one canonical message and README generator for every repo",
+        "vi": "một thông điệp chuẩn và bộ sinh README cho mọi repo"
       }
     },
     {
       "name": "open-silk",
       "role": "core",
       "pin": 0,
-      "description": "OpenSilk — the Trust-First AI-Native, open source business application framework. Start with 90% done (target). Build with Dual Trust. People and AI build business software on a trusted technical and accounting foundation. TypeScript, GPL-2.0-or-later.",
+      "description": "Agent Less. Build More. The Trust-First AI-Native Business Application Framework: less rebuilding, less rewriting, less rediscovery. Open source, TypeScript.",
       "topics": [
+        "context-engineering",
+        "ai-agents",
         "typescript",
         "erp",
         "master-data",
@@ -454,12 +516,19 @@
         "topics": true
       },
       "short": {
-        "en": "Core runtime `@bizcity/*`: master data, documents, sync",
-        "vi": "Lõi `@bizcity/*`: dữ liệu gốc, chứng từ, đồng bộ"
+        "en": "Framework: the foundation you do not rebuild (`@bizcity/*`)",
+        "vi": "Framework: nền móng khỏi phải dựng lại (`@bizcity/*`)"
       },
       "extraBlocks": [
+        "pitch",
+        "capabilities",
         "faq"
-      ]
+      ],
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "the business application foundation and its verification tools",
+        "vi": "nền tảng ứng dụng nghiệp vụ và công cụ kiểm chứng"
+      }
     },
     {
       "name": "open-ketoan",
@@ -491,11 +560,17 @@
         "vi": "Lõi kế toán (Việt Nam, sổ kép)"
       },
       "extraBlocks": [
+        "value",
         "faq"
       ],
       "readme": {
         "README.md": "vi",
         "README.en.md": "en"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "accounting, inventory and costing rules as Silk Threads, with a working ledger",
+        "vi": "quy tắc kế toán, kho, giá vốn dưới dạng Silk Thread, kèm sổ cái chạy thật"
       }
     },
     {
@@ -524,7 +599,15 @@
       "license": {
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE read by hand 2026-12-09; GitHub does not detect it (custom header)"
-      }
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "customer identity and CRM rules",
+        "vi": "quy tắc định danh khách hàng và CRM"
+      },
+      "extraBlocks": [
+        "value"
+      ]
     },
     {
       "name": "open-kiot",
@@ -556,7 +639,15 @@
       "license": {
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE read by hand 2026-12-09; GitHub does not detect it (custom header)"
-      }
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "retail pricing and store selling rules",
+        "vi": "quy tắc giá và bán hàng cho chuỗi bán lẻ"
+      },
+      "extraBlocks": [
+        "value"
+      ]
     },
     {
       "name": "tracking-open-library",
@@ -586,7 +677,15 @@
       "license": {
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE read by hand 2026-12-11; custom first line, GPL-2.0 text"
-      }
+      },
+      "agentLess": {
+        "less": "rewriting",
+        "en": "community tracking of what is reused from Open Library",
+        "vi": "theo dõi việc dùng lại từ Open Library"
+      },
+      "extraBlocks": [
+        "value"
+      ]
     },
     {
       "name": "open-agent",
@@ -614,6 +713,11 @@
       "license": {
         "spdx": "GPL-2.0-or-later",
         "source": "LICENSE copied from tracking-open-library 2026-12-12; custom first line, GPL-2.0 text"
+      },
+      "agentLess": {
+        "less": "rewriting",
+        "en": "signed receipts of work and reuse",
+        "vi": "biên nhận có chữ ký cho việc đã làm và dùng lại"
       }
     },
     {
@@ -646,7 +750,12 @@
       },
       "extraBlocks": [
         "contact"
-      ]
+      ],
+      "agentLess": {
+        "less": "rebuilding",
+        "en": "a worked example built from the Business App Starter",
+        "vi": "ví dụ hoàn chỉnh dựng từ Business App Starter"
+      }
     },
     {
       "name": "agentless-skill",

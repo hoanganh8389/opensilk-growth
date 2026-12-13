@@ -5,6 +5,9 @@ description: Turn an opensilk-benchmarks run into a public claim - check the run
 
 # Publishing benchmark results
 
+> **Agent Less first** (2026-12-13): lead with `brand/messaging.json › agentLess` — Agent Less. Build More., then Less Rebuilding · Less Rewriting · Less Rediscovery in that order; everything else supports them. Silk counts only from `registry/silk-inventory.json`; "thousands" is a target. <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+> Never turn the compounding model or a single exploratory run into a public number; publish failures with the passes.
+
 The only source of numbers is `opensilk-benchmarks`. Its `METHODOLOGY.md` defines a valid run.
 
 ## Gate (all must hold)

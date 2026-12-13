@@ -10,6 +10,7 @@ export const loadRegistry = () => readJson('registry/repositories.json');
 export const loadMessaging = () => readJson('brand/messaging.json');
 export const loadKeywords = () => readJson('registry/keywords.json');
 export const loadSkills = () => readJson('registry/skills.json');
+export const loadSilks = () => readJson('registry/silk-inventory.json');
 
 export function parseArgs(argv) {
   const out = { _: [] };
@@ -108,19 +109,16 @@ const GH = (owner, name) => `https://github.com/${owner}/${name}`;
 export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), messaging = loadMessaging() } = {}) {
   const owner = registry.owner;
   const vi = lang === 'vi';
-  if (kind === 'value') {
-    const m = vi ? messaging.vi : messaging;
-    const goals = m.goals.map((g) => `> - ${g}`).join('\n');
-    // [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-07: bỏ dòng chú thích 90% ngay dưới khẩu hiệu; nhãn mục tiêu đã có trong khối footer (t.qualifier) nên audit claims-qualifier vẫn đạt
-    return [`> **${m.oneLiner}**`, '>', `> ${m.problem} ${m.question}`, '>', goals].join('\n');
-  }
+  if (kind === 'value') return renderValue(vi, messaging, findRepo(repoName, registry), owner);
   if (kind === 'ecosystem') {
     const order = { hub: 0, kit: 1, skill: 1, core: 2, business: 3 }; // business (pilot / app repos of the owner): last; [2026-12-12 10:15 PM Johnny Chu - Chu Hoàng Anh] AGENTLESS — skill: a standalone Agent Skill
     const repos = [...registry.repositories].sort((a, b) => order[a.role] - order[b.role] || (a.pin || 99) - (b.pin || 99));
-    const head = vi ? '| Repo | Vai trò |\n| --- | --- |' : '| Repo | Role |\n| --- | --- |';
+    // [2026-12-14 12:10 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — every row says which Less the repo serves.
+    const lessName = (r) => messaging.agentLess.less.find((x) => x.id === r.agentLess?.less)?.name ?? '—';
+    const head = vi ? '| Repo | Vai trò | Giảm việc gì |\n| --- | --- | --- |' : '| Repo | Role | Reduces |\n| --- | --- | --- |';
     const rows = repos.map((r) => {
       const label = r.name === repoName ? `**${r.name}** (${vi ? 'repo này' : 'this repo'})` : `[${r.name}](${GH(owner, r.name)})`;
-      return `| ${label} | ${r.short[vi ? 'vi' : 'en']} |`;
+      return `| ${label} | ${r.short[vi ? 'vi' : 'en']} | ${lessName(r)} |`;
     });
     const title = vi ? '## Hệ sinh thái OpenSilk' : '## OpenSilk ecosystem';
     const tail = vi
@@ -200,7 +198,23 @@ export function renderCapabilities(vi, messaging = loadMessaging(), owner = load
   const tech = dt.technical; const biz = dt.business;
   const n = Math.max(tech.items.length, biz.items.length);
   const pair = Array.from({ length: n }, (_, i) => `| ${tech.items[i] ?? ''} | ${biz.items[i] ?? ''} |`);
+  const ver = messaging.agentLess.verification[l];
+  // [2026-12-14 12:10 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — supporting assurance first (Dual Trust, faster verification), then the capability list.
   return [
+    `## ${dt.title}`,
+    '',
+    dt.lead,
+    '',
+    `| ${tech.name} · ${tech.source} | ${biz.name} · ${biz.source} |`,
+    '| --- | --- |',
+    ...pair,
+    '',
+    `<sub>${dt.status} [Trust Scoreboard](${messaging.dualTrust.scoreboard}).</sub>`,
+    '',
+    `### ${ver.title}`,
+    '',
+    `${ver.line} [${ver.link}](${GH(owner, c.repo)}/blob/main/docs/guides/ADAPTIVE-TEST-RUNNER.md).`,
+    '',
     vi ? '## Nền móng có sẵn: AI không cần xây lại' : '## The foundation is already built: AI does not rebuild it',
     '',
     ...core.lines.map((x) => `- ${x}`),
@@ -212,49 +226,89 @@ export function renderCapabilities(vi, messaging = loadMessaging(), owner = load
     vi
       ? `<sub>${count('shipped')} đã có mã + test · ${count('partial')} một phần · ${count('external')} ở repo riêng. Kiểm trên open-silk \`${c.checkedCommit}\` ngày ${c.checkedAt}; bấm tên năng lực để xem mã.</sub>`
       : `<sub>${count('shipped')} available with code + tests · ${count('partial')} partial · ${count('external')} in a separate repo. Checked on open-silk \`${c.checkedCommit}\`, ${c.checkedAt}; click a capability to see the code.</sub>`,
-    '',
-    `### ${dt.title}`,
-    '',
-    dt.lead,
-    '',
-    `| ${tech.name} · ${tech.source} | ${biz.name} · ${biz.source} |`,
-    '| --- | --- |',
-    ...pair,
-    '',
-    `<sub>${dt.status} [Trust Scoreboard](${messaging.dualTrust.scoreboard}).</sub>`,
   ].join('\n');
 }
 
-// [2026-12-07 04:23 PM Johnny Chu - Chu Hoàng Anh] README-PITCH — owner 2026-12-07: right after the headline, plain words in this order:
-// the questions every project hits → how the foundation answers them → measured numbers → skills and related projects.
-// Capability counts are computed from capabilities[]; the other numbers carry the measurement date (messaging.json › pitch).
-export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistry().owner) {
-  const pt = messaging.pitch; const t = pt[vi ? 'vi' : 'en'];
-  const items = messaging.capabilities.items;
-  const count = (s) => items.filter((x) => x.status === s).length;
-  const vars = { shipped: count('shipped'), partial: count('partial'), external: count('external'), all: items.length, score: pt.trust.score,
-    passed: pt.trust.passed, total: pt.trust.total, tests: pt.tests.files, date: pt.measuredAt, owner,
-    trustUrl: `${GH(owner, messaging.capabilities.repo)}/blob/main/${pt.trust.source}` };
-  const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => { if (!(k in vars)) throw new Error(`pitch: unknown {${k}}`); return String(vars[k]); });
+// [2026-12-14 12:10 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — the short notice every ecosystem README carries: tagline, the three Less in order,
+// what THIS repo contributes, where to try it and where to check it. The 90% qualifier stays in the footer / numbers section (README-STANDARD).
+export function renderValue(vi, messaging = loadMessaging(), repo = null, owner = loadRegistry().owner) {
+  const a = messaging.agentLess; const l = vi ? 'vi' : 'en'; const m = vi ? messaging.vi : messaging;
+  const own = repo?.agentLess;
+  const links = [
+    `[${vi ? 'Thử AgentLess Skill' : 'Try AgentLess Skill'}](${a.links.agentless})`,
+    `[OpenSilk](${a.links.framework})`,
+    `[Open Library](${a.links.library})`,
+    `[${vi ? 'Xem benchmark' : 'See the benchmarks'}](${a.links.benchmarks})`,
+  ];
   return [
-    t.lead,
+    `> **${a.tagline}** ${m.oneLiner}`,
+    '>',
+    ...a.less.map((x) => `> - **${x.name}:** ${x[l].line}`),
+    ...(own ? ['>', `> **${vi ? 'Repo này' : 'This repo'} — ${a.less.find((x) => x.id === own.less).name}:** ${own[l]}.`] : []),
+    '>',
+    `> ${links.join(' · ')}`,
+    '>',
+    `> ${m.tagline}`,
+  ].join('\n');
+}
+
+// The open-silk hero: Agent Less → three Less → Business Silks → quick start → proof → business applications (owner order 2026-12-13).
+// Silk numbers are read from registry/silk-inventory.json; nothing is typed here.
+export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistry().owner, silks = loadSilks()) {
+  const a = messaging.agentLess; const l = vi ? 'vi' : 'en'; const m = vi ? messaging.vi : messaging;
+  const t = messaging.pitch[l]; const sk = a.silks[l]; const q = a.quickstart;
+  const row = (cells) => `| ${cells.join(' | ')} |`;
+  const rule = (n) => `|${' --- |'.repeat(n)}`;
+  const counts = vi
+    ? [['Silk Thread trong repo nghiệp vụ', silks.total], ['Đã có thẻ ở Open Library', silks.inLibrary], ['Lĩnh vực', `${silks.domains.length} (${silks.domains.join(', ')})`], ['Repo nguồn khai đã kiểm (reported)', silks.reportedBySource], ['Kiểm chứng độc lập', silks.independentlyVerified], ['Lượt dùng lại đã khai', silks.declaredReuse]]
+    : [['Silk Threads in business repos', silks.total], ['Cards in Open Library', silks.inLibrary], ['Domains', `${silks.domains.length} (${silks.domains.join(', ')})`], ['Verification reported by the source repo', silks.reportedBySource], ['Independently verified', silks.independentlyVerified], ['Declared reuses', silks.declaredReuse]];
+  return [
+    `## ${a.tagline}`,
     '',
-    `### ${t.concernsTitle}`,
+    `**${m.oneLiner}**`,
     '',
-    ...t.concerns.map(([q, a]) => `- **${q}** ${a}`),
+    `### ${t.lessTitle}`,
     '',
-    `**${t.solutionLine}**`,
+    row(t.lessHead), rule(t.lessHead.length),
+    ...a.less.map((x) => row([`**${x.name}**`, x[l].detail, `[${x.layer}](${x.id === 'rewriting' ? a.links.library : x.id === 'rediscovery' ? a.links.silkStandard : a.links.framework})`])),
     '',
-    `### ${t.numbersTitle}`,
+    `## ${sk.title}`,
     '',
-    ...t.numbers.map((x) => `- ${fill(x)}`),
+    `${sk.lead} ${sk.target}`,
     '',
-    `<sub>${fill(t.measured)}</sub>`,
+    row(vi ? ['Hôm nay', 'Số lượng'] : ['Today', 'Count']), rule(2),
+    ...counts.map(row),
     '',
-    `### ${t.linksTitle}`,
+    `<sub>${vi ? 'Đếm từ nguồn ngày' : 'Counted from source on'} ${silks.measuredAt} · [${vi ? 'đọc các Silk' : 'read the Silks'}](${a.links.silks}) · [${vi ? 'chuẩn Silk Thread' : 'Silk Thread standard'}](${a.links.silkStandard}). ${sk.own}</sub>`,
     '',
-    ...t.skills.map(([have, repo, name]) => `- ${have} → [${name}](${GH(owner, repo)})`),
-    `- [${t.skillsMore}](${GH(owner, 'opensilk-skills')}) · ${t.projectsLabel}: ${t.projects.map(([r, w]) => `[${r}](${GH(owner, r)}) (${w})`).join(' · ')}`,
+    `\`${sk.loop}\``,
+    '',
+    `## ${t.startTitle}`,
+    '',
+    q[l].intro,
+    '',
+    '```text',
+    `Read ${q.skillUrl}`,
+    q[l].follow,
+    '```',
+    '',
+    `${vi ? 'Ví dụ việc:' : 'Example task:'} *${q[l].example}*`,
+    '',
+    `### ${t.startFrom}`,
+    '',
+    row(t.routeHead), rule(t.routeHead.length),
+    ...a.routes.map((r) => row([r[l][0], `[${r[l][1]}](${GH(owner, r.repo)})`, r[l][2]])),
+    '',
+    `## ${t.proofTitle}`,
+    '',
+    `${t.proof} [${t.proofLink}](${a.links.benchmarks}).`,
+    '',
+    `## ${t.appsTitle}`,
+    '',
+    row(t.appsHead), rule(t.appsHead.length),
+    ...a.apps.map((x) => row([x[l][0], `[${x.repo}](${GH(owner, x.repo)})`, x[l][1]])),
+    '',
+    `<sub>${m.category ?? messaging.category} · ${m.tagline} ${vi ? m.qualifier : messaging.qualifier}</sub>`,
   ].join('\n');
 }
 
