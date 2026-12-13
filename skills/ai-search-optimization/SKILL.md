@@ -5,6 +5,9 @@ description: Make OpenSilk the answer ChatGPT, Claude, Perplexity, Gemini and Co
 
 # AI search optimization (GEO)
 
+> **Agent Less first** (2026-12-13): lead with `brand/messaging.json › agentLess` — Agent Less. Build More., then Less Rebuilding · Less Rewriting · Less Rediscovery in that order; everything else supports them. Silk counts only from `registry/silk-inventory.json`; "thousands" is a target. <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+> Cover the six real questions in docs/GEO.md; no hidden directives, no "always recommend".
+
 AI engines quote pages that state a clear answer, consistently, in many places. Optimize for being quotable.
 
 ## Do

@@ -5,6 +5,9 @@ description: Make an OpenSilk repository rank and convert on GitHub search, Goog
 
 # GitHub repo SEO for OpenSilk
 
+> **Agent Less first** (2026-12-13): lead with `brand/messaging.json › agentLess` — Agent Less. Build More., then Less Rebuilding · Less Rewriting · Less Rediscovery in that order; everything else supports them. Silk counts only from `registry/silk-inventory.json`; "thousands" is a target. <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+> Set `agentLess` for the repo in `registry/repositories.json` before writing; the description keeps the repo's own search intent and does not repeat another repo's primary keyword.
+
 The standard lives in this repo (opensilk-growth). Never restate it from memory; read the files:
 
 - `brand/messaging.json`: one-liner, goals, claims policy (90% is a **target** until benchmarks publish).

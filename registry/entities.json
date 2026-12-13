@@ -155,6 +155,32 @@
         "en": "A small open-source Agent Skill that tells AI agents to choose the simplest safe route to a result before adding code, agents or a framework. Independent of the Agentless research project.",
         "vi": "Một Agent Skill nhỏ, mã nguồn mở, dặn agent AI chọn đường đơn giản nhất mà an toàn trước khi thêm mã, agent hay framework. Không liên quan dự án nghiên cứu Agentless."
       }
+    },
+    {
+      "id": "agent-less",
+      "kind": "concept",
+      "name": "Agent Less",
+      "aliases": [
+        "Agent Less. Build More."
+      ],
+      "url": "https://bizcity.vn/open-silk/",
+      "description": {
+        "en": "Agent Less is the OpenSilk approach: AI agents do less unnecessary work by reusing the foundation (Less Rebuilding), existing capabilities (Less Rewriting) and business knowledge (Less Rediscovery).",
+        "vi": "Agent Less là cách làm của OpenSilk: agent AI bớt làm việc thừa bằng cách dùng lại nền tảng (Less Rebuilding), năng lực đã có (Less Rewriting) và tri thức nghiệp vụ (Less Rediscovery)."
+      }
+    },
+    {
+      "id": "silk-thread",
+      "kind": "concept",
+      "name": "Silk Thread",
+      "aliases": [
+        "Business Silk"
+      ],
+      "url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-SILK-THREAD-v1.md",
+      "description": {
+        "en": "A Silk Thread is one business capability written down once (intent, rules, exceptions, links to code and tests) so people and agents reuse it instead of rediscovering it.",
+        "vi": "Silk Thread là một năng lực nghiệp vụ được ghi lại một lần (ý định, quy tắc, ngoại lệ, liên kết tới mã và test) để người và agent dùng lại thay vì nghiên cứu lại."
+      }
     }
   ]
 }

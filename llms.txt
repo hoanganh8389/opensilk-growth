@@ -1,8 +1,16 @@
 # OpenSilk
 
-> Stop wasting AI tokens rebuilding the same business infrastructure. OpenSilk is an open-source framework that helps people and AI build business software faster, on a trusted technical and accounting foundation, aiming to solve the reusable 90% of foundation work first (a target). Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents carry it into every project. 90% is our design target for the reusable foundation.
+> Why pay AI to solve the same problem twice? OpenSilk is an open-source, AI-native business application framework and ecosystem built around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, start with what you have, and verify the result. Own your code, your data and your knowledge. 90% is our design target for the reusable foundation.
 
-Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations. What if most of that foundation was already available?
+AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules. What if that work was already done and ready to reuse?
+
+## Agent Less. Build More.
+- **Less Rebuilding** (OpenSilk Framework): Sign-in, tenants, master data, documents, views, workflow, sync and migrations are already there.
+- **Less Rewriting** (Open Library): The agent looks up existing functions, classes and contracts before it writes new ones.
+- **Less Rediscovery** (Silk Thread): Business rules, exceptions and accepted decisions are read back instead of researched again.
+- Try it: read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0/skills/agentless/SKILL.md and follow it for this task: <describe what you want to build or change>
+- Business Silks: A Silk Thread is one business capability written down once: the intent, the rules, the exceptions, and links to the code and tests that back them. Read them: https://github.com/hoanganh8389/open-ketoan/tree/main/docs/silk
+- Evidence: https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md
 
 ## Vision and scoreboard
 - Vision: Anyone can build and own trustworthy software with AI. North Star: Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.
@@ -21,6 +29,8 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [Universal App Runner (UAR)](https://github.com/hoanganh8389/open-silk/blob/main/docs/uar/20-HOP-DONG.md) (id `uar`; also universal-app-runner): The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the OpenSilk core as a dependency.
 - [OpenSilk Agent Skills](https://github.com/hoanganh8389/opensilk-skills) (id `opensilk-skills`): Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on OpenSilk instead of rebuilding the infrastructure.
 - [AgentLess Skill](https://github.com/hoanganh8389/agentless-skill) (id `agentless-skill`; also agentless): A small open-source Agent Skill that tells AI agents to choose the simplest safe route to a result before adding code, agents or a framework. Independent of the Agentless research project.
+- [Agent Less](https://bizcity.vn/open-silk/) (id `agent-less`; also Agent Less. Build More.): Agent Less is the OpenSilk approach: AI agents do less unnecessary work by reusing the foundation (Less Rebuilding), existing capabilities (Less Rewriting) and business knowledge (Less Rediscovery).
+- [Silk Thread](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-SILK-THREAD-v1.md) (id `silk-thread`; also Business Silk): A Silk Thread is one business capability written down once (intent, rules, exceptions, links to code and tests) so people and agents reuse it instead of rediscovering it.
 - Publishing standard for every repo and fork: [OpenSilk GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md).
 
 ## Clone Everything
@@ -56,7 +66,7 @@ Every time we vibe-code a business application, AI tends to rebuild master data,
 - [open-agent](https://github.com/hoanganh8389/open-agent): Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.
 
 ## Optional
-- [open-silk](https://github.com/hoanganh8389/open-silk): OpenSilk — the Trust-First AI-Native, open source business application framework. Start with 90% done (target). Build with Dual Trust. People and AI build business software on a trusted technical and accounting foundation. TypeScript, GPL-2.0-or-later.
+- [open-silk](https://github.com/hoanganh8389/open-silk): Agent Less. Build More. The Trust-First AI-Native Business Application Framework: less rebuilding, less rewriting, less rediscovery. Open source, TypeScript.
 - [open-ketoan](https://github.com/hoanganh8389/open-ketoan): Open-source Vietnamese accounting engine (TT99) for AI-built ERP, POS and CRM: every sale, purchase and stock move posts to a real double-entry ledger. GPL-2.0-or-later.
 - [open-cake](https://github.com/hoanganh8389/open-cake): Open Customer Framework: web CRM on the open-ketoan stack, one codebase and one database per site; contact_id is the axis across every channel. GPL-2.0-or-later.
 - [open-kiot](https://github.com/hoanganh8389/open-kiot): Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit; order requests come from open-cake. GPL-2.0-or-later.

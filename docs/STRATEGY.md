@@ -13,6 +13,10 @@ North-star message: **Start with 90% done. Just add your business document.** No
 Claims: "Start with 90% done" is a **target** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
+**Lead message (2026-12-13):** Agent Less. Build More. — the three Less (Rebuilding, Rewriting, Rediscovery) are the funnel's first screen; details in [POSITIONING](POSITIONING.md). <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+
+**Flywheel:** more useful apps → more verified business decisions → more Silks → better reuse → less unnecessary agent work → more useful apps. A hypothesis to measure, not a growth law.
+
 ## Vision, mission, North Star (confirmed 2026-12-05; vision updated 2026-12-06)
 
 - **Vision:** Anyone can build and own trustworthy software with AI.

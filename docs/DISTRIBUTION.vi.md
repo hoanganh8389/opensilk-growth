@@ -4,6 +4,18 @@
 
 Skill lan rộng khi: (1) agent nạp đúng lúc, (2) developer thử được trong dưới hai phút, (3) có bằng chứng, (4) người ta nghe tới nó ở nơi họ vẫn tìm. Mục (1) được ép bằng mã trong repo này; phần còn lại là việc làm đều đặn.
 
+## Chiến dịch: "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề?" <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — chủ chốt 2026-12-13: Agent Less và ba Less dẫn đầu mọi truyền thông -->
+
+| Bước | Người đọc được gì | Đo |
+| --- | --- | --- |
+| Biết đến | một trong ba kiểu lãng phí, kèm ví dụ thật | lượt xem, lượt vào repo |
+| Dùng thử | prompt AgentLess dán một lần, hoặc đường theo đầu vào | kết quả đầu tiên đạt nghiệm thu |
+| Dùng thật | dùng lại app, năng lực hoặc Silk có sẵn | lượt dùng lại có ghi nhận |
+| Ở lại | agent sau đọc lại thay vì nghiên cứu lại | lượt chạy so sánh được |
+| Đóng góp | Silk tự nguyện, chia sẻ khi đồng ý, có ghi công | số Silk, số contributor |
+
+Trụ nội dung: ba Less, Silk công khai của tuần, lượt chạy trước / sau, ca kế toán / CRM / POS thật, hướng dẫn từ đầu vào ra app. Mỗi bài nêu việc cần làm, Less nào, nguồn, số đo hay mục tiêu, và cách chạy lại.
+
 ## A. Mọi skill, tự động (do `npm run audit` ép)
 
 | Luật | Vì sao giúp người dùng tăng | Kiểm |

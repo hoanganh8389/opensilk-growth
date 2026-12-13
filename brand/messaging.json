@@ -8,19 +8,19 @@
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
   "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
   "northStar": "Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.",
-  "maxim": "Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.",
-  "oneLiner": "Stop wasting AI tokens rebuilding the same business infrastructure.",
+  "maxim": "Don't rebuild the foundation. Don't rewrite what exists. Don't rediscover what is known. Make every verified outcome a reusable asset.",
+  "oneLiner": "Why pay AI to solve the same problem twice?",
   "tagline": "Start with 90% done. Build with Dual Trust.",
-  "problem": "Every time we vibe-code a business application, AI tends to rebuild master data, document workflows, permissions, database structures and integrations.",
-  "question": "What if most of that foundation was already available?",
-  "solution": "OpenSilk is an open-source framework that helps people and AI build business software faster, on a trusted technical and accounting foundation, aiming to solve the reusable 90% of foundation work first (a target). Agent Skills for Claude Code, Cursor, Codex, Gemini CLI and other coding agents carry it into every project.",
+  "problem": "AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules.",
+  "question": "What if that work was already done and ready to reuse?",
+  "solution": "OpenSilk is an open-source, AI-native business application framework and ecosystem built around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, start with what you have, and verify the result. Own your code, your data and your knowledge.",
   "goals": [
+    "Less Rebuilding. Less Rewriting. Less Rediscovery.",
     "Start with 90% done. Build with Dual Trust.",
-    "AI does not rebuild the foundation. People do not need to become technical experts. Both focus on the business.",
-    "Own your code and your data."
+    "Own your code, your data and your knowledge."
   ],
   "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on OpenSilk.",
-  "closing": "Build less infrastructure. Build more business. Own your code. Own your data.",
+  "closing": "The more we build, the less we need to build again.",
   "agentLine": "Don't make developers learn OpenSilk first. Make their AI agents know how to use OpenSilk.",
   "claimsPolicy": {
     "status": "target",
@@ -92,6 +92,17 @@
           "error": "claims-case"
         }
       ]
+    },
+    "silkCount": {
+      "rule": "Business Silk counts come from registry/silk-inventory.json (generated from sources). \"Thousands\" is a target: the same line says goal / target / building toward / mục tiêu / hướng tới. Never count functions, tests or files as Silks.",
+      "qualifiers": [
+        "target",
+        "goal",
+        "toward",
+        "aim",
+        "mục tiêu",
+        "hướng tới"
+      ]
     }
   },
   "vocabulary": {
@@ -121,19 +132,19 @@
     "mission": "Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.",
     "thesis": "Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ. Con người xác lập mục tiêu, chính sách và các bất biến quan trọng.",
     "northStar": "Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra.",
-    "maxim": "Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.",
-    "oneLiner": "Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.",
+    "maxim": "Đừng dựng lại nền móng. Đừng viết lại cái đã có. Đừng nghiên cứu lại điều đã biết. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.",
+    "oneLiner": "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?",
     "tagline": "Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.",
-    "problem": "Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp.",
-    "question": "Nếu phần lớn nền móng đó đã có sẵn thì sao?",
-    "solution": "OpenSilk là framework mã nguồn mở giúp con người và AI xây dựng phần mềm nghiệp vụ nhanh hơn, trên nền tảng kỹ thuật và kế toán tin cậy, hướng tới giải quyết trước 90% công việc nền móng có thể tái sử dụng (mục tiêu). Agent Skills cho Claude Code, Cursor, Codex, Gemini CLI và các coding agent khác đưa nền móng đó vào từng dự án.",
+    "problem": "AI cứ dựng lại cùng một nền tảng, viết lại cùng những function và nghiên cứu lại cùng những quy tắc nghiệp vụ.",
+    "question": "Nếu phần việc đó đã làm xong và dùng lại được thì sao?",
+    "solution": "OpenSilk là framework và hệ sinh thái mã nguồn mở giúp người và AI xây phần mềm doanh nghiệp theo triết lý Agent Less: dùng lại nền tảng, năng lực và tri thức nghiệp vụ đã có, bắt đầu từ thứ bạn đang có trong tay và kiểm chứng kết quả. Làm chủ mã nguồn, dữ liệu và tri thức.",
     "goals": [
+      "Less Rebuilding. Less Rewriting. Less Rediscovery.",
       "Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.",
-      "AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ.",
-      "Làm chủ mã nguồn và dữ liệu."
+      "Làm chủ mã nguồn, dữ liệu và tri thức."
     ],
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
-    "closing": "Bớt xây hạ tầng. Xây thêm nghiệp vụ. Làm chủ mã nguồn. Làm chủ dữ liệu.",
+    "closing": "Càng xây nhiều, càng ít phải xây lại.",
     "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
     "category": "Framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước (Trust-First)",
     "corePoint": {
@@ -700,7 +711,7 @@
     }
   },
   "pitch": {
-    "_comment": "[2026-12-07 04:23 PM Johnny Chu - Chu Hoàng Anh] README-PITCH — owner 2026-12-07: short, plain words, not only ERP; after the headline go pain → solution bullets → measured numbers → links. Answers must match capabilities[].status; numbers must be measured (date + source) except the 90% target.",
+    "_comment": "[2026-12-14 Johnny Chu - Chu Hoàng Anh] AGENT-LESS — the open-silk hero: Agent Less → three Less → Business Silks → quickstart → proof → business apps. Text lives in agentLess; numbers here carry date and source.",
     "measuredAt": "2026-12-07",
     "trust": {
       "score": 97,
@@ -713,157 +724,51 @@
       "source": "open-silk tracked *.test.* files"
     },
     "en": {
-      "lead": "Open Silk is an open source business application framework for people and AI. Any business software (accounting, stores, inventory, CRM, HR, services, internal tools), not only ERP.",
-      "concernsTitle": "The questions every business app runs into",
-      "concerns": [
-        [
-          "How do I run it, fix it and update it later?",
-          "Health checks are built in, every error is recorded so it is not repeated, and upgrades are rehearsed before they run."
-        ],
-        [
-          "Who can sign in, and who can see and change what?",
-          "Sign-in, roles and per-company data separation are ready. You only decide who does what."
-        ],
-        [
-          "How do I add features later without breaking it?",
-          "Add modules and plugins with one standard kit. The core stays the same."
-        ],
-        [
-          "Will the data get scattered and bloated as the app grows?",
-          "One shared list of customers, items and documents for every app, every change is recorded, and the database is checked for size and integrity."
-        ],
-        [
-          "Can I trust the stock, revenue and profit figures?",
-          "Business documents post to a real double-entry ledger in Open-Kế Toán."
-        ],
-        [
-          "Will my apps talk to each other, and do I own them?",
-          "Apps exchange data through APIs, MCP and events without sharing databases. Open source and self-hosted: the code and the data are yours."
-        ]
+      "lessTitle": "The Three Less",
+      "lessHead": [
+        "",
+        "What you reuse",
+        "Layer"
       ],
-      "solutionLine": "Open Silk answers these once, in a shared foundation, so neither you nor your AI starts from zero.",
-      "numbersTitle": "In numbers",
-      "numbers": [
-        "**{shipped} of {all}** foundation capabilities are ready ({partial} partial, {external} in its own repo). [See the list](#the-foundation-is-already-built-ai-does-not-rebuild-it).",
-        "**{score} / 100** on the core trust check: {passed} of {total} checks pass. [Trust Scoreboard]({trustUrl}).",
-        "**{tests}** automated test files.",
-        "**10 minutes** from one business document to a simple app with [Clone Everything](https://github.com/{owner}/clone-everything)."
+      "startTitle": "Quick start",
+      "startFrom": "Start with what you have",
+      "routeHead": [
+        "You have",
+        "Start with",
+        "What happens"
       ],
-      "measured": "Measured on {date}. 90% is our design target for the reusable foundation.",
-      "linksTitle": "Start from what you have",
-      "skills": [
-        [
-          "A business document",
-          "clone-everything",
-          "Clone Everything"
-        ],
-        [
-          "An Excel file",
-          "excel-to-anything",
-          "Excel to Anything"
-        ],
-        [
-          "A screenshot of software",
-          "screenshot-to-anything",
-          "Screenshot to Anything"
-        ]
-      ],
-      "skillsMore": "All skills",
-      "projectsLabel": "Related projects",
-      "projects": [
-        [
-          "open-ketoan",
-          "accounting"
-        ],
-        [
-          "open-cake",
-          "CRM"
-        ],
-        [
-          "open-kiot",
-          "POS"
-        ],
-        [
-          "opensilk-benchmarks",
-          "proof"
-        ]
+      "proofTitle": "Public benchmarks",
+      "proof": "Same requirement, same model, same acceptance checks, five starting points: from scratch → OpenSilk → + Open Library → + Business Silks → + AgentLess. Every run is published, including the ones that do not flatter us; a task reports a result once it has 5 passing runs per arm.",
+      "proofLink": "Follow the runs",
+      "appsTitle": "Business applications",
+      "appsHead": [
+        "Domain",
+        "Repository",
+        "What you do not have to rediscover"
       ]
     },
     "vi": {
-      "lead": "Open Silk là framework mã nguồn mở để con người và AI xây phần mềm nghiệp vụ. Mọi loại phần mềm doanh nghiệp (kế toán, cửa hàng, kho, CRM, nhân sự, dịch vụ, công cụ nội bộ), không chỉ ERP.",
-      "concernsTitle": "Những câu hỏi dự án nào cũng gặp",
-      "concerns": [
-        [
-          "Vận hành, sửa lỗi và cập nhật sau này thế nào?",
-          "Có sẵn kiểm tra sức khoẻ, mỗi lỗi được ghi lại để không lặp lại, nâng cấp được chạy thử trước khi làm thật."
-        ],
-        [
-          "Ai được đăng nhập, ai được xem và sửa gì?",
-          "Đăng nhập, vai trò và tách dữ liệu theo từng công ty đã có sẵn. Bạn chỉ cần quyết ai làm việc gì."
-        ],
-        [
-          "Thêm tính năng về sau thế nào cho khỏi vỡ?",
-          "Thêm module, plugin bằng một bộ công cụ chuẩn. Phần lõi giữ nguyên."
-        ],
-        [
-          "Dữ liệu có bị rời rạc, càng làm càng phình không?",
-          "Một danh sách khách hàng, hàng hoá, chứng từ dùng chung cho mọi app, mọi thay đổi đều được ghi lại, cơ sở dữ liệu được kiểm tra dung lượng và tính toàn vẹn."
-        ],
-        [
-          "Số tồn kho, doanh thu, lợi nhuận có tin được không?",
-          "Chứng từ nghiệp vụ được ghi vào sổ kép thật ở Open-Kế Toán."
-        ],
-        [
-          "Các app có nói chuyện được với nhau không, có thuộc về mình không?",
-          "Các app trao đổi dữ liệu qua API, MCP và sự kiện, không dùng chung cơ sở dữ liệu. Mã nguồn mở, tự chạy trên máy chủ của bạn: mã và dữ liệu là của bạn."
-        ]
+      "lessTitle": "Ba Less",
+      "lessHead": [
+        "",
+        "Dùng lại cái gì",
+        "Tầng"
       ],
-      "solutionLine": "Open Silk trả lời những câu này một lần, trong một nền móng dùng chung, để cả bạn và AI không phải bắt đầu từ số không.",
-      "numbersTitle": "Bằng con số",
-      "numbers": [
-        "**{shipped} / {all}** năng lực nền móng đã có ({partial} một phần, {external} ở repo riêng). [Xem danh sách](#nền-móng-có-sẵn-ai-không-cần-xây-lại).",
-        "**{score} / 100** điểm kiểm tra tin cậy của lõi: đạt {passed} / {total} phép kiểm. [Trust Scoreboard]({trustUrl}).",
-        "**{tests}** tệp kiểm thử tự động.",
-        "**10 phút** từ một tài liệu nghiệp vụ ra một ứng dụng đơn giản với [Clone Everything](https://github.com/{owner}/clone-everything)."
+      "startTitle": "Bắt đầu ngay",
+      "startFrom": "Bắt đầu từ thứ anh em đang có",
+      "routeHead": [
+        "Anh em có",
+        "Dùng",
+        "Chuyện gì xảy ra"
       ],
-      "measured": "Đo ngày {date}. 90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
-      "linksTitle": "Bắt đầu từ thứ bạn đang có",
-      "skills": [
-        [
-          "Một tài liệu nghiệp vụ",
-          "clone-everything",
-          "Clone Everything"
-        ],
-        [
-          "Một file Excel",
-          "excel-to-anything",
-          "Excel to Anything"
-        ],
-        [
-          "Ảnh chụp một phần mềm",
-          "screenshot-to-anything",
-          "Screenshot to Anything"
-        ]
-      ],
-      "skillsMore": "Tất cả skill",
-      "projectsLabel": "Dự án liên quan",
-      "projects": [
-        [
-          "open-ketoan",
-          "kế toán"
-        ],
-        [
-          "open-cake",
-          "CRM"
-        ],
-        [
-          "open-kiot",
-          "bán hàng"
-        ],
-        [
-          "opensilk-benchmarks",
-          "bằng chứng"
-        ]
+      "proofTitle": "Benchmark công khai",
+      "proof": "Cùng yêu cầu, cùng model, cùng tiêu chí nghiệm thu, năm điểm xuất phát: làm từ đầu → OpenSilk → + Open Library → + Business Silks → + AgentLess. Công bố mọi lượt chạy, kể cả lượt không đẹp cho chúng tôi; một bài chỉ có kết quả khi mỗi nhánh đủ 5 lượt đạt.",
+      "proofLink": "Theo dõi các lượt chạy",
+      "appsTitle": "Ứng dụng nghiệp vụ",
+      "appsHead": [
+        "Lĩnh vực",
+        "Repo",
+        "Phần không phải nghiên cứu lại"
       ]
     }
   },
@@ -1274,5 +1179,223 @@
         "reason": "Owner: publish without reviewing competitor repositories one by one. Doubts resolved against us: a competitor repo in doubt counts, an undecided repo of ours does not."
       }
     ]
+  },
+  "agentLess": {
+    "note": "[2026-12-14 Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13/14: the one strong point of OpenSilk is Agent Less, made concrete by exactly three advantages, always in this order: Less Rebuilding, Less Rewriting, Less Rediscovery. Everything else (Dual Trust, test runner, capabilities) supports it and comes after. \"Thousands of Business Silks\" is a target; counts come from registry/silk-inventory.json only.",
+    "tagline": "Agent Less. Build More.",
+    "less": [
+      {
+        "id": "rebuilding",
+        "name": "Less Rebuilding",
+        "layer": "OpenSilk Framework",
+        "kind": "Foundation reuse",
+        "repo": "open-silk",
+        "en": {
+          "line": "reuse the OpenSilk foundation.",
+          "detail": "Sign-in, tenants, master data, documents, views, workflow, sync and migrations are already there."
+        },
+        "vi": {
+          "line": "dùng lại nền tảng OpenSilk.",
+          "detail": "Đăng nhập, đa đơn vị, dữ liệu gốc, chứng từ, màn hình, quy trình, đồng bộ và migration đã có sẵn."
+        }
+      },
+      {
+        "id": "rewriting",
+        "name": "Less Rewriting",
+        "layer": "Open Library",
+        "kind": "Code reuse",
+        "repo": "bizcity-platform",
+        "en": {
+          "line": "reuse capabilities from Open Library.",
+          "detail": "The agent looks up existing functions, classes and contracts before it writes new ones."
+        },
+        "vi": {
+          "line": "dùng lại năng lực đã có trong Open Library.",
+          "detail": "Agent tra function, class và hợp đồng đã có trước khi viết mới."
+        }
+      },
+      {
+        "id": "rediscovery",
+        "name": "Less Rediscovery",
+        "layer": "Silk Thread",
+        "kind": "Business knowledge reuse",
+        "repo": "open-ketoan",
+        "en": {
+          "line": "reuse business knowledge through Silk Threads.",
+          "detail": "Business rules, exceptions and accepted decisions are read back instead of researched again."
+        },
+        "vi": {
+          "line": "dùng lại tri thức nghiệp vụ qua Silk Thread.",
+          "detail": "Quy tắc, ngoại lệ và quyết định đã chốt được đọc lại, không phải nghiên cứu lại."
+        }
+      }
+    ],
+    "links": {
+      "agentless": "https://github.com/hoanganh8389/agentless-skill#quick-start",
+      "framework": "https://github.com/hoanganh8389/open-silk",
+      "library": "https://bizcity.vn/open-library/",
+      "libraryData": "https://github.com/hoanganh8389/bizcity-platform/tree/main/library",
+      "silkStandard": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-SILK-THREAD-v1.md",
+      "silks": "https://github.com/hoanganh8389/open-ketoan/tree/main/docs/silk",
+      "benchmarks": "https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md",
+      "page": "https://bizcity.vn/open-silk/"
+    },
+    "quickstart": {
+      "skillVersion": "v0.1.0",
+      "skillUrl": "https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0/skills/agentless/SKILL.md",
+      "en": {
+        "follow": "and follow it for this task: <describe what you want to build or change>",
+        "intro": "Paste this into your coding agent. No install, no sign-up.",
+        "example": "Build a stock receiving tool that tracks item, lot, expiry date and quantity. Reuse OpenSilk capabilities and Business Silks where they fit; tell me what is missing and verify the result."
+      },
+      "vi": {
+        "follow": "rồi làm theo cho việc này: <mô tả thứ anh em muốn xây hoặc sửa>",
+        "intro": "Dán vào coding agent là chạy. Không phải cài, không phải đăng ký.",
+        "example": "Làm công cụ nhận hàng theo mặt hàng, lô, hạn dùng và số lượng. Dùng lại năng lực OpenSilk và Business Silk nếu hợp; nói rõ còn thiếu gì và kiểm lại kết quả."
+      }
+    },
+    "routes": [
+      {
+        "repo": "agentless-skill",
+        "en": [
+          "A plain idea or problem",
+          "AgentLess Skill",
+          "picks the shortest safe route"
+        ],
+        "vi": [
+          "Một ý tưởng hoặc một việc cần giải quyết",
+          "AgentLess Skill",
+          "chọn đường ngắn nhất mà an toàn"
+        ]
+      },
+      {
+        "repo": "clone-everything",
+        "en": [
+          "A business document",
+          "Clone Everything",
+          "turns it into a working app"
+        ],
+        "vi": [
+          "Một tài liệu nghiệp vụ",
+          "Clone Everything",
+          "thành ứng dụng chạy được"
+        ]
+      },
+      {
+        "repo": "excel-to-anything",
+        "en": [
+          "An Excel file",
+          "Excel to Anything",
+          "recovers the rules, confirms, then builds"
+        ],
+        "vi": [
+          "Một file Excel",
+          "Excel to Anything",
+          "rút quy tắc, xác nhận rồi mới xây"
+        ]
+      },
+      {
+        "repo": "screenshot-to-anything",
+        "en": [
+          "Screenshots of software you may rebuild",
+          "Screenshot to Anything",
+          "rebuilds it as your own app"
+        ],
+        "vi": [
+          "Ảnh chụp phần mềm anh em được phép dựng lại",
+          "Screenshot to Anything",
+          "dựng thành app của mình"
+        ]
+      },
+      {
+        "repo": "html-to-anything",
+        "en": [
+          "An HTML page or prototype",
+          "HTML to Anything",
+          "makes it a page that remembers and shares"
+        ],
+        "vi": [
+          "Một trang HTML hoặc bản mẫu",
+          "HTML to Anything",
+          "thành trang biết lưu và chia sẻ"
+        ]
+      },
+      {
+        "repo": "opensilk-skills",
+        "en": [
+          "Something else",
+          "OpenSilk Skills",
+          "the full skill catalog"
+        ],
+        "vi": [
+          "Việc khác",
+          "OpenSilk Skills",
+          "toàn bộ danh mục skill"
+        ]
+      }
+    ],
+    "silks": {
+      "en": {
+        "title": "Business Silks",
+        "lead": "A Silk Thread is one business capability written down once: the intent, the rules, the exceptions, and links to the code and tests that back them.",
+        "target": "A growing ecosystem of reusable Business Silks, building toward thousands of business knowledge assets across accounting, CRM, retail and more.",
+        "loop": "Business intent → vibe coding → verified outcome → Business Silk → reuse → less rediscovery",
+        "own": "Contributing is your choice: a Silk stays in your repo until you consent to share its card."
+      },
+      "vi": {
+        "title": "Business Silks",
+        "lead": "Một Silk Thread là một năng lực nghiệp vụ được ghi lại một lần: ý định, quy tắc, ngoại lệ, kèm liên kết tới mã và test chống lưng.",
+        "target": "Hệ sinh thái Business Silks đang lớn dần, hướng tới hàng nghìn tài sản tri thức kế toán, CRM, bán lẻ và các lĩnh vực khác.",
+        "loop": "Ý định nghiệp vụ → vibe coding → kết quả đã kiểm → Business Silk → dùng lại → bớt nghiên cứu lại",
+        "own": "Đóng góp là tự nguyện: Silk nằm trong repo của anh em cho tới khi anh em đồng ý chia sẻ thẻ của nó."
+      }
+    },
+    "apps": [
+      {
+        "repo": "open-ketoan",
+        "en": [
+          "Accounting",
+          "Vietnamese double-entry accounting: posting, stock costing, reconciliation"
+        ],
+        "vi": [
+          "Kế toán",
+          "Kế toán kép Việt Nam: ghi sổ, giá vốn, đối chiếu"
+        ]
+      },
+      {
+        "repo": "open-cake",
+        "en": [
+          "CRM",
+          "One customer identity across channels"
+        ],
+        "vi": [
+          "CRM",
+          "Một định danh khách hàng xuyên các kênh"
+        ]
+      },
+      {
+        "repo": "open-kiot",
+        "en": [
+          "Retail POS",
+          "Store-chain pricing and selling; checkout planned"
+        ],
+        "vi": [
+          "POS bán lẻ",
+          "Giá và bán hàng cho chuỗi; thanh toán tại quầy đang làm"
+        ]
+      }
+    ],
+    "verification": {
+      "en": {
+        "title": "Faster Verification",
+        "line": "Shorter feedback loops without weaker checks: `bizcity-test` runs your existing node:test or Vitest files in isolated batches, one database per batch, and records the run so a skipped file cannot pass as green. Experimental and opt-in.",
+        "link": "Test runner guide"
+      },
+      "vi": {
+        "title": "Kiểm chứng nhanh hơn",
+        "line": "Vòng phản hồi ngắn hơn mà không nới tiêu chuẩn: `bizcity-test` chạy chính các file node:test hoặc Vitest của anh em theo lô cách ly, mỗi lô một cơ sở dữ liệu, và ghi lại lượt chạy để file bị bỏ qua không thể thành \"xanh\". Thử nghiệm, tự bật.",
+        "link": "Hướng dẫn test runner"
+      }
+    }
   }
 }
