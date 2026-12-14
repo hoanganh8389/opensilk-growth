@@ -58,6 +58,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything/blob/main/skills/screenshot-to-anything/SKILL.md): skill for business-apps
 - [opensilk-geo](https://github.com/hoanganh8389/opensilk-growth/blob/main/skills/opensilk-geo/SKILL.md): skill for publishing, geo
 - [agentless](https://github.com/hoanganh8389/agentless-skill/blob/main/skills/agentless/SKILL.md): skill for solution-choice
+- [business-specification](https://github.com/hoanganh8389/open-silk/blob/main/skills/business-specification/KHUON.md): skill for business-apps
 
 ## Proof and distribution
 - [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.

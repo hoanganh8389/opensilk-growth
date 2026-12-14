@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Business specification from any repo link (2026-12-14) <!-- [2026-12-14 08:35 PM Johnny Chu - Chu Hoàng Anh] BIZ-SPEC-CORE -->
+
+- Registry field `businessSpec` (open-silk, open-ketoan, open-cake, open-kiot); the audit fails when the entry page is missing, is not linked from a README, or does not point at the template in open-silk.
+- `registry/skills.json`: the Vietnamese template has its home in open-silk and a checked mirror in open-ketoan.
+
 ## Unreleased — Accounting-connected positioning v2 (2026-12-14) <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
 
 - Market position: accounting-connected business software; message hierarchy and fit tiers A–D in `messaging.json › marketPosition`, POSITIONING, STRATEGY, RED-THREAD (EN/VI).

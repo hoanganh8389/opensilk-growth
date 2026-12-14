@@ -4,6 +4,7 @@ import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderB
 import { checkGeo, GEO_FILE } from './geo.mjs';
 import { checkRetailClaims, loadCases } from './retail-claims.mjs';
 
+export const BUSINESS_SPEC_HOME = 'hoanganh8389/open-silk/main/skills/business-specification/';
 const lower = (s) => (s ?? '').toLowerCase();
 
 export function parseFrontmatter(text) {
@@ -121,6 +122,18 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
       const want = renderBlock(kind, blockLang(kind, target), name, { registry, messaging });
       if (have == null) push({ level: 'error', id: `block-${kind}`, file: p, message: `missing generated "${kind}" block.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
       else if (have.replace(/\r\n/g, '\n') !== want) push({ level: 'error', id: `block-${kind}`, file: p, message: `"${kind}" block is out of date with brand/messaging.json or the registry.`, fix: `node automation/readme-blocks/run.mjs --repo ${name} --dir <repo> --write` });
+    }
+  }
+
+  // [2026-12-14 08:35 PM Johnny Chu - Chu Hoàng Anh] BIZ-SPEC-CORE — any repo link must be enough to get a business specification: the repo has an entry page, the README shows it, and the page points at the one template in open-silk (registry › businessSpec)
+  if (repo.businessSpec) {
+    const page = files.includes(repo.businessSpec) ? await source.read(repo.businessSpec) : null;
+    if (page == null) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: 'missing entry page for business specifications.' });
+    else if (!page.includes(BUSINESS_SPEC_HOME)) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: `entry page does not link the template in open-silk (${BUSINESS_SPEC_HOME}).` });
+    // Web-only assistants get long pages paraphrased: the titles and the handoff keys must sit on the entry page itself.
+    else if (!(/20\. (Bàn giao Silk và nguồn|Silk handoff and sources)/.test(page) && page.includes('confirmed, open_decisions, blocking'))) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: 'entry page does not carry the 20 section titles and the silk_handoff keys to copy.' });
+    for (const { file } of readmeTargets(repo, (f) => files.includes(f))) {
+      if (!(texts[file] ?? '').includes(repo.businessSpec.split('/')[0])) push({ level: 'error', id: 'business-spec', file, message: `README does not link ${repo.businessSpec}.` });
     }
   }
 
