@@ -46,7 +46,7 @@ export function checkBuilderSkill(path, text) {
 }
 
 // [2026-12-06 10:37 PM Johnny Chu - Chu Hoàng Anh] GEO-1 — a line that lists phrases NOT to say (style guides, claims policies) quotes them; it does not claim them.
-const PROHIBITION = /không (được )?(nói|dùng|viết)|never (say|use|write|conflate)|do not (say|use|write)|don't (say|use|write)|forbidden|(^|\s)cấm(\s|:|$)/i;
+const PROHIBITION = /không (được )?(nói|dùng|viết)|never (say|use|write|conflate)|do not (say|use|write)|don't (say|use|write)|forbidden|do not claim|never claim|không tuyên bố|(^|\s)cấm(\s|:|$)/i;
 
 export function checkClaims(path, text, messaging = loadMessaging()) {
   const f = [];
@@ -56,6 +56,14 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
   }
   if (/\b90\s?%/.test(t) && !messaging.claimsPolicy.qualifiers.some((q) => lower(text).includes(lower(q)))) {
     f.push({ level: 'error', id: 'claims-qualifier', file: path, message: 'mentions 90% without saying it is a target/goal (mục tiêu).', fix: messaging.qualifier });
+  }
+  // [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — a README still leading with a superseded headline is reported (warn: dated history may quote it).
+  // History is not a lead: the changelog, HTML comments and lines that say what was replaced may quote an old headline.
+  if (!/(^|\/)CHANGELOG\.md$/i.test(path)) {
+    const live = lower((text ?? '').replace(/<!--[\s\S]*?-->/g, '').split('\n').filter((l) => !/supersede|replaces|replaced|\(thay /i.test(l)).join('\n'));
+    for (const old of messaging.claimsPolicy.superseded?.phrases ?? []) {
+      if (live.includes(lower(old))) f.push({ level: 'warn', id: 'positioning-superseded', file: path, message: `superseded headline "${old}" (brand/messaging.json › marketPosition).` });
+    }
   }
   // [2026-12-14 12:12 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — "thousands of Silks" is a target: the same line must say so.
   const silk = messaging.claimsPolicy.silkCount;

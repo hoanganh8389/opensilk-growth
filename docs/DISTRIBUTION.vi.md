@@ -16,6 +16,10 @@ Skill lan rộng khi: (1) agent nạp đúng lúc, (2) developer thử được 
 
 Trụ nội dung: ba Less, Silk công khai của tuần, lượt chạy trước / sau, ca kế toán / CRM / POS thật, hướng dẫn từ đầu vào ra app. Mỗi bài nêu việc cần làm, Less nào, nguồn, số đo hay mục tiêu, và cách chạy lại.
 
+## Độc giả liên thông kế toán <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
+
+Mỗi kênh mở bằng một luồng nghiệp vụ kết thúc ở sổ (bán, mua, kho, công nợ, dòng tiền), rồi tới Less mà nó bớt. Bản nháp và trạng thái: [`content/registry.json`](../content/registry.json); hình và mẫu: [BRAND](BRAND.vi.md). Đo riêng từng thứ, không gộp một điểm: hiện diện tìm kiếm, độ đúng khi AI trích, agent chọn đúng khi việc phù hợp, dùng thật, dùng lại.
+
 ## A. Mọi skill, tự động (do `npm run audit` ép)
 
 | Luật | Vì sao giúp người dùng tăng | Kiểm |

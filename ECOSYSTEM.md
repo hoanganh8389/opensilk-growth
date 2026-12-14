@@ -4,7 +4,7 @@
 
 **Agent Less. Build More.** Why pay AI to solve the same problem twice?
 
-Less Rebuilding · Less Rewriting · Less Rediscovery. Start with 90% done. Build with Dual Trust.
+Less Rebuilding · Less Rewriting · Less Rediscovery. An open-source foundation for building accounting-connected business software with AI. Correct books. Your own data.
 
 | Repo | Role | What it is | Reduces |
 | --- | --- | --- | --- |
@@ -14,13 +14,13 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. Start with 90% done. Buil
 | [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) | kit | ERP: sales, purchasing, inventory, accounting, customers | Less Rebuilding |
 | [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit) | kit | Accounting software, or post any app to a real ledger | Less Rediscovery |
 | [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit) | kit | CRM: one contact_id across channels, inbox | Less Rebuilding |
-| [clone-everything](https://github.com/hoanganh8389/clone-everything) | kit | One business document → one app in 10 minutes | Less Rebuilding |
+| [clone-everything](https://github.com/hoanganh8389/clone-everything) | kit | One business document → one app in 10 minutes (target) | Less Rebuilding |
 | [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything) | kit | One Excel → one working app | Less Rediscovery |
 | [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything) | kit | Screenshots of rented software → your own app | Less Rebuilding |
 | [html-to-anything](https://github.com/hoanganh8389/html-to-anything) | kit | A Claude artifact link → a web page that remembers and shares | Less Rewriting |
 | [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production) | kit | The app you built with AI → evidence it is ready for production | Less Rebuilding |
 | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) | hub | Distribution: value statement, keywords, SEO audit | Less Rewriting |
-| [open-silk](https://github.com/hoanganh8389/open-silk) | core | Framework: the foundation you do not rebuild (`@bizcity/*`) | Less Rebuilding |
+| [open-silk](https://github.com/hoanganh8389/open-silk) | core | Foundation for accounting-connected business software, the part you do not rebuild (`@bizcity/*`) | Less Rebuilding |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) | Less Rediscovery |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) | Less Rediscovery |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) | Less Rediscovery |
@@ -33,6 +33,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. Start with 90% done. Buil
 
 | Group | Primary keyword | Repos |
 | --- | --- | --- |
+| Accounting-connected business software / Phần mềm nghiệp vụ liên thông kế toán | accounting-connected business software | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, screenshot-to-anything, open-silk, open-ketoan, open-cake, open-kiot |
 | Business document to software / Từ tài liệu nghiệp vụ ra phần mềm | Start with 90% done | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-growth, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, excel-to-anything, screenshot-to-anything |
 | Clone Everything / Clone Everything | Clone Everything | opensilk-agent-kit, opensilk-skills, opensilk-benchmarks, opensilk-erp-kit, opensilk-accounting-kit, opensilk-crm-kit, clone-everything, opensilk-growth, open-silk, open-ketoan, open-cake, excel-to-anything, screenshot-to-anything |
 | Token savings / Tiết kiệm token | Reduce Claude Code token usage | opensilk-skills, opensilk-benchmarks |
@@ -68,11 +69,11 @@ _90% is our design target for the reusable foundation._
 
 ## [Clone Everything](https://github.com/hoanganh8389/clone-everything)
 
-**Start with 90% done.**
+**Start with 90% done** (design target).
 
-One Business Document. One App. 10 Minutes.
+One Business Document. One App. 10 Minutes (target).
 
-- 90% of the foundation is ready.
+- 90% of the foundation ready (target).
 - Focus on your unique business logic.
 - Build with trust.
 - Connect applications by design.

@@ -20,6 +20,10 @@ Không viết cho nhà đầu tư, không viết kiểu thông cáo báo chí.
 - **open-silk là ngoại lệ**: mở đầu bằng hero (khối `pitch`), rồi `capabilities`, rồi kiến trúc, đóng góp, tầm nhìn. Tám phần bên dưới vẫn áp dụng cho mọi repo khác.
 - Fork và repo nghiệp vụ người khác dựng từ kit không bị chèn thông điệp.
 
+## Số và so sánh phải kèm trạng thái <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
+
+**Nói lợi ích trước không có nghĩa là giấu giới hạn quan trọng.** Con số hay so sánh nào người ta trích riêng được (tiêu đề, khẩu hiệu, đoạn đăng mạng, câu FAQ, mô tả repo) phải kèm trạng thái ngay trên cùng dòng ("mục tiêu", "dự kiến"), không thì bỏ. Luật này đứng trên "không câu nào gây hoài nghi".
+
 ## Giọng văn
 
 - Nói chuyện với anh em dev như đồng nghiệp: câu ngắn, văn xuôi, tự nhiên. Tiếng Việt gọi "anh em"; tiếng Anh nói thẳng với "you", developer to developer.
@@ -47,7 +51,7 @@ Hai bản cùng giọng, cùng tám mục, đổi cùng một PR.
 
 | # | Mục | Phải có | Không được |
 | --- | --- | --- | --- |
-| 1 | **Mở đầu nói với anh em dev** | một câu định vị (repo này giúp anh em làm gì), 2–4 câu văn xuôi về lợi ích: chủ động, tiết kiệm thời gian, tiết kiệm token, đóng gói nhanh; khẩu hiệu "Bắt đầu với 90% đã hoàn tất" nếu hợp | câu chú thích cạnh khẩu hiệu, đoạn văn dài đầy thuật ngữ |
+| 1 | **Mở đầu nói với anh em dev** | một câu định vị (repo này giúp anh em làm gì), 2–4 câu văn xuôi về lợi ích: chủ động, tiết kiệm thời gian, tiết kiệm token, đóng gói nhanh; "Bắt đầu với 90% đã hoàn tất (mục tiêu)" chỉ là câu hỗ trợ; nói rõ repo giúp gì cho phần mềm liên thông kế toán | câu chú thích cạnh khẩu hiệu, đoạn văn dài đầy thuật ngữ |
 | 2 | **Nỗi đau và vì sao Dual Trust** | nỗi đau thật của anh em (AI viết app nhanh nhưng số liệu, quyền, nâng cấp chưa chắc đúng); Dual Trust: chuẩn kỹ thuật (OpenSilk Core) + chuẩn nghiệp vụ (Business Specs + Open-Kế Toán) giúp anh em thế nào; bảng hai trục trích `brand/messaging.json › dualTrust` | khẳng định đã kiểm chứng khi chưa `verified`; ghi chú trạng thái, lời cảnh báo |
 | 3 | **Số liệu tiết kiệm** | bảng thời gian tới bản chạy được (`timeTargets`, trích cả bảng), số đo thật có ngày và nguồn (ví dụ Trust Scoreboard, số test), nhãn "mục tiêu / target" một lần ở đây | trích lẻ một ô, "% tiết kiệm", số không nguồn |
 | 4 | **Chạy thử nhanh, demo** | ≤ 3 lệnh chạy được hôm nay, hoặc link demo; ghi rõ cần gì (Docker, Node…); phần chưa có ghi "dự kiến" | lệnh có chỗ giữ chỗ chưa thay, hướng dẫn dài trước khi chạy được |

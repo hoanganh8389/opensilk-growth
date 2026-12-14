@@ -308,7 +308,7 @@
       "name": "clone-everything",
       "role": "kit",
       "pin": 0,
-      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done (target), just add your business document.",
+      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes (target); start with 90% done (target), just add your business document.",
       "topics": [
         "business-requirements",
         "acceptance-testing",
@@ -326,8 +326,8 @@
         "topics": true
       },
       "short": {
-        "en": "One business document → one app in 10 minutes",
-        "vi": "Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút"
+        "en": "One business document → one app in 10 minutes (target)",
+        "vi": "Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút (mục tiêu)"
       },
       "agentLess": {
         "less": "rebuilding",
@@ -493,7 +493,7 @@
       "name": "open-silk",
       "role": "core",
       "pin": 0,
-      "description": "Agent Less. Build More. The Trust-First AI-Native Business Application Framework: less rebuilding, less rewriting, less rediscovery. Open source, TypeScript.",
+      "description": "Agent Less. Build More. Open-source TypeScript foundation for accounting-connected business software built with AI: less rebuilding, less rewriting, less rediscovery.",
       "topics": [
         "context-engineering",
         "ai-agents",
@@ -516,8 +516,8 @@
         "topics": true
       },
       "short": {
-        "en": "Framework: the foundation you do not rebuild (`@bizcity/*`)",
-        "vi": "Framework: nền móng khỏi phải dựng lại (`@bizcity/*`)"
+        "en": "Foundation for accounting-connected business software, the part you do not rebuild (`@bizcity/*`)",
+        "vi": "Nền móng cho phần mềm liên thông kế toán, phần anh em không phải xây lại (`@bizcity/*`)"
       },
       "extraBlocks": [
         "pitch",

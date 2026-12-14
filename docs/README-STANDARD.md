@@ -24,7 +24,8 @@ Not investors, not press releases.
 - **No internal notes in a README.** No "real status, read before quoting", no `unverified`, no "not a certificate / provisional / internal standard, not a legal audit", no "using X does not make your app trustworthy on its own". Trust status lives in `docs/geo.json` and `docs/DUAL-TRUST.md`; rules for the team live in AGENTS.md and the rule docs.
 <!-- [2026-12-08 12:20 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-08: không câu nào gây hoài nghi cho anh em dev -->
 - **Nothing that makes a developer doubt the project.** No "not verified", "no evidence report yet", "no guarantee", "real results depend on scope", no defensive "Does not" rows. Say what the reader gains; turn boundaries into benefits ("you don't write the books yourself"). Unfinished work is labelled "planned" in the roadmap, without apology.
-- No aside such as "(90% is a target, not a measured result.)" next to the headline or slogan. The "target / mục tiêu" label appears **once**, in the numbers section (section 3) or the generated footer. The audit still passes because it checks the whole file.
+- <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus --> **Benefit first never hides a material limit.** A number or comparison that someone can quote on its own (headline, slogan, social snippet, FAQ answer, description) carries its status on the same line ("target", "planned"), or it is dropped. This rule wins over "nothing that makes a developer doubt the project".
+- No aside such as "(90% is a target, not a measured result.)" next to the headline or slogan. Elsewhere a short "(target)" next to the figure is enough; the long explanation appears once, in the numbers section (section 3) or the generated footer.
 - The claims policy still holds (`brand/messaging.json › claimsPolicy`): no savings percentage, no speed multiplier (the list is `claimsPolicy.forbidden`), no Dual Trust claim while `docs/geo.json` is not `verified`.
 
 ## Language per repository
@@ -46,7 +47,7 @@ Both editions share the voice and the eight sections and change in the same PR.
 
 | # | Section | Must have | Must not |
 | --- | --- | --- | --- |
-| 1 | **Opening that talks to developers** | one positioning line (what this repo helps you do), 2–4 sentences of prose on the benefits: control, time, tokens, fast packaging; the "Start with 90% done" slogan where it fits | an aside next to the slogan, a long jargon paragraph |
+| 1 | **Opening that talks to developers** | one positioning line (what this repo helps you do for accounting-connected business software), 2–4 sentences of prose on the benefits: control, time, tokens, fast packaging; "Start with 90% done (target)" only as a supporting line | an aside next to the slogan, a long jargon paragraph |
 | 2 | **The pain, and why Dual Trust** | the developer's real pain (AI builds an app fast, but figures, permissions and upgrades are not necessarily right); how Dual Trust helps: technical standard (OpenSilk Core) + business standard (Business Specs + Open-Kế Toán); the two-axis table quoted from `brand/messaging.json › dualTrust` | claiming Dual Trust before `verified`; status notes or disclaimers |
 | 3 | **Savings numbers** | the time-to-working-version table (`timeTargets`, the whole table), measured numbers with date and source (e.g. Trust Scoreboard, test count), the "target" label once here | one cell alone, "% saved", numbers without a source |
 | 4 | **Quick setup, demo** | ≤ 3 commands that run today, or a demo link; say what is needed (Docker, Node…); mark anything not shipped "planned" | unreplaced placeholders, long instructions before anything runs |

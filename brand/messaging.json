@@ -3,20 +3,20 @@
   "brand": "OpenSilk",
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
-  "category": "The Trust-First AI-Native Business Application Framework",
+  "category": "An open-source, AI-native foundation for accounting-connected business software",
   "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
   "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
   "northStar": "Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.",
   "maxim": "Don't rebuild the foundation. Don't rewrite what exists. Don't rediscover what is known. Make every verified outcome a reusable asset.",
   "oneLiner": "Why pay AI to solve the same problem twice?",
-  "tagline": "Start with 90% done. Build with Dual Trust.",
-  "problem": "AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules.",
+  "tagline": "Agent Less. Build More.",
+  "problem": "AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules, and an app that runs is not yet books that are right.",
   "question": "What if that work was already done and ready to reuse?",
-  "solution": "OpenSilk is an open-source, AI-native business application framework and ecosystem built around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, start with what you have, and verify the result. Own your code, your data and your knowledge.",
+  "solution": "OpenSilk is an open-source foundation for building accounting-connected business software with AI, around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, and verify the result. Own your code, your data and your knowledge.",
   "goals": [
     "Less Rebuilding. Less Rewriting. Less Rediscovery.",
-    "Start with 90% done. Build with Dual Trust.",
+    "Correct books. Your own data.",
     "Own your code, your data and your knowledge."
   ],
   "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on OpenSilk.",
@@ -43,7 +43,13 @@
       "đã chứng minh tiết kiệm",
       "10× faster",
       "10x faster",
-      "nhanh gấp 10 lần"
+      "nhanh gấp 10 lần",
+      "faster than supabase",
+      "cheaper than supabase",
+      "nhanh hơn supabase",
+      "rẻ hơn supabase",
+      "guaranteed correct accounting",
+      "đảm bảo đúng kế toán"
     ],
     "unlockWhen": "A result in opensilk-benchmarks/results with N >= 5 runs per arm and passing acceptance tests; then quote the median with a link to the run.",
     "retail": {
@@ -103,6 +109,15 @@
         "mục tiêu",
         "hướng tới"
       ]
+    },
+    "superseded": {
+      "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — earlier headlines. History may quote them; a README or a canonical registry must not lead with them.",
+      "phrases": [
+        "The Trust-First AI-Native Business Application Framework",
+        "The default foundation for AI-built business applications",
+        "Stop wasting AI tokens rebuilding the same business infrastructure",
+        "Start with 90% done. Build with Dual Trust"
+      ]
     }
   },
   "vocabulary": {
@@ -134,26 +149,26 @@
     "northStar": "Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra.",
     "maxim": "Đừng dựng lại nền móng. Đừng viết lại cái đã có. Đừng nghiên cứu lại điều đã biết. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.",
     "oneLiner": "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?",
-    "tagline": "Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.",
-    "problem": "AI cứ dựng lại cùng một nền tảng, viết lại cùng những function và nghiên cứu lại cùng những quy tắc nghiệp vụ.",
+    "tagline": "Agent Less. Build More.",
+    "problem": "AI cứ dựng lại cùng một nền tảng, viết lại cùng những function và nghiên cứu lại cùng những quy tắc nghiệp vụ, mà ứng dụng chạy được chưa chắc đã đúng sổ.",
     "question": "Nếu phần việc đó đã làm xong và dùng lại được thì sao?",
-    "solution": "OpenSilk là framework và hệ sinh thái mã nguồn mở giúp người và AI xây phần mềm doanh nghiệp theo triết lý Agent Less: dùng lại nền tảng, năng lực và tri thức nghiệp vụ đã có, bắt đầu từ thứ bạn đang có trong tay và kiểm chứng kết quả. Làm chủ mã nguồn, dữ liệu và tri thức.",
+    "solution": "OpenSilk là nền tảng mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán theo triết lý Agent Less: dùng lại nền tảng, năng lực và tri thức nghiệp vụ đã có, rồi kiểm chứng kết quả. Làm chủ mã nguồn, dữ liệu và tri thức.",
     "goals": [
       "Less Rebuilding. Less Rewriting. Less Rediscovery.",
-      "Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.",
+      "Sổ đúng. Dữ liệu của mình.",
       "Làm chủ mã nguồn, dữ liệu và tri thức."
     ],
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
     "closing": "Càng xây nhiều, càng ít phải xây lại.",
     "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
-    "category": "Framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước (Trust-First)",
+    "category": "Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán",
     "corePoint": {
       "lines": [
         "AI không cần xây lại nền móng.",
         "Con người không cần trở thành chuyên gia kỹ thuật.",
         "Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: Clone Everything, Excel to Anything, Screenshot to Anything."
       ],
-      "scope": "Không chỉ ERP: mọi ứng dụng nghiệp vụ (kế toán, kho, bán lẻ, CRM, nhân sự, dịch vụ, công cụ nội bộ)."
+      "scope": "Dành cho phần mềm có liên quan kế toán: bán hàng, mua hàng, kho, công nợ, dòng tiền, lương, tài sản và công việc đầu nguồn (CRM, hợp đồng, phê duyệt). Ứng dụng không phát sinh nghiệp vụ tài chính thì không cần ghi sổ."
     }
   },
   "qualifier": "90% is our design target for the reusable foundation.",
@@ -291,11 +306,11 @@
     "en": {
       "heading": "Clone Everything",
       "lines": [
-        "**Start with 90% done.**",
+        "**Start with 90% done** (design target).",
         "",
-        "One Business Document. One App. 10 Minutes.",
+        "One Business Document. One App. 10 Minutes (target).",
         "",
-        "- 90% of the foundation is ready.",
+        "- 90% of the foundation ready (target).",
         "- Focus on your unique business logic.",
         "- Build with trust.",
         "- Connect applications by design.",
@@ -307,9 +322,9 @@
     "vi": {
       "heading": "Clone Everything",
       "lines": [
-        "**Bắt đầu với 90% đã hoàn tất.**",
+        "**Bắt đầu với 90% đã hoàn tất** (mục tiêu).",
         "",
-        "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút.",
+        "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút (mục tiêu).",
         "",
         "Không cần xây dựng mọi thứ từ đầu. Chỉ cần tập trung vào nghiệp vụ đặc thù của bạn.",
         "",
@@ -329,7 +344,7 @@
       "entries": [
         {
           "repo": "clone-everything",
-          "line": "One Business Document. One App. 10 Minutes."
+          "line": "One Business Document. One App. 10 Minutes (target)."
         },
         {
           "repo": "excel-to-anything",
@@ -352,7 +367,7 @@
         "entries": [
           {
             "repo": "clone-everything",
-            "line": "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút."
+            "line": "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút (mục tiêu)."
           },
           {
             "repo": "excel-to-anything",
@@ -406,7 +421,7 @@
       "People do not need to become technical experts.",
       "Both focus on the business, using ready-made skills: Clone Everything, Excel to Anything, Screenshot to Anything."
     ],
-    "scope": "Not limited to ERP: any business application (accounting, inventory, POS, CRM, HR, services, internal tools)."
+    "scope": "Built for software that touches accounting: sales, purchasing, stock, debt, cash, payroll, assets, and the work that feeds them (CRM, contracts, approvals). An app with no financial event needs no ledger."
   },
   "capabilities": {
     "note": "[2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — what AI usually rebuilds vs the OpenSilk capability that already exists (owner table 2026-12-07). Status checked against open-silk origin/main @ 3c79fa6 on 2026-12-07: shipped = code + tests; partial = code + tests with a named gap; external = lives in another repo. Never mark a capability shipped without code AND tests; re-check on every release. Evidence paths are in open-silk.",
@@ -796,31 +811,47 @@
       "items": [
         [
           "What is OpenSilk?",
-          "OpenSilk is the Trust-First AI-Native Business Application Framework: an open source TypeScript foundation on which people and AI agents build business software, with technical and accounting trust built in. It is not limited to ERP."
+          "OpenSilk is an open-source TypeScript foundation for building accounting-connected business software with AI. You reuse the foundation, existing capabilities and business knowledge, and verify the result within a stated scope."
+        ],
+        [
+          "Is it an ERP or accounting software?",
+          "No. OpenSilk is a foundation you build your own applications on. Posting to the books belongs to Open-Kế Toán, a separate engine. An app can run on its own or connect to it through a contract."
+        ],
+        [
+          "Does every app have to post to a ledger?",
+          "No. Only business events with a financial effect reach accounting. A CRM or approval app names the trigger that creates one; a tool with no financial link needs no ledger at all."
         ],
         [
           "What can I build with it?",
-          "Any business software: accounting, stores and POS, inventory, CRM, HR, services and internal tools. Sign-in, roles, per-company data separation, master data, documents and sync are already there, so your agent writes only your business logic."
+          "Stores and POS, sales, purchasing, stock and cost, receivables, CRM, approvals, payroll and asset tools: software whose figures end up in the books. Sign-in, roles, per-company data separation, master data, documents and sync are already there."
+        ],
+        [
+          "Does it replace Supabase?",
+          "Not necessarily. Supabase is a general backend platform; OpenSilk concentrates on the business foundation and accounting-connected workflows. Choose by fit. OpenSilk publishes no comparative result yet and ships no Supabase adapter."
         ],
         [
           "How is it different from Odoo or ERPNext?",
-          "Odoo and ERPNext are complete ERP products written in Python: you install them, then configure and extend them inside their own platform. OpenSilk is a TypeScript foundation you build your own app on, together with an AI agent; you own the code of the app you ship. Accounting lives in a separate engine, Open-Kế Toán, that your app posts to."
+          "Odoo and ERPNext are complete ERP products written in Python that you install, configure and extend inside their platform. OpenSilk is a TypeScript foundation you build your own app on with an AI agent; you own the code of the app you ship."
         ],
         [
-          "Why not just let an AI agent write the whole app from scratch?",
-          "An agent can write a sales or inventory app in an afternoon. The hard part comes after it runs: who may see and change what, whether stock, debt, cost of goods and profit add up, and whether the next upgrade breaks it. OpenSilk ships those foundations ready (Dual Trust: Technical Trust plus Business & Accounting Trust), so the agent spends its tokens on what is unique to your business."
+          "How many tokens does it save?",
+          "No Less Rebuilding, Less Rewriting or Less Rediscovery result is published yet. The protocol and every run are in opensilk-benchmarks; a task reports a result once each arm has 5 passing runs."
+        ],
+        [
+          "What is a Business Silk?",
+          "One business capability written down once: intent, rules, exceptions and links to the source and tests behind them. It is knowledge, not a runtime, and it is shared only with the owner’s consent."
         ],
         [
           "Does it handle Vietnamese accounting?",
-          "Yes, through Open-Kế Toán, an open source Vietnamese accounting engine (TT99): every sale, purchase and stock move posts to a double-entry ledger."
+          "Through Open-Kế Toán, an open-source Vietnamese accounting engine (TT99) with a double-entry ledger. Check the verified scope of each flow before relying on it."
         ],
         [
           "Which AI coding agents work with it?",
-          "Claude Code, Cursor, Codex and Gemini CLI, through the OpenSilk Agent Skills. Clone Everything turns one business document into a working app; Excel to Anything and Screenshot to Anything start from a spreadsheet or from screenshots."
+          "Claude Code, Cursor, Codex and Gemini CLI, through the OpenSilk Agent Skills. AgentLess Skill works without OpenSilk too and picks the shortest safe route."
         ],
         [
           "What does it cost, and what is the license?",
-          "The software is free and open source under GPL-2.0-or-later. You can self-host it on your own server or run it on the Bizcity cloud."
+          "The open-source components are GPL-2.0-or-later with no license fee. Hosting, AI usage, deployment and support can cost money."
         ]
       ]
     },
@@ -829,31 +860,47 @@
       "items": [
         [
           "OpenSilk là gì?",
-          "OpenSilk là framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước (Trust-First): nền móng mã nguồn mở TypeScript để con người và trợ lý AI xây phần mềm nghiệp vụ, có sẵn tin cậy kỹ thuật và kế toán. Không chỉ ERP."
+          "OpenSilk là nền tảng TypeScript mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán. Anh em dùng lại nền móng, năng lực và tri thức nghiệp vụ đã có, rồi kiểm chứng kết quả theo đúng phạm vi."
+        ],
+        [
+          "Đây có phải ERP hay phần mềm kế toán không?",
+          "Không. OpenSilk là nền móng để anh em xây ứng dụng của chính mình. Việc ghi sổ thuộc Open-Kế Toán, một lõi riêng. Ứng dụng chạy độc lập hoặc kết nối qua hợp đồng."
+        ],
+        [
+          "Ứng dụng nào cũng phải ghi sổ à?",
+          "Không. Chỉ nghiệp vụ có ảnh hưởng tài chính mới đi vào kế toán. CRM hay phê duyệt nêu rõ lúc nào phát sinh; công cụ không liên quan tài chính thì không cần sổ."
         ],
         [
           "Làm được phần mềm gì?",
-          "Mọi phần mềm nghiệp vụ: kế toán, cửa hàng và POS, kho, CRM, nhân sự, dịch vụ, công cụ nội bộ. Đăng nhập, phân quyền, tách dữ liệu theo công ty, dữ liệu gốc, chứng từ và đồng bộ đã có sẵn, nên AI chỉ viết phần nghiệp vụ riêng của anh em."
+          "Cửa hàng và POS, bán hàng, mua hàng, kho và giá vốn, công nợ, CRM, phê duyệt, lương, tài sản: phần mềm mà số liệu cuối cùng vào sổ. Đăng nhập, phân quyền, tách dữ liệu theo công ty, dữ liệu gốc, chứng từ và đồng bộ đã có sẵn."
+        ],
+        [
+          "Có thay Supabase không?",
+          "Không nhất thiết. Supabase là nền tảng backend phổ thông; OpenSilk tập trung vào nền móng nghiệp vụ và luồng liên thông kế toán. Chọn theo độ phù hợp. OpenSilk chưa công bố kết quả so sánh và chưa có adapter Supabase."
         ],
         [
           "Khác gì Odoo hay ERPNext?",
-          "Odoo và ERPNext là sản phẩm ERP hoàn chỉnh viết bằng Python: cài về rồi cấu hình, mở rộng bên trong nền tảng của chúng. OpenSilk là nền móng TypeScript để anh em cùng AI xây ứng dụng của chính mình; mã của ứng dụng là của anh em. Kế toán nằm ở một lõi riêng là Open-Kế Toán, ứng dụng ghi sổ vào đó."
+          "Odoo và ERPNext là sản phẩm ERP hoàn chỉnh viết bằng Python: cài về rồi cấu hình, mở rộng bên trong nền tảng của chúng. OpenSilk là nền móng TypeScript để anh em cùng AI xây ứng dụng của chính mình; mã của ứng dụng là của anh em."
         ],
         [
-          "Sao không để AI tự viết cả ứng dụng từ đầu?",
-          "AI viết một app bán hàng hay quản lý kho trong một buổi chiều. Cái khó đến sau khi app chạy: ai được xem, được sửa gì; tồn kho, công nợ, giá vốn, lãi lỗ có khớp không; lần nâng cấp sau có làm hỏng không. OpenSilk có sẵn những nền móng đó (Dual Trust: tin cậy kỹ thuật và tin cậy nghiệp vụ, kế toán), để AI dồn token vào phần nghiệp vụ riêng."
+          "Tiết kiệm được bao nhiêu token?",
+          "Chưa công bố kết quả Less Rebuilding, Less Rewriting hay Less Rediscovery. Cách đo và mọi lượt chạy nằm ở opensilk-benchmarks; một bài chỉ có kết quả khi mỗi nhánh đủ 5 lượt đạt."
+        ],
+        [
+          "Business Silk là gì?",
+          "Một năng lực nghiệp vụ được ghi lại một lần: ý định, quy tắc, ngoại lệ và liên kết tới nguồn, test chống lưng. Nó là tri thức, không phải runtime, và chỉ chia sẻ khi chủ sở hữu đồng ý."
         ],
         [
           "Có làm được kế toán Việt Nam không?",
-          "Có, qua Open-Kế Toán: lõi kế toán Việt Nam mã nguồn mở (TT99), mọi nghiệp vụ bán hàng, mua hàng, xuất nhập kho đều ghi vào sổ kép."
+          "Có đường đi qua Open-Kế Toán, lõi kế toán Việt Nam mã nguồn mở (TT99) với sổ kép. Hãy kiểm phạm vi đã kiểm chứng của từng luồng trước khi dựa vào."
         ],
         [
           "Dùng được với trợ lý AI nào?",
-          "Claude Code, Cursor, Codex và Gemini CLI, qua bộ OpenSilk Agent Skills. Clone Everything biến một tài liệu nghiệp vụ thành ứng dụng chạy được; Excel to Anything và Screenshot to Anything bắt đầu từ file Excel hoặc ảnh chụp màn hình."
+          "Claude Code, Cursor, Codex và Gemini CLI, qua bộ OpenSilk Agent Skills. AgentLess Skill dùng được cả khi không dùng OpenSilk và chọn đường ngắn nhất mà an toàn."
         ],
         [
           "Giá bao nhiêu, giấy phép gì?",
-          "Phần mềm miễn phí, mã nguồn mở theo GPL-2.0-or-later. Anh em tự cài trên máy chủ của mình hoặc chạy trên đám mây Bizcity."
+          "Các thành phần mã nguồn mở theo GPL-2.0-or-later, không thu phí bản quyền. Hạ tầng, lượt AI, triển khai và hỗ trợ có thể phát sinh chi phí."
         ]
       ]
     }
@@ -1397,5 +1444,73 @@
         "link": "Hướng dẫn test runner"
       }
     }
+  },
+  "marketPosition": {
+    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md).",
+    "decisionDate": "2026-12-14",
+    "decisionOwner": "Johnny Chu (Chu Hoàng Anh)",
+    "status": "owner_defined_positioning",
+    "hierarchy": [
+      "Market position: accounting-connected business software",
+      "Strong point: Agent Less",
+      "Advantages: Less Rebuilding, Less Rewriting, Less Rediscovery",
+      "Trust: Dual Trust",
+      "Compounding asset: Business Silks",
+      "Proof: public benchmarks and evidence",
+      "Adoption: Zero Friction"
+    ],
+    "en": {
+      "ambition": "The default foundation for building accounting-connected business software with AI.",
+      "ambitionLead": "OpenSilk aims to be",
+      "description": "An open-source foundation for building accounting-connected business software with AI.",
+      "definition": "Accounting-connected software holds data or runs processes that affect revenue, cost, assets, stock, debt, cash, tax, payroll or the documents behind the books, directly through a contract or indirectly through a controlled source and a recording step. It is not necessarily accounting software.",
+      "supportingTarget": "Start with 90% done: our design target for the reusable foundation.",
+      "trustLine": "Built with AI. Connected to accounting. Designed for trust."
+    },
+    "vi": {
+      "ambition": "Nền tảng mặc định để cùng AI xây dựng phần mềm doanh nghiệp có liên quan đến kế toán.",
+      "ambitionLead": "OpenSilk hướng tới trở thành",
+      "description": "Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.",
+      "definition": "Phần mềm liên quan kế toán là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không đồng nghĩa là phần mềm kế toán.",
+      "supportingTarget": "Bắt đầu với 90% đã hoàn tất: mục tiêu thiết kế cho phần nền móng dùng lại được.",
+      "trustLine": "Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy."
+    },
+    "fit": [
+      {
+        "tier": "A",
+        "id": "accounting-core",
+        "en": "Accounting core: posting, reconciliation, ledgers, period close",
+        "vi": "Lõi kế toán: hạch toán, đối soát, sổ sách, khoá kỳ",
+        "rule": "Only Open-Kế Toán posts journal entries in this architecture."
+      },
+      {
+        "tier": "B",
+        "id": "operational-finance",
+        "en": "Operations that create money, stock or obligations: POS, sales, purchasing, stock, production, assets, payroll",
+        "vi": "Nghiệp vụ phát sinh tiền, hàng, nghĩa vụ: POS, bán, mua, kho, sản xuất, tài sản, lương",
+        "rule": "Standard documents, events, idempotency, scoped access, reconciliation."
+      },
+      {
+        "tier": "C",
+        "id": "accounting-adjacent",
+        "en": "Upstream of the books: CRM, contracts, approvals, procurement work, HR",
+        "vi": "Dữ liệu đầu nguồn: CRM, hợp đồng, phê duyệt, mua sắm, nhân sự",
+        "rule": "No forced ledger posting; name the trigger that creates a financial event."
+      },
+      {
+        "tier": "D",
+        "id": "general-tooling",
+        "en": "No financial link: landing pages, notes, prototypes",
+        "vi": "Không liên quan tài chính: landing page, ghi chú, bản mẫu",
+        "rule": "AgentLess and the Anything skills may help; never force OpenSilk or promise an accounting benefit."
+      }
+    ],
+    "notPriority": [
+      "games",
+      "consumer social",
+      "media editors",
+      "general backend-as-a-service",
+      "websites of any kind"
+    ]
   }
 }

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — Accounting-connected positioning v2 (2026-12-14) <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
+
+- Market position: accounting-connected business software; message hierarchy and fit tiers A–D in `messaging.json › marketPosition`, POSITIONING, STRATEGY, RED-THREAD (EN/VI).
+- Category and headlines of 2026-12-07 superseded; "Start with 90% done" is a supporting design target. "10 minutes" now reads as a target in generated text.
+- README blocks, llms.txt, ECOSYSTEM, FAQ, entities, keywords (north-star cluster `accounting-connected`), repository descriptions, skills, README / GEO standards updated.
+- New: BRAND guideline (EN/VI) with banner SVGs, content pack (drafts) and `content/registry.json`.
+- Drift gate: `test/positioning.test.mjs`; audit warns on superseded headlines and rejects comparison and correctness guarantees.
+
 ## Unreleased — Agent Less and the three Less (2026-12-14) <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
 
 - Messaging: "Why pay AI to solve the same problem twice?" + Agent Less. Build More. + Less Rebuilding · Less Rewriting · Less Rediscovery.
