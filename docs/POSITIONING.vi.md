@@ -16,6 +16,59 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
+## Định vị thị trường: phần mềm doanh nghiệp liên quan kế toán <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
+
+> **Nền tảng mặc định để cùng AI xây dựng phần mềm doanh nghiệp có liên quan đến kế toán.**
+
+Câu trên là vị trí ta hướng tới, không phải lời khẳng định thị trường đã chọn. Khi giới thiệu công khai, nói cái đang có: **Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.** OpenSilk không phải framework cho mọi loại phần mềm.
+
+**Thứ bậc thông điệp**, luôn đúng thứ tự: định vị thị trường → Agent Less → ba Less → Dual Trust → Business Silks → bằng chứng công khai → Zero Friction.
+
+**Liên quan kế toán** là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không có nghĩa ứng dụng nào cũng là phần mềm kế toán hay cũng phải ghi sổ.
+
+| Tầng | Phạm vi | Ví dụ | Quy tắc |
+| --- | --- | --- | --- |
+| **A. Lõi kế toán** | hạch toán, đối soát, sổ sách | sổ cái, công nợ, giá vốn, khoá kỳ | trong kiến trúc này chỉ Open-Kế Toán ghi sổ; người có thẩm quyền quyết chính sách |
+| **B. Vận hành tài chính** | phát sinh tiền, hàng, nghĩa vụ | POS, bán, mua, kho, sản xuất, tài sản, lương | chứng từ và sự kiện chuẩn, idempotency, kiểm soát phạm vi, đối soát |
+| **C. Đầu nguồn kế toán** | dữ liệu trước khi vào sổ | CRM, hợp đồng, phê duyệt, mua sắm, nhân sự | không ép ghi sổ; nêu rõ lúc nào phát sinh sự kiện tài chính |
+| **D. Công cụ chung** | không liên quan tài chính | landing page, ghi chú, bản mẫu | AgentLess và các skill Anything có thể giúp; không ép dùng OpenSilk, không hứa lợi ích kế toán |
+
+Không ưu tiên: game, mạng xã hội, trình sửa media, backend-as-a-service chung, mọi dạng website. Dev vẫn dùng được framework ở đó; lộ trình và marketing không đuổi theo.
+
+**Phục vụ ai**
+
+| Ai | Việc cần làm | Nỗi đau | Lối vào |
+| --- | --- | --- | --- |
+| Dev, người vibe code | ra app nghiệp vụ qua được test | AI dựng lại đăng nhập, dữ liệu gốc, chứng từ, quy tắc; số ra sai | prompt AgentLess, rồi một kit |
+| Chủ doanh nghiệp, chủ chuỗi | sở hữu dữ liệu và app, rồi lớn lên | phí bản quyền, bị khoá nhà cung cấp, nhập hai lần, lệch sổ | luồng order-to-ledger |
+| Kế toán, CFO, chuyên gia setup | số đúng, đối soát được, giải thích được | giá vốn, tồn kho, công nợ, khoá sổ | một case mẫu và bộ test nghiệp vụ |
+| Người đóng góp, tích hợp | tạo tài sản để người sau dùng lại | thiếu hợp đồng, mất tri thức, không ghi công | một Business Silk, chia sẻ khi đồng ý |
+
+Thị trường đầu tiên: bán lẻ, thương mại và e-commerce tại Việt Nam, rồi các ngành liên quan kế toán khác. Framework vẫn dùng được ở mọi nơi.
+
+Bản cho máy: `brand/messaging.json › marketPosition`. Hình ảnh, giọng văn, mẫu: [BRAND](BRAND.vi.md).
+
+## Điểm mạnh duy nhất: Agent Less <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — chủ chốt 2026-12-13: Agent Less và ba Less dẫn đầu mọi truyền thông -->
+
+**Agent Less. Build More.** — *Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?*
+
+Ba lợi thế, luôn đủ cả ba và đúng thứ tự:
+
+| | Dùng lại cái gì | Tầng | Nơi giữ nguồn |
+| --- | --- | --- | --- |
+| **Less Rebuilding** | Nền tảng | OpenSilk Framework | open-silk |
+| **Less Rewriting** | Mã và năng lực | Open Library | repo chủ, lập chỉ mục ở bizcity-platform |
+| **Less Rediscovery** | Tri thức nghiệp vụ | Silk Thread | repo nghiệp vụ |
+
+- **Thứ tự một trang công khai:** điểm mạnh → ba Less → Business Silks → quick start → bằng chứng → ứng dụng nghiệp vụ → Dual Trust và kiểm chứng nhanh → năng lực → kiến trúc → đóng góp → tầm nhìn.
+- Dual Trust, test runner, UAR, UIF, chứng từ, màn hình… là phần **hỗ trợ**: không đứng ngang hàng với ba Less ở tiêu đề.
+- **Không dùng "Less Discovery":** khám phá điều mới là tốt; Rediscovery là khám phá lại.
+- **Business Silks:** số đếm lấy từ [`registry/silk-inventory.json`](../registry/silk-inventory.json) (`node automation/silk-inventory/run.mjs`). "Hàng nghìn" là **mục tiêu** và phải ghi ngay trên cùng dòng; function, test, file không phải Silk.
+- **Tri thức cộng dồn:** chi phí nghiên cứu lại giảm dần qua mỗi vòng là giả thuyết cho tới khi opensilk-benchmarks đo được.
+- AgentLess là cửa vào, không phải cổng chặn: kết quả đầu tiên không đòi framework, tài khoản, star hay chia sẻ.
+
+Bản cho máy: `brand/messaging.json › agentLess`.
+
 ## Tầm nhìn, sứ mệnh, luận điểm, North Star (chủ xác nhận 2026-12-05; tầm nhìn đổi 2026-12-06)
 
 Bản máy đọc: các trường gốc `vision`, `mission`, `thesis`, `northStar`, `maxim` trong `brand/messaging.json` (bản `vi`). Chiến lược đầy đủ lấy agent làm trung tâm ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).
@@ -34,21 +87,23 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 - **Ba trụ cột:** (1) top đầu Việt Nam: hạng 2/7 trong tập khảo sát theo tổng GitHub stars của repo mã nguồn mở bán lẻ/kế toán, 2026-12-09 ([reports/retail-star-ranking](https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking)); (2) định vị lựa chọn số 1, 0 đồng bản quyền áp dụng, 100.000 đơn/ngày (mục tiêu, chưa đo); (3) kinh nghiệm triển khai tại các chuỗi TOP 3 ngành (chủ cung cấp, chờ hồ sơ case được duyệt).
 - **Luật:** hạng star, định vị lựa chọn số 1, phí bản quyền, case khách hàng và mục tiêu 100k là năm tuyên bố riêng; cái này không chứng minh cái kia. OpenSilk vẫn đa ngành; repo ngoài bán lẻ không mang câu 100k.
 
-## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — chủ chốt 2026-12-07: OpenSilk không giới hạn ở ERP; định vị "The Trust-First AI-Native Business Application Framework" -->
+## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-- Phân loại: **The Trust-First AI-Native Business Application Framework** (framework ứng dụng nghiệp vụ AI-Native, đặt niềm tin lên trước). Không chỉ ERP: mọi ứng dụng nghiệp vụ (kế toán, kho, bán lẻ, CRM, nhân sự, dịch vụ, công cụ nội bộ).
-- Tiêu đề: **Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.** (90% là mục tiêu)
-- Mô tả: OpenSilk là framework mã nguồn mở giúp con người và AI xây dựng phần mềm nghiệp vụ nhanh hơn, trên nền tảng kỹ thuật và kế toán tin cậy, hướng tới giải quyết trước 90% công việc nền móng có thể tái sử dụng (mục tiêu, chưa phải kết quả đo).
-- **Điểm cốt lõi:** AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**. Skill là con đường đưa giá trị đến người dùng.
-- **Thấy giá trị trong vài giây:** README của mọi repo OpenSilk mở đầu bằng danh sách năng lực của framework và hai vế Dual Trust, kèm trạng thái thật của từng mục (khối `capabilities` sinh từ `brand/messaging.json › capabilities` / `dualTrust`). Không bao giờ ghi năng lực đang kế hoạch là đã có.
+- Phân loại: **Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán.** (Thay "The Trust-First AI-Native Business Application Framework" ngày 2026-12-07.)
+- Lý do: **Sổ đúng. Dữ liệu của mình.** ([RED-THREAD](RED-THREAD.vi.md))
+- Mục tiêu hỗ trợ: **Bắt đầu với 90% đã hoàn tất** là mục tiêu thiết kế cho phần nền móng dùng lại, không phải tiêu đề chính và không phải mức tiết kiệm.
+- **Điểm cốt lõi:** AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**.
+- **Thấy giá trị trong vài giây:** README open-silk bày năng lực kèm trạng thái thật và hai vế Dual Trust (khối `capabilities` sinh tự động). Không ghi năng lực đang kế hoạch là đã có.
 
 ## Tuyên bố giá trị
 
-- Câu chính: **Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
-- Tiêu đề: **Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust.** (mục tiêu) · câu chiến dịch cho dev: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
-- Dòng sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
+- Câu chính: **Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?**
+- Điểm mạnh: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
+- Câu định vị: **Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.** · sợi chỉ đỏ: **Sổ đúng. Dữ liệu của mình.**
+- Câu chiến dịch cho dev (hỗ trợ, là mục tiêu): **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
+- Câu sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
 - Chiến dịch: **Vibe Anything. Build with Trust.**
-- Câu kết: **Làm chủ mã nguồn. Làm chủ dữ liệu. Làm chủ tương lai.**
+- Câu kết: **Càng xây nhiều, càng ít phải xây lại.**
 
 ## Giá trị
 

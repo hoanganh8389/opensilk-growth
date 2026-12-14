@@ -1,10 +1,46 @@
 {
   "schema": "opensilk_keywords@1",
-  "note": "Developers search for a way to solve a problem, not for a brand. Each cluster has one primary phrase (use it verbatim in at least one README heading or first paragraph of the target repos) and supporting phrases. 'north-star' is the cluster every repo should touch.",
+  "note": "Developers search for a way to solve a problem, not for a brand. Each cluster has one primary phrase (use it verbatim in at least one README heading or first paragraph of the target repos) and supporting phrases. 'north-star' is the cluster every repo should touch. The north-star cluster is accounting-connected (owner 2026-12-14); \"Start with 90% done\" stays as a supporting cluster.",
   "clusters": [
     {
-      "id": "business-document",
+      "id": "accounting-connected",
       "northStar": true,
+      "group": {
+        "en": "Accounting-connected business software",
+        "vi": "Phần mềm nghiệp vụ liên thông kế toán"
+      },
+      "primary": "accounting-connected business software",
+      "supporting": [
+        "build accounting-connected business software with AI",
+        "vibe coding accounting-integrated applications",
+        "AI-native business application framework",
+        "order-to-ledger",
+        "POS to accounting ledger",
+        "inventory costing with AI-built apps",
+        "purchase-to-pay accounting",
+        "CRM with accounting integration",
+        "reusable business rules for AI agents",
+        "xây phần mềm doanh nghiệp liên thông kế toán bằng AI"
+      ],
+      "targets": [
+        "opensilk-agent-kit",
+        "opensilk-skills",
+        "opensilk-benchmarks",
+        "opensilk-growth",
+        "opensilk-erp-kit",
+        "opensilk-accounting-kit",
+        "opensilk-crm-kit",
+        "clone-everything",
+        "excel-to-anything",
+        "screenshot-to-anything",
+        "open-silk",
+        "open-ketoan",
+        "open-cake",
+        "open-kiot"
+      ]
+    },
+    {
+      "id": "business-document",
       "group": {
         "en": "Business document to software",
         "vi": "Từ tài liệu nghiệp vụ ra phần mềm"
@@ -440,6 +476,107 @@
         "open-kiot",
         "vibe-to-production",
         "screenshot-to-anything"
+      ]
+    },
+    {
+      "id": "anti-overengineering",
+      "group": {
+        "en": "Less unnecessary agent work",
+        "vi": "Agent bớt làm việc thừa"
+      },
+      "primary": "anti-overengineering skill for AI agents",
+      "supporting": [
+        "AI agent skill",
+        "avoid overengineering with AI",
+        "reduce unnecessary tokens",
+        "lean AI coding",
+        "code reuse for AI agents",
+        "skills over swarms"
+      ],
+      "targets": [
+        "agentless-skill"
+      ]
+    },
+    {
+      "id": "agent-less",
+      "group": {
+        "en": "Agent Less",
+        "vi": "Agent Less"
+      },
+      "primary": "Agent Less",
+      "supporting": [
+        "Agent Less. Build More.",
+        "why pay AI to solve the same problem twice",
+        "how to reduce AI coding tokens",
+        "AI coding token optimization"
+      ],
+      "targets": [
+        "open-silk",
+        "opensilk-growth"
+      ]
+    },
+    {
+      "id": "less-rebuilding",
+      "group": {
+        "en": "Less Rebuilding",
+        "vi": "Less Rebuilding"
+      },
+      "primary": "Less Rebuilding",
+      "supporting": [
+        "build business applications without starting from scratch",
+        "reusable business application infrastructure"
+      ],
+      "targets": [
+        "open-silk"
+      ]
+    },
+    {
+      "id": "less-rewriting",
+      "group": {
+        "en": "Less Rewriting",
+        "vi": "Less Rewriting"
+      },
+      "primary": "Less Rewriting",
+      "supporting": [
+        "how to stop AI from rewriting existing code",
+        "reusable business functions for AI agents"
+      ],
+      "targets": [
+        "open-silk"
+      ]
+    },
+    {
+      "id": "less-rediscovery",
+      "group": {
+        "en": "Less Rediscovery",
+        "vi": "Less Rediscovery"
+      },
+      "primary": "Less Rediscovery",
+      "supporting": [
+        "how to reuse business knowledge across AI agents",
+        "how to avoid AI rediscovering business logic",
+        "AI coding context optimization",
+        "compounding intelligence"
+      ],
+      "targets": [
+        "open-silk"
+      ]
+    },
+    {
+      "id": "business-silks",
+      "group": {
+        "en": "Business Silks",
+        "vi": "Business Silks"
+      },
+      "primary": "Business Silk",
+      "supporting": [
+        "Silk Thread",
+        "business knowledge reuse",
+        "business rules for AI agents",
+        "how to make AI-generated business software trustworthy"
+      ],
+      "targets": [
+        "open-silk"
       ]
     }
   ]

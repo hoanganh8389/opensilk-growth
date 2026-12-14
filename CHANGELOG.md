@@ -1,6 +1,23 @@
 # Changelog
 
+## Unreleased — Accounting-connected positioning v2 (2026-12-14) <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
+
+- Market position: accounting-connected business software; message hierarchy and fit tiers A–D in `messaging.json › marketPosition`, POSITIONING, STRATEGY, RED-THREAD (EN/VI).
+- Category and headlines of 2026-12-07 superseded; "Start with 90% done" is a supporting design target. "10 minutes" now reads as a target in generated text.
+- README blocks, llms.txt, ECOSYSTEM, FAQ, entities, keywords (north-star cluster `accounting-connected`), repository descriptions, skills, README / GEO standards updated.
+- New: BRAND guideline (EN/VI) with banner SVGs, content pack (drafts) and `content/registry.json`.
+- Drift gate: `test/positioning.test.mjs`; audit warns on superseded headlines and rejects comparison and correctness guarantees.
+
+## Unreleased — Agent Less and the three Less (2026-12-14) <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+
+- Messaging: "Why pay AI to solve the same problem twice?" + Agent Less. Build More. + Less Rebuilding · Less Rewriting · Less Rediscovery.
+- Generated blocks: new `value` notice with the repo's own Less; open-silk hero; Dual Trust and faster verification before the capability list; ecosystem table shows the Less each repo serves.
+- Business Silk counts generated from source (`registry/silk-inventory.json`); the audit rejects a Silk count target stated as fact.
+- Keyword clusters, two entities, growth skills, POSITIONING, README / GEO standards and the distribution plan updated.
+
 ## Unreleased <!-- [2026-12-06 11:01 PM Johnny Chu - Chu Hoàng Anh] GEO-1 -->
+
+- 2026-12-12 <!-- [2026-12-12 10:15 PM Johnny Chu - Chu Hoàng Anh] AGENTLESS --> Registered **agentless-skill** (repository, skill, entity, keyword cluster `anti-overengineering`) under a new profile `skill`: a standalone Agent Skill that is not built on OpenSilk. It carries the contact block only, because the generated footer says "Powered by OpenSilk", which is not true for it.
 
 - 2026-12-10 <!-- [2026-12-10 12:40 AM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-SYNC --> Owner approved `npm run sync -- --apply`: GitHub topics `retail-accounting` and `order-to-ledger` added to opensilk-accounting-kit and open-ketoan, `order-to-ledger` to open-kiot (additions only; a new dry run plans nothing).
 

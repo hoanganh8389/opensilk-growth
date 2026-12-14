@@ -19,10 +19,16 @@ Sợi chỉ đỏ không thay khẩu hiệu. Nó là lý do đứng sau khẩu h
 | Lớp | Câu | Vai trò |
 | --- | --- | --- |
 | Vì sao (sợi chỉ đỏ) | Sổ đúng. Dữ liệu của mình. | Nỗi đau chung của chủ doanh nghiệp, hộ kinh doanh, kế toán, dev |
-| Cái gì (khẩu hiệu) | Bắt đầu với 90% đã hoàn tất. Xây dựng với Dual Trust. (90% là mục tiêu) | Lời hứa của OpenSilk với người xây phần mềm |
+| Cái gì (định vị) | Nền tảng mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán. Agent Less. Build More. | Lời hứa của OpenSilk với người xây phần mềm |
 | Tầm nhìn | Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy. | Đích dài hạn |
 
 Mọi nội dung đi theo một mạch: **nỗi đau thật (có nguồn) → vì sao cách cũ không giải được → OpenSilk là nền móng → open-ketoan là nơi Dual Trust thành sự thật → anh em tự xây phần mềm của mình trên đó.**
+
+### Sợi chỉ vẽ thành hình <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
+
+Ý định nghiệp vụ → vibe coding → ứng dụng nghiệp vụ → **kế toán** (khi tiền, hàng, nghĩa vụ phát sinh) → bằng chứng → Business Silk → dùng lại.
+
+Đây là hình ảnh thương hiệu, không phải giao thức: không ép app nào ghi sổ, và không dính tới runtime hay Silk ID.
 
 ## 2. Hai vai: OpenSilk là nền móng, open-ketoan là bằng chứng
 

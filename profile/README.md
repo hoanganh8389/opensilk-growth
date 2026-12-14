@@ -1,10 +1,10 @@
 ### Hi, I'm Johnny Chu (Chu Hoàng Anh) — retail accounting system setup expert, building OpenSilk <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C -->
 
-**Stop wasting AI tokens rebuilding the same business infrastructure.**
+**Agent Less. Build More.** An open-source foundation for building accounting-connected business software with AI.
 
-Every time we vibe-code a business application, AI rebuilds master data, document workflows, permissions, database structures and integrations. OpenSilk is an open-source, AI-native foundation for business applications so your coding agent starts with the common foundation and spends its tokens on your business logic.
+Less Rebuilding · Less Rewriting · Less Rediscovery: your coding agent reuses the foundation, the existing code and the business knowledge instead of producing them again. Correct books. Your own data.
 
-Goal: start with 90% done — just add your business document. Own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
+Design target: start with 90% done — just add your business document. Own your code and your data. <sub>Design targets, not measured results — methodology in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
 
 <!-- [2026-12-09 10:58 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-B -->
 **Retail accounting system setup.** I set up accounting and operations systems for retail chains: master data, order-to-ledger, stock and cost, reconciliation, period close. Bizcity Open aims to be Vietnam's first-choice open-source ecosystem for that work, with zero license fees for its open-source components and 100,000 orders per day as a scale target (not yet measured). Case studies are in preparation. <sub>Statuses and proof: [retail leadership](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/RETAIL-LEADERSHIP.md).</sub>

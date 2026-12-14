@@ -1,0 +1,67 @@
+// [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — strategic drift gate: the accounting-connected position, its hierarchy and inline
+// claim status stay true in the canonical sources and in every generated block.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { loadMessaging, loadRegistry, renderBlock } from '../automation/lib/core.mjs';
+import { checkClaims } from '../automation/lib/audit.mjs';
+
+const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
+const m = loadMessaging();
+const LANGS = ['en', 'vi'];
+
+test('market position: the owner sentence, the factual description and the fit tiers', () => {
+  assert.equal(m.marketPosition.en.ambition, 'The default foundation for building accounting-connected business software with AI.');
+  assert.ok(m.marketPosition.en.description.startsWith('An open-source foundation'));
+  assert.deepEqual(m.marketPosition.fit.map((x) => x.tier), ['A', 'B', 'C', 'D']);
+  assert.equal(m.agentLess.tagline, 'Agent Less. Build More.');
+  assert.equal(m.tagline, m.agentLess.tagline);
+});
+
+test('value and hero blocks state the position and the red thread in both languages', () => {
+  for (const lang of LANGS) for (const kind of ['value', 'pitch']) {
+    const b = renderBlock(kind, lang, 'open-silk');
+    assert.ok(b.includes(m.marketPosition[lang].description), `${kind} ${lang}: description`);
+    assert.ok(b.includes(m.redThread[lang].short), `${kind} ${lang}: red thread`);
+  }
+});
+
+test('90% and "10 minutes" carry their status on the same line in every generated block', () => {
+  const status = /target|goal|mục tiêu/i;
+  const bad = [];
+  for (const repo of loadRegistry().repositories) {
+    for (const lang of LANGS) for (const kind of ['value', 'pitch', 'footer', 'ecosystem', 'faq', 'capabilities']) {
+      for (const line of renderBlock(kind, lang, repo.name).split('\n')) {
+        if (/\b90\s?%|\b10[- ](minutes?|phút)/i.test(line) && !status.test(line)) bad.push(`${repo.name} ${kind} ${lang}: ${line}`);
+      }
+    }
+  }
+  assert.deepEqual([...new Set(bad.map((x) => x.replace(/^\S+ /, '')))], []);
+});
+
+test('superseded headlines are gone from the canonical registries and generated blocks', () => {
+  const sources = ['registry/entities.json', 'registry/keywords.json', 'registry/repositories.json'].map(read);
+  for (const lang of LANGS) for (const kind of ['value', 'pitch', 'footer', 'faq', 'capabilities', 'ecosystem', 'scoreboard']) sources.push(renderBlock(kind, lang, 'open-silk'));
+  for (const old of m.claimsPolicy.superseded.phrases) for (const s of sources) assert.ok(!s.includes(old), old);
+  assert.ok(checkClaims('a.md', 'OpenSilk is The Trust-First AI-Native Business Application Framework.', m).some((f) => f.id === 'positioning-superseded' && f.level === 'warn'));
+});
+
+test('comparison and correctness guarantees are rejected, in both languages', () => {
+  for (const s of ['OpenSilk is faster than Supabase.', 'OpenSilk rẻ hơn Supabase.', 'Guaranteed correct accounting for your shop.', 'OpenSilk đảm bảo đúng kế toán.']) {
+    assert.ok(checkClaims('a.md', s, m).some((f) => f.id === 'claims-forbidden'), s);
+  }
+  assert.deepEqual(checkClaims('a.md', 'Does OpenSilk replace Supabase? Do not claim it is faster than Supabase.', m), []);
+});
+
+test('the positioning page leads with the accounting-connected position', () => {
+  for (const [file, lang] of [['docs/POSITIONING.md', 'en'], ['docs/POSITIONING.vi.md', 'vi']]) {
+    const t = read(file);
+    assert.ok(t.includes(m.marketPosition[lang].ambition), `${file}: ambition`);
+    assert.ok(t.indexOf(m.marketPosition[lang].ambition) < t.indexOf('Less Rebuilding'), `${file}: order`);
+  }
+});
+
+test('the north-star keyword cluster is accounting-connected', () => {
+  const k = JSON.parse(read('registry/keywords.json'));
+  assert.deepEqual(k.clusters.filter((c) => c.northStar).map((c) => c.id), ['accounting-connected']);
+});

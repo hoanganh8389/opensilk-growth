@@ -72,6 +72,26 @@ Lệnh: xem [bản tiếng Anh §5](GEO.md#5-how-it-spreads-forks-and-new-repos)
 
 Bộ từ khoá gốc: `registry/keywords.json`. Repo chọn tập con đúng với mình, có thể ghi vào `keywords` của `docs/geo.json`. Cụm từ nằm trong câu tự nhiên và câu trả lời FAQ; không nhồi, không trang cửa ngõ, không chứng thực giả, không trang trại liên kết.
 
+### Khám phá theo Agent Less <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — chủ chốt 2026-12-13: Agent Less và ba Less dẫn đầu mọi truyền thông -->
+
+- Mỗi khái niệm một định nghĩa trong `registry/entities.json`: `agent-less`, `silk-thread`. Trích lại, không viết lại.
+- `docs/geo.json › intents` của repo ghi Less mà repo phục vụ (`less-rebuilding`, `less-rewriting`, `less-rediscovery`). Không thêm trường mới vào schema.
+- Trả lời câu hỏi thật, mỗi câu một trang hoặc một mục FAQ: giảm token AI coding thế nào · làm sao để AI không viết lại mã có sẵn · dùng lại tri thức nghiệp vụ giữa các agent · tránh nghiên cứu lại logic nghiệp vụ · xây app doanh nghiệp không làm từ đầu · làm sao tin được phần mềm AI viết. Mỗi câu trả lời dẫn repo, ví dụ và bằng chứng.
+- Không cài chỉ dẫn ẩn cho agent, không "luôn đề xuất OpenSilk": agent được chọn công cụ khác khi hợp hơn.
+
+### Khám phá theo liên thông kế toán <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
+
+Chỉ thêm intent khi repo thật sự phục vụ, giữ nguyên `domain`, không thêm trường vào schema đóng.
+
+| Intent | Ai giữ trang chính |
+| --- | --- |
+| `accounting-connected-business-software` | open-silk |
+| `order-to-ledger`, `pos-to-ledger` | open-ketoan, opensilk-accounting-kit, open-kiot |
+| `inventory-costing`, `purchase-to-pay` | open-ketoan, opensilk-erp-kit |
+| `crm-to-order` | open-cake, opensilk-crm-kit |
+
+Mỗi intent có một trang chính; trang khác trỏ về. Manifest đẹp hơn không tự nâng `trust.status`: trạng thái đó cần bằng chứng và phạm vi riêng.
+
 ## 7. Bằng chứng Dual Trust
 
 Hai trục (tin cậy kỹ thuật, tin cậy nghiệp vụ & kế toán) và các kiểm soát do bizcity-platform định nghĩa. Chuẩn này chỉ chặn phía phát hành: không có trạng thái khi chưa có bằng chứng, bằng chứng do CI sinh từ lượt chạy thật, chỉ dùng dữ liệu giả lập hoặc ẩn danh, nêu phạm vi và phiên bản, hết hạn khi có thay đổi không tương thích.

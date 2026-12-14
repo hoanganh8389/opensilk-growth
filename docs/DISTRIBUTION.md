@@ -4,6 +4,22 @@
 
 Skills spread when (1) an agent loads them at the right moment, (2) a developer can try one in under two minutes, (3) there is proof, (4) people hear about them where they already look. The first is enforced by code in this repo; the rest is a routine.
 
+## Campaign: "Why pay AI to solve the same problem twice?" <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+
+| Step | What the reader gets | Measure |
+| --- | --- | --- |
+| Awareness | one of the three wastes, with a concrete example | reach, repo visits |
+| Activation | the AgentLess one-paste prompt or an input route | first accepted result |
+| Adoption | an existing app, capability or Silk reused | recorded reuse |
+| Retention | the next agent reads instead of rediscovering | comparable run |
+| Contribution | an optional Silk, shared with consent, contributor credited | Silks, contributors |
+
+Content pillars: the three Less, a public Silk of the week, before / after runs, real accounting / CRM / POS cases, input-to-app walkthroughs. Every piece names its task, its Less, the source, measured vs target, and how to reproduce it.
+
+## Accounting-connected audience <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
+
+Lead each channel with one business flow that ends in the books (sale, purchase, stock, debt, cash), then the Less it removes. Drafts and their status: [`content/registry.json`](../content/registry.json); look and templates: [BRAND](BRAND.md). Measure apart, never as one score: search visibility, AI citation accuracy, agent selection when the task fits, adoption, repeat use.
+
 ## A. Every skill, automatically (enforced by `npm run audit`)
 
 | Rule | Why it drives adoption | Check |

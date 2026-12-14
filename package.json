@@ -10,6 +10,7 @@
     "audit": "node automation/audit-readme/run.mjs --all --root .. --report reports/seo-audit.md",
     "audit:remote": "node automation/audit-readme/run.mjs --all --report reports/seo-audit.md",
     "blocks": "node automation/readme-blocks/run.mjs",
+    "silks": "node automation/silk-inventory/run.mjs",
     "sync": "node automation/sync-metadata/run.mjs --all",
     "discover": "node automation/discover-repositories/run.mjs",
     "skills": "node automation/validate-skills/run.mjs && node automation/validate-skills/run.mjs --mirrors --root ..",

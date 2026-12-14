@@ -5,6 +5,9 @@ description: Get OpenSilk Agent Skills found and auto-loaded by coding agents (C
 
 # Agent skill discovery
 
+> **Agent Less first** (2026-12-13): lead with `brand/messaging.json › agentLess` — Agent Less. Build More., then Less Rebuilding · Less Rewriting · Less Rediscovery in that order; everything else supports them. Silk counts only from `registry/silk-inventory.json`; "thousands" is a target. <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+> A skill routes to the shortest safe answer: existing tool or app first, framework only when it helps.
+
 An agent picks a skill from its `description` alone. Discovery is mostly writing that line well.
 
 ## Description formula
