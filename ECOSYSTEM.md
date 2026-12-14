@@ -28,6 +28,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. An open-source foundation
 | [open-agent](https://github.com/hoanganh8389/open-agent) | hub | Thin bridge for AI agents: local identity and signed work receipts, no account, no telemetry (experimental) | Less Rewriting |
 | [opensilk-pilot](https://github.com/hoanganh8389/opensilk-pilot) | business | Pilot: stock transfer between two stores, built with the Business App Starter | Less Rebuilding |
 | [agentless-skill](https://github.com/hoanganh8389/agentless-skill) | skill | Decision skill: the simplest safe route first, OpenSilk only when needed (experimental) | — |
+| [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan) | hub | AI skills for Vietnamese accounting (retail focus), with tests and evidence | — |
 
 ## What developers search for
 

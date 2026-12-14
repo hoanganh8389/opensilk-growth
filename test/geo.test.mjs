@@ -153,3 +153,12 @@ test('support wording: en + vi, same surfaces as the checker, no counts, no gate
     assert.doesNotMatch(all, /\d+\s*(stars?|sao)|90\s?%|trusted by|được tin dùng|unlock|mở khoá|required to|bắt buộc/i);
   }
 });
+
+test('a Vietnamese-first hub (README.md = vi + README.en.md) satisfies the required README.vi.md', async () => {
+  const files = { 'README.md': '# Awesome Kế Toán\n', 'README.en.md': '# Awesome Accounting Vietnam\n', 'AGENTS.md': 'x\n', LICENSE: 'MIT\n', 'CHANGELOG.md': 'x\n', 'CONTRIBUTING.md': 'x\n' };
+  const r = await auditRepo({ name: 'awesome-ke-toan', source: localSource(repo(files)) });
+  assert.ok(!r.findings.some((f) => f.id === 'file-required' && f.file === 'README.vi.md'));
+  const noEn = Object.fromEntries(Object.entries(files).filter(([k]) => k !== 'README.en.md'));
+  const r2 = await auditRepo({ name: 'awesome-ke-toan', source: localSource(repo(noEn)) });
+  assert.ok(r2.findings.some((f) => f.id === 'file-required' && f.file === 'README.vi.md'));
+});

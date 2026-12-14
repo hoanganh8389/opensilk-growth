@@ -46,7 +46,8 @@ const llms = [
   ...skills.skills.filter((s) => s.audience === 'builder').map((s) => `- [${s.name}](${url(s.home, s.path)}): skill for ${s.needs.join(', ')}`),
   '',
   '## Proof and distribution',
-  ...byRole('hub').map((r) => `- [${r.name}](${url(r.name)}): ${r.description}`),
+  // [2026-12-14 06:50 PM Johnny Chu - Chu Hoàng Anh] AWESOME-KE-TOAN — a hub repo whose metadata is not managed has no description: fall back to proposedDescription, never print "null".
+  ...byRole('hub').map((r) => `- [${r.name}](${url(r.name)}): ${r.description ?? r.proposedDescription}`),
   '',
   '## Optional',
   ...byRole('core').map((r) => `- [${r.name}](${url(r.name)}): ${r.description ?? r.proposedDescription}`),
