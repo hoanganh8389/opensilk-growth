@@ -64,7 +64,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks): AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.
 - [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
 - [open-agent](https://github.com/hoanganh8389/open-agent): Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.
-- [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan): null
+- [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan): Awesome Kế Toán: open AI skills for Vietnamese accountants and retail business owners — e-invoice reading, bank reconciliation, Tết gift-box costing; tested, with an Evidence Ledger. MIT.
 
 ## Optional
 - [open-silk](https://github.com/hoanganh8389/open-silk): Agent Less. Build More. Open-source TypeScript foundation for accounting-connected business software built with AI: less rebuilding, less rewriting, less rediscovery.
