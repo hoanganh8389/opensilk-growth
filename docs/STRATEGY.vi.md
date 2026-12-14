@@ -2,15 +2,15 @@
 
 [English](STRATEGY.md)
 
-## Định vị
+## Định vị <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-**Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
+**Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.** Điểm mạnh: **Agent Less. Build More.** Lý do: **Sổ đúng. Dữ liệu của mình.** Định vị đầy đủ, phân tầng phạm vi và đối tượng: [POSITIONING](POSITIONING.vi.md).
 
-Hạng mục: nền móng mã nguồn mở, AI-native cho ứng dụng doanh nghiệp. Chúng ta không cạnh tranh như "thêm một ERP nữa". Chúng ta giành đúng một khoảnh khắc: lập trình viên nhờ coding agent làm app doanh nghiệp và thấy nó đốt token để dựng lại khách hàng, hàng hoá, chứng từ, phân quyền, tích hợp. OpenSilk là câu trả lời cho câu hỏi "làm sao để ngừng việc đó?".
+Ta không cạnh tranh như "thêm một ERP" hay một backend chung. Ta cạnh tranh ở đúng một khoảnh khắc: có người nhờ agent xây phần mềm bán, mua, xuất nhập kho hay thu tiền, thấy nó dựng lại cùng một nền móng, rồi không đối được số.
 
-Thông điệp ngôi sao Bắc Đẩu: **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.** Từ khoá ngôi sao Bắc Đẩu: **Start with 90% done** ("build business software" là cụm phụ). "Reduce Claude Code token usage" chỉ còn là cụm phụ, không còn là tiêu đề. Repo nào cũng chạm tới nó; mỗi repo còn giữ một từ khoá nghiệp vụ riêng (ERP, kế toán, CRM, POS, dữ liệu gốc).
+Cụm từ khoá ngôi sao Bắc Đẩu: **accounting-connected business software** (order-to-ledger, POS vào sổ, giá vốn, mua hàng tới thanh toán, CRM nối kế toán). "Start with 90% done", "build business software" và "giảm token khi vibe code" là cụm hỗ trợ. Repo nào cũng chạm cụm chính; mỗi repo còn giữ một từ khoá nghiệp vụ riêng.
 
-Tuyên bố: "Bắt đầu với 90% đã hoàn tất" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Trung thực là một phần của định vị: dev vốn nghi ngờ các lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
+Tuyên bố: 90% và "10 phút" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Dev vốn nghi ngờ lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
 ## Tầm nhìn, sứ mệnh, North Star (chốt 2026-12-05; tầm nhìn đổi 2026-12-06)

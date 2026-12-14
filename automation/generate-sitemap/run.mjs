@@ -14,7 +14,7 @@ const byRole = (role) => reg.repositories.filter((r) => r.role === role).sort((a
 const llms = [
   `# ${msg.brand}`,
   '',
-  `> ${msg.oneLiner} ${msg.solution} ${msg.qualifier}`,
+  `> ${msg.marketPosition.en.description} ${msg.oneLiner} ${msg.solution}`,
   '',
   msg.problem + ' ' + msg.question,
   '',
@@ -60,7 +60,7 @@ const eco = [
   '',
   `**${msg.agentLess.tagline}** ${msg.oneLiner}`,
   '',
-  `${msg.agentLess.less.map((x) => x.name).join(' · ')}. ${msg.tagline}`,
+  `${msg.agentLess.less.map((x) => x.name).join(' · ')}. ${msg.marketPosition.en.description} ${msg.redThread.en.short}`,
   '',
   '| Repo | Role | What it is | Reduces |', '| --- | --- | --- | --- |',
   ...reg.repositories.map((r) => `| [${r.name}](${url(r.name)}) | ${r.role} | ${r.short.en} | ${msg.agentLess.less.find((x) => x.id === r.agentLess?.less)?.name ?? '—'} |`),

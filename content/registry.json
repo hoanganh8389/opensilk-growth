@@ -1,0 +1,15 @@
+{
+  "schema": "opensilk_content@1",
+  "note": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — one row per public piece. status: draft -> reviewed (named reviewer) -> approved (owner) -> published (url + date). Nothing is posted by a tool. Retail pieces keep their plan in content/retail/CONTENT-PLAN.md; this calendar does not replace it.",
+  "statuses": ["draft", "reviewed", "approved", "published"],
+  "items": [
+    { "id": "pos-v2-category", "week": 1, "pillar": "category-red-thread", "file": "content/positioning-v2/PACK.md", "langs": ["en", "vi"], "gate": "accountant reviews the example", "status": "draft" },
+    { "id": "pos-v2-less-rebuilding", "week": 2, "pillar": "less-rebuilding", "file": null, "langs": [], "gate": "quickstart run log with pinned versions", "status": "planned" },
+    { "id": "pos-v2-less-rewriting", "week": 3, "pillar": "less-rewriting", "file": "content/positioning-v2/PACK.md", "langs": ["en", "vi"], "gate": "PR links checked; no savings figure", "status": "draft" },
+    { "id": "pos-v2-less-rediscovery", "week": 4, "pillar": "less-rediscovery", "file": "content/positioning-v2/PACK.md", "langs": ["en", "vi"], "gate": "Silk consent and source pointers", "status": "draft" },
+    { "id": "pos-v2-dual-trust-ownership", "week": 5, "pillar": "dual-trust", "file": null, "langs": [], "gate": "contract and tested scope", "status": "planned" },
+    { "id": "pos-v2-proof-community", "week": 6, "pillar": "proof", "file": null, "langs": [], "gate": "protocol published; plan kept apart from runs", "status": "planned" },
+    { "id": "pos-v2-social", "week": 1, "pillar": "category-red-thread", "file": "content/positioning-v2/PACK.md", "langs": ["en", "vi"], "gate": "owner approval", "status": "draft" },
+    { "id": "pos-v2-templates", "week": null, "pillar": "templates", "file": "content/positioning-v2/PACK.md", "langs": ["en", "vi"], "gate": "none until filled", "status": "draft" }
+  ]
+}

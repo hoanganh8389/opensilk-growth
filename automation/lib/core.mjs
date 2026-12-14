@@ -233,6 +233,8 @@ export function renderCapabilities(vi, messaging = loadMessaging(), owner = load
 // what THIS repo contributes, where to try it and where to check it. The 90% qualifier stays in the footer / numbers section (README-STANDARD).
 export function renderValue(vi, messaging = loadMessaging(), repo = null, owner = loadRegistry().owner) {
   const a = messaging.agentLess; const l = vi ? 'vi' : 'en'; const m = vi ? messaging.vi : messaging;
+  // [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — every ecosystem README states the accounting-connected position and the red thread.
+  const mp = messaging.marketPosition[l];
   const own = repo?.agentLess;
   const links = [
     `[${vi ? 'Thử AgentLess Skill' : 'Try AgentLess Skill'}](${a.links.agentless})`,
@@ -248,7 +250,7 @@ export function renderValue(vi, messaging = loadMessaging(), repo = null, owner 
     '>',
     `> ${links.join(' · ')}`,
     '>',
-    `> ${m.tagline}`,
+    `> ${mp.description} ${messaging.redThread[l].short}`,
   ].join('\n');
 }
 
@@ -266,6 +268,9 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
     `## ${a.tagline}`,
     '',
     `**${m.oneLiner}**`,
+    '',
+    // [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — the hero says what the foundation is for before the three Less.
+    `${messaging.marketPosition[l].description} **${messaging.redThread[l].short}**`,
     '',
     `### ${t.lessTitle}`,
     '',
@@ -308,7 +313,7 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
     row(t.appsHead), rule(t.appsHead.length),
     ...a.apps.map((x) => row([x[l][0], `[${x.repo}](${GH(owner, x.repo)})`, x[l][1]])),
     '',
-    `<sub>${m.category ?? messaging.category} · ${m.tagline} ${vi ? m.qualifier : messaging.qualifier}</sub>`,
+    `<sub>${messaging.marketPosition[l].supportingTarget}</sub>`,
   ].join('\n');
 }
 

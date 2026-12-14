@@ -16,6 +16,10 @@ Skills spread when (1) an agent loads them at the right moment, (2) a developer 
 
 Content pillars: the three Less, a public Silk of the week, before / after runs, real accounting / CRM / POS cases, input-to-app walkthroughs. Every piece names its task, its Less, the source, measured vs target, and how to reproduce it.
 
+## Accounting-connected audience <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
+
+Lead each channel with one business flow that ends in the books (sale, purchase, stock, debt, cash), then the Less it removes. Drafts and their status: [`content/registry.json`](../content/registry.json); look and templates: [BRAND](BRAND.md). Measure apart, never as one score: search visibility, AI citation accuracy, agent selection when the task fits, adoption, repeat use.
+
 ## A. Every skill, automatically (enforced by `npm run audit`)
 
 | Rule | Why it drives adoption | Check |

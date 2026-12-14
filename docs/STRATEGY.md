@@ -2,15 +2,15 @@
 
 [Tiếng Việt](STRATEGY.vi.md)
 
-## Position
+## Position <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-**Stop wasting AI tokens rebuilding the same business infrastructure.**
+**An open-source foundation for building accounting-connected business software with AI.** Strong point: **Agent Less. Build More.** Why: **Correct books. Your own data.** Full position, scope tiers and audiences: [POSITIONING](POSITIONING.md).
 
-Category: an AI-native, open-source foundation for business applications. We do not compete as "another ERP". We compete for one moment: a developer asks a coding agent to build a business app and watches it burn tokens regenerating customers, items, documents, permissions and integrations. OpenSilk is the answer to "how do I stop that?".
+We do not compete as "another ERP" or as a general backend. We compete for one moment: someone asks a coding agent to build software that sells, buys, moves stock or collects money, watches it regenerate the same foundation, and then cannot make the figures reconcile.
 
-North-star message: **Start with 90% done. Just add your business document.** North-star keyword: **Start with 90% done** ("build business software" stays a supporting phrase). "Reduce Claude Code token usage" stays a supporting cluster, no longer the headline. Every repo touches it; each repo also owns a domain keyword (ERP, accounting, CRM, POS, master data).
+North-star keyword cluster: **accounting-connected business software** (order-to-ledger, POS to ledger, stock cost, purchase-to-pay, CRM with accounting). "Start with 90% done", "build business software" and "reduce AI coding token usage" stay as supporting clusters. Every repo touches the north-star cluster; each also owns a domain keyword.
 
-Claims: "Start with 90% done" is a **target** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Honesty is part of the positioning: developers distrust token-saving claims, so we win by showing the method.
+Claims: 90% and "10 minutes" are **targets** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Developers distrust token-saving claims, so we win by showing the method.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
 **Lead message (2026-12-13):** Agent Less. Build More. — the three Less (Rebuilding, Rewriting, Rediscovery) are the funnel's first screen; details in [POSITIONING](POSITIONING.md). <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->

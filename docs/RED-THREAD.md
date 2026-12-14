@@ -19,10 +19,16 @@ The red thread does not replace the headline. It is the reason behind it:
 | Layer | Line | Role |
 | --- | --- | --- |
 | Why (red thread) | Correct books. Your own data. | The shared pain of owners, household businesses, accountants and developers |
-| What (headline) | Start with 90% done. Build with Dual Trust. (90% is a target) | OpenSilk's promise to people who build software |
+| What (position) | An open-source foundation for building accounting-connected business software with AI. Agent Less. Build More. | OpenSilk's promise to people who build software |
 | Vision | Anyone can build and own trustworthy software with AI. | The long-term destination |
 
 Every piece of content follows one arc: **a real pain (sourced) → why the old way does not solve it → OpenSilk is the foundation → open-ketoan is where Dual Trust becomes real → you build your own software on it.**
+
+### The thread as a picture <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
+
+Business intent → vibe coding → business application → **accounting** (when money, stock or obligations move) → evidence → Business Silk → reuse.
+
+It is a brand image, not a protocol: no app is forced to post to a ledger, and the thread is unrelated to any runtime or Silk ID.
 
 ## 2. Two roles: OpenSilk is the foundation, open-ketoan is the proof
 

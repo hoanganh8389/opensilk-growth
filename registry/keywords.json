@@ -1,10 +1,46 @@
 {
   "schema": "opensilk_keywords@1",
-  "note": "Developers search for a way to solve a problem, not for a brand. Each cluster has one primary phrase (use it verbatim in at least one README heading or first paragraph of the target repos) and supporting phrases. 'north-star' is the cluster every repo should touch.",
+  "note": "Developers search for a way to solve a problem, not for a brand. Each cluster has one primary phrase (use it verbatim in at least one README heading or first paragraph of the target repos) and supporting phrases. 'north-star' is the cluster every repo should touch. The north-star cluster is accounting-connected (owner 2026-12-14); \"Start with 90% done\" stays as a supporting cluster.",
   "clusters": [
     {
-      "id": "business-document",
+      "id": "accounting-connected",
       "northStar": true,
+      "group": {
+        "en": "Accounting-connected business software",
+        "vi": "Phần mềm nghiệp vụ liên thông kế toán"
+      },
+      "primary": "accounting-connected business software",
+      "supporting": [
+        "build accounting-connected business software with AI",
+        "vibe coding accounting-integrated applications",
+        "AI-native business application framework",
+        "order-to-ledger",
+        "POS to accounting ledger",
+        "inventory costing with AI-built apps",
+        "purchase-to-pay accounting",
+        "CRM with accounting integration",
+        "reusable business rules for AI agents",
+        "xây phần mềm doanh nghiệp liên thông kế toán bằng AI"
+      ],
+      "targets": [
+        "opensilk-agent-kit",
+        "opensilk-skills",
+        "opensilk-benchmarks",
+        "opensilk-growth",
+        "opensilk-erp-kit",
+        "opensilk-accounting-kit",
+        "opensilk-crm-kit",
+        "clone-everything",
+        "excel-to-anything",
+        "screenshot-to-anything",
+        "open-silk",
+        "open-ketoan",
+        "open-cake",
+        "open-kiot"
+      ]
+    },
+    {
+      "id": "business-document",
       "group": {
         "en": "Business document to software",
         "vi": "Từ tài liệu nghiệp vụ ra phần mềm"
