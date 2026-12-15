@@ -16,11 +16,12 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
-## Chiến dịch: BỎ SAAS NGAY (KILL SAAS NOW) <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt 2026-12-15 (hình): chiến dịch thu hút người dùng duy nhất -->
+## Chiến dịch: KILL SAAS NOW (bản Việt: "Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn") <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt 2026-12-15 (hình): chiến dịch thu hút người dùng duy nhất -->
 
-> **BỎ SAAS NGAY.**
-> **10 phút. 90% đã xong.**
-> **Nếu bạn muốn.**
+> **Bỏ SaaS chỉ trong 10 phút,**
+> **90% đã xong,**
+> **nếu bạn muốn.**
+<!-- [2026-12-15 07:57 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt bản Việt 2026-12-15 -->
 <!-- [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt hình thứ hai: "90% đã xong", bỏ tagline -->
 
 **Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**

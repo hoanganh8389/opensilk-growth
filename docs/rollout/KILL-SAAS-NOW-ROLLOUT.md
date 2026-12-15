@@ -72,7 +72,7 @@ Not done here: **awesome-kill-saas** itself (built in another session, not yet o
 
 ## Messages, claims, links
 
-- One hero everywhere: "KILL SAAS NOW. / 10 minutes. 90% done. / If you want." (owner second image, no tagline); Vietnamese "BỎ SAAS NGAY. / 10 phút. 90% đã xong. / Nếu bạn muốn.". A Vietnamese-first README (open-ketoan) gets the Vietnamese block.
+- One hero everywhere: "KILL SAAS NOW. / 10 minutes. 90% done. / If you want." (owner second image, no tagline); Vietnamese "Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.". A Vietnamese-first README (open-ketoan) gets the Vietnamese block.
 - The hero slogans carry no footnote (owner). Any other 90% figure stays a target until opensilk-benchmarks measures it.
 - Never say "saves 90%", "SaaS is dead" or that an app matches a named SaaS feature for feature.
 - Links in the block go to public repos only (checked with the GitHub API): open-cake, open-kiot, open-pos, open-ketoan, open-silk; the call to action points to open-silk until `campaign.published` is true.
