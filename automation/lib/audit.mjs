@@ -55,7 +55,9 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
   for (const bad of messaging.claimsPolicy.forbidden) {
     if (t.includes(lower(bad))) f.push({ level: 'error', id: 'claims-forbidden', file: path, message: `forbidden claim "${bad}". ${messaging.claimsPolicy.rule}` });
   }
-  if (/\b90\s?%/.test(t) && !messaging.claimsPolicy.qualifiers.some((q) => lower(text).includes(lower(q)))) {
+  // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-15: the exact campaign slogans (claimsPolicy.approvedSlogans) need no target footnote; any other 90% still does.
+  const t90 = (messaging.claimsPolicy.approvedSlogans?.lines ?? []).reduce((acc, s) => acc.split(lower(s)).join(' '), t);
+  if (/\b90\s?%/.test(t90) && !messaging.claimsPolicy.qualifiers.some((q) => lower(text).includes(lower(q)))) {
     f.push({ level: 'error', id: 'claims-qualifier', file: path, message: 'mentions 90% without saying it is a target/goal (mục tiêu).', fix: messaging.qualifier });
   }
   // [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — a README still leading with a superseded headline is reported (warn: dated history may quote it).

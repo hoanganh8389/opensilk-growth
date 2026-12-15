@@ -128,6 +128,17 @@
         "The default foundation for building accounting-connected business software with AI",
         "An open-source foundation for building accounting-connected business software with AI"
       ]
+    },
+    "approvedSlogans": {
+      "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15: these campaign lines carry no target footnote. Only these exact lines are exempt from claims-qualifier; every other 90% figure still needs it, and the forbidden list still applies (no \"saves 90%\", no \"cuts tokens by 90%\").",
+      "lines": [
+        "10 minutes. 90% already done.",
+        "10 phút. 90% đã làm sẵn.",
+        "Start with 90% done. Aim for up to 90% fewer AI tokens.",
+        "Bắt đầu với 90% đã làm sẵn. Hướng tới giảm đến 90% token AI.",
+        "90% already done",
+        "90% đã làm sẵn"
+      ]
     }
   },
   "vocabulary": {
@@ -310,42 +321,18 @@
     ]
   },
   "footer": {
-    "note": "Footer every README of the owner's repositories carries (block 'footer'). Copy supplied by the owner on 2026-12-01; edit here, then regenerate.",
-    "repo": "clone-everything",
+    "note": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the shared README footer is the KILL SAAS NOW call to action (owner 2026-12-15), generated from brand/messaging.json › campaign. It replaces the Clone Everything footer of 2026-12-01; Clone Everything stays a tool of the campaign.",
+    "source": "campaign",
     "poweredBy": "open-silk",
     "en": {
-      "heading": "Clone Everything",
-      "lines": [
-        "**Start with 90% done** (design target).",
-        "",
-        "One Business Document. One App. 10 Minutes (target).",
-        "",
-        "- 90% of the foundation ready (target).",
-        "- Focus on your unique business logic.",
-        "- Build with trust.",
-        "- Connect applications by design.",
-        "- Own your code. Own your data."
-      ],
-      "powered": "Powered by OpenSilk.",
-      "qualifier": "90% is our design target for the reusable foundation."
+      "powered": "Powered by OpenSilk."
     },
     "vi": {
-      "heading": "Clone Everything",
-      "lines": [
-        "**Bắt đầu với 90% đã hoàn tất** (mục tiêu).",
-        "",
-        "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút (mục tiêu).",
-        "",
-        "Không cần xây dựng mọi thứ từ đầu. Chỉ cần tập trung vào nghiệp vụ đặc thù của bạn.",
-        "",
-        "Phát triển nhanh. Tin cậy. Kết nối xuyên suốt."
-      ],
-      "powered": "Powered by OpenSilk.",
-      "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được."
+      "powered": "Powered by OpenSilk."
     }
   },
   "campaigns": {
-    "note": "Named campaigns. Copy on pages, posts and READMEs comes from here. Every line that says 90% carries the qualifier. Owner approved Vibe Anything on 2026-12-01 (open-hub docs/marketing/BIEN-TAP-WEBSITE-v2.1.md).",
+    "note": "Named campaigns. Copy on pages, posts and READMEs comes from here. Every line that says 90% carries the qualifier. Owner approved Vibe Anything on 2026-12-01 (open-hub docs/marketing/BIEN-TAP-WEBSITE-v2.1.md). [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN: retired as an independent campaign on 2026-12-15; the single campaign is brand/messaging.json › campaign (KILL SAAS NOW). The page stays as an alias.",
     "vibe-anything": {
       "name": "Vibe Anything",
       "headline": "Start with 90% done.",
@@ -385,7 +372,9 @@
           }
         ],
         "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được."
-      }
+      },
+      "status": "retired",
+      "replacedBy": "campaign (kill-saas-now)"
     }
   },
   "strategy": {
@@ -1780,5 +1769,244 @@
       "today": "Hiện có: function và symbol hợp đồng công khai của các bản OpenSilk, và Business Silk được chia sẻ có đồng ý."
     },
     "url": "https://bizcity.vn/open-library/"
+  },
+  "campaign": {
+    "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the ONE acquisition campaign of the Bizcity Open ecosystem. Owner decision 2026-12-15 (image): hero lines in this exact order, no target footnote next to the hero; \"Start with 90% done\" is no longer limited to a supporting line. Product-level identity (category, Agent Less, Three Less, Open Neuralese, Dual Trust) stays as it is; this is the acquisition message, not a second positioning. Clone Everything and the Anything tools are tools of this campaign, not campaigns of their own.",
+    "id": "kill-saas-now",
+    "decisionDate": "2026-12-15",
+    "repo": "awesome-kill-saas",
+    "published": false,
+    "fallbackRepo": "open-silk",
+    "colors": {
+      "red": "#b50916",
+      "white": "#ffffff",
+      "black": "#000000"
+    },
+    "banner": {
+      "en": "brand/kill-saas-now.svg",
+      "vi": "brand/kill-saas-now.vi.svg"
+    },
+    "en": {
+      "hero": [
+        "KILL SAAS NOW.",
+        "10 minutes. 90% already done.",
+        "If you want."
+      ],
+      "tagline": "Built for ownership. Powered by reuse. Verified by evidence.",
+      "promise": "Kill one SaaS. Own your business.",
+      "support": [
+        "Kill the subscription. Own your business.",
+        "Start with 90% done. Aim for up to 90% fewer AI tokens.",
+        "Agent Less. Build More."
+      ],
+      "challenge": "10 minutes. Kill one SaaS. If you want.",
+      "keep": "Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.",
+      "thisRepo": "This repo",
+      "comingSoon": "campaign catalog coming soon",
+      "toolsLabel": "Tools of the campaign"
+    },
+    "vi": {
+      "hero": [
+        "BỎ SAAS NGAY.",
+        "10 phút. 90% đã làm sẵn.",
+        "Nếu bạn muốn."
+      ],
+      "tagline": "Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng.",
+      "promise": "Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.",
+      "support": [
+        "Bỏ thuê bao. Sở hữu hệ thống của bạn.",
+        "Bắt đầu với 90% đã làm sẵn. Hướng tới giảm đến 90% token AI.",
+        "Agent Less. Build More."
+      ],
+      "challenge": "10 phút. Bỏ một SaaS. Nếu bạn muốn.",
+      "keep": "Bỏ nghĩa là tự chọn dừng thuê bao, sau khi đã chuyển dữ liệu, sao lưu và nghiệm thu. Thấy SaaS vẫn hợp thì cứ giữ.",
+      "thisRepo": "Repo này",
+      "comingSoon": "danh mục chiến dịch sắp ra mắt",
+      "toolsLabel": "Công cụ của chiến dịch"
+    },
+    "promises": [
+      {
+        "id": "customers",
+        "en": "Own your customers",
+        "vi": "Sở hữu khách hàng",
+        "repos": [
+          [
+            "Open Cake",
+            "open-cake"
+          ]
+        ]
+      },
+      {
+        "id": "sales",
+        "en": "Own your sales",
+        "vi": "Sở hữu bán hàng",
+        "repos": [
+          [
+            "Open-Kiot",
+            "open-kiot"
+          ],
+          [
+            "Open POS",
+            "open-pos"
+          ]
+        ]
+      },
+      {
+        "id": "numbers",
+        "en": "Own your numbers",
+        "vi": "Sở hữu số liệu",
+        "repos": [
+          [
+            "Open-Kế toán",
+            "open-ketoan"
+          ]
+        ]
+      },
+      {
+        "id": "technology",
+        "en": "Own your technology",
+        "vi": "Sở hữu công nghệ",
+        "repos": [
+          [
+            "OpenSilk",
+            "open-silk"
+          ]
+        ]
+      }
+    ],
+    "hooks": {
+      "awesome-kill-saas": {
+        "en": "Kill SaaS Now.",
+        "vi": "Bỏ SaaS ngay."
+      },
+      "open-ketoan": {
+        "en": "Kill Accounting SaaS. Own Your Numbers.",
+        "vi": "Bỏ SaaS kế toán. Sở hữu số liệu."
+      },
+      "open-cake": {
+        "en": "Kill CRM SaaS. Own Your Customers.",
+        "vi": "Bỏ SaaS CRM. Sở hữu khách hàng."
+      },
+      "open-crm": {
+        "en": "Own Your Customer Relationships.",
+        "vi": "Sở hữu quan hệ khách hàng."
+      },
+      "open-kiot": {
+        "en": "Kill Retail SaaS. Own Your Sales.",
+        "vi": "Bỏ SaaS bán lẻ. Sở hữu bán hàng."
+      },
+      "open-pos": {
+        "en": "Kill POS SaaS. Own Your Stores.",
+        "vi": "Bỏ SaaS POS. Sở hữu cửa hàng."
+      },
+      "open-silk": {
+        "en": "Own Your Technology.",
+        "vi": "Sở hữu công nghệ."
+      },
+      "agentless-skill": {
+        "en": "Stop Wasting Tokens.",
+        "vi": "Đừng phí token."
+      },
+      "clone-everything": {
+        "en": "Stop Rebuilding.",
+        "vi": "Thôi xây lại."
+      },
+      "screenshot-to-anything": {
+        "en": "Screenshot It. Own It.",
+        "vi": "Chụp màn hình. Sở hữu nó."
+      },
+      "excel-to-anything": {
+        "en": "Your Excel. Your App.",
+        "vi": "Excel của bạn. Ứng dụng của bạn."
+      },
+      "html-to-anything": {
+        "en": "Your HTML. Your App.",
+        "vi": "HTML của bạn. Ứng dụng của bạn."
+      },
+      "opensilk-skills": {
+        "en": "Stop Rewriting.",
+        "vi": "Thôi viết lại."
+      },
+      "opensilk-agent-kit": {
+        "en": "Start With a Foundation.",
+        "vi": "Bắt đầu từ nền móng."
+      },
+      "opensilk-erp-kit": {
+        "en": "Reuse Business Foundations.",
+        "vi": "Dùng lại nền móng nghiệp vụ."
+      },
+      "opensilk-crm-kit": {
+        "en": "Reuse CRM Foundations.",
+        "vi": "Dùng lại nền móng CRM."
+      },
+      "opensilk-accounting-kit": {
+        "en": "Build on Correct Books.",
+        "vi": "Xây trên sổ sách đúng."
+      },
+      "open-ketoan-bridge": {
+        "en": "Connect Your Sales to Your Books.",
+        "vi": "Nối bán hàng với sổ sách."
+      },
+      "bizcity-open-setup": {
+        "en": "Run It on Your Terms.",
+        "vi": "Chạy theo cách của bạn."
+      },
+      "bizcity-platform": {
+        "en": "One Standard. Reuse Everywhere.",
+        "vi": "Một chuẩn. Dùng lại mọi nơi."
+      },
+      "tracking-open-library": {
+        "en": "Stop Rediscovering.",
+        "vi": "Thôi tìm lại từ đầu."
+      },
+      "open-agent": {
+        "en": "Make Reuse Count.",
+        "vi": "Dùng lại cho đáng."
+      },
+      "opensilk-benchmarks": {
+        "en": "Prove It.",
+        "vi": "Chứng minh đi."
+      },
+      "opensilk-growth": {
+        "en": "Spread the Movement.",
+        "vi": "Lan toả phong trào."
+      }
+    },
+    "aliases": [
+      "10 minutes. Kill one SaaS. If you want.",
+      "Kill one SaaS",
+      "Clone Everything",
+      "Vibe Anything",
+      "Start with 90% done",
+      "Excel to Anything",
+      "Screenshot to Anything",
+      "HTML to Anything"
+    ],
+    "retired": [
+      "campaigns.vibe-anything as an independent campaign (page kept as an alias)",
+      "footer \"Clone Everything\" as the shared README footer"
+    ],
+    "tools": [
+      [
+        "Clone Everything",
+        "clone-everything"
+      ],
+      [
+        "Excel to Anything",
+        "excel-to-anything"
+      ],
+      [
+        "Screenshot to Anything",
+        "screenshot-to-anything"
+      ],
+      [
+        "HTML to Anything",
+        "html-to-anything"
+      ],
+      [
+        "AgentLess",
+        "agentless-skill"
+      ]
+    ]
   }
 }

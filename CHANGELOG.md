@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-15 — KILL SAAS NOW: the single campaign
+
+<!-- [2026-12-15 07:35 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15 (image) -->
+- `brand/messaging.json › campaign`: one canonical campaign record. Hero "KILL SAAS NOW. / 10 minutes. 90% already done. / If you want.", tagline "Built for ownership. Powered by reuse. Verified by evidence.", the four ownership promises with links (Open Cake; Open-Kiot & Open POS; Open-Kế toán; OpenSilk), one hook per repo, colours, aliases, Vietnamese mirror.
+- New generated block `campaign`, first in every profile (kit, hub, core, skill, business), placed under the H1 / language switch, above `value`. Banners `brand/kill-saas-now.svg` and `.vi.svg`.
+- The shared `footer` is now the KILL SAAS NOW call to action. It replaces the Clone Everything footer; Clone Everything and the Anything tools stay linked as tools of the campaign. `campaigns.vibe-anything` is retired as a campaign (kept as an alias).
+- `claimsPolicy.approvedSlogans`: the exact hero slogans carry no target footnote (owner); every other 90% figure still needs it, and the forbidden list is unchanged.
+- The call to action points to open-silk until `awesome-kill-saas` is published (`campaign.published`).
+- `docs/POSITIONING.md` / `.vi.md`: campaign section above the product positioning. `llms.txt`: campaign line and a KILL SAAS NOW section replacing the Clone Everything section.
+- Tests: `test/campaign.test.mjs` (6); four existing tests updated. `npm test` 96/96.
+
 ## 2026-12-15 — open-silk description carries the category line
 
 <!-- [2026-12-15 06:43 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner 2026-12-15: the category line is the key point -->

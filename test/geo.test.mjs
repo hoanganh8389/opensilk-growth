@@ -78,7 +78,7 @@ test('audit: a fork is audited by its own docs/geo.json, not as the upstream', a
   const ok = await auditRepo({ name: 'my-shop', source: localSource(repo({ ...base, 'docs/geo.json': manifest() })) });
   assert.equal(ok.role, 'business');
   assert.ok(ok.findings.some((f) => f.id === 'block-footer'), 'business repos carry the generated footer');
-  assert.deepEqual(ok.findings.filter((f) => f.level === 'error' && f.id !== 'block-footer'), []);
+  assert.deepEqual(ok.findings.filter((f) => f.level === 'error' && !['block-footer', 'block-campaign'].includes(f.id)), []);
   const fork = await auditRepo({ name: 'open-ketoan', owner: 'someone-else', source: localSource(repo({ ...base, 'docs/geo.json': manifest({ entity_id: 'open-ketoan', derived_from: null }) })) });
   assert.ok(fork.findings.some((f) => f.id === 'geo-identity' && f.level === 'error'));
 });
