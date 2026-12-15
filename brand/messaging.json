@@ -782,7 +782,12 @@
         "partial": "partial",
         "planned": "planned"
       },
-      "neuraleseLink": "Read the draft standard"
+      "neuraleseLink": "Read the draft standard",
+      "neuraleseRelTitle": "How the names fit together",
+      "neuraleseRelHead": [
+        "Name",
+        "Role"
+      ]
     },
     "vi": {
       "lessTitle": "Ba Less",
@@ -818,7 +823,12 @@
         "partial": "một phần",
         "planned": "kế hoạch"
       },
-      "neuraleseLink": "Đọc chuẩn bản nháp"
+      "neuraleseLink": "Đọc chuẩn bản nháp",
+      "neuraleseRelTitle": "Các tên ăn khớp thế nào",
+      "neuraleseRelHead": [
+        "Tên",
+        "Vai trò"
+      ]
     }
   },
   "contact": {

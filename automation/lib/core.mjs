@@ -269,6 +269,11 @@ export function renderNeuralese(vi, messaging = loadMessaging(), t = messaging.p
     row(t.neuraleseHead), `|${' --- |'.repeat(t.neuraleseHead.length)}`,
     ...n.assetTypes.map((x) => row([x.name, t.neuraleseStatus[x.status] ?? x.status, x[l]])),
     '',
+    `**${t.neuraleseRelTitle}**`,
+    '',
+    row(t.neuraleseRelHead), `|${' --- |'.repeat(t.neuraleseRelHead.length)}`,
+    ...n.relationships[l].map(([name, role]) => row([`**${name}**`, role])),
+    '',
     `<sub>${n[l].notThis} ${n[l].claims} [${t.neuraleseLink}](${n.links.standard}).</sub>`,
     '',
   ];
