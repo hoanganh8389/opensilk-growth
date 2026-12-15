@@ -75,6 +75,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything/blob/main/skills/screenshot-to-anything/SKILL.md): skill for business-apps
 - [opensilk-geo](https://github.com/hoanganh8389/opensilk-growth/blob/main/skills/opensilk-geo/SKILL.md): skill for publishing, geo
 - [agentless](https://github.com/hoanganh8389/agentless-skill/blob/main/skills/agentless/SKILL.md): skill for solution-choice
+- [kill-one-saas](https://github.com/hoanganh8389/awesome-kill-saas/blob/main/skills/kill-one-saas/SKILL.md): skill for solution-choice
 - [business-specification](https://github.com/hoanganh8389/open-silk/blob/main/skills/business-specification/KHUON.md): skill for business-apps
 
 ## Proof and distribution
@@ -83,6 +84,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
 - [open-agent](https://github.com/hoanganh8389/open-agent): Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.
 - [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan): Awesome Kế Toán: open AI skills for Vietnamese accountants and retail business owners — e-invoice reading, bank reconciliation, Tết gift-box costing; tested, with an Evidence Ledger. MIT.
+- [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas): Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done (targets). Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.
 
 ## Optional
 - [open-silk](https://github.com/hoanganh8389/open-silk): Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.
