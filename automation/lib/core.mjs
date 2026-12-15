@@ -402,7 +402,8 @@ export function renderFooter(lang, { owner = loadRegistry().owner, messaging = l
   const one = (l) => {
     const k = messaging.campaign; const t = k[l];
     return [
-      `## [${t.hero[0].replace(/\.$/, '')}](${GH(owner, campaignDest(messaging))})`,
+      // [2026-12-15 07:57 PM Johnny Chu - Chu Hoàng Anh] KSN — the first hero line may end with "," (Vietnamese sentence).
+      `## [${t.hero[0].replace(/[.,]$/, '')}](${GH(owner, campaignDest(messaging))})`,
       '',
       `**${t.hero.slice(1).join(' ')}**`,
       '',

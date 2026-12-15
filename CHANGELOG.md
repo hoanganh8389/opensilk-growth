@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 — KILL SAAS NOW: Vietnamese sentence
+
+<!-- [2026-12-15 07:58 PM Johnny Chu - Chu Hoàng Anh] KSN — owner -->
+- Vietnamese message is the owner sentence "Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn" (hero lines "Bỏ SaaS chỉ trong 10 phút," / "90% đã xong," / "nếu bạn muốn."); "BỎ SAAS NGAY" dropped. Banner .vi.svg, approved slogans, POSITIONING.vi, rollout doc and tests updated.
+
 ## 2026-12-15 — KILL SAAS NOW hero: "10 minutes. 90% done."
 
 <!-- [2026-12-15 07:47 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image -->
