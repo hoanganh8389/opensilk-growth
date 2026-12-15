@@ -10,7 +10,8 @@ const k = m.campaign;
 test('the hero is exactly the owner image, in order, in both languages', () => {
   assert.deepEqual(k.en.hero, ['KILL SAAS NOW.', '10 minutes. 90% done.', 'If you want.']);
   assert.equal(k.en.tagline, undefined, 'no tagline line (owner second image)');
-  assert.deepEqual(k.vi.hero, ['BỎ SAAS NGAY.', '10 phút. 90% đã xong.', 'Nếu bạn muốn.']);
+  assert.deepEqual(k.vi.hero, ['Bỏ SaaS chỉ trong 10 phút,', '90% đã xong,', 'nếu bạn muốn.']);
+  assert.equal(k.vi.hero.join(' '), 'Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.');
   for (const lang of ['en', 'vi']) {
     const b = renderBlock('campaign', lang, 'open-ketoan');
     const t = b.split('\n').find((l) => l.startsWith('**' + k[lang].hero[0]));
@@ -43,7 +44,7 @@ test('every profile carries the campaign block, first, once', () => {
 
 test('the footer is the campaign, not Clone Everything; old names stay as tools', () => {
   const f = renderFooter('both');
-  assert.ok(f.includes('## [KILL SAAS NOW]') && f.includes('## [BỎ SAAS NGAY]'));
+  assert.ok(f.includes('## [KILL SAAS NOW]') && f.includes('## [Bỏ SaaS chỉ trong 10 phút]'));
   assert.ok(!f.includes('## [Clone Everything]'));
   for (const n of ['Clone Everything', 'Excel to Anything', 'Screenshot to Anything', 'HTML to Anything']) assert.ok(f.includes(`[${n}](`), n);
 });

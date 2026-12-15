@@ -114,7 +114,7 @@ test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is n
   assert.ok(en.includes('[Clone Everything](https://github.com/hoanganh8389/clone-everything)'), 'it stays linked as a tool (search alias)');
   assert.ok(en.includes('Start with 90% done.'), 'old keyword kept');
   const both = renderFooter('both');
-  assert.ok(both.includes('**10 phút. 90% đã xong. Nếu bạn muốn.**') && both.includes('If you want.'));
+  assert.ok(both.includes('**90% đã xong, nếu bạn muốn.**') && both.includes('If you want.'));
   const text = applyBlock('# x\n\n## License\n\nMIT\n', 'footer', en);
   assert.ok(text.trimEnd().endsWith('<!-- opensilk:footer:end -->'), 'footer is the last block');
   assert.equal(readBlock(text, 'footer'), en);
