@@ -839,6 +839,41 @@
         "README.md": "vi",
         "README.en.md": "en"
       }
+    },
+    {
+      "name": "awesome-kill-saas",
+      "role": "hub",
+      "pin": 0,
+      "description": "Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done (targets). Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "saas-alternatives",
+        "self-hosted",
+        "open-source-alternatives",
+        "agent-skills",
+        "opensilk",
+        "crm",
+        "pos",
+        "accounting"
+      ],
+      "keywords": [
+        "kill-saas",
+        "skills"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Executable list: open-source alternatives and recipes to own one SaaS workflow",
+        "vi": "Danh sách chạy được: phần mềm mã nguồn mở thay thế và công thức để tự làm chủ một quy trình SaaS"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "replacements already found and checked are reused, not searched for again",
+        "vi": "phương án thay thế đã tìm và đã kiểm được dùng lại, không tìm lại từ đầu"
+      }
     }
   ]
 }

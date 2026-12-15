@@ -601,6 +601,24 @@
         "tracking-open-library",
         "opensilk-growth"
       ]
+    },
+    {
+      "id": "kill-saas",
+      "group": {
+        "en": "Owning the software you rent",
+        "vi": "Tự làm chủ phần mềm đang thuê"
+      },
+      "primary": "open source SaaS alternatives",
+      "supporting": [
+        "10 minutes. Kill one SaaS. If you want.",
+        "kill the subscription, not the software",
+        "self-hosted SaaS alternatives",
+        "replace rented business software",
+        "executable awesome list"
+      ],
+      "targets": [
+        "awesome-kill-saas"
+      ]
     }
   ]
 }
