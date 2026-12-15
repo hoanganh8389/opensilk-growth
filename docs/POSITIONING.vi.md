@@ -19,10 +19,9 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 ## Chiến dịch: BỎ SAAS NGAY (KILL SAAS NOW) <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt 2026-12-15 (hình): chiến dịch thu hút người dùng duy nhất -->
 
 > **BỎ SAAS NGAY.**
-> **10 phút. 90% đã làm sẵn.**
+> **10 phút. 90% đã xong.**
 > **Nếu bạn muốn.**
->
-> Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng.
+<!-- [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt hình thứ hai: "90% đã xong", bỏ tagline -->
 
 **Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**
 

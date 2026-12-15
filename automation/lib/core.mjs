@@ -373,9 +373,10 @@ export function renderCampaign(vi, messaging = loadMessaging(), repoName = '', o
   const hook = k.hooks[repoName];
   const dest = GH(owner, campaignDest(messaging));
   return [
-    `<p align="center"><a href="${dest}"><img src="${banner}" alt="${[...t.hero, t.tagline].join(' ')}" width="720"></a></p>`,
+    `<p align="center"><a href="${dest}"><img src="${banner}" alt="${t.hero.join(' ')}" width="720"></a></p>`,
     '',
-    `**${t.hero.join(' ')}** ${t.tagline}`,
+    // [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — hero only, no tagline (owner second image).
+    `**${t.hero.join(' ')}**`,
     '',
     `**${t.promise}**`,
     '',
@@ -415,8 +416,7 @@ export function renderFooter(lang, { owner = loadRegistry().owner, messaging = l
       '',
       `**[${f[l].powered.replace(/\.$/, '')}](${GH(owner, f.poweredBy)}).**`,
       '',
-      ...support(l),
-      `<sub>${t.tagline}</sub>`,
+      ...support(l).filter((x, i, a) => !(i === a.length - 1 && x === '')),
     ].join('\n');
   };
   const parts = lang === 'both' ? [one('en'), one('vi')] : [one(lang === 'vi' ? 'vi' : 'en')];

@@ -106,7 +106,7 @@ test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is n
   const { renderFooter, applyBlock, readBlock } = await import('../automation/lib/core.mjs');
   const en = renderFooter('en');
   assert.ok(en.includes('## [KILL SAAS NOW](https://github.com/hoanganh8389/open-silk)'), 'unpublished campaign repo falls back to open-silk');
-  assert.ok(en.includes('**10 minutes. 90% already done. If you want.**'));
+  assert.ok(en.includes('**10 minutes. 90% done. If you want.**'));
   assert.ok(en.includes('Kill one SaaS. Own your business.'));
   for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-silk']) assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);
   assert.ok(en.includes('Powered by OpenSilk'));
@@ -114,7 +114,7 @@ test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is n
   assert.ok(en.includes('[Clone Everything](https://github.com/hoanganh8389/clone-everything)'), 'it stays linked as a tool (search alias)');
   assert.ok(en.includes('Start with 90% done.'), 'old keyword kept');
   const both = renderFooter('both');
-  assert.ok(both.includes('**10 phút. 90% đã làm sẵn. Nếu bạn muốn.**') && both.includes('If you want.'));
+  assert.ok(both.includes('**10 phút. 90% đã xong. Nếu bạn muốn.**') && both.includes('If you want.'));
   const text = applyBlock('# x\n\n## License\n\nMIT\n', 'footer', en);
   assert.ok(text.trimEnd().endsWith('<!-- opensilk:footer:end -->'), 'footer is the last block');
   assert.equal(readBlock(text, 'footer'), en);

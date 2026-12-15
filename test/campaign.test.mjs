@@ -8,9 +8,9 @@ const m = loadMessaging();
 const k = m.campaign;
 
 test('the hero is exactly the owner image, in order, in both languages', () => {
-  assert.deepEqual(k.en.hero, ['KILL SAAS NOW.', '10 minutes. 90% already done.', 'If you want.']);
-  assert.equal(k.en.tagline, 'Built for ownership. Powered by reuse. Verified by evidence.');
-  assert.deepEqual(k.vi.hero, ['BỎ SAAS NGAY.', '10 phút. 90% đã làm sẵn.', 'Nếu bạn muốn.']);
+  assert.deepEqual(k.en.hero, ['KILL SAAS NOW.', '10 minutes. 90% done.', 'If you want.']);
+  assert.equal(k.en.tagline, undefined, 'no tagline line (owner second image)');
+  assert.deepEqual(k.vi.hero, ['BỎ SAAS NGAY.', '10 phút. 90% đã xong.', 'Nếu bạn muốn.']);
   for (const lang of ['en', 'vi']) {
     const b = renderBlock('campaign', lang, 'open-ketoan');
     const t = b.split('\n').find((l) => l.startsWith('**' + k[lang].hero[0]));
@@ -49,7 +49,7 @@ test('the footer is the campaign, not Clone Everything; old names stay as tools'
 });
 
 test('only the approved slogans skip the 90% footnote; forbidden claims still fail', () => {
-  assert.deepEqual(checkClaims('a.md', 'KILL SAAS NOW. 10 minutes. 90% already done. If you want.', m).filter((f) => f.level === 'error'), []);
+  assert.deepEqual(checkClaims('a.md', 'KILL SAAS NOW. 10 minutes. 90% done. If you want.', m).filter((f) => f.level === 'error'), []);
   assert.ok(checkClaims('a.md', 'OpenSilk handles 90% of every business.', m).some((f) => f.id === 'claims-qualifier'));
   assert.ok(checkClaims('a.md', 'OpenSilk saves 90% of tokens.', m).some((f) => f.id === 'claims-forbidden'));
   for (const lang of ['en', 'vi']) {
