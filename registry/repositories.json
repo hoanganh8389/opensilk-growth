@@ -844,23 +844,26 @@
       "name": "awesome-kill-saas",
       "role": "hub",
       "pin": 0,
-      "description": null,
-      "proposedDescription": "Awesome Kill SaaS: 10 minutes. Kill one SaaS. If you want. An executable list of open-source alternatives, AI skills and reproducible recipes, with scoped acceptance checks and an honest ledger of runs.",
+      "description": "Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done (targets). Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.",
       "topics": [
         "awesome",
         "awesome-list",
         "saas-alternatives",
         "self-hosted",
         "open-source-alternatives",
-        "agent-skills"
+        "agent-skills",
+        "opensilk",
+        "crm",
+        "pos",
+        "accounting"
       ],
       "keywords": [
         "kill-saas",
         "skills"
       ],
       "manage": {
-        "description": false,
-        "topics": false
+        "description": true,
+        "topics": true
       },
       "short": {
         "en": "Executable list: open-source alternatives and recipes to own one SaaS workflow",
