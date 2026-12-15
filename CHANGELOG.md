@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — AgentLess v0.1.1 (2026-12-15) <!-- [2026-12-15 04:22 PM Johnny Chu - Chu Hoàng Anh] MAT-14 ON-06 -->
+## Unreleased — AgentLess v0.1.1 (2026-12-15) <!-- [2026-12-15 04:17 PM Johnny Chu - Chu Hoàng Anh] MAT-14 ON-06 -->
 
 - `agentLess.quickstart` points to AgentLess `v0.1.1` (adds reading business rules written as Silk Threads); `llms.txt` regenerated. README pitch blocks in open-silk and the open-hub copy still show `v0.1.0` until they are regenerated.
 
