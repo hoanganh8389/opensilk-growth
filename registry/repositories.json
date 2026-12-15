@@ -28,6 +28,7 @@
         ".github/workflows/opensilk-seo.yml"
       ],
       "blocks": [
+        "campaign",
         "value",
         "scoreboard",
         "ecosystem",
@@ -49,6 +50,7 @@
         ".github/workflows/opensilk-seo.yml"
       ],
       "blocks": [
+        "campaign",
         "value",
         "scoreboard",
         "ecosystem",
@@ -69,6 +71,7 @@
         "docs/"
       ],
       "blocks": [
+        "campaign",
         "scoreboard",
         "footer",
         "contact"
@@ -89,6 +92,7 @@
         ".github/workflows/opensilk-seo.yml"
       ],
       "blocks": [
+        "campaign",
         "contact"
       ]
     },
@@ -106,6 +110,7 @@
         ".github/workflows/opensilk-seo.yml"
       ],
       "blocks": [
+        "campaign",
         "footer"
       ]
     }

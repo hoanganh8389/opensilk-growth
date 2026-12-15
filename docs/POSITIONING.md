@@ -16,6 +16,28 @@ A product repo does not invent its own vision or numbers: it links here for the 
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: OpenSilk is the foundation, open-ketoan is where Dual Trust becomes real.
 
+## The campaign: KILL SAAS NOW <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15 (image): the single acquisition campaign -->
+
+> **KILL SAAS NOW.**
+> **10 minutes. 90% already done.**
+> **If you want.**
+>
+> Built for ownership. Powered by reuse. Verified by evidence.
+
+**Kill one SaaS. Own your business.**
+
+- **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
+- **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
+- **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
+- **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+
+This is the **one** acquisition message of the Bizcity Open ecosystem. It sits above the product positioning below; it does not replace it. The category line, Agent Less, Open Neuralese and Dual Trust stay the product identity.
+
+- **Source of truth:** `brand/messaging.json › campaign` (hero, tagline, the four promises, one hook per repo, colours red #b50916 / white / black). Every README gets it from the generated `campaign` block and the `footer` block; do not copy it by hand.
+- **Clone Everything, Excel / Screenshot / HTML to Anything** are tools of this campaign, not campaigns of their own. Their names, commands and URLs stay; `Vibe Anything` is retired as a campaign and kept as an alias.
+- **Kill** means ending a subscription by choice, after migration, backup and acceptance. Never urge cancellation first; keep a SaaS that is the right choice. Never say "SaaS is dead".
+- **Numbers:** the hero lines are owner-approved slogans (`claimsPolicy.approvedSlogans`) and carry no footnote. Any other 90% or speed figure still follows the claims policy below, and the forbidden list still applies.
+
 ## Category and market position: the Neuralese framework for accounting-connected business software <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
 > **The open-source Neuralese framework for AI-built, accounting-connected business software.**

@@ -16,6 +16,28 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
+## Chiến dịch: BỎ SAAS NGAY (KILL SAAS NOW) <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt 2026-12-15 (hình): chiến dịch thu hút người dùng duy nhất -->
+
+> **BỎ SAAS NGAY.**
+> **10 phút. 90% đã làm sẵn.**
+> **Nếu bạn muốn.**
+>
+> Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng.
+
+**Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**
+
+- **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
+- **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
+- **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
+- **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+
+Đây là thông điệp thu hút **duy nhất** của hệ sinh thái Bizcity Open. Nó đứng trên phần định vị sản phẩm bên dưới, không thay phần đó: câu phân loại, Agent Less, Open Neuralese và Dual Trust vẫn là bản sắc sản phẩm.
+
+- **Nguồn chuẩn:** `brand/messaging.json › campaign` (hero, tagline, bốn lời hứa, một hook mỗi repo, màu đỏ #b50916 / trắng / đen). README nào cũng lấy từ khối sinh `campaign` và `footer`; không chép tay.
+- **Clone Everything, Excel / Screenshot / HTML to Anything** là công cụ của chiến dịch này, không còn là chiến dịch riêng. Tên, lệnh, URL giữ nguyên; `Vibe Anything` thôi là chiến dịch, giữ làm tên gọi khác.
+- **Bỏ** nghĩa là tự chọn dừng thuê bao, sau khi chuyển dữ liệu, sao lưu và nghiệm thu. Không giục huỷ trước; SaaS nào hợp thì cứ giữ. Không nói "SaaS đã chết".
+- **Con số:** các dòng hero là slogan chủ đã duyệt (`claimsPolicy.approvedSlogans`), không kèm chú thích. Mọi con số 90% hay tốc độ khác vẫn theo chính sách tuyên bố bên dưới, danh sách cấm vẫn áp dụng.
+
 ## Phân loại và định vị thị trường: framework Neuralese cho phần mềm liên thông kế toán <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
 > **Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.**

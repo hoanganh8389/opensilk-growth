@@ -34,8 +34,11 @@ test('90% and "10 minutes" carry their status on the same line in every generate
   const status = /target|goal|mục tiêu/i;
   const bad = [];
   for (const repo of loadRegistry().repositories) {
-    for (const lang of LANGS) for (const kind of ['value', 'pitch', 'footer', 'ecosystem', 'faq', 'capabilities']) {
-      for (const line of renderBlock(kind, lang, repo.name).split('\n')) {
+    // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-15: the exact campaign slogans (claimsPolicy.approvedSlogans) carry no footnote; every other 90% / 10 minutes still does.
+    const approved = m.claimsPolicy.approvedSlogans.lines;
+    for (const lang of LANGS) for (const kind of ['campaign', 'value', 'pitch', 'footer', 'ecosystem', 'faq', 'capabilities']) {
+      for (const raw of renderBlock(kind, lang, repo.name).split('\n')) {
+        const line = approved.reduce((acc, s) => acc.split(s).join(' '), raw.replace(/ alt="[^"]*"/, ''));
         if (/\b90\s?%|\b10[- ](minutes?|phút)/i.test(line) && !status.test(line)) bad.push(`${repo.name} ${kind} ${lang}: ${line}`);
       }
     }

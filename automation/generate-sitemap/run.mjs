@@ -17,6 +17,9 @@ const llms = [
   // [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — the category line leads llms.txt (owner 2026-12-15).
   `> **${msg.brand} — ${msg.category}.** ${msg.openNeuralese.en.short} ${msg.oneLiner} ${msg.solution}`,
   '',
+  // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the single campaign, right under the product line (owner 2026-12-15).
+  `**${msg.campaign.en.hero.join(' ')}** ${msg.campaign.en.tagline} ${msg.campaign.en.promise} ${msg.campaign.promises.map((p) => `${p.en}: ${p.repos.map(([n, r]) => `[${n}](https://github.com/${reg.owner}/${r})`).join(' & ')}`).join('; ')}.`,
+  '',
   msg.problem + ' ' + msg.question,
   '',
   // [2026-12-14 12:12 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — the strong point first, then the one-paste start.
@@ -48,8 +51,10 @@ const llms = [
   ...ents.entities.filter((e) => e.url).map((e) => `- [${e.name}](${e.url}) (id \`${e.id}\`${e.aliases?.length ? `; also ${e.aliases.join(', ')}` : ''}): ${e.description.en}`),
   `- Publishing standard for every repo and fork: [OpenSilk GEO](${url('opensilk-growth', 'docs/GEO.md')}).`,
   '',
-  '## Clone Everything',
-  `- [clone-everything](${url('clone-everything')}): ${msg.footer.en.lines[0].replace(/\*\*/g, '')} One Business Document. One App. 10 Minutes. Powered by OpenSilk.`,
+  // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — one campaign section; Clone Everything and the Anything tools are tools of it (names kept as search aliases).
+  '## KILL SAAS NOW',
+  `- ${msg.campaign.en.challenge} ${msg.campaign.en.keep}`,
+  ...msg.campaign.tools.map(([n, r]) => `- [${n}](${url(r)}): ${(msg.campaign.hooks[r] ?? { en: '' }).en} A tool of KILL SAAS NOW.`),
   '',
   '## Start here',
   ...byRole('kit').map((r) => `- [${r.name}](${url(r.name)}): ${r.description}`),

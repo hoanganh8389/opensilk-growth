@@ -86,7 +86,7 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
   assert.ok(before.findings.some((f) => f.id === 'block-value'));
   for (const p of ['README.md', 'README.vi.md']) {
     let t = readFileSync(join(dir, p), 'utf8');
-    for (const k of ['value', 'scoreboard', 'ecosystem', 'footer', 'contact']) t = applyBlock(t, k, renderBlock(k, p.includes('.vi.') ? 'vi' : 'en', 'opensilk-crm-kit')); // SCOREBOARD-0.1: scoreboard block in every profile
+    for (const k of ['campaign', 'value', 'scoreboard', 'ecosystem', 'footer', 'contact']) t = applyBlock(t, k, renderBlock(k, p.includes('.vi.') ? 'vi' : 'en', 'opensilk-crm-kit')); // SCOREBOARD-0.1: scoreboard block in every profile
     writeFileSync(join(dir, p), t);
   }
   const after = await auditRepo({ name: 'opensilk-crm-kit', source: localSource(dir) });
@@ -101,15 +101,20 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
 });
 
 
-test('footer: Clone Everything block, English + Vietnamese when there is no README.vi.md', async () => {
+// [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the footer is the KILL SAAS NOW call to action (owner 2026-12-15), not Clone Everything any more.
+test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is no README.vi.md', async () => {
   const { renderFooter, applyBlock, readBlock } = await import('../automation/lib/core.mjs');
   const en = renderFooter('en');
-  assert.ok(en.includes('## [Clone Everything](https://github.com/hoanganh8389/clone-everything)'));
-  assert.ok(en.includes('One Business Document. One App. 10 Minutes (target).'));
+  assert.ok(en.includes('## [KILL SAAS NOW](https://github.com/hoanganh8389/open-silk)'), 'unpublished campaign repo falls back to open-silk');
+  assert.ok(en.includes('**10 minutes. 90% already done. If you want.**'));
+  assert.ok(en.includes('Kill one SaaS. Own your business.'));
+  for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-silk']) assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);
   assert.ok(en.includes('Powered by OpenSilk'));
-  assert.ok(/target/.test(en), 'the 90% keeps its target qualifier');
+  assert.ok(!en.includes('## [Clone Everything]'), 'Clone Everything is no longer the footer campaign');
+  assert.ok(en.includes('[Clone Everything](https://github.com/hoanganh8389/clone-everything)'), 'it stays linked as a tool (search alias)');
+  assert.ok(en.includes('Start with 90% done.'), 'old keyword kept');
   const both = renderFooter('both');
-  assert.ok(both.includes('Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút (mục tiêu).') && both.includes('One App.'));
+  assert.ok(both.includes('**10 phút. 90% đã làm sẵn. Nếu bạn muốn.**') && both.includes('If you want.'));
   const text = applyBlock('# x\n\n## License\n\nMIT\n', 'footer', en);
   assert.ok(text.trimEnd().endsWith('<!-- opensilk:footer:end -->'), 'footer is the last block');
   assert.equal(readBlock(text, 'footer'), en);

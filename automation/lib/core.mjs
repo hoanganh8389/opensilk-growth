@@ -109,6 +109,8 @@ const GH = (owner, name) => `https://github.com/${owner}/${name}`;
 export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), messaging = loadMessaging() } = {}) {
   const owner = registry.owner;
   const vi = lang === 'vi';
+  // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the single campaign block (hero + four ownership promises + this repo's hook).
+  if (kind === 'campaign') return renderCampaign(vi, messaging, repoName, owner);
   if (kind === 'value') return renderValue(vi, messaging, findRepo(repoName, registry), owner);
   if (kind === 'ecosystem') {
     const order = { hub: 0, kit: 1, skill: 1, core: 2, business: 3 }; // business (pilot / app repos of the owner): last; [2026-12-12 10:15 PM Johnny Chu - Chu Hoàng Anh] AGENTLESS — skill: a standalone Agent Skill
@@ -355,6 +357,35 @@ export function renderContact(lang, messaging = loadMessaging()) {
 
 // Footer for every README of the owner's repositories. lang 'both' (a README.md with no README.vi.md
 // beside it) renders English then Vietnamese.
+// [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — KILL SAAS NOW (owner 2026-12-15). One source: brand/messaging.json › campaign. The banner is the owner's image
+// (red #b50916, white bold); the text below repeats it so people and agents can read and search it.
+export function campaignDest(messaging = loadMessaging()) {
+  const k = messaging.campaign;
+  return k.published ? k.repo : k.fallbackRepo;
+}
+export function renderCampaignPromises(vi, messaging = loadMessaging(), owner = loadRegistry().owner) {
+  const k = messaging.campaign; const l = vi ? 'vi' : 'en';
+  return k.promises.map((x) => `- **${x[l]}** — ${x.repos.map(([n, r]) => `[${n}](${GH(owner, r)})`).join(' & ')}.`);
+}
+export function renderCampaign(vi, messaging = loadMessaging(), repoName = '', owner = loadRegistry().owner) {
+  const k = messaging.campaign; const l = vi ? 'vi' : 'en'; const t = k[l];
+  const banner = `https://raw.githubusercontent.com/${owner}/opensilk-growth/main/${k.banner[l]}`;
+  const hook = k.hooks[repoName];
+  const dest = GH(owner, campaignDest(messaging));
+  return [
+    `<p align="center"><a href="${dest}"><img src="${banner}" alt="${[...t.hero, t.tagline].join(' ')}" width="720"></a></p>`,
+    '',
+    `**${t.hero.join(' ')}** ${t.tagline}`,
+    '',
+    `**${t.promise}**`,
+    '',
+    ...renderCampaignPromises(vi, messaging, owner),
+    ...(hook && repoName !== k.repo ? ['', `**${t.thisRepo}: ${hook[l]}**`] : []),
+    '',
+    `<sub>${t.keep}</sub>`,
+  ].join('\n');
+}
+
 export function renderFooter(lang, { owner = loadRegistry().owner, messaging = loadMessaging(), repo = '' } = {}) {
   const f = messaging.footer;
   // [2026-12-07 08:18 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — step 3 "readme" surface: one quiet support line per README, pointing to THIS repo
@@ -366,17 +397,26 @@ export function renderFooter(lang, { owner = loadRegistry().owner, messaging = l
     const star = GH(owner, messaging.support.starRepo);
     return [`⭐ [${s.starOpenSilk}](${star}) · [${s.issue}](${GH(owner, repo)}/issues) — ${s.short.split(' — ')[0]}.`, ''];
   };
+  // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — footer = the KILL SAAS NOW call to action (owner 2026-12-15), built from messaging.campaign; replaces the Clone Everything footer.
   const one = (l) => {
-    const t = f[l];
+    const k = messaging.campaign; const t = k[l];
     return [
-      `## [${t.heading}](${GH(owner, f.repo)})`,
+      `## [${t.hero[0].replace(/\.$/, '')}](${GH(owner, campaignDest(messaging))})`,
       '',
-      ...t.lines,
+      `**${t.hero.slice(1).join(' ')}**`,
       '',
-      `**[${t.powered.replace(/\.$/, '')}](${GH(owner, f.poweredBy)}).**`,
+      `${t.promise}`,
+      '',
+      ...renderCampaignPromises(l === 'vi', messaging, owner),
+      '',
+      t.support[1],
+      '',
+      `${t.toolsLabel}: ${k.tools.map(([n, r]) => `[${n}](${GH(owner, r)})`).join(' · ')}.`,
+      '',
+      `**[${f[l].powered.replace(/\.$/, '')}](${GH(owner, f.poweredBy)}).**`,
       '',
       ...support(l),
-      `<sub>${t.qualifier}</sub>`,
+      `<sub>${t.tagline}</sub>`,
     ].join('\n');
   };
   const parts = lang === 'both' ? [one('en'), one('vi')] : [one(lang === 'vi' ? 'vi' : 'en')];
@@ -399,6 +439,15 @@ export function applyBlock(text, kind, body) {
   const e = text.indexOf(marker(kind, 'end'));
   if (s >= 0 && e > s) return text.slice(0, s) + wrapped + text.slice(e + marker(kind, 'end').length);
   const lines = text.split('\n');
+  // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — campaign: the very top, after the language switch (or the H1), above the value block.
+  if (kind === 'campaign') {
+    const v = lines.findIndex((l) => l.includes(marker('value', 'start')));
+    if (v >= 0) { lines.splice(v, 0, wrapped, ''); return lines.join('\n'); }
+    let at = lines.findIndex((l) => /README(\.vi|\.en)?\.md\)/.test(l) && /English|Tiếng Việt/.test(l));
+    if (at < 0) at = lines.findIndex((l) => /^# /.test(l));
+    lines.splice(at + 1, 0, '', wrapped);
+    return lines.join('\n');
+  }
   if (kind === 'value') {
     // after the language switch line if present, else after the H1
     let at = lines.findIndex((l) => /README(\.vi)?\.md\)/.test(l) && /English|Tiếng Việt/.test(l));

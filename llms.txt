@@ -2,6 +2,8 @@
 
 > **OpenSilk — The open-source Neuralese framework for AI-built, accounting-connected business software.** Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today. Why pay AI to solve the same problem twice? OpenSilk is an open-source framework for AI-built, accounting-connected business software, around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, found through Open Neuralese (a draft open standard), and verify the result. Own your code, your data and your knowledge.
 
+**KILL SAAS NOW. 10 minutes. 90% already done. If you want.** Built for ownership. Powered by reuse. Verified by evidence. Kill one SaaS. Own your business. Own your customers: [Open Cake](https://github.com/hoanganh8389/open-cake); Own your sales: [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos); Own your numbers: [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan); Own your technology: [OpenSilk](https://github.com/hoanganh8389/open-silk).
+
 AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules, and an app that runs is not yet books that are right. What if that work was already done and ready to reuse?
 
 ## Agent Less. Build More.
@@ -43,8 +45,13 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [Open Library](https://bizcity.vn/open-library/) (id `open-library`; also Bizcity Open Library, OpenSilk Open Library): Open Library is the AI Knowledge & Capability Library of OpenSilk: agents look up existing functions, contracts and Business Silks through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. Other asset types are planned.
 - Publishing standard for every repo and fork: [OpenSilk GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md).
 
-## Clone Everything
-- [clone-everything](https://github.com/hoanganh8389/clone-everything): Start with 90% done (design target). One Business Document. One App. 10 Minutes. Powered by OpenSilk.
+## KILL SAAS NOW
+- 10 minutes. Kill one SaaS. If you want. Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.
+- [Clone Everything](https://github.com/hoanganh8389/clone-everything): Stop Rebuilding. A tool of KILL SAAS NOW.
+- [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything): Your Excel. Your App. A tool of KILL SAAS NOW.
+- [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything): Screenshot It. Own It. A tool of KILL SAAS NOW.
+- [HTML to Anything](https://github.com/hoanganh8389/html-to-anything): Your HTML. Your App. A tool of KILL SAAS NOW.
+- [AgentLess](https://github.com/hoanganh8389/agentless-skill): Stop Wasting Tokens. A tool of KILL SAAS NOW.
 
 ## Start here
 - [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit): Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Start with 90% done (target); just add your business document.
