@@ -8,7 +8,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - **Less Rebuilding** (OpenSilk Framework): Sign-in, tenants, master data, documents, views, workflow, sync and migrations are already there.
 - **Less Rewriting** (Open Library): The agent looks up existing functions, classes and contracts before it writes new ones.
 - **Less Rediscovery** (Silk Thread): Business rules, exceptions and accepted decisions are read back instead of researched again.
-- Try it: read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0/skills/agentless/SKILL.md and follow it for this task: <describe what you want to build or change>
+- Try it: read https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.1/skills/agentless/SKILL.md and follow it for this task: <describe what you want to build or change>
 - Business Silks: A Silk Thread is one business capability written down once: the intent, the rules, the exceptions, and links to the code and tests that back them. Read them: https://github.com/hoanganh8389/open-ketoan/tree/main/docs/silk
 - Evidence: https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md
 

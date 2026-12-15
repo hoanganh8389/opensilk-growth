@@ -1288,8 +1288,8 @@
       "page": "https://bizcity.vn/open-silk/"
     },
     "quickstart": {
-      "skillVersion": "v0.1.0",
-      "skillUrl": "https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.0/skills/agentless/SKILL.md",
+      "skillVersion": "v0.1.1",
+      "skillUrl": "https://raw.githubusercontent.com/hoanganh8389/agentless-skill/v0.1.1/skills/agentless/SKILL.md",
       "en": {
         "follow": "and follow it for this task: <describe what you want to build or change>",
         "intro": "Paste this into your coding agent. No install, no sign-up.",
