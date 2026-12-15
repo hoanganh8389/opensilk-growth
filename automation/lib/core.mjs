@@ -250,7 +250,8 @@ export function renderValue(vi, messaging = loadMessaging(), repo = null, owner 
     '>',
     `> ${links.join(' · ')}`,
     '>',
-    `> ${mp.description} ${messaging.redThread[l].short}`,
+    // [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner 2026-12-15: the category line is the key point, so it leads the shared block in bold.
+    `> **OpenSilk — ${m.category}.** ${messaging.openNeuralese[l].short} ${messaging.redThread[l].short}`,
   ].join('\n');
 }
 

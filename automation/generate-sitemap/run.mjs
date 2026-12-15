@@ -14,7 +14,8 @@ const byRole = (role) => reg.repositories.filter((r) => r.role === role).sort((a
 const llms = [
   `# ${msg.brand}`,
   '',
-  `> ${msg.marketPosition.en.description} ${msg.oneLiner} ${msg.solution}`,
+  // [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — the category line leads llms.txt (owner 2026-12-15).
+  `> **${msg.brand} — ${msg.category}.** ${msg.openNeuralese.en.short} ${msg.oneLiner} ${msg.solution}`,
   '',
   msg.problem + ' ' + msg.question,
   '',
@@ -72,7 +73,7 @@ const eco = [
   '',
   `**${msg.agentLess.tagline}** ${msg.oneLiner}`,
   '',
-  `${msg.agentLess.less.map((x) => x.name).join(' · ')}. ${msg.marketPosition.en.description} ${msg.redThread.en.short}`,
+  `${msg.agentLess.less.map((x) => x.name).join(' · ')}. **${msg.category}.** ${msg.openNeuralese.en.short} ${msg.redThread.en.short}`,
   '',
   '| Repo | Role | What it is | Reduces |', '| --- | --- | --- | --- |',
   ...reg.repositories.map((r) => `| [${r.name}](${url(r.name)}) | ${r.role} | ${r.short.en} | ${msg.agentLess.less.find((x) => x.id === r.agentLess?.less)?.name ?? '—'} |`),

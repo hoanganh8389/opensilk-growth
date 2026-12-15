@@ -4,7 +4,7 @@
 
 **Agent Less. Build More.** Why pay AI to solve the same problem twice?
 
-Less Rebuilding · Less Rewriting · Less Rediscovery. An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. Correct books. Your own data.
+Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neuralese framework for AI-built, accounting-connected business software.** Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today. Correct books. Your own data.
 
 | Repo | Role | What it is | Reduces |
 | --- | --- | --- | --- |

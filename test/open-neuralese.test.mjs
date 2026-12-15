@@ -56,3 +56,17 @@ test('claims gate: latent communication, international standard and savings are 
   }
   for (const l of ['en', 'vi']) assert.deepEqual(checkClaims('a.md', `${n[l].definition} ${n[l].notThis} ${n[l].claims}`, m), [], l);
 });
+
+// [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner 2026-12-15: the category line is the key point.
+test('the category line leads the shared value block and llms.txt', async () => {
+  const { renderValue } = await import('../automation/lib/core.mjs');
+  const mm = JSON.parse(readFileSync(new URL('../brand/messaging.json', import.meta.url), 'utf8'));
+  for (const vi of [false, true]) {
+    const cat = vi ? mm.vi.category : mm.category;
+    const v = renderValue(vi, mm);
+    assert.ok(v.includes('**OpenSilk — ' + cat + '.**'), 'value block ' + (vi ? 'vi' : 'en'));
+    assert.match(v, vi ? /bản nháp/ : /draft/);
+  }
+  const llms = readFileSync(new URL('../llms.txt', import.meta.url), 'utf8');
+  assert.ok(llms.split('\n').slice(0, 4).join('\n').includes(mm.category), 'llms.txt opens with the category');
+});

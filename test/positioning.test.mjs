@@ -23,7 +23,9 @@ test('market position: the owner sentence, the factual description and the fit t
 test('value and hero blocks state the position and the red thread in both languages', () => {
   for (const lang of LANGS) for (const kind of ['value', 'pitch']) {
     const b = renderBlock(kind, lang, 'open-silk');
-    assert.ok(b.includes(m.marketPosition[lang].description), `${kind} ${lang}: description`);
+    // [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner 2026-12-15: the value block leads with the category line; the hero keeps the introduction.
+    const lead = kind === 'value' ? (lang === 'vi' ? m.vi.category : m.category) : m.marketPosition[lang].description;
+    assert.ok(b.includes(lead), `${kind} ${lang}: position`);
     assert.ok(b.includes(m.redThread[lang].short), `${kind} ${lang}: red thread`);
   }
 });

@@ -1587,14 +1587,16 @@
       "today": "Today it is a draft (open_neuralese@1, 0.1.0-draft): a deterministic, versioned projection of Business Silks, functions and contracts into structured records that carry identity, provenance, version, trust status and a token budget. The other asset types are planned.",
       "notThis": "Open Neuralese is not latent communication between models, not an embedding format and not an established international standard. The name describes a structured representation written for agents; it says nothing about how models communicate internally.",
       "whyItMatters": "An agent that can find what already exists, read how far it can be trusted and load only what it needs does not rebuild, rewrite or rediscover it.",
-      "claims": "No measured saving, accuracy gain or superiority is claimed until opensilk-benchmarks publishes a controlled agent run."
+      "claims": "No measured saving, accuracy gain or superiority is claimed until opensilk-benchmarks publishes a controlled agent run.",
+      "short": "Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today."
     },
     "vi": {
       "definition": "Open Neuralese là chuẩn ngữ nghĩa mở của chúng tôi, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ.",
       "today": "Hiện là bản nháp (open_neuralese@1, 0.1.0-draft): phép chiếu tất định, có phiên bản, từ Business Silk, function và hợp đồng sang bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token. Các loại tài sản còn lại đang ở kế hoạch.",
       "notThis": "Open Neuralese không phải giao tiếp tiềm ẩn giữa các mô hình, không phải định dạng embedding, cũng không phải một chuẩn quốc tế đã được công nhận. Cái tên chỉ một cách biểu diễn có cấu trúc viết cho agent; nó không nói gì về cách mô hình giao tiếp bên trong.",
       "whyItMatters": "Agent tìm được thứ đã có, đọc được nó tin được tới đâu và chỉ nạp phần cần thì không phải xây lại, viết lại hay nghiên cứu lại.",
-      "claims": "Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng."
+      "claims": "Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng.",
+      "short": "Open Neuralese, chuẩn ngữ nghĩa mở giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ, hiện là bản nháp."
     },
     "statusVocabulary": {
       "implemented": "code and tests on bizcity-platform main, under a draft standard",
