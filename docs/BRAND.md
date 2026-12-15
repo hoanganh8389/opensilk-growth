@@ -14,19 +14,21 @@ How OpenSilk looks and sounds. Words come from [`brand/messaging.json`](../brand
 | Ecosystem | Bizcity Open | the open-source family |
 | Foundation | OpenSilk (`open-silk`) | what you do not rebuild |
 | Accounting trust | Open-Kế Toán | the only place that posts to the books |
-| Capability index | Open Library | what you do not rewrite |
+| Semantic standard | Open Neuralese (draft) | how agents discover, understand, reuse, verify and evolve knowledge and capabilities | <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
+| AI Knowledge & Capability Library | Open Library | what you do not rewrite or rediscover, served to agents |
 | Knowledge asset | Business Silk | what you do not rediscover |
 | Way in | AgentLess Skill | the simplest safe route, with or without OpenSilk |
 
-Proper names and entity ids do not change for keywords. "Open Silk" is a search alias, not a second entity. OpenSilk is never presented as one monolithic ERP, nor as a framework that only writes accounting software.
+Open Neuralese is always written as two words with a capital N, names the open semantic standard (entity `open-neuralese`) and is introduced with "draft" until bizcity-platform releases v1. Never say it is native latent communication between models or an international standard. <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning --> Proper names and entity ids do not change for keywords. "Open Silk" is a search alias, not a second entity. OpenSilk is never presented as one monolithic ERP, nor as a framework that only writes accounting software.
 
 ## 2. The message, top to bottom
 
 | Layer | Line |
 | --- | --- |
 | Vision | Anyone can build and own trustworthy software with AI. |
-| Position we aim for | The default foundation for building accounting-connected business software with AI. |
-| Introduction (what exists) | An open-source foundation for building accounting-connected business software with AI. |
+| Category we aim for | The open-source Neuralese framework for AI-built, accounting-connected business software. |
+| Introduction (what exists) | An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. |
+| Semantic standard | Open Neuralese is our open semantic standard for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. (draft) |
 | Strong point, slogan | Agent Less. Build More. |
 | Hook | Why pay AI to solve the same problem twice? |
 | Three Less | Less Rebuilding. Less Rewriting. Less Rediscovery. |

@@ -16,13 +16,13 @@ A product repo does not invent its own vision or numbers: it links here for the 
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: OpenSilk is the foundation, open-ketoan is where Dual Trust becomes real.
 
-## Market position: accounting-connected business software <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
+## Category and market position: the Neuralese framework for accounting-connected business software <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-> **The default foundation for building accounting-connected business software with AI.**
+> **The open-source Neuralese framework for AI-built, accounting-connected business software.**
 
-That sentence is the positioning we aim for, not a statement that the market has chosen us. Public introductions say what exists today: **An open-source foundation for building accounting-connected business software with AI.** OpenSilk is not a framework for every kind of software.
+That sentence is the category we aim for, not a statement that the market has chosen us and not a claim that Open Neuralese is finished. Public introductions say what exists today: **An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.** OpenSilk is not a framework for every kind of software.
 
-**Message hierarchy**, always in this order: market position → Agent Less → three Less → Dual Trust → Business Silks → public evidence → Zero Friction.
+**Message hierarchy**, always in this order: category and market position → Agent Less → three Less → Open Neuralese → Dual Trust → Business Silks → public evidence → Zero Friction.
 
 **Accounting-connected** means software whose data or processes affect revenue, cost, assets, stock, debt, cash, tax, payroll or the documents behind the books, directly through a contract or indirectly through a controlled source and a recording step. It does not mean every app is accounting software, or that every app posts to a ledger.
 
@@ -57,7 +57,7 @@ Three advantages, always all three and always in this order:
 | | What is reused | Layer | Owner of the source |
 | --- | --- | --- | --- |
 | **Less Rebuilding** | Foundation | OpenSilk Framework | open-silk |
-| **Less Rewriting** | Code and capabilities | Open Library | the owning repo, indexed in bizcity-platform |
+| **Less Rewriting** | Code and capabilities | Open Library (AI Knowledge & Capability Library) | the owning repo, indexed in bizcity-platform |
 | **Less Rediscovery** | Business knowledge | Silk Thread | the business repo |
 
 - **The order of a public page:** strong point → three Less → Business Silks → quick start → proof → business applications → Dual Trust and faster verification → capabilities → architecture → contributing → vision.
@@ -68,6 +68,51 @@ Three advantages, always all three and always in this order:
 - AgentLess is the way in, never a gate: no framework, account, star or share is required for a first result.
 
 Machine copy: `brand/messaging.json › agentLess`.
+
+## Open Neuralese: the semantic layer behind the three Less <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software -->
+
+**Open Neuralese is our open semantic standard for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities.** An agent that can find what already exists, read how far it can be trusted and load only what it needs does not rebuild, rewrite or rediscover it.
+
+Today it is a draft (open_neuralese@1, 0.1.0-draft): a deterministic, versioned projection of Business Silks, functions and contracts into structured records that carry identity, provenance, version, trust status and a token budget. The other asset types are planned.
+
+**What it is not.** Open Neuralese is not latent communication between models, not an embedding format and not an established international standard. The name describes a structured representation written for agents; it says nothing about how models communicate internally.
+
+The five verbs, always in this order: **discover, understand, reuse, verify, evolve**. Open Neuralese is the major differentiator of OpenSilk, but it does not replace the strong point: Agent Less stays the headline, and Open Neuralese is how an agent gets to the assets behind the three Less.
+
+**Seven asset types** (status checked against bizcity-platform `a582b8a` on 2026-12-15):
+
+| Asset type | Status | What the agent gets | Source of truth |
+| --- | --- | --- | --- |
+| 1. Business Silk | implemented | business rules, exceptions and decisions (silk.mjs project) | `docs/silk/<id>.silk.md` |
+| 2. Function | implemented | public functions in Open Library (library-agent.mjs project) | `library/<lib>/<version>.json` |
+| 3. Contract | partial | contract symbols projected; JSON Schema contracts planned | `library symbols with role CTR; schema/**` |
+| 4. Framework | planned | framework packages and their rules | `packages and their canon` |
+| 5. Workflow | planned | business flows | `flow definitions, the Flow section of a Silk` |
+| 6. Evidence | planned | verification runs behind a claim | `bizcity_verification_run@1, library/_impact/evidence/` |
+| 7. Failure Knowledge | planned | known failures and their fixes | `Failure Ledger, bizcity_failure_map@1` |
+
+Not every asset becomes a `.silk.md` file: each type keeps its own source, and Open Neuralese projects it. The authoritative copy stays in the source repository; indexes are derived and rebuildable.
+
+**Capabilities by maturity** (published separately, never merged into one status):
+
+- **Implemented:** Business Silk projection in three levels with a token budget, which reports a budget that is too small instead of dropping rules; function and contract-symbol projection from Open Library; Open Library serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn); kit AGENTS.md files and AgentLess Skill v0.1.1 tell agents to look up and project before writing.
+- **Experimental:** optional neuralese: block (concepts, aliases) in a .silk.md; no Silk carries one yet.
+- **Planned:** framework, workflow, evidence, failure knowledge and JSON Schema contracts; a labelled question set for Silk discovery (Recall@5, Success@3).
+- **Blocked:** controlled agent benchmark of Silk retrieval vs Neuralese retrieval (budget not approved).
+
+**How the names fit together**
+
+| Name | Role |
+| --- | --- |
+| **OpenSilk** | the framework: the foundation agents do not rebuild, and the project that publishes Open Neuralese |
+| **Open Neuralese** | the semantic standard: how an agent finds an asset, reads what it is and how far to trust it, within a token budget |
+| **Business Silks** | business knowledge assets, the first asset type Open Neuralese describes |
+| **Open Library** | the AI Knowledge & Capability Library that indexes and serves the assets |
+| **AgentLess Skill** | an independent skill that picks the simplest safe route; in an OpenSilk project it sends the agent to the library first |
+
+**Claims.** No measured saving, accuracy gain or superiority is claimed until opensilk-benchmarks publishes a controlled agent run. The only numbers today are static: on 11 open-ketoan Silks the compact projection keeps 64 of 64 rules and is about 4% smaller than the existing `show essence` view, so the value is structure and trust status, not compression. Say "draft", "open semantic standard" and "for agents"; never say native latent communication, an international Neuralese standard, or that Neuralese saves tokens or cost.
+
+Machine copy: `brand/messaging.json › openNeuralese` and `› openLibrary`. Technical standard: [open_neuralese@1](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md). Plan and scoreboard: [PHASE-007 · 35](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/phases/PHASE-007-ECOSYSTEM-MATURITY/35-OPEN-NEURALESE-POSITIONING.md).
 
 ## Vision, mission, thesis, North Star (owner-confirmed 2026-12-05; vision updated 2026-12-06)
 
@@ -89,7 +134,7 @@ A second tier under the platform North Star above, which stays as it is. Machine
 
 ## Category and core point <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-- Category: **An open-source, AI-native foundation for accounting-connected business software.** (Replaces "The Trust-First AI-Native Business Application Framework" of 2026-12-07.)
+- Category: **The open-source Neuralese framework for AI-built, accounting-connected business software.** (Owner direction 2026-12-15; replaces "An open-source, AI-native foundation for accounting-connected business software" of 2026-12-14.) <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software -->
 - Why: **Correct books. Your own data.** ([RED-THREAD](RED-THREAD.md))
 - Supporting target: **Start with 90% done** is a design target for the reusable foundation, not the headline and not a saving.
 - **Core point:** AI does not need to rebuild the foundation. People do not need to become technical experts. Both focus on the business, using ready-made skills: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**.
@@ -99,7 +144,7 @@ A second tier under the platform North Star above, which stays as it is. Machine
 
 - One-liner: **Why pay AI to solve the same problem twice?**
 - Strong point: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
-- Market line: **An open-source foundation for building accounting-connected business software with AI.** · red thread: **Correct books. Your own data.**
+- Market line: **An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.** · red thread: **Correct books. Your own data.**
 - Campaign line for developers (supporting, a target): **Start with 90% done. Just add your business document.**
 - Product line: **One business document. One business application.**
 - Campaign: **Vibe Anything. Build with Trust.**

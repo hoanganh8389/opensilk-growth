@@ -3,7 +3,7 @@
   "brand": "OpenSilk",
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
-  "category": "An open-source, AI-native foundation for accounting-connected business software",
+  "category": "The open-source Neuralese framework for AI-built, accounting-connected business software",
   "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
   "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
@@ -13,7 +13,7 @@
   "tagline": "Agent Less. Build More.",
   "problem": "AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules, and an app that runs is not yet books that are right.",
   "question": "What if that work was already done and ready to reuse?",
-  "solution": "OpenSilk is an open-source foundation for building accounting-connected business software with AI, around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, and verify the result. Own your code, your data and your knowledge.",
+  "solution": "OpenSilk is an open-source framework for AI-built, accounting-connected business software, around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, found through Open Neuralese (a draft open standard), and verify the result. Own your code, your data and your knowledge.",
   "goals": [
     "Less Rebuilding. Less Rewriting. Less Rediscovery.",
     "Correct books. Your own data.",
@@ -49,7 +49,15 @@
       "nhanh hơn supabase",
       "rẻ hơn supabase",
       "guaranteed correct accounting",
-      "đảm bảo đúng kế toán"
+      "đảm bảo đúng kế toán",
+      "native latent communication",
+      "uses latent communication",
+      "enables latent communication between",
+      "the international neuralese standard",
+      "neuralese saves",
+      "neuralese cuts tokens",
+      "giao tiếp tiềm ẩn gốc",
+      "chuẩn neuralese quốc tế"
     ],
     "unlockWhen": "A result in opensilk-benchmarks/results with N >= 5 runs per arm and passing acceptance tests; then quote the median with a link to the run.",
     "retail": {
@@ -111,12 +119,14 @@
       ]
     },
     "superseded": {
-      "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — earlier headlines. History may quote them; a README or a canonical registry must not lead with them.",
+      "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — earlier headlines. History may quote them; a README or a canonical registry must not lead with them. [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — 2026-12-15: the \"default foundation\" position and the \"open-source foundation\" introduction were replaced by the Neuralese framework category.",
       "phrases": [
         "The Trust-First AI-Native Business Application Framework",
         "The default foundation for AI-built business applications",
         "Stop wasting AI tokens rebuilding the same business infrastructure",
-        "Start with 90% done. Build with Dual Trust"
+        "Start with 90% done. Build with Dual Trust",
+        "The default foundation for building accounting-connected business software with AI",
+        "An open-source foundation for building accounting-connected business software with AI"
       ]
     }
   },
@@ -152,7 +162,7 @@
     "tagline": "Agent Less. Build More.",
     "problem": "AI cứ dựng lại cùng một nền tảng, viết lại cùng những function và nghiên cứu lại cùng những quy tắc nghiệp vụ, mà ứng dụng chạy được chưa chắc đã đúng sổ.",
     "question": "Nếu phần việc đó đã làm xong và dùng lại được thì sao?",
-    "solution": "OpenSilk là nền tảng mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán theo triết lý Agent Less: dùng lại nền tảng, năng lực và tri thức nghiệp vụ đã có, rồi kiểm chứng kết quả. Làm chủ mã nguồn, dữ liệu và tri thức.",
+    "solution": "OpenSilk là framework mã nguồn mở để AI xây phần mềm doanh nghiệp liên thông kế toán theo triết lý Agent Less: dùng lại nền tảng, năng lực và tri thức nghiệp vụ đã có, tìm qua Open Neuralese (chuẩn mở, bản nháp), rồi kiểm chứng kết quả. Làm chủ mã nguồn, dữ liệu và tri thức.",
     "goals": [
       "Less Rebuilding. Less Rewriting. Less Rediscovery.",
       "Sổ đúng. Dữ liệu của mình.",
@@ -161,7 +171,7 @@
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
     "closing": "Càng xây nhiều, càng ít phải xây lại.",
     "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
-    "category": "Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán",
+    "category": "Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng",
     "corePoint": {
       "lines": [
         "AI không cần xây lại nền móng.",
@@ -760,7 +770,19 @@
         "Domain",
         "Repository",
         "What you do not have to rediscover"
-      ]
+      ],
+      "neuraleseTitle": "Open Neuralese",
+      "neuraleseHead": [
+        "Asset type",
+        "Status",
+        "What the agent gets"
+      ],
+      "neuraleseStatus": {
+        "implemented": "implemented",
+        "partial": "partial",
+        "planned": "planned"
+      },
+      "neuraleseLink": "Read the draft standard"
     },
     "vi": {
       "lessTitle": "Ba Less",
@@ -784,7 +806,19 @@
         "Lĩnh vực",
         "Repo",
         "Phần không phải nghiên cứu lại"
-      ]
+      ],
+      "neuraleseTitle": "Open Neuralese",
+      "neuraleseHead": [
+        "Loại tài sản",
+        "Trạng thái",
+        "Agent nhận được gì"
+      ],
+      "neuraleseStatus": {
+        "implemented": "đã có",
+        "partial": "một phần",
+        "planned": "kế hoạch"
+      },
+      "neuraleseLink": "Đọc chuẩn bản nháp"
     }
   },
   "contact": {
@@ -811,7 +845,7 @@
       "items": [
         [
           "What is OpenSilk?",
-          "OpenSilk is an open-source TypeScript foundation for building accounting-connected business software with AI. You reuse the foundation, existing capabilities and business knowledge, and verify the result within a stated scope."
+          "OpenSilk is an open-source TypeScript framework for AI-built, accounting-connected business software. You reuse the foundation, existing capabilities and business knowledge, which agents find through Open Neuralese (a draft standard), and verify the result within a stated scope."
         ],
         [
           "Is it an ERP or accounting software?",
@@ -842,6 +876,10 @@
           "One business capability written down once: intent, rules, exceptions and links to the source and tests behind them. It is knowledge, not a runtime, and it is shared only with the owner’s consent."
         ],
         [
+          "What is Open Neuralese?",
+          "Open Neuralese is our open semantic standard for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. Today it is a draft (open_neuralese@1, 0.1.0-draft): a deterministic, versioned projection of Business Silks, functions and contracts into structured records that carry identity, provenance, version, trust status and a token budget. The other asset types are planned. It is not latent communication between models and not an established international standard."
+        ],
+        [
           "Does it handle Vietnamese accounting?",
           "Through Open-Kế Toán, an open-source Vietnamese accounting engine (TT99) with a double-entry ledger. Check the verified scope of each flow before relying on it."
         ],
@@ -860,7 +898,7 @@
       "items": [
         [
           "OpenSilk là gì?",
-          "OpenSilk là nền tảng TypeScript mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán. Anh em dùng lại nền móng, năng lực và tri thức nghiệp vụ đã có, rồi kiểm chứng kết quả theo đúng phạm vi."
+          "OpenSilk là framework TypeScript mã nguồn mở để AI xây phần mềm doanh nghiệp liên thông kế toán. Anh em dùng lại nền móng, năng lực và tri thức nghiệp vụ đã có, agent tìm chúng qua Open Neuralese (chuẩn bản nháp), rồi kiểm chứng kết quả theo đúng phạm vi."
         ],
         [
           "Đây có phải ERP hay phần mềm kế toán không?",
@@ -889,6 +927,10 @@
         [
           "Business Silk là gì?",
           "Một năng lực nghiệp vụ được ghi lại một lần: ý định, quy tắc, ngoại lệ và liên kết tới nguồn, test chống lưng. Nó là tri thức, không phải runtime, và chỉ chia sẻ khi chủ sở hữu đồng ý."
+        ],
+        [
+          "Open Neuralese là gì?",
+          "Open Neuralese là chuẩn ngữ nghĩa mở của chúng tôi, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ. Hiện là bản nháp (open_neuralese@1, 0.1.0-draft): phép chiếu tất định, có phiên bản, từ Business Silk, function và hợp đồng sang bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token. Các loại tài sản còn lại đang ở kế hoạch. Đây không phải giao tiếp tiềm ẩn giữa các mô hình, cũng không phải một chuẩn quốc tế đã được công nhận."
         ],
         [
           "Có làm được kế toán Việt Nam không?",
@@ -1285,7 +1327,8 @@
       "silkStandard": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-SILK-THREAD-v1.md",
       "silks": "https://github.com/hoanganh8389/open-ketoan/tree/main/docs/silk",
       "benchmarks": "https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md",
-      "page": "https://bizcity.vn/open-silk/"
+      "page": "https://bizcity.vn/open-silk/",
+      "neuralese": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md"
     },
     "quickstart": {
       "skillVersion": "v0.1.1",
@@ -1446,31 +1489,32 @@
     }
   },
   "marketPosition": {
-    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md).",
-    "decisionDate": "2026-12-14",
+    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md). [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is positioned as the open-source Neuralese framework for AI-built, accounting-connected business software. \"ambition\" is that category, the position we aim for; \"description\" says what exists today, with Open Neuralese qualified as a draft. Market focus, Agent Less and the three Less stay.",
+    "decisionDate": "2026-12-15",
     "decisionOwner": "Johnny Chu (Chu Hoàng Anh)",
     "status": "owner_defined_positioning",
     "hierarchy": [
-      "Market position: accounting-connected business software",
+      "Category: the open-source Neuralese framework for AI-built, accounting-connected business software",
       "Strong point: Agent Less",
       "Advantages: Less Rebuilding, Less Rewriting, Less Rediscovery",
+      "Semantic layer: Open Neuralese (how agents discover, understand, reuse, verify and evolve the assets behind the three Less)",
       "Trust: Dual Trust",
       "Compounding asset: Business Silks",
       "Proof: public benchmarks and evidence",
       "Adoption: Zero Friction"
     ],
     "en": {
-      "ambition": "The default foundation for building accounting-connected business software with AI.",
+      "ambition": "The open-source Neuralese framework for AI-built, accounting-connected business software.",
       "ambitionLead": "OpenSilk aims to be",
-      "description": "An open-source foundation for building accounting-connected business software with AI.",
+      "description": "An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.",
       "definition": "Accounting-connected software holds data or runs processes that affect revenue, cost, assets, stock, debt, cash, tax, payroll or the documents behind the books, directly through a contract or indirectly through a controlled source and a recording step. It is not necessarily accounting software.",
       "supportingTarget": "Start with 90% done: our design target for the reusable foundation.",
       "trustLine": "Built with AI. Connected to accounting. Designed for trust."
     },
     "vi": {
-      "ambition": "Nền tảng mặc định để cùng AI xây dựng phần mềm doanh nghiệp có liên quan đến kế toán.",
+      "ambition": "Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.",
       "ambitionLead": "OpenSilk hướng tới trở thành",
-      "description": "Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.",
+      "description": "Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.",
       "definition": "Phần mềm liên quan kế toán là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không đồng nghĩa là phần mềm kế toán.",
       "supportingTarget": "Bắt đầu với 90% đã hoàn tất: mục tiêu thiết kế cho phần nền móng dùng lại được.",
       "trustLine": "Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy."
@@ -1512,5 +1556,217 @@
       "general backend-as-a-service",
       "websites of any kind"
     ]
+  },
+  "openNeuralese": {
+    "_comment": "[2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15 (\"Open Neuralese — Core Positioning & Ecosystem Alignment\"). Marketing copy of Open Neuralese. The technical standard is bizcity-platform docs/standard/OPEN-NEURALESE-v1.md; asset status here is re-checked against bizcity-platform origin/main on every change (checkedCommit). Plan, maturity scoreboard and evidence: bizcity-platform docs/phases/PHASE-007-ECOSYSTEM-MATURITY/35-OPEN-NEURALESE-POSITIONING.md.",
+    "name": "Open Neuralese",
+    "standardId": "open_neuralese@1",
+    "standardVersion": "0.1.0-draft",
+    "status": "draft",
+    "checkedAt": "2026-12-15",
+    "checkedCommit": "a582b8a",
+    "verbs": [
+      "discover",
+      "understand",
+      "reuse",
+      "verify",
+      "evolve"
+    ],
+    "en": {
+      "definition": "Open Neuralese is our open semantic standard for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities.",
+      "today": "Today it is a draft (open_neuralese@1, 0.1.0-draft): a deterministic, versioned projection of Business Silks, functions and contracts into structured records that carry identity, provenance, version, trust status and a token budget. The other asset types are planned.",
+      "notThis": "Open Neuralese is not latent communication between models, not an embedding format and not an established international standard. The name describes a structured representation written for agents; it says nothing about how models communicate internally.",
+      "whyItMatters": "An agent that can find what already exists, read how far it can be trusted and load only what it needs does not rebuild, rewrite or rediscover it.",
+      "claims": "No measured saving, accuracy gain or superiority is claimed until opensilk-benchmarks publishes a controlled agent run."
+    },
+    "vi": {
+      "definition": "Open Neuralese là chuẩn ngữ nghĩa mở của chúng tôi, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ.",
+      "today": "Hiện là bản nháp (open_neuralese@1, 0.1.0-draft): phép chiếu tất định, có phiên bản, từ Business Silk, function và hợp đồng sang bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token. Các loại tài sản còn lại đang ở kế hoạch.",
+      "notThis": "Open Neuralese không phải giao tiếp tiềm ẩn giữa các mô hình, không phải định dạng embedding, cũng không phải một chuẩn quốc tế đã được công nhận. Cái tên chỉ một cách biểu diễn có cấu trúc viết cho agent; nó không nói gì về cách mô hình giao tiếp bên trong.",
+      "whyItMatters": "Agent tìm được thứ đã có, đọc được nó tin được tới đâu và chỉ nạp phần cần thì không phải xây lại, viết lại hay nghiên cứu lại.",
+      "claims": "Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng."
+    },
+    "statusVocabulary": {
+      "implemented": "code and tests on bizcity-platform main, under a draft standard",
+      "partial": "part of the asset type has code and tests; the rest is planned",
+      "experimental": "available and optional; no agent benchmark yet",
+      "planned": "designed, not built",
+      "blocked": "waiting on a named decision or budget"
+    },
+    "assetTypes": [
+      {
+        "id": "business-silk",
+        "name": "Business Silk",
+        "status": "implemented",
+        "source": "docs/silk/<id>.silk.md",
+        "en": "business rules, exceptions and decisions (silk.mjs project)",
+        "vi": "quy tắc, ngoại lệ, quyết định nghiệp vụ (silk.mjs project)"
+      },
+      {
+        "id": "function",
+        "name": "Function",
+        "status": "implemented",
+        "source": "library/<lib>/<version>.json",
+        "en": "public functions in Open Library (library-agent.mjs project)",
+        "vi": "function công khai trong Open Library (library-agent.mjs project)"
+      },
+      {
+        "id": "contract",
+        "name": "Contract",
+        "status": "partial",
+        "source": "library symbols with role CTR; schema/**",
+        "en": "contract symbols projected; JSON Schema contracts planned",
+        "vi": "symbol hợp đồng đã chiếu; hợp đồng JSON Schema còn kế hoạch"
+      },
+      {
+        "id": "framework",
+        "name": "Framework",
+        "status": "planned",
+        "source": "packages and their canon",
+        "en": "framework packages and their rules",
+        "vi": "gói framework và luật của chúng"
+      },
+      {
+        "id": "workflow",
+        "name": "Workflow",
+        "status": "planned",
+        "source": "flow definitions, the Flow section of a Silk",
+        "en": "business flows",
+        "vi": "luồng nghiệp vụ"
+      },
+      {
+        "id": "evidence",
+        "name": "Evidence",
+        "status": "planned",
+        "source": "bizcity_verification_run@1, library/_impact/evidence/",
+        "en": "verification runs behind a claim",
+        "vi": "lượt kiểm chứng đứng sau một tuyên bố"
+      },
+      {
+        "id": "failure-knowledge",
+        "name": "Failure Knowledge",
+        "status": "planned",
+        "source": "Failure Ledger, bizcity_failure_map@1",
+        "en": "known failures and their fixes",
+        "vi": "lỗi đã gặp và cách sửa"
+      }
+    ],
+    "capabilities": [
+      {
+        "id": "silk-projection",
+        "status": "implemented",
+        "en": "Business Silk projection in three levels with a token budget, which reports a budget that is too small instead of dropping rules",
+        "vi": "chiếu Business Silk theo ba mức với ngân sách token, thiếu ngân sách thì báo chứ không cắt quy tắc"
+      },
+      {
+        "id": "symbol-projection",
+        "status": "implemented",
+        "en": "function and contract-symbol projection from Open Library",
+        "vi": "chiếu function và symbol hợp đồng từ Open Library"
+      },
+      {
+        "id": "library-api",
+        "status": "implemented",
+        "en": "Open Library serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn)",
+        "vi": "Open Library trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn)"
+      },
+      {
+        "id": "agent-entry",
+        "status": "implemented",
+        "en": "kit AGENTS.md files and AgentLess Skill v0.1.1 tell agents to look up and project before writing",
+        "vi": "AGENTS.md của các kit và AgentLess Skill v0.1.1 dặn agent tra và chiếu trước khi viết"
+      },
+      {
+        "id": "descriptor-block",
+        "status": "experimental",
+        "en": "optional neuralese: block (concepts, aliases) in a .silk.md; no Silk carries one yet",
+        "vi": "khối neuralese: tuỳ chọn (concepts, aliases) trong .silk.md; chưa sợi nào có"
+      },
+      {
+        "id": "other-asset-types",
+        "status": "planned",
+        "en": "framework, workflow, evidence, failure knowledge and JSON Schema contracts",
+        "vi": "framework, workflow, evidence, failure knowledge và hợp đồng JSON Schema"
+      },
+      {
+        "id": "retrieval-eval",
+        "status": "planned",
+        "en": "a labelled question set for Silk discovery (Recall@5, Success@3)",
+        "vi": "bộ câu có nhãn để đo tra Silk (Recall@5, Success@3)"
+      },
+      {
+        "id": "agent-benchmark",
+        "status": "blocked",
+        "en": "controlled agent benchmark of Silk retrieval vs Neuralese retrieval (budget not approved)",
+        "vi": "benchmark agent có đối chứng giữa tra Silk và tra Neuralese (chưa duyệt ngân sách)"
+      }
+    ],
+    "relationships": {
+      "en": [
+        [
+          "OpenSilk",
+          "the framework: the foundation agents do not rebuild, and the project that publishes Open Neuralese"
+        ],
+        [
+          "Open Neuralese",
+          "the semantic standard: how an agent finds an asset, reads what it is and how far to trust it, within a token budget"
+        ],
+        [
+          "Business Silks",
+          "business knowledge assets, the first asset type Open Neuralese describes"
+        ],
+        [
+          "Open Library",
+          "the AI Knowledge & Capability Library that indexes and serves the assets"
+        ],
+        [
+          "AgentLess Skill",
+          "an independent skill that picks the simplest safe route; in an OpenSilk project it sends the agent to the library first"
+        ]
+      ],
+      "vi": [
+        [
+          "OpenSilk",
+          "framework: nền móng agent không phải xây lại, và là dự án công bố Open Neuralese"
+        ],
+        [
+          "Open Neuralese",
+          "chuẩn ngữ nghĩa: cách agent tìm một tài sản, đọc nó là gì và tin được tới đâu, trong ngân sách token"
+        ],
+        [
+          "Business Silks",
+          "tài sản tri thức nghiệp vụ, loại tài sản đầu tiên Open Neuralese mô tả"
+        ],
+        [
+          "Open Library",
+          "Thư viện tri thức và năng lực cho AI, nơi đánh chỉ mục và phục vụ các tài sản"
+        ],
+        [
+          "AgentLess Skill",
+          "skill độc lập chọn đường đơn giản mà an toàn; trong dự án OpenSilk nó đưa agent tới thư viện trước"
+        ]
+      ]
+    },
+    "links": {
+      "standard": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md",
+      "phase": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/phases/PHASE-007-ECOSYSTEM-MATURITY/35-OPEN-NEURALESE-POSITIONING.md",
+      "agentApi": "https://bizcity.vn/wp-json/bizcity-library/v1/agent/silks",
+      "library": "https://bizcity.vn/open-library/"
+    }
+  },
+  "openLibrary": {
+    "_comment": "[2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Library is positioned as the AI Knowledge & Capability Library. Its long-term job is to serve all seven Open Neuralese asset types; today it serves functions, contract symbols and Business Silk cards / content shared with consent.",
+    "name": "Open Library",
+    "en": {
+      "tagline": "AI Knowledge & Capability Library",
+      "role": "Where agents discover, understand, reuse, verify and evolve existing knowledge and capabilities through Open Neuralese. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs the contributor's consent.",
+      "today": "Today: public functions and contract symbols of OpenSilk releases, and Business Silks shared with consent."
+    },
+    "vi": {
+      "tagline": "Thư viện tri thức và năng lực cho AI",
+      "role": "Nơi agent tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực đã có qua Open Neuralese. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn là bên có thẩm quyền và chia sẻ cần sự đồng ý của người đóng góp.",
+      "today": "Hiện có: function và symbol hợp đồng công khai của các bản OpenSilk, và Business Silk được chia sẻ có đồng ý."
+    },
+    "url": "https://bizcity.vn/open-library/"
   }
 }

@@ -11,8 +11,10 @@ const m = loadMessaging();
 const LANGS = ['en', 'vi'];
 
 test('market position: the owner sentence, the factual description and the fit tiers', () => {
-  assert.equal(m.marketPosition.en.ambition, 'The default foundation for building accounting-connected business software with AI.');
-  assert.ok(m.marketPosition.en.description.startsWith('An open-source foundation'));
+  // [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: the Neuralese framework category; the description qualifies Open Neuralese as a draft.
+  assert.equal(m.marketPosition.en.ambition, 'The open-source Neuralese framework for AI-built, accounting-connected business software.');
+  assert.equal(m.category + '.', m.marketPosition.en.ambition);
+  for (const lang of LANGS) assert.match(m.marketPosition[lang].description, /Open Neuralese.*(draft|bản nháp)/, `${lang}: description qualifies the draft`);
   assert.deepEqual(m.marketPosition.fit.map((x) => x.tier), ['A', 'B', 'C', 'D']);
   assert.equal(m.agentLess.tagline, 'Agent Less. Build More.');
   assert.equal(m.tagline, m.agentLess.tagline);

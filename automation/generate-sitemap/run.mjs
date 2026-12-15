@@ -25,6 +25,17 @@ const llms = [
   `- Business Silks: ${msg.agentLess.silks.en.lead} Read them: ${msg.agentLess.links.silks}`,
   `- Evidence: ${msg.agentLess.links.benchmarks}`,
   '',
+  // [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — Open Neuralese as a first-class entity for AI search: definition, status today, what it is not, asset types with status.
+  ...(msg.openNeuralese ? [
+    '## Open Neuralese',
+    `- ${msg.openNeuralese.en.definition} ${msg.openNeuralese.en.today}`,
+    `- ${msg.openNeuralese.en.notThis}`,
+    `- Asset types: ${msg.openNeuralese.assetTypes.map((x) => `${x.name} (${x.status})`).join(', ')}.`,
+    `- Standard: ${msg.openNeuralese.links.standard} · Agent API: ${msg.openNeuralese.links.agentApi}`,
+    `- ${msg.openLibrary.name}, the ${msg.openLibrary.en.tagline}: ${msg.openLibrary.url} ${msg.openLibrary.en.today}`,
+    `- ${msg.openNeuralese.en.claims}`,
+    '',
+  ] : []),
   // [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 — vision + public scoreboard for AI search engines
   '## Vision and scoreboard',
   `- Vision: ${msg.vision} North Star: ${msg.northStar}`,

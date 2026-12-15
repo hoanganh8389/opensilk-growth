@@ -254,6 +254,26 @@ export function renderValue(vi, messaging = loadMessaging(), repo = null, owner 
   ].join('\n');
 }
 
+// [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — Open Neuralese section of the open-silk hero. Status comes from brand/messaging.json › openNeuralese (re-checked against bizcity-platform).
+export function renderNeuralese(vi, messaging = loadMessaging(), t = messaging.pitch[vi ? 'vi' : 'en']) {
+  const n = messaging.openNeuralese; const l = vi ? 'vi' : 'en';
+  if (!n) return [];
+  const row = (cells) => `| ${cells.join(' | ')} |`;
+  return [
+    `### ${t.neuraleseTitle}`,
+    '',
+    `**${n[l].definition}** ${n[l].whyItMatters}`,
+    '',
+    n[l].today,
+    '',
+    row(t.neuraleseHead), `|${' --- |'.repeat(t.neuraleseHead.length)}`,
+    ...n.assetTypes.map((x) => row([x.name, t.neuraleseStatus[x.status] ?? x.status, x[l]])),
+    '',
+    `<sub>${n[l].notThis} ${n[l].claims} [${t.neuraleseLink}](${n.links.standard}).</sub>`,
+    '',
+  ];
+}
+
 // The open-silk hero: Agent Less → three Less → Business Silks → quick start → proof → business applications (owner order 2026-12-13).
 // Silk numbers are read from registry/silk-inventory.json; nothing is typed here.
 export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistry().owner, silks = loadSilks()) {
@@ -277,6 +297,8 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
     row(t.lessHead), rule(t.lessHead.length),
     ...a.less.map((x) => row([`**${x.name}**`, x[l].detail, `[${x.layer}](${x.id === 'rewriting' ? a.links.library : x.id === 'rediscovery' ? a.links.silkStandard : a.links.framework})`])),
     '',
+    // [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — the hero names Open Neuralese right after the three Less: definition, what exists today, the seven asset types with honest status, and what it is not.
+    ...renderNeuralese(vi, messaging, t),
     `## ${sk.title}`,
     '',
     `${sk.lead} ${sk.target}`,

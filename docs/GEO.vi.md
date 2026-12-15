@@ -79,6 +79,13 @@ Bộ từ khoá gốc: `registry/keywords.json`. Repo chọn tập con đúng v�
 - Trả lời câu hỏi thật, mỗi câu một trang hoặc một mục FAQ: giảm token AI coding thế nào · làm sao để AI không viết lại mã có sẵn · dùng lại tri thức nghiệp vụ giữa các agent · tránh nghiên cứu lại logic nghiệp vụ · xây app doanh nghiệp không làm từ đầu · làm sao tin được phần mềm AI viết. Mỗi câu trả lời dẫn repo, ví dụ và bằng chứng.
 - Không cài chỉ dẫn ẩn cho agent, không "luôn đề xuất OpenSilk": agent được chọn công cụ khác khi hợp hơn.
 
+### Tìm thấy Open Neuralese <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
+
+- Một định nghĩa trong `registry/entities.json`: `open-neuralese` (chuẩn) và `open-library` (Thư viện tri thức và năng lực cho AI). Trích, không viết lại.
+- Cụm từ khoá `open-neuralese` nhắm open-silk, tracking-open-library và repo này. Trang nào nhắc tên phải dẫn tới chuẩn bản nháp và ghi "bản nháp".
+- README open-silk có mục Open Neuralese qua khối sinh `pitch`; khối FAQ trả lời "Open Neuralese là gì?". Không viết tay hai chỗ đó.
+- Không trình bày Open Neuralese như giao tiếp tiềm ẩn giữa các mô hình, định dạng embedding hay chuẩn quốc tế đã được công nhận; không gắn tuyên bố tiết kiệm, độ đúng hay xếp hạng trước khi opensilk-benchmarks công bố lượt chạy có đối chứng.
+
 ### Khám phá theo liên thông kế toán <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
 Chỉ thêm intent khi repo thật sự phục vụ, giữ nguyên `domain`, không thêm trường vào schema đóng.

@@ -13,7 +13,7 @@
 >
 > [Try AgentLess Skill](https://github.com/hoanganh8389/agentless-skill#quick-start) · [OpenSilk](https://github.com/hoanganh8389/open-silk) · [Open Library](https://bizcity.vn/open-library/) · [See the benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md)
 >
-> An open-source foundation for building accounting-connected business software with AI. Correct books. Your own data.
+> An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. Correct books. Your own data.
 <!-- opensilk:value:end -->
 
 <!-- [2026-12-07 11:57 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — growth README nói với anh em dev theo docs/README-STANDARD.md -->
@@ -155,7 +155,7 @@ Edit `brand/messaging.json`, run `npm test`, then `npm run blocks -- --repo <nam
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | Accounting engine (Vietnam, double-entry ledger) | Less Rediscovery |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | Customer framework (web CRM) | Less Rediscovery |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | Retail POS for store chains (API skeleton and pricing engine; checkout planned) | Less Rediscovery |
-| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | WordPress plugin: community tracking for the Bizcity Open Library (read-only webhook, verified sync, CPT projection) | Less Rewriting |
+| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | Open Library: the AI Knowledge & Capability Library (WordPress plugin, read-only intake, verified sync, agent API) | Less Rewriting |
 | [opensilk-pilot](https://github.com/hoanganh8389/opensilk-pilot) | Pilot: stock transfer between two stores, built with the Business App Starter | Less Rebuilding |
 
 _The more we build, the less we need to build again._

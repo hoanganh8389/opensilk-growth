@@ -494,7 +494,7 @@
       "role": "core",
       "businessSpec": "AI-READ-FIRST-BUSINESS-SPECIFICATION/README.md",
       "pin": 0,
-      "description": "Agent Less. Build More. Open-source TypeScript foundation for accounting-connected business software built with AI: less rebuilding, less rewriting, less rediscovery.",
+      "description": "Agent Less. Build More. The open-source Neuralese framework (draft) for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.",
       "topics": [
         "context-engineering",
         "ai-agents",
@@ -504,13 +504,15 @@
         "business-framework",
         "monorepo",
         "ai-native",
-        "dual-trust"
+        "dual-trust",
+        "open-neuralese"
       ],
       "keywords": [
         "framework",
         "master-data",
         "architecture",
-        "self-hosted"
+        "self-hosted",
+        "open-neuralese"
       ],
       "manage": {
         "description": true,
@@ -657,26 +659,29 @@
       "name": "tracking-open-library",
       "role": "core",
       "pin": 0,
-      "description": "Tracking Open Library: WordPress plugin for Bizcity Open Library community tracking. Read-only GitHub webhook intake, verified sync from bizcity-platform, rebuildable CPT projection. PHP, GPL-2.0-or-later.",
+      "description": "Open Library, the AI Knowledge & Capability Library of OpenSilk: WordPress plugin that serves Business Silks and functions to agents through Open Neuralese (draft), with read-only GitHub intake and verified sync. PHP, GPL-2.0-or-later.",
       "topics": [
         "wordpress-plugin",
         "github-webhooks",
         "php",
         "developer-community",
         "open-library",
-        "event-sourcing"
+        "event-sourcing",
+        "open-neuralese",
+        "ai-agents"
       ],
       "keywords": [
         "framework",
-        "self-hosted"
+        "self-hosted",
+        "open-neuralese"
       ],
       "manage": {
         "description": true,
         "topics": true
       },
       "short": {
-        "en": "WordPress plugin: community tracking for the Bizcity Open Library (read-only webhook, verified sync, CPT projection)",
-        "vi": "Plugin WordPress: theo dõi cộng đồng của Bizcity Open Library (webhook chỉ đọc, đồng bộ có kiểm, CPT projection)"
+        "en": "Open Library: the AI Knowledge & Capability Library (WordPress plugin, read-only intake, verified sync, agent API)",
+        "vi": "Open Library: Thư viện tri thức và năng lực cho AI (plugin WordPress, nhận chỉ đọc, đồng bộ có kiểm, API cho agent)"
       },
       "license": {
         "spdx": "GPL-2.0-or-later",
@@ -684,8 +689,8 @@
       },
       "agentLess": {
         "less": "rewriting",
-        "en": "community tracking of what is reused from Open Library",
-        "vi": "theo dõi việc dùng lại từ Open Library"
+        "en": "serves functions and Business Silks to agents through Open Neuralese",
+        "vi": "phục vụ function và Business Silk cho agent qua Open Neuralese"
       },
       "extraBlocks": [
         "value"

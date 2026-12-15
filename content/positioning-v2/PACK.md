@@ -37,7 +37,7 @@ Start: read that Silk.
 ## X
 
 > Why pay AI to solve the same problem twice?
-> OpenSilk: an open-source foundation for building accounting-connected business software with AI.
+> OpenSilk: an open-source framework for AI-built, accounting-connected business software. (2026-12-15: replaces "an open-source foundation for building …" of this pack.)
 > Less Rebuilding. Less Rewriting. Less Rediscovery.
 > Agent Less. Build More.
 > https://github.com/hoanganh8389/open-silk

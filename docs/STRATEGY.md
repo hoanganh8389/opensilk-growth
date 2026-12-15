@@ -4,7 +4,7 @@
 
 ## Position <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-**An open-source foundation for building accounting-connected business software with AI.** Strong point: **Agent Less. Build More.** Why: **Correct books. Your own data.** Full position, scope tiers and audiences: [POSITIONING](POSITIONING.md).
+**An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.** Strong point: **Agent Less. Build More.** Why: **Correct books. Your own data.** Full position, scope tiers and audiences: [POSITIONING](POSITIONING.md).
 
 We do not compete as "another ERP" or as a general backend. We compete for one moment: someone asks a coding agent to build software that sells, buys, moves stock or collects money, watches it regenerate the same foundation, and then cannot make the figures reconcile.
 

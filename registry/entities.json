@@ -73,8 +73,8 @@
       "url": "https://github.com/hoanganh8389/open-silk",
       "repo": "open-silk",
       "description": {
-        "en": "OpenSilk is an open-source TypeScript foundation for building accounting-connected business software with AI: less rebuilding, less rewriting, less rediscovery, with trust checked within a stated scope.",
-        "vi": "OpenSilk là nền tảng TypeScript mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán: bớt xây lại, bớt viết lại, bớt nghiên cứu lại, với độ tin cậy được kiểm theo phạm vi công bố."
+        "en": "OpenSilk is an open-source TypeScript framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery, with Open Neuralese (a draft standard) for agents to find and reuse knowledge, and trust checked within a stated scope.",
+        "vi": "OpenSilk là framework TypeScript mã nguồn mở để AI xây phần mềm doanh nghiệp liên thông kế toán: bớt xây lại, bớt viết lại, bớt nghiên cứu lại, kèm Open Neuralese (chuẩn bản nháp) để agent tìm và dùng lại tri thức, với độ tin cậy được kiểm theo phạm vi công bố."
       }
     },
     {
@@ -180,6 +180,34 @@
       "description": {
         "en": "A Silk Thread is one business capability written down once (intent, rules, exceptions, links to code and tests) so people and agents reuse it instead of rediscovering it.",
         "vi": "Silk Thread là một năng lực nghiệp vụ được ghi lại một lần (ý định, quy tắc, ngoại lệ, liên kết tới mã và test) để người và agent dùng lại thay vì nghiên cứu lại."
+      }
+    },
+    {
+      "id": "open-neuralese",
+      "kind": "standard",
+      "name": "Open Neuralese",
+      "aliases": [
+        "open_neuralese@1",
+        "OpenSilk Neuralese"
+      ],
+      "url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md",
+      "description": {
+        "en": "Open Neuralese is the open semantic standard OpenSilk publishes for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. Today a draft (open_neuralese@1): Business Silks, functions and contract symbols are projected into structured records with identity, provenance, version, trust status and a token budget; framework, workflow, evidence and failure knowledge are planned. It is not latent communication between models and not an established international standard.",
+        "vi": "Open Neuralese là chuẩn ngữ nghĩa mở do OpenSilk công bố, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ. Hiện là bản nháp (open_neuralese@1): Business Silk, function và symbol hợp đồng được chiếu thành bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token; framework, workflow, evidence và failure knowledge còn kế hoạch. Đây không phải giao tiếp tiềm ẩn giữa các mô hình, cũng không phải một chuẩn quốc tế đã được công nhận."
+      }
+    },
+    {
+      "id": "open-library",
+      "kind": "library",
+      "name": "Open Library",
+      "aliases": [
+        "Bizcity Open Library",
+        "OpenSilk Open Library"
+      ],
+      "url": "https://bizcity.vn/open-library/",
+      "description": {
+        "en": "Open Library is the AI Knowledge & Capability Library of OpenSilk: agents look up existing functions, contracts and Business Silks through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. Other asset types are planned.",
+        "vi": "Open Library là Thư viện tri thức và năng lực cho AI của OpenSilk: agent tra function, hợp đồng và Business Silk đã có qua Open Neuralese trước khi viết mới. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn có thẩm quyền và chia sẻ cần đồng ý. Các loại tài sản khác còn kế hoạch."
       }
     }
   ]

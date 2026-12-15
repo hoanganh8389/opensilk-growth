@@ -30,7 +30,8 @@ for (const r of loadRegistry().repositories.filter((x) => x.role === 'core' || x
   sources.push({ repo: r.name, commit: repo.commit, silks: files.length });
 }
 const platform = read('bizcity-platform');
-const library = platform.paths.filter((p) => /^library\/_silk\/[^/]+\.json$/.test(p)).flatMap((p) => JSON.parse(platform.show(p)).items);
+// [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — files named _*.json in library/_silk are derived indexes (_people-*, _neuralese-*), not card lists: counting them crashed the inventory.
+const library = platform.paths.filter((p) => /^library\/_silk\/[^/_][^/]*\.json$/.test(p)).flatMap((p) => JSON.parse(platform.show(p)).items ?? []);
 sources.push({ repo: 'bizcity-platform', commit: platform.commit, cards: library.length });
 
 if (missing.length) { console.error(`no local checkout for: ${missing.join(', ')} (pass name=<dir>); refusing to publish a partial count`); process.exit(2); }
