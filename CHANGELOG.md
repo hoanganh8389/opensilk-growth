@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 — open-silk description carries the category line
+
+<!-- [2026-12-15 06:43 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner 2026-12-15: the category line is the key point -->
+- `registry/repositories.json`: the open-silk GitHub description now uses the category line word for word (drops the "(draft)" inserted inside it; the draft status belongs to Open Neuralese and stays in the README and value block).
+
 ## Unreleased — Open Neuralese positioning (2026-12-15) <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS -->
 
 - Owner direction 2026-12-15: category **The open-source Neuralese framework for AI-built, accounting-connected business software**; the introduction says what exists and calls Open Neuralese a draft. Market focus, Agent Less and the three Less unchanged; Open Neuralese enters the hierarchy after the three Less.
