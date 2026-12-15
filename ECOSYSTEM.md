@@ -29,6 +29,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neurale
 | [opensilk-pilot](https://github.com/hoanganh8389/opensilk-pilot) | business | Pilot: stock transfer between two stores, built with the Business App Starter | Less Rebuilding |
 | [agentless-skill](https://github.com/hoanganh8389/agentless-skill) | skill | Decision skill: the simplest safe route first, OpenSilk only when needed (experimental) | — |
 | [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan) | hub | AI skills for Vietnamese accounting (retail focus), with tests and evidence | — |
+| [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) | hub | Executable list: open-source alternatives and recipes to own one SaaS workflow | Less Rediscovery |
 
 ## What developers search for
 
@@ -64,6 +65,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neurale
 | Less Rediscovery / Less Rediscovery | Less Rediscovery | open-silk |
 | Business Silks / Business Silks | Business Silk | open-silk |
 | Open Neuralese / Open Neuralese | Open Neuralese | open-silk, tracking-open-library, opensilk-growth |
+| Owning the software you rent / Tự làm chủ phần mềm đang thuê | open source SaaS alternatives | awesome-kill-saas |
 
 _90% is our design target for the reusable foundation._
 
