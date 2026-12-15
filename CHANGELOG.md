@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 — KILL SAAS NOW: call to action goes to awesome-kill-saas
+
+<!-- [2026-12-15 08:04 PM Johnny Chu - Chu Hoàng Anh] KSN -->
+- `campaign.published = true`: hoanganh8389/awesome-kill-saas is public, so the campaign block, the footer heading and the banner link point to it instead of open-silk.
+
 ## 2026-12-15 — KILL SAAS NOW: Vietnamese sentence
 
 <!-- [2026-12-15 07:58 PM Johnny Chu - Chu Hoàng Anh] KSN — owner -->
