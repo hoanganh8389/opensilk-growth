@@ -494,7 +494,7 @@
       "role": "core",
       "businessSpec": "AI-READ-FIRST-BUSINESS-SPECIFICATION/README.md",
       "pin": 0,
-      "description": "Agent Less. Build More. The open-source Neuralese framework (draft) for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.",
+      "description": "Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.",
       "topics": [
         "context-engineering",
         "ai-agents",

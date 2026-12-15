@@ -78,7 +78,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan): Awesome Kế Toán: open AI skills for Vietnamese accountants and retail business owners — e-invoice reading, bank reconciliation, Tết gift-box costing; tested, with an Evidence Ledger. MIT.
 
 ## Optional
-- [open-silk](https://github.com/hoanganh8389/open-silk): Agent Less. Build More. The open-source Neuralese framework (draft) for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.
+- [open-silk](https://github.com/hoanganh8389/open-silk): Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.
 - [open-ketoan](https://github.com/hoanganh8389/open-ketoan): Open-source Vietnamese accounting engine (TT99) for AI-built ERP, POS and CRM: every sale, purchase and stock move posts to a real double-entry ledger. GPL-2.0-or-later.
 - [open-cake](https://github.com/hoanganh8389/open-cake): Open Customer Framework: web CRM on the open-ketoan stack, one codebase and one database per site; contact_id is the axis across every channel. GPL-2.0-or-later.
 - [open-kiot](https://github.com/hoanganh8389/open-kiot): Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit; order requests come from open-cake. GPL-2.0-or-later.
