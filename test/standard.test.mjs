@@ -105,7 +105,8 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
 test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is no README.vi.md', async () => {
   const { renderFooter, applyBlock, readBlock } = await import('../automation/lib/core.mjs');
   const en = renderFooter('en');
-  assert.ok(en.includes('## [KILL SAAS NOW](https://github.com/hoanganh8389/open-silk)'), 'unpublished campaign repo falls back to open-silk');
+  const kc = loadMessaging().campaign;
+  assert.ok(en.includes('## [KILL SAAS NOW](https://github.com/hoanganh8389/' + (kc.published ? kc.repo : kc.fallbackRepo) + ')'), 'call to action: campaign repo once published, else the fallback');
   assert.ok(en.includes('**10 minutes. 90% done. If you want.**'));
   assert.ok(en.includes('Kill one SaaS. Own your business.'));
   for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-silk']) assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);

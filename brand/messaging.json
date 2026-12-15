@@ -1773,11 +1773,11 @@
     "url": "https://bizcity.vn/open-library/"
   },
   "campaign": {
-    "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the ONE acquisition campaign of the Bizcity Open ecosystem. Owner decision 2026-12-15 (image): hero lines in this exact order, no target footnote next to the hero; \"Start with 90% done\" is no longer limited to a supporting line. Product-level identity (category, Agent Less, Three Less, Open Neuralese, Dual Trust) stays as it is; this is the acquisition message, not a second positioning. Clone Everything and the Anything tools are tools of this campaign, not campaigns of their own. [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image 2026-12-15: the cross-cutting message is exactly \"KILL SAAS NOW. / 10 minutes. 90% done. / If you want.\" (\"already\" dropped, no tagline line); it carries the \"our apps already cover what you need\" point, so no separate 99% claim is made. [2026-12-15 07:57 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-15: the Vietnamese message is the sentence \"Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn\" (three lines joined = the sentence); \"BỎ SAAS NGAY\" is no longer used.",
+    "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the ONE acquisition campaign of the Bizcity Open ecosystem. Owner decision 2026-12-15 (image): hero lines in this exact order, no target footnote next to the hero; \"Start with 90% done\" is no longer limited to a supporting line. Product-level identity (category, Agent Less, Three Less, Open Neuralese, Dual Trust) stays as it is; this is the acquisition message, not a second positioning. Clone Everything and the Anything tools are tools of this campaign, not campaigns of their own. [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image 2026-12-15: the cross-cutting message is exactly \"KILL SAAS NOW. / 10 minutes. 90% done. / If you want.\" (\"already\" dropped, no tagline line); it carries the \"our apps already cover what you need\" point, so no separate 99% claim is made. [2026-12-15 07:57 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-15: the Vietnamese message is the sentence \"Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn\" (three lines joined = the sentence); \"BỎ SAAS NGAY\" is no longer used. [2026-12-15 08:04 PM Johnny Chu - Chu Hoàng Anh] KSN — awesome-kill-saas is public (checked via GitHub API, 2026-12-15): the call to action points to it.",
     "id": "kill-saas-now",
     "decisionDate": "2026-12-15",
     "repo": "awesome-kill-saas",
-    "published": false,
+    "published": true,
     "fallbackRepo": "open-silk",
     "colors": {
       "red": "#b50916",
