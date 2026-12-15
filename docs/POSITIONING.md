@@ -19,10 +19,9 @@ A product repo does not invent its own vision or numbers: it links here for the 
 ## The campaign: KILL SAAS NOW <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15 (image): the single acquisition campaign -->
 
 > **KILL SAAS NOW.**
-> **10 minutes. 90% already done.**
+> **10 minutes. 90% done.**
 > **If you want.**
->
-> Built for ownership. Powered by reuse. Verified by evidence.
+<!-- [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image: "90% done", no tagline -->
 
 **Kill one SaaS. Own your business.**
 

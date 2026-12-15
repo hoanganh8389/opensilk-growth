@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 — KILL SAAS NOW hero: "10 minutes. 90% done."
+
+<!-- [2026-12-15 07:47 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image -->
+- The cross-cutting message is exactly "KILL SAAS NOW. / 10 minutes. 90% done. / If you want." (VI "BỎ SAAS NGAY. / 10 phút. 90% đã xong. / Nếu bạn muốn."): "already" dropped, no tagline line, rounded red banner. Approved slogans, banners, POSITIONING, rollout doc and tests updated.
+
 ## 2026-12-15 — KILL SAAS NOW: the single campaign
 
 <!-- [2026-12-15 07:35 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15 (image) -->

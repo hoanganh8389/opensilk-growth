@@ -130,14 +130,14 @@
       ]
     },
     "approvedSlogans": {
-      "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15: these campaign lines carry no target footnote. Only these exact lines are exempt from claims-qualifier; every other 90% figure still needs it, and the forbidden list still applies (no \"saves 90%\", no \"cuts tokens by 90%\").",
+      "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15: these campaign lines carry no target footnote. Only these exact lines are exempt from claims-qualifier; every other 90% figure still needs it, and the forbidden list still applies (no \"saves 90%\", no \"cuts tokens by 90%\"). [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — hero updated to \"10 minutes. 90% done.\" (second image).",
       "lines": [
-        "10 minutes. 90% already done.",
-        "10 phút. 90% đã làm sẵn.",
+        "10 minutes. 90% done.",
+        "10 phút. 90% đã xong.",
         "Start with 90% done. Aim for up to 90% fewer AI tokens.",
         "Bắt đầu với 90% đã làm sẵn. Hướng tới giảm đến 90% token AI.",
-        "90% already done",
-        "90% đã làm sẵn"
+        "90% done",
+        "90% đã xong"
       ]
     }
   },
@@ -1771,7 +1771,7 @@
     "url": "https://bizcity.vn/open-library/"
   },
   "campaign": {
-    "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the ONE acquisition campaign of the Bizcity Open ecosystem. Owner decision 2026-12-15 (image): hero lines in this exact order, no target footnote next to the hero; \"Start with 90% done\" is no longer limited to a supporting line. Product-level identity (category, Agent Less, Three Less, Open Neuralese, Dual Trust) stays as it is; this is the acquisition message, not a second positioning. Clone Everything and the Anything tools are tools of this campaign, not campaigns of their own.",
+    "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the ONE acquisition campaign of the Bizcity Open ecosystem. Owner decision 2026-12-15 (image): hero lines in this exact order, no target footnote next to the hero; \"Start with 90% done\" is no longer limited to a supporting line. Product-level identity (category, Agent Less, Three Less, Open Neuralese, Dual Trust) stays as it is; this is the acquisition message, not a second positioning. Clone Everything and the Anything tools are tools of this campaign, not campaigns of their own. [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image 2026-12-15: the cross-cutting message is exactly \"KILL SAAS NOW. / 10 minutes. 90% done. / If you want.\" (\"already\" dropped, no tagline line); it carries the \"our apps already cover what you need\" point, so no separate 99% claim is made.",
     "id": "kill-saas-now",
     "decisionDate": "2026-12-15",
     "repo": "awesome-kill-saas",
@@ -1789,10 +1789,9 @@
     "en": {
       "hero": [
         "KILL SAAS NOW.",
-        "10 minutes. 90% already done.",
+        "10 minutes. 90% done.",
         "If you want."
       ],
-      "tagline": "Built for ownership. Powered by reuse. Verified by evidence.",
       "promise": "Kill one SaaS. Own your business.",
       "support": [
         "Kill the subscription. Own your business.",
@@ -1808,10 +1807,9 @@
     "vi": {
       "hero": [
         "BỎ SAAS NGAY.",
-        "10 phút. 90% đã làm sẵn.",
+        "10 phút. 90% đã xong.",
         "Nếu bạn muốn."
       ],
-      "tagline": "Xây để sở hữu. Nhanh nhờ dùng lại. Tin nhờ bằng chứng.",
       "promise": "Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.",
       "support": [
         "Bỏ thuê bao. Sở hữu hệ thống của bạn.",

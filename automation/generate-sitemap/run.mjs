@@ -18,7 +18,7 @@ const llms = [
   `> **${msg.brand} — ${msg.category}.** ${msg.openNeuralese.en.short} ${msg.oneLiner} ${msg.solution}`,
   '',
   // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the single campaign, right under the product line (owner 2026-12-15).
-  `**${msg.campaign.en.hero.join(' ')}** ${msg.campaign.en.tagline} ${msg.campaign.en.promise} ${msg.campaign.promises.map((p) => `${p.en}: ${p.repos.map(([n, r]) => `[${n}](https://github.com/${reg.owner}/${r})`).join(' & ')}`).join('; ')}.`,
+  `**${msg.campaign.en.hero.join(' ')}** ${msg.campaign.en.promise} ${msg.campaign.promises.map((p) => `${p.en}: ${p.repos.map(([n, r]) => `[${n}](https://github.com/${reg.owner}/${r})`).join(' & ')}`).join('; ')}.`,
   '',
   msg.problem + ' ' + msg.question,
   '',

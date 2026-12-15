@@ -71,7 +71,7 @@ _90% is our design target for the reusable foundation._
 
 ## [KILL SAAS NOW](https://github.com/hoanganh8389/open-silk)
 
-**10 minutes. 90% already done. If you want.**
+**10 minutes. 90% done. If you want.**
 
 Kill one SaaS. Own your business.
 
@@ -86,4 +86,3 @@ Tools of the campaign: [Clone Everything](https://github.com/hoanganh8389/clone-
 
 **[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
 
-<sub>Built for ownership. Powered by reuse. Verified by evidence.</sub>
