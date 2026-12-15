@@ -1777,7 +1777,7 @@
     "id": "kill-saas-now",
     "decisionDate": "2026-12-15",
     "repo": "awesome-kill-saas",
-    "published": false,
+    "published": true,
     "fallbackRepo": "open-silk",
     "colors": {
       "red": "#b50916",

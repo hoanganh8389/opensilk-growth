@@ -105,7 +105,10 @@ test('audit: a compliant kit passes, a bare one fails', async () => {
 test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is no README.vi.md', async () => {
   const { renderFooter, applyBlock, readBlock } = await import('../automation/lib/core.mjs');
   const en = renderFooter('en');
-  assert.ok(en.includes('## [KILL SAAS NOW](https://github.com/hoanganh8389/open-silk)'), 'unpublished campaign repo falls back to open-silk');
+  // [2026-12-15 08:30 PM Johnny Chu - Chu Hoàng Anh] KSN — awesome-kill-saas is public: the CTA goes to campaign.repo once published, to fallbackRepo before.
+  const { campaign } = JSON.parse((await import('node:fs')).readFileSync(new URL('../brand/messaging.json', import.meta.url), 'utf8'));
+  const target = campaign.published ? campaign.repo : campaign.fallbackRepo;
+  assert.ok(en.includes(`## [KILL SAAS NOW](https://github.com/hoanganh8389/${target})`), `CTA links to ${target}`);
   assert.ok(en.includes('**10 minutes. 90% done. If you want.**'));
   assert.ok(en.includes('Kill one SaaS. Own your business.'));
   for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-silk']) assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);
