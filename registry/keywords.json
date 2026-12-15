@@ -578,6 +578,29 @@
       "targets": [
         "open-silk"
       ]
+    },
+    {
+      "id": "open-neuralese",
+      "_comment": "[2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese is a first-class entity of OpenSilk. Keyword hypotheses: no search volume or ranking data yet.",
+      "group": {
+        "en": "Open Neuralese",
+        "vi": "Open Neuralese"
+      },
+      "primary": "Open Neuralese",
+      "supporting": [
+        "open-source Neuralese framework",
+        "Neuralese framework for business software",
+        "semantic standard for AI agents",
+        "business knowledge for AI agents",
+        "AI knowledge and capability library",
+        "how AI agents reuse business knowledge",
+        "agent-readable business rules"
+      ],
+      "targets": [
+        "open-silk",
+        "tracking-open-library",
+        "opensilk-growth"
+      ]
     }
   ]
 }

@@ -16,6 +16,14 @@ Skill lan rộng khi: (1) agent nạp đúng lúc, (2) developer thử được 
 
 Trụ nội dung: ba Less, Silk công khai của tuần, lượt chạy trước / sau, ca kế toán / CRM / POS thật, hướng dẫn từ đầu vào ra app. Mỗi bài nêu việc cần làm, Less nào, nguồn, số đo hay mục tiêu, và cách chạy lại.
 
+## Open Neuralese trong bài viết và mạng xã hội <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
+
+- Mở bằng Agent Less, rồi gọi tên Open Neuralese là cách agent tìm thứ đã có: "OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng" là phân loại; phần giới thiệu nói cái đang có và gọi Open Neuralese là bản nháp.
+- Mỗi bài một loại tài sản, một ví dụ thật (một Business Silk đọc lại kèm câu còn mở, một function tìm thấy thay vì viết lại). Dùng cột trạng thái ở POSITIONING; không trình bày loại tài sản còn kế hoạch như đã có.
+- Được nói: "chuẩn ngữ nghĩa mở, bản nháp", "bản ghi có cấu trúc, có nguồn gốc và trạng thái tin cậy", "phép chiếu theo ngân sách token".
+- Không được nói: giao tiếp tiềm ẩn gốc giữa các mô hình, chuẩn Neuralese quốc tế, "Neuralese tiết kiệm N% token", xếp hạng hay so sánh. Số đo tĩnh trích kèm phạm vi (11 sợi, nhỏ hơn `show essence` khoảng 4 %), không bao giờ thành mức tiết kiệm của agent.
+- Hình: tên Neuralese đặt dưới ba Less, không đặt trên; mỗi hình một ý (BRAND §5).
+
 ## Độc giả liên thông kế toán <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
 
 Mỗi kênh mở bằng một luồng nghiệp vụ kết thúc ở sổ (bán, mua, kho, công nợ, dòng tiền), rồi tới Less mà nó bớt. Bản nháp và trạng thái: [`content/registry.json`](../content/registry.json); hình và mẫu: [BRAND](BRAND.vi.md). Đo riêng từng thứ, không gộp một điểm: hiện diện tìm kiếm, độ đúng khi AI trích, agent chọn đúng khi việc phù hợp, dùng thật, dùng lại.

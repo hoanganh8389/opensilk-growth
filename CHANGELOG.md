@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — Open Neuralese positioning (2026-12-15) <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS -->
+
+- Owner direction 2026-12-15: category **The open-source Neuralese framework for AI-built, accounting-connected business software**; the introduction says what exists and calls Open Neuralese a draft. Market focus, Agent Less and the three Less unchanged; Open Neuralese enters the hierarchy after the three Less.
+- `brand/messaging.json`: new `openNeuralese` (definition, what it is not, seven asset types and capabilities with status checked against bizcity-platform `a582b8a`, relationships) and `openLibrary` (AI Knowledge & Capability Library); FAQ "What is Open Neuralese?"; forbidden phrases for latent communication, an international Neuralese standard and Neuralese savings; the old introduction and ambition are superseded (warn).
+- Generated `pitch` block: an Open Neuralese section after the three Less. `llms.txt` / `ECOSYSTEM.md`: an Open Neuralese section.
+- Entities `open-neuralese`, `open-library`; keyword cluster `open-neuralese`; open-silk and tracking-open-library descriptions and topics (`npm run sync` dry run only).
+- POSITIONING, BRAND, GEO, DISTRIBUTION (social content), STRATEGY, RED-THREAD, profile: aligned in both languages.
+- Fix: the Silk inventory crashed on derived index files in `library/_silk` (`_people-*`, `_neuralese-*`); recount 2026-12-15: 13 Silks, 11 cards.
+
 ## Unreleased — AgentLess v0.1.1 (2026-12-15) <!-- [2026-12-15 04:17 PM Johnny Chu - Chu Hoàng Anh] MAT-14 ON-06 -->
 
 - `agentLess.quickstart` points to AgentLess `v0.1.1` (adds reading business rules written as Silk Threads); `llms.txt` regenerated. README pitch blocks in open-silk and the open-hub copy still show `v0.1.0` until they are regenerated.

@@ -14,9 +14,12 @@ OpenSilk trông ra sao và nói thế nào. Câu chữ lấy từ [`brand/messag
 | Hệ sinh thái | Bizcity Open | gia đình mã nguồn mở |
 | Nền tảng | OpenSilk (`open-silk`) | phần anh em không phải xây lại |
 | Tin cậy kế toán | Open-Kế Toán | nơi duy nhất ghi sổ |
-| Chỉ mục năng lực | Open Library | phần không phải viết lại |
+| Chuẩn ngữ nghĩa | Open Neuralese (bản nháp) | cách agent tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực | <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
+| Thư viện tri thức và năng lực cho AI | Open Library | phần không phải viết lại hay nghiên cứu lại, phục vụ cho agent |
 | Tài sản tri thức | Business Silk | phần không phải nghiên cứu lại |
 | Cửa vào | AgentLess Skill | đường ngắn nhất mà an toàn, dùng hay không dùng OpenSilk |
+
+Open Neuralese luôn viết hai chữ, N hoa, là tên chuẩn ngữ nghĩa mở (thực thể `open-neuralese`) và giới thiệu kèm "bản nháp" cho tới khi bizcity-platform phát hành v1. Không được nói nó là giao tiếp tiềm ẩn gốc giữa các mô hình hay một chuẩn quốc tế. <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 
 Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là tên tìm kiếm, không phải thực thể thứ hai. Không trình bày OpenSilk như một ERP nguyên khối, cũng không như framework chỉ để viết phần mềm kế toán.
 
@@ -25,8 +28,9 @@ Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là
 | Tầng | Câu |
 | --- | --- |
 | Tầm nhìn | Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy. |
-| Vị trí hướng tới | Nền tảng mặc định để cùng AI xây dựng phần mềm doanh nghiệp có liên quan đến kế toán. |
-| Giới thiệu (cái đang có) | Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán. |
+| Phân loại hướng tới | Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng. |
+| Giới thiệu (cái đang có) | Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ. |
+| Chuẩn ngữ nghĩa | Open Neuralese là chuẩn ngữ nghĩa mở của chúng tôi, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ. (bản nháp) |
 | Điểm mạnh, khẩu hiệu | Agent Less. Build More. |
 | Câu mở | Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết? |
 | Ba Less | Less Rebuilding. Less Rewriting. Less Rediscovery. |

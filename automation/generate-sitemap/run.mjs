@@ -14,7 +14,8 @@ const byRole = (role) => reg.repositories.filter((r) => r.role === role).sort((a
 const llms = [
   `# ${msg.brand}`,
   '',
-  `> ${msg.marketPosition.en.description} ${msg.oneLiner} ${msg.solution}`,
+  // [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — the category line leads llms.txt (owner 2026-12-15).
+  `> **${msg.brand} — ${msg.category}.** ${msg.openNeuralese.en.short} ${msg.oneLiner} ${msg.solution}`,
   '',
   msg.problem + ' ' + msg.question,
   '',
@@ -25,6 +26,17 @@ const llms = [
   `- Business Silks: ${msg.agentLess.silks.en.lead} Read them: ${msg.agentLess.links.silks}`,
   `- Evidence: ${msg.agentLess.links.benchmarks}`,
   '',
+  // [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — Open Neuralese as a first-class entity for AI search: definition, status today, what it is not, asset types with status.
+  ...(msg.openNeuralese ? [
+    '## Open Neuralese',
+    `- ${msg.openNeuralese.en.definition} ${msg.openNeuralese.en.today}`,
+    `- ${msg.openNeuralese.en.notThis}`,
+    `- Asset types: ${msg.openNeuralese.assetTypes.map((x) => `${x.name} (${x.status})`).join(', ')}.`,
+    `- Standard: ${msg.openNeuralese.links.standard} · Agent API: ${msg.openNeuralese.links.agentApi}`,
+    `- ${msg.openLibrary.name}, the ${msg.openLibrary.en.tagline}: ${msg.openLibrary.url} ${msg.openLibrary.en.today}`,
+    `- ${msg.openNeuralese.en.claims}`,
+    '',
+  ] : []),
   // [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 — vision + public scoreboard for AI search engines
   '## Vision and scoreboard',
   `- Vision: ${msg.vision} North Star: ${msg.northStar}`,
@@ -61,7 +73,7 @@ const eco = [
   '',
   `**${msg.agentLess.tagline}** ${msg.oneLiner}`,
   '',
-  `${msg.agentLess.less.map((x) => x.name).join(' · ')}. ${msg.marketPosition.en.description} ${msg.redThread.en.short}`,
+  `${msg.agentLess.less.map((x) => x.name).join(' · ')}. **${msg.category}.** ${msg.openNeuralese.en.short} ${msg.redThread.en.short}`,
   '',
   '| Repo | Role | What it is | Reduces |', '| --- | --- | --- | --- |',
   ...reg.repositories.map((r) => `| [${r.name}](${url(r.name)}) | ${r.role} | ${r.short.en} | ${msg.agentLess.less.find((x) => x.id === r.agentLess?.less)?.name ?? '—'} |`),

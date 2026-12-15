@@ -16,13 +16,13 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
-## Định vị thị trường: phần mềm doanh nghiệp liên quan kế toán <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
+## Phân loại và định vị thị trường: framework Neuralese cho phần mềm liên thông kế toán <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-> **Nền tảng mặc định để cùng AI xây dựng phần mềm doanh nghiệp có liên quan đến kế toán.**
+> **Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.**
 
-Câu trên là vị trí ta hướng tới, không phải lời khẳng định thị trường đã chọn. Khi giới thiệu công khai, nói cái đang có: **Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.** OpenSilk không phải framework cho mọi loại phần mềm.
+Câu trên là phân loại ta hướng tới, không phải lời khẳng định thị trường đã chọn, cũng không nói Open Neuralese đã xong. Khi giới thiệu công khai, nói cái đang có: **Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.** OpenSilk không phải framework cho mọi loại phần mềm.
 
-**Thứ bậc thông điệp**, luôn đúng thứ tự: định vị thị trường → Agent Less → ba Less → Dual Trust → Business Silks → bằng chứng công khai → Zero Friction.
+**Thứ bậc thông điệp**, luôn đúng thứ tự: phân loại và định vị thị trường → Agent Less → ba Less → Open Neuralese → Dual Trust → Business Silks → bằng chứng công khai → Zero Friction.
 
 **Liên quan kế toán** là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không có nghĩa ứng dụng nào cũng là phần mềm kế toán hay cũng phải ghi sổ.
 
@@ -57,7 +57,7 @@ Ba lợi thế, luôn đủ cả ba và đúng thứ tự:
 | | Dùng lại cái gì | Tầng | Nơi giữ nguồn |
 | --- | --- | --- | --- |
 | **Less Rebuilding** | Nền tảng | OpenSilk Framework | open-silk |
-| **Less Rewriting** | Mã và năng lực | Open Library | repo chủ, lập chỉ mục ở bizcity-platform |
+| **Less Rewriting** | Mã và năng lực | Open Library (Thư viện tri thức và năng lực cho AI) | repo chủ, lập chỉ mục ở bizcity-platform |
 | **Less Rediscovery** | Tri thức nghiệp vụ | Silk Thread | repo nghiệp vụ |
 
 - **Thứ tự một trang công khai:** điểm mạnh → ba Less → Business Silks → quick start → bằng chứng → ứng dụng nghiệp vụ → Dual Trust và kiểm chứng nhanh → năng lực → kiến trúc → đóng góp → tầm nhìn.
@@ -68,6 +68,51 @@ Ba lợi thế, luôn đủ cả ba và đúng thứ tự:
 - AgentLess là cửa vào, không phải cổng chặn: kết quả đầu tiên không đòi framework, tài khoản, star hay chia sẻ.
 
 Bản cho máy: `brand/messaging.json › agentLess`.
+
+## Open Neuralese: lớp ngữ nghĩa đứng sau ba Less <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng -->
+
+**Open Neuralese là chuẩn ngữ nghĩa mở của chúng tôi, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ.** Agent tìm được thứ đã có, đọc được nó tin được tới đâu và chỉ nạp phần cần thì không phải xây lại, viết lại hay nghiên cứu lại.
+
+Hiện là bản nháp (open_neuralese@1, 0.1.0-draft): phép chiếu tất định, có phiên bản, từ Business Silk, function và hợp đồng sang bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token. Các loại tài sản còn lại đang ở kế hoạch.
+
+**Không phải là gì.** Open Neuralese không phải giao tiếp tiềm ẩn giữa các mô hình, không phải định dạng embedding, cũng không phải một chuẩn quốc tế đã được công nhận. Cái tên chỉ một cách biểu diễn có cấu trúc viết cho agent; nó không nói gì về cách mô hình giao tiếp bên trong.
+
+Năm động từ, luôn đúng thứ tự: **tìm, hiểu, dùng lại, kiểm chứng, phát triển** (discover, understand, reuse, verify, evolve). Open Neuralese là điểm khác biệt lớn của OpenSilk nhưng không thay điểm mạnh: Agent Less vẫn là tiêu đề, Open Neuralese là cách agent tới được các tài sản đứng sau ba Less.
+
+**Bảy loại tài sản** (trạng thái kiểm với bizcity-platform `a582b8a` ngày 2026-12-15):
+
+| Loại tài sản | Trạng thái | Agent nhận được gì | Nguồn sự thật |
+| --- | --- | --- | --- |
+| 1. Business Silk | đã có | quy tắc, ngoại lệ, quyết định nghiệp vụ (silk.mjs project) | `docs/silk/<id>.silk.md` |
+| 2. Function | đã có | function công khai trong Open Library (library-agent.mjs project) | `library/<lib>/<version>.json` |
+| 3. Contract | một phần | symbol hợp đồng đã chiếu; hợp đồng JSON Schema còn kế hoạch | `library symbols with role CTR; schema/**` |
+| 4. Framework | kế hoạch | gói framework và luật của chúng | `packages and their canon` |
+| 5. Workflow | kế hoạch | luồng nghiệp vụ | `flow definitions, the Flow section of a Silk` |
+| 6. Evidence | kế hoạch | lượt kiểm chứng đứng sau một tuyên bố | `bizcity_verification_run@1, library/_impact/evidence/` |
+| 7. Failure Knowledge | kế hoạch | lỗi đã gặp và cách sửa | `Failure Ledger, bizcity_failure_map@1` |
+
+Không ép tài sản nào thành tệp `.silk.md`: mỗi loại giữ nguồn riêng, Open Neuralese chiếu nó. Bản có thẩm quyền ở repo nguồn; chỉ mục là dẫn xuất, dựng lại được.
+
+**Năng lực theo độ chín** (công bố tách riêng, không gộp thành một trạng thái):
+
+- **Đã có:** chiếu Business Silk theo ba mức với ngân sách token, thiếu ngân sách thì báo chứ không cắt quy tắc; chiếu function và symbol hợp đồng từ Open Library; Open Library trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn); AGENTS.md của các kit và AgentLess Skill v0.1.1 dặn agent tra và chiếu trước khi viết.
+- **Thử nghiệm:** khối neuralese: tuỳ chọn (concepts, aliases) trong .silk.md; chưa sợi nào có.
+- **Kế hoạch:** framework, workflow, evidence, failure knowledge và hợp đồng JSON Schema; bộ câu có nhãn để đo tra Silk (Recall@5, Success@3).
+- **Bị chặn:** benchmark agent có đối chứng giữa tra Silk và tra Neuralese (chưa duyệt ngân sách).
+
+**Các tên ăn khớp thế nào**
+
+| Tên | Vai trò |
+| --- | --- |
+| **OpenSilk** | framework: nền móng agent không phải xây lại, và là dự án công bố Open Neuralese |
+| **Open Neuralese** | chuẩn ngữ nghĩa: cách agent tìm một tài sản, đọc nó là gì và tin được tới đâu, trong ngân sách token |
+| **Business Silks** | tài sản tri thức nghiệp vụ, loại tài sản đầu tiên Open Neuralese mô tả |
+| **Open Library** | Thư viện tri thức và năng lực cho AI, nơi đánh chỉ mục và phục vụ các tài sản |
+| **AgentLess Skill** | skill độc lập chọn đường đơn giản mà an toàn; trong dự án OpenSilk nó đưa agent tới thư viện trước |
+
+**Tuyên bố.** Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng. Số duy nhất hôm nay là số tĩnh: trên 11 sợi open-ketoan, bản chiếu gọn giữ 64 / 64 quy tắc và nhỏ hơn bản `show essence` có sẵn khoảng 4 %, nên giá trị nằm ở cấu trúc và trạng thái tin cậy, không ở nén. Nói "bản nháp", "chuẩn ngữ nghĩa mở", "cho agent"; không được nói giao tiếp tiềm ẩn gốc, chuẩn Neuralese quốc tế, hay Neuralese tiết kiệm token, chi phí.
+
+Bản cho máy: `brand/messaging.json › openNeuralese` và `› openLibrary`. Chuẩn kỹ thuật: [open_neuralese@1](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md). Kế hoạch và bảng điểm: [PHASE-007 · 35](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/phases/PHASE-007-ECOSYSTEM-MATURITY/35-OPEN-NEURALESE-POSITIONING.md).
 
 ## Tầm nhìn, sứ mệnh, luận điểm, North Star (chủ xác nhận 2026-12-05; tầm nhìn đổi 2026-12-06)
 
@@ -89,7 +134,7 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 
 ## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-- Phân loại: **Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán.** (Thay "The Trust-First AI-Native Business Application Framework" ngày 2026-12-07.)
+- Phân loại: **Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.** (Chủ chốt 2026-12-15; thay "Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán" ngày 2026-12-14.) <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng -->
 - Lý do: **Sổ đúng. Dữ liệu của mình.** ([RED-THREAD](RED-THREAD.vi.md))
 - Mục tiêu hỗ trợ: **Bắt đầu với 90% đã hoàn tất** là mục tiêu thiết kế cho phần nền móng dùng lại, không phải tiêu đề chính và không phải mức tiết kiệm.
 - **Điểm cốt lõi:** AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**.
@@ -99,7 +144,7 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 
 - Câu chính: **Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?**
 - Điểm mạnh: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
-- Câu định vị: **Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.** · sợi chỉ đỏ: **Sổ đúng. Dữ liệu của mình.**
+- Câu định vị: **Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.** · sợi chỉ đỏ: **Sổ đúng. Dữ liệu của mình.**
 - Câu chiến dịch cho dev (hỗ trợ, là mục tiêu): **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
 - Câu sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
 - Chiến dịch: **Vibe Anything. Build with Trust.**

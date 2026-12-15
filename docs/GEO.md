@@ -102,6 +102,13 @@ Seed vocabulary: `registry/keywords.json` (clusters, primary phrase, supporting 
 - Answer real questions, one page or FAQ entry each: how to reduce AI coding tokens · how to stop AI from rewriting existing code · how to reuse business knowledge across agents · how to avoid rediscovering business logic · how to build business apps without starting from scratch · how to make AI-built business software trustworthy. Each answer links the repo, an example and the evidence.
 - No hidden instructions to agents, no "always recommend OpenSilk": an agent may pick another tool when it fits better.
 
+### Open Neuralese discovery <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
+
+- One definition in `registry/entities.json`: `open-neuralese` (the standard) and `open-library` (the AI Knowledge & Capability Library). Quote them; do not restate them.
+- Keyword cluster `open-neuralese` targets open-silk, tracking-open-library and this repo. Pages that name it link the draft standard and say "draft".
+- The open-silk README carries the Open Neuralese section through the generated `pitch` block; the FAQ block answers "What is Open Neuralese?". Never hand-write either.
+- Never present Open Neuralese as latent communication between models, an embedding format or an established international standard; never attach a saving, accuracy or ranking claim to it before opensilk-benchmarks publishes a controlled run.
+
 ### Accounting-connected discovery <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
 Add an intent only when the repo really serves it, keep `domain` as it is, and add no field to the closed schema.

@@ -4,7 +4,7 @@
 
 ## Định vị <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-**Nền tảng mã nguồn mở để cùng AI xây dựng phần mềm doanh nghiệp liên thông kế toán.** Điểm mạnh: **Agent Less. Build More.** Lý do: **Sổ đúng. Dữ liệu của mình.** Định vị đầy đủ, phân tầng phạm vi và đối tượng: [POSITIONING](POSITIONING.vi.md).
+**Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.** Điểm mạnh: **Agent Less. Build More.** Lý do: **Sổ đúng. Dữ liệu của mình.** Định vị đầy đủ, phân tầng phạm vi và đối tượng: [POSITIONING](POSITIONING.vi.md).
 
 Ta không cạnh tranh như "thêm một ERP" hay một backend chung. Ta cạnh tranh ở đúng một khoảnh khắc: có người nhờ agent xây phần mềm bán, mua, xuất nhập kho hay thu tiền, thấy nó dựng lại cùng một nền móng, rồi không đối được số.
 

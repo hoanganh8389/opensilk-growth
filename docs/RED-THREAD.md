@@ -19,7 +19,7 @@ The red thread does not replace the headline. It is the reason behind it:
 | Layer | Line | Role |
 | --- | --- | --- |
 | Why (red thread) | Correct books. Your own data. | The shared pain of owners, household businesses, accountants and developers |
-| What (position) | An open-source foundation for building accounting-connected business software with AI. Agent Less. Build More. | OpenSilk's promise to people who build software |
+| What (position) | An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. Agent Less. Build More. | OpenSilk's promise to people who build software |
 | Vision | Anyone can build and own trustworthy software with AI. | The long-term destination |
 
 Every piece of content follows one arc: **a real pain (sourced) → why the old way does not solve it → OpenSilk is the foundation → open-ketoan is where Dual Trust becomes real → you build your own software on it.**

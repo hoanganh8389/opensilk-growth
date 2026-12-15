@@ -1,6 +1,6 @@
 ### Hi, I'm Johnny Chu (Chu Hoàng Anh) — retail accounting system setup expert, building OpenSilk <!-- [2026-12-09 11:20 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP-C -->
 
-**Agent Less. Build More.** An open-source foundation for building accounting-connected business software with AI.
+**Agent Less. Build More.** An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.
 
 Less Rebuilding · Less Rewriting · Less Rediscovery: your coding agent reuses the foundation, the existing code and the business knowledge instead of producing them again. Correct books. Your own data.
 

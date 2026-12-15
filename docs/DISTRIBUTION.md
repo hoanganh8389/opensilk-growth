@@ -16,6 +16,14 @@ Skills spread when (1) an agent loads them at the right moment, (2) a developer 
 
 Content pillars: the three Less, a public Silk of the week, before / after runs, real accounting / CRM / POS cases, input-to-app walkthroughs. Every piece names its task, its Less, the source, measured vs target, and how to reproduce it.
 
+## Open Neuralese in posts and social content <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
+
+- Lead with Agent Less, then name Open Neuralese as how the agent finds what already exists: "OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software" is the category; the introduction says what exists today and calls Open Neuralese a draft.
+- One post, one asset type, one real example (a Business Silk read back with its open questions, a function found instead of rewritten). Show the status column from POSITIONING; never present a planned asset type as shipped.
+- Allowed: "draft open semantic standard", "structured records with provenance and trust status", "projection under a token budget".
+- Never say: native latent communication between models, an international Neuralese standard, "Neuralese saves N% tokens", rankings or comparisons. Static measurements are quoted with their scope (11 Silks, about 4% smaller than `show essence`), never as an agent saving.
+- Images: the Neuralese name sits under the three Less, not above them; one idea per image (BRAND §5).
+
 ## Accounting-connected audience <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 -->
 
 Lead each channel with one business flow that ends in the books (sale, purchase, stock, debt, cash), then the Less it removes. Drafts and their status: [`content/registry.json`](../content/registry.json); look and templates: [BRAND](BRAND.md). Measure apart, never as one score: search visibility, AI citation accuracy, agent selection when the task fits, adoption, repeat use.
