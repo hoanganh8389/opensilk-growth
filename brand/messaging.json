@@ -2014,7 +2014,7 @@
     ]
   },
   "silkExperience": {
-    "_comment": "[2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19 (OPENSILK-EXPERIENCE-LAYER handoff): the hero of the three foundation repos (open-silk, opensilk-growth, bizcity-platform) is experience-first — Silks → real cases from the ERP repo → Three Less. KILL SAAS NOW stays the campaign of awesome-kill-saas and of every other repo; on the three foundation repos it drops to an optional link in the footer. Examples are real Silk files on main; most are drafts, so no \"verified\" wording. \"Any AI model\" states the model-agnostic aim, not a promise that every model gets the same result. Two Silk kinds only (business, trust); no Experience Silk.",
+    "_comment": "[2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19 (OPENSILK-EXPERIENCE-LAYER handoff): the hero of the three foundation repos (open-silk, opensilk-growth, bizcity-platform) is experience-first — Silks → real cases from the ERP repo → Three Less. KILL SAAS NOW stays the campaign of awesome-kill-saas and of every other repo; on the three foundation repos it drops to an optional link in the footer. Examples are real Silk files on main; most are drafts, so no \"verified\" wording. \"Any AI model\" states the model-agnostic aim, not a promise that every model gets the same result. Two Silk kinds only (business, trust); no Experience Silk. [2026-12-19 07:11 PM Johnny Chu - Chu Hoàng Anh] EXP — owner 2026-12-19 (screenshot): on open-silk the hero line IS the README H1 (\"# AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.\"), so the block does not repeat it (heroInTitle); the banner image above already says Agent Less. Build More.",
     "decisionDate": "2026-12-19",
     "repos": [
       "open-silk",
@@ -2141,6 +2141,9 @@
           "Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững."
         ]
       }
+    ],
+    "heroInTitle": [
+      "open-silk"
     ]
   }
 }

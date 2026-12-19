@@ -374,14 +374,14 @@ export function renderCampaignPromises(vi, messaging = loadMessaging(), owner = 
 // [2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — the foundation repos (messaging.silkExperience.repos) carry the experience-first hero instead:
 // Silks → real cases from the ERP repo → Three Less. Every other repo keeps KILL SAAS NOW.
 export const isExperienceRepo = (repoName, messaging = loadMessaging()) => Boolean(messaging.silkExperience?.repos.includes(repoName));
-export function renderExperience(vi, messaging = loadMessaging(), owner = loadRegistry().owner) {
+export function renderExperience(vi, messaging = loadMessaging(), owner = loadRegistry().owner, repoName = '') {
   const x = messaging.silkExperience; const l = vi ? 'vi' : 'en'; const t = x[l];
   const link = (e) => `- [${e[l][0]}](${GH(owner, e.repo)}/blob/main/${x.library.path}/${e.id}.silk.md) — ${e[l][1]}`;
   const group = (kind, [name, what]) => [`**${name} — ${what}**`, '', ...x.examples.filter((e) => e.kind === kind).map(link)];
   const less = messaging.agentLess.less;
   return [
-    `## ${t.hero}`,
-    '',
+    // [2026-12-19 07:11 PM Johnny Chu - Chu Hoàng Anh] EXP — heroInTitle: the hero is the README H1 there, so the block starts with the lead.
+    ...(x.heroInTitle?.includes(repoName) ? [] : [`## ${t.hero}`, '']),
     `**${t.lead}**`,
     '',
     t.real,
@@ -402,7 +402,7 @@ export function renderExperience(vi, messaging = loadMessaging(), owner = loadRe
   ].join('\n');
 }
 export function renderCampaign(vi, messaging = loadMessaging(), repoName = '', owner = loadRegistry().owner) {
-  if (isExperienceRepo(repoName, messaging)) return renderExperience(vi, messaging, owner);
+  if (isExperienceRepo(repoName, messaging)) return renderExperience(vi, messaging, owner, repoName);
   const k = messaging.campaign; const l = vi ? 'vi' : 'en'; const t = k[l];
   const banner = `https://raw.githubusercontent.com/${owner}/opensilk-growth/main/${k.banner[l]}`;
   const hook = k.hooks[repoName];

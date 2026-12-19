@@ -15,7 +15,9 @@ test('only the three foundation repos carry the experience hero; the rest keep K
   assert.deepEqual(x.repos, FOUNDATION);
   for (const r of FOUNDATION) for (const l of ['en', 'vi']) {
     const b = renderBlock('campaign', l, r);
-    assert.ok(b.startsWith(`## ${x[l].hero}`), `${r} ${l}: hero first`);
+    // [2026-12-19 07:11 PM Johnny Chu - Chu Hoàng Anh] EXP — heroInTitle (open-silk): the hero is the README H1, the block starts with the lead and never repeats it.
+    if (x.heroInTitle?.includes(r)) { assert.ok(b.startsWith(`**${x[l].lead}**`), `${r} ${l}: lead first`); assert.ok(!b.includes(x[l].hero), `${r} ${l}: hero not repeated`); }
+    else assert.ok(b.startsWith(`## ${x[l].hero}`), `${r} ${l}: hero first`);
     assert.ok(!b.includes('kill-saas-now.svg'), `${r} ${l}: no KILL SAAS banner`);
   }
   for (const r of ['open-ketoan', 'open-cake', 'awesome-kill-saas']) assert.ok(renderBlock('campaign', 'en', r).includes('KILL SAAS NOW.'), r);
@@ -23,7 +25,7 @@ test('only the three foundation repos carry the experience hero; the rest keep K
 
 test('order is Silks → real cases → Three Less → tagline', () => {
   for (const l of ['en', 'vi']) {
-    const b = renderBlock('campaign', l, 'open-silk');
+    const b = renderBlock('campaign', l, 'bizcity-platform');
     const at = [x[l].hero, x[l].business[0], x[l].trust[0], x[l].closing, x[l].lessTitle, 'Less Rebuilding', 'Less Rewriting', 'Less Rediscovery', m.tagline].map((s) => b.indexOf(s));
     assert.ok(at.every((i) => i >= 0), `${l}: every part present`);
     assert.deepEqual([...at].sort((p, q) => p - q), at, `${l}: order`);
