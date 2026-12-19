@@ -2008,5 +2008,135 @@
         "agentless-skill"
       ]
     ]
+  },
+  "silkExperience": {
+    "_comment": "[2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19 (OPENSILK-EXPERIENCE-LAYER handoff): the hero of the three foundation repos (open-silk, opensilk-growth, bizcity-platform) is experience-first — Silks → real cases from the ERP repo → Three Less. KILL SAAS NOW stays the campaign of awesome-kill-saas and of every other repo; on the three foundation repos it drops to an optional link in the footer. Examples are real Silk files on main; most are drafts, so no \"verified\" wording. \"Any AI model\" states the model-agnostic aim, not a promise that every model gets the same result. Two Silk kinds only (business, trust); no Experience Silk.",
+    "decisionDate": "2026-12-19",
+    "repos": [
+      "open-silk",
+      "opensilk-growth",
+      "bizcity-platform"
+    ],
+    "library": {
+      "repo": "open-ketoan",
+      "path": "docs/silk"
+    },
+    "en": {
+      "hero": "AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.",
+      "lead": "OpenSilk is an open-source framework that accumulates real-world business expertise and engineering experience into reusable Silks, so any AI model can inherit what others have already learned.",
+      "real": "Real businesses. Real problems. Real experience.",
+      "explore": [
+        "Explore",
+        "Open-Kế Toán — an accounting and ERP repository with a growing Silk library"
+      ],
+      "business": [
+        "Business Silks",
+        "Real business expertise"
+      ],
+      "trust": [
+        "Trust Silks",
+        "Real engineering experience"
+      ],
+      "closing": "More projects. More Silks. More experience to inherit.",
+      "lessTitle": "Three Less. More Expertise.",
+      "less": [
+        "Inherit the ERP core and frameworks.",
+        "Reuse existing capabilities.",
+        "Inherit real-world expertise."
+      ],
+      "campaignLink": "Campaign"
+    },
+    "vi": {
+      "hero": "AI CÓ TRÍ THÔNG MINH. SILKS TRAO CHO AI KINH NGHIỆM.",
+      "lead": "OpenSilk là framework mã nguồn mở giúp tích lũy kinh nghiệm nghiệp vụ và kỹ thuật từ thực tế thành Silks có thể tái sử dụng, để bất kỳ mô hình AI nào cũng có thể kế thừa những gì người đi trước đã học được.",
+      "real": "Doanh nghiệp thật. Vấn đề thật. Kinh nghiệm thật.",
+      "explore": [
+        "Khám phá",
+        "Open-Kế toán — repo kế toán và ERP với kho Silk ngày càng phong phú"
+      ],
+      "business": [
+        "Business Silk",
+        "Kinh nghiệm nghiệp vụ thực tế"
+      ],
+      "trust": [
+        "Trust Silk",
+        "Kinh nghiệm kỹ thuật và độ tin cậy"
+      ],
+      "closing": "Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa.",
+      "lessTitle": "Three Less. More Expertise.",
+      "less": [
+        "Kế thừa ERP Core và framework.",
+        "Dùng lại năng lực đã có.",
+        "Kế thừa kinh nghiệm thực tế."
+      ],
+      "campaignLink": "Chiến dịch"
+    },
+    "examples": [
+      {
+        "kind": "business",
+        "repo": "open-ketoan",
+        "id": "inventory.fefo-picking",
+        "en": [
+          "FEFO inventory",
+          "Pick stock by earliest expiry."
+        ],
+        "vi": [
+          "Quản lý lô theo FEFO",
+          "Ưu tiên lô hết hạn sớm."
+        ]
+      },
+      {
+        "kind": "business",
+        "repo": "open-ketoan",
+        "id": "accounting.debt-reconciliation",
+        "en": [
+          "Debt reconciliation",
+          "Match payments, documents and accounting balances."
+        ],
+        "vi": [
+          "Đối chiếu công nợ",
+          "Khớp khoản thanh toán, chứng từ và số dư."
+        ]
+      },
+      {
+        "kind": "business",
+        "repo": "open-ketoan",
+        "id": "inventory.replenishment-transfer",
+        "en": [
+          "Stock replenishment",
+          "Calculate store replenishment needs without duplicate transfer requests."
+        ],
+        "vi": [
+          "Điều chuyển bổ sung tồn kho",
+          "Xác định lượng hàng cần bổ sung cho cửa hàng, tránh lập phiếu trùng."
+        ]
+      },
+      {
+        "kind": "trust",
+        "repo": "open-ketoan",
+        "id": "trust.action-authorization",
+        "en": [
+          "Authorization",
+          "Reject unauthorized actions without changing data."
+        ],
+        "vi": [
+          "Phân quyền",
+          "Từ chối thao tác thiếu quyền mà không làm thay đổi dữ liệu."
+        ]
+      },
+      {
+        "kind": "trust",
+        "repo": "open-silk",
+        "id": "trust.worker-isolation",
+        "en": [
+          "Worker isolation",
+          "Learn how to isolate worker failures and resume durable work."
+        ],
+        "vi": [
+          "Cô lập worker lỗi",
+          "Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững."
+        ]
+      }
+    ]
   }
 }

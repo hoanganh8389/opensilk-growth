@@ -367,7 +367,38 @@ export function renderCampaignPromises(vi, messaging = loadMessaging(), owner = 
   const k = messaging.campaign; const l = vi ? 'vi' : 'en';
   return k.promises.map((x) => `- **${x[l]}** — ${x.repos.map(([n, r]) => `[${n}](${GH(owner, r)})`).join(' & ')}.`);
 }
+// [2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — the foundation repos (messaging.silkExperience.repos) carry the experience-first hero instead:
+// Silks → real cases from the ERP repo → Three Less. Every other repo keeps KILL SAAS NOW.
+export const isExperienceRepo = (repoName, messaging = loadMessaging()) => Boolean(messaging.silkExperience?.repos.includes(repoName));
+export function renderExperience(vi, messaging = loadMessaging(), owner = loadRegistry().owner) {
+  const x = messaging.silkExperience; const l = vi ? 'vi' : 'en'; const t = x[l];
+  const link = (e) => `- [${e[l][0]}](${GH(owner, e.repo)}/blob/main/${x.library.path}/${e.id}.silk.md) — ${e[l][1]}`;
+  const group = (kind, [name, what]) => [`**${name} — ${what}**`, '', ...x.examples.filter((e) => e.kind === kind).map(link)];
+  const less = messaging.agentLess.less;
+  return [
+    `## ${t.hero}`,
+    '',
+    `**${t.lead}**`,
+    '',
+    t.real,
+    '',
+    `${t.explore[0]} [${t.explore[1]}](${GH(owner, x.library.repo)}/tree/main/${x.library.path}):`,
+    '',
+    ...group('business', t.business),
+    '',
+    ...group('trust', t.trust),
+    '',
+    `**${t.closing}**`,
+    '',
+    `### ${t.lessTitle}`,
+    '',
+    ...less.map((y, i) => `- **${y.name}** — ${t.less[i]}`),
+    '',
+    `**${messaging.tagline}**`,
+  ].join('\n');
+}
 export function renderCampaign(vi, messaging = loadMessaging(), repoName = '', owner = loadRegistry().owner) {
+  if (isExperienceRepo(repoName, messaging)) return renderExperience(vi, messaging, owner);
   const k = messaging.campaign; const l = vi ? 'vi' : 'en'; const t = k[l];
   const banner = `https://raw.githubusercontent.com/${owner}/opensilk-growth/main/${k.banner[l]}`;
   const hook = k.hooks[repoName];
@@ -401,6 +432,19 @@ export function renderFooter(lang, { owner = loadRegistry().owner, messaging = l
   // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — footer = the KILL SAAS NOW call to action (owner 2026-12-15), built from messaging.campaign; replaces the Clone Everything footer.
   const one = (l) => {
     const k = messaging.campaign; const t = k[l];
+    // [2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — foundation repos: experience closing first; KILL SAAS NOW kept as one optional campaign link.
+    if (isExperienceRepo(repo, messaging)) {
+      const x = messaging.silkExperience[l];
+      return [
+        `**${x.closing}**`,
+        '',
+        `${x.campaignLink}: [${t.hero.join(' ')}](${GH(owner, campaignDest(messaging))}) · ${t.toolsLabel}: ${k.tools.map(([n, r]) => `[${n}](${GH(owner, r)})`).join(' · ')}.`,
+        '',
+        `**[${f[l].powered.replace(/\.$/, '')}](${GH(owner, f.poweredBy)}).**`,
+        '',
+        ...support(l).filter((y, i, a) => !(i === a.length - 1 && y === '')),
+      ].join('\n');
+    }
     return [
       // [2026-12-15 07:57 PM Johnny Chu - Chu Hoàng Anh] KSN — the first hero line may end with "," (Vietnamese sentence).
       `## [${t.hero[0].replace(/[.,]$/, '')}](${GH(owner, campaignDest(messaging))})`,
