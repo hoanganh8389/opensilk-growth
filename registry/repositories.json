@@ -569,7 +569,6 @@
         "vi": "Lõi kế toán (Việt Nam, sổ kép)"
       },
       "extraBlocks": [
-        "value",
         "faq"
       ],
       "readme": {
@@ -580,7 +579,11 @@
         "less": "rediscovery",
         "en": "accounting, inventory and costing rules as Silk Threads, with a working ledger",
         "vi": "quy tắc kế toán, kho, giá vốn dưới dạng Silk Thread, kèm sổ cái chạy thật"
-      }
+      },
+      "omitBlocks": [
+        "campaign"
+      ],
+      "_omitBlocks": "[2026-12-19 07:55 PM Johnny Chu - Chu Hoàng Anh] EXP — owner 2026-12-19 (screenshot): open-ketoan README drops the campaign block (KILL SAAS NOW) and the value block (Agent Less … Sổ đúng. Dữ liệu của mình.); the repo keeps faq, scoreboard, footer, contact."
     },
     {
       "name": "open-cake",
