@@ -563,6 +563,28 @@
       ]
     },
     {
+      "id": "experience-layer",
+      "_comment": "[2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: AI has intelligence; Silks give it experience.",
+      "group": {
+        "en": "AI experience layer",
+        "vi": "Lớp kinh nghiệm cho AI"
+      },
+      "primary": "real-world business expertise",
+      "supporting": [
+        "AI experience layer",
+        "reusable business expertise",
+        "real-world business knowledge for AI",
+        "model-agnostic business software",
+        "AI-built accounting-connected ERP",
+        "Trust Silk",
+        "AgentLess"
+      ],
+      "targets": [
+        "open-silk",
+        "opensilk-growth"
+      ]
+    },
+    {
       "id": "business-silks",
       "group": {
         "en": "Business Silks",

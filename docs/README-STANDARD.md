@@ -40,6 +40,7 @@ Both editions share the voice and the eight sections and change in the same PR.
 ## Agent Less leads <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
 
 - Every ecosystem README shows the generated `value` block near the top: tagline, the three Less, and **"This repo: Less …"** with what the repo gives (`registry/repositories.json › agentLess`). The repo's own problem and product still come first in its own words; a business repo is not a copy of open-silk.
+- <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> **Foundation repos (open-silk, opensilk-growth, bizcity-platform)** show the experience hero in the generated `campaign` block: AI has intelligence. Silks give it experience. → real Open-Kế toán Silks → Three Less. Every other repo keeps KILL SAAS NOW there. Source: `brand/messaging.json › silkExperience`.
 - **open-silk is the exception** and leads with the hero (`pitch` block), then `capabilities`, then architecture, contributing and vision. The eight sections below still apply to every other repo.
 - Third-party forks and business repos made from a kit carry no forced notice.
 

@@ -16,6 +16,35 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
+## Hero: AI có trí thông minh. Silks trao cho AI kinh nghiệm. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->
+
+> **AI CÓ TRÍ THÔNG MINH. SILKS TRAO CHO AI KINH NGHIỆM.**
+>
+> **OpenSilk — lớp kinh nghiệm mở cho AI.**
+
+Mô hình AI suy luận giỏi và biết nhiều từ dữ liệu huấn luyện. Nhưng AI không mặc nhiên có kinh nghiệm trực tiếp của những người đã triển khai, vận hành, sửa lỗi và nghiệm thu phần mềm doanh nghiệp thật: các ngoại lệ, những lần thử hỏng, những quy tắc kế toán trưởng đã chốt. **Silks** đóng gói phần kinh nghiệm có căn cứ ấy thành tài sản mà AI nào cũng tìm, kiểm và kế thừa được thay vì nghiên cứu lại, không phụ thuộc nhà cung cấp mô hình.
+
+| Phần | Là gì |
+| --- | --- |
+| **Silks** (tài sản) | Kinh nghiệm thực tế: quy tắc, ngoại lệ, quyết định và bài học. Chỉ hai loại: **Business Silk** (quy tắc nghiệp vụ, quyết định, ngoại lệ) và **Trust Silk** (bài học kỹ thuật, lỗi, bất biến, kiểm chứng). Kinh nghiệm là bản chất của cả hai; không có "Experience Silk" thứ ba. |
+| **ERP Core** (nền thực thi) | Chứng từ, dữ liệu, phân quyền, workflow, đồng bộ và các hợp đồng liên thông kế toán. |
+| **Three Less** (lợi ích) | Less Rebuilding, Less Rewriting, Less Rediscovery. |
+| **Tích lũy** (cơ chế tăng trưởng kỳ vọng) | Mỗi dự án có thể thêm hoặc cải thiện một Silk, dự án sau kế thừa nhiều hơn. Là mục tiêu, chưa phải kết quả đo. |
+
+**Thứ tự bắt buộc:** Silks → một ví dụ thật từ repo ERP → Three Less. Không mở đầu bằng danh sách framework hay lời hứa token trước khi người đọc hiểu Silk là gì.
+
+Ví dụ đang dùng (file thật trên `main`; phần lớn là bản nháp, nên không bao giờ gọi là "đã kiểm chứng"):
+
+- **Business** — [Quản lý lô theo FEFO](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.fefo-picking.silk.md): Ưu tiên lô hết hạn sớm.
+- **Business** — [Đối chiếu công nợ](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/accounting.debt-reconciliation.silk.md): Khớp khoản thanh toán, chứng từ và số dư.
+- **Business** — [Điều chuyển bổ sung tồn kho](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.replenishment-transfer.silk.md): Xác định lượng hàng cần bổ sung cho cửa hàng, tránh lập phiếu trùng.
+- **Trust** — [Phân quyền](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/trust.action-authorization.silk.md): Từ chối thao tác thiếu quyền mà không làm thay đổi dữ liệu.
+- **Trust** — [Cô lập worker lỗi](https://github.com/hoanganh8389/open-silk/blob/main/docs/silk/trust.worker-isolation.silk.md): Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững.
+
+- **Nguồn chuẩn:** `brand/messaging.json › silkExperience` (hero, câu dẫn, ví dụ) cùng `oneLiner`, `category`, `thesis`, `closing`, `marketPosition`. Khối sinh `campaign` chỉ hiện nó ở **open-silk, opensilk-growth và bizcity-platform**.
+- **"Bất kỳ mô hình AI nào"** nói mục tiêu không phụ thuộc mô hình, với agent đọc được chuẩn; không hứa mọi mô hình cho cùng kết quả.
+- **Ai giữ gì:** câu chữ marketing ở đây; chuẩn Silk, bộ kiểm và nguồn gốc ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform); runtime và framework ở [open-silk](https://github.com/hoanganh8389/open-silk); bằng chứng ở [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).
+
 ## Chiến dịch: KILL SAAS NOW (bản Việt: "Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn") <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt 2026-12-15 (hình): chiến dịch thu hút người dùng duy nhất -->
 
 > **Bỏ SaaS chỉ trong 10 phút,**
@@ -31,7 +60,7 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 - **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
 - **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
 
-Đây là thông điệp thu hút **duy nhất** của hệ sinh thái Bizcity Open. Nó đứng trên phần định vị sản phẩm bên dưới, không thay phần đó: câu phân loại, Agent Less, Open Neuralese và Dual Trust vẫn là bản sắc sản phẩm.
+<!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> Từ 2026-12-19 đây là chiến dịch của [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) và của các repo sản phẩm, kit. Ba repo nền tảng (open-silk, opensilk-growth, bizcity-platform) mở đầu bằng hero kinh nghiệm ở trên và giữ KILL SAAS NOW thành một liên kết tùy chọn ở footer. Chiến dịch không thay phần định vị sản phẩm bên dưới: câu phân loại, Agent Less, Open Neuralese và Dual Trust vẫn là bản sắc sản phẩm.
 
 - **Nguồn chuẩn:** `brand/messaging.json › campaign` (hero, tagline, bốn lời hứa, một hook mỗi repo, màu đỏ #b50916 / trắng / đen). README nào cũng lấy từ khối sinh `campaign` và `footer`; không chép tay.
 - **Clone Everything, Excel / Screenshot / HTML to Anything** là công cụ của chiến dịch này, không còn là chiến dịch riêng. Tên, lệnh, URL giữ nguyên; `Vibe Anything` thôi là chiến dịch, giữ làm tên gọi khác.
@@ -40,11 +69,11 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 ## Phân loại và định vị thị trường: framework Neuralese cho phần mềm liên thông kế toán <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-> **Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.**
+> **Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->
 
-Câu trên là phân loại ta hướng tới, không phải lời khẳng định thị trường đã chọn, cũng không nói Open Neuralese đã xong. Khi giới thiệu công khai, nói cái đang có: **Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.** OpenSilk không phải framework cho mọi loại phần mềm.
+Câu trên là phân loại ta hướng tới, không phải lời khẳng định thị trường đã chọn, cũng không nói Open Neuralese đã xong. Khi giới thiệu công khai, nói cái đang có: **Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó.** OpenSilk không phải framework cho mọi loại phần mềm.
 
-**Thứ bậc thông điệp**, luôn đúng thứ tự: phân loại và định vị thị trường → Agent Less → ba Less → Open Neuralese → Dual Trust → Business Silks → bằng chứng công khai → Zero Friction.
+**Thứ bậc thông điệp**, luôn đúng thứ tự (chủ chốt 2026-12-19): hero kinh nghiệm → Silks (Business + Trust) → ví dụ ERP cụ thể → ba Less (Agent Less) → Open Neuralese → Dual Trust → bằng chứng công khai → Zero Friction.
 
 **Liên quan kế toán** là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không có nghĩa ứng dụng nào cũng là phần mềm kế toán hay cũng phải ghi sổ.
 
@@ -142,7 +171,7 @@ Bản máy đọc: các trường gốc `vision`, `mission`, `thesis`, `northSta
 
 - **Tầm nhìn:** Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.
 - **Sứ mệnh:** Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.
-- **Luận điểm:** Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ. Con người xác lập mục tiêu, chính sách và các bất biến quan trọng.
+- **Luận điểm:** Trí thông minh không phải là kinh nghiệm. Ghi lại kinh nghiệm thực tế thành Silks dùng lại được. Mô hình thay đổi; kinh nghiệm có thể tích lũy. Con người giữ thẩm quyền về mục tiêu nghiệp vụ, chính sách và các bất biến. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> (Thay câu "Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ.")
 - **North Star:** Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. Chỉ số và mục tiêu: [bảng chỉ số](../reports/scoreboard.vi.md).
 - **Châm ngôn:** Đừng xây lại nền móng. Hãy xây nghiệp vụ. Đặt niềm tin vào từng bước. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.
 
@@ -156,7 +185,7 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 
 ## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-- Phân loại: **Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.** (Chủ chốt 2026-12-15; thay "Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán" ngày 2026-12-14.) <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng -->
+- Phân loại: **Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.** (Chủ chốt 2026-12-19, <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->; trước đó: "Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng", chủ chốt 2026-12-15; thay "Nền tảng mã nguồn mở, AI-native cho phần mềm nghiệp vụ liên thông kế toán" ngày 2026-12-14.) <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng -->
 - Lý do: **Sổ đúng. Dữ liệu của mình.** ([RED-THREAD](RED-THREAD.vi.md))
 - Mục tiêu hỗ trợ: **Bắt đầu với 90% đã hoàn tất** là mục tiêu thiết kế cho phần nền móng dùng lại, không phải tiêu đề chính và không phải mức tiết kiệm.
 - **Điểm cốt lõi:** AI không cần xây lại nền móng. Con người không cần trở thành chuyên gia kỹ thuật. Cả hai tập trung vào nghiệp vụ, bằng các skill làm sẵn: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**.
@@ -164,13 +193,14 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 
 ## Tuyên bố giá trị
 
-- Câu chính: **Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?**
+- Câu chính: **AI có trí thông minh. Silks trao cho AI kinh nghiệm.** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->
+- Câu hỏi của ba Less: **Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?**
 - Điểm mạnh: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
-- Câu định vị: **Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.** · sợi chỉ đỏ: **Sổ đúng. Dữ liệu của mình.**
+- Câu định vị: **Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó.**
 - Câu chiến dịch cho dev (hỗ trợ, là mục tiêu): **Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.**
 - Câu sản phẩm: **Một tài liệu nghiệp vụ. Một ứng dụng doanh nghiệp.**
 - Chiến dịch: **Vibe Anything. Build with Trust.**
-- Câu kết: **Càng xây nhiều, càng ít phải xây lại.**
+- Câu kết: **Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa.** (trước đó: "Càng xây nhiều, càng ít phải xây lại.")
 
 ## Giá trị
 

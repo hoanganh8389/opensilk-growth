@@ -3,24 +3,24 @@
   "brand": "OpenSilk",
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
-  "category": "The open-source Neuralese framework for AI-built, accounting-connected business software",
+  "category": "The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software",
   "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
-  "thesis": "The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.",
+  "thesis": "Intelligence is not experience. Capture real-world expertise as reusable Silks. Models change; experience can compound. People keep the authority over business intent, policies and invariants.",
   "northStar": "Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.",
   "maxim": "Don't rebuild the foundation. Don't rewrite what exists. Don't rediscover what is known. Make every verified outcome a reusable asset.",
-  "oneLiner": "Why pay AI to solve the same problem twice?",
+  "oneLiner": "AI has intelligence. Silks give it experience.",
   "tagline": "Agent Less. Build More.",
   "problem": "AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules, and an app that runs is not yet books that are right.",
   "question": "What if that work was already done and ready to reuse?",
-  "solution": "OpenSilk is an open-source framework for AI-built, accounting-connected business software, around Agent Less: reuse the foundation, the existing capabilities and the business knowledge, found through Open Neuralese (a draft open standard), and verify the result. Own your code, your data and your knowledge.",
+  "solution": "OpenSilk is an open-source framework that turns real-world business expertise and engineering experience into reusable Silks (Business Silks and Trust Silks), on an ERP core for accounting-connected software: documents, data, access, workflow, sync and accounting contracts. Open Neuralese, a draft open standard, helps an agent find a Silk, check its scope and version, and reuse it instead of researching again. Own your code, your data and your knowledge.",
   "goals": [
     "Less Rebuilding. Less Rewriting. Less Rediscovery.",
     "Correct books. Your own data.",
     "Own your code, your data and your knowledge."
   ],
   "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on OpenSilk.",
-  "closing": "The more we build, the less we need to build again.",
+  "closing": "More projects. More Silks. More experience to inherit.",
   "agentLine": "Don't make developers learn OpenSilk first. Make their AI agents know how to use OpenSilk.",
   "claimsPolicy": {
     "status": "target",
@@ -168,23 +168,23 @@
   "vi": {
     "vision": "Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.",
     "mission": "Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.",
-    "thesis": "Agent là trung tâm điều phối. Ngữ cảnh là tài sản. Phần mềm là công cụ. Con người xác lập mục tiêu, chính sách và các bất biến quan trọng.",
+    "thesis": "Trí thông minh không phải là kinh nghiệm. Ghi lại kinh nghiệm thực tế thành Silks dùng lại được. Mô hình thay đổi; kinh nghiệm có thể tích lũy. Con người giữ thẩm quyền về mục tiêu nghiệp vụ, chính sách và các bất biến.",
     "northStar": "Thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra.",
     "maxim": "Đừng dựng lại nền móng. Đừng viết lại cái đã có. Đừng nghiên cứu lại điều đã biết. Biến mỗi kết quả đã kiểm chứng thành tài sản dùng lại.",
-    "oneLiner": "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?",
+    "oneLiner": "AI có trí thông minh. Silks trao cho AI kinh nghiệm.",
     "tagline": "Agent Less. Build More.",
     "problem": "AI cứ dựng lại cùng một nền tảng, viết lại cùng những function và nghiên cứu lại cùng những quy tắc nghiệp vụ, mà ứng dụng chạy được chưa chắc đã đúng sổ.",
     "question": "Nếu phần việc đó đã làm xong và dùng lại được thì sao?",
-    "solution": "OpenSilk là framework mã nguồn mở để AI xây phần mềm doanh nghiệp liên thông kế toán theo triết lý Agent Less: dùng lại nền tảng, năng lực và tri thức nghiệp vụ đã có, tìm qua Open Neuralese (chuẩn mở, bản nháp), rồi kiểm chứng kết quả. Làm chủ mã nguồn, dữ liệu và tri thức.",
+    "solution": "OpenSilk là framework mã nguồn mở biến kinh nghiệm nghiệp vụ và kỹ thuật thực tế thành Silks dùng lại được (Business Silk và Trust Silk), trên một ERP Core cho phần mềm liên thông kế toán: chứng từ, dữ liệu, phân quyền, workflow, đồng bộ và hợp đồng kế toán. Open Neuralese, chuẩn mở (bản nháp), giúp agent tìm Silk, kiểm phạm vi và phiên bản, rồi dùng lại thay vì nghiên cứu lại. Làm chủ mã nguồn, dữ liệu và tri thức.",
     "goals": [
       "Less Rebuilding. Less Rewriting. Less Rediscovery.",
       "Sổ đúng. Dữ liệu của mình.",
       "Làm chủ mã nguồn, dữ liệu và tri thức."
     ],
     "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
-    "closing": "Càng xây nhiều, càng ít phải xây lại.",
+    "closing": "Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa.",
     "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
-    "category": "Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng",
+    "category": "Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán",
     "corePoint": {
       "lines": [
         "AI không cần xây lại nền móng.",
@@ -1487,35 +1487,39 @@
         "line": "Vòng phản hồi ngắn hơn mà không nới tiêu chuẩn: `bizcity-test` chạy chính các file node:test hoặc Vitest của anh em theo lô cách ly, mỗi lô một cơ sở dữ liệu, và ghi lại lượt chạy để file bị bỏ qua không thể thành \"xanh\". Thử nghiệm, tự bật.",
         "link": "Hướng dẫn test runner"
       }
+    },
+    "question": {
+      "en": "Why pay AI to solve the same problem twice?",
+      "vi": "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?"
     }
   },
   "marketPosition": {
-    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md). [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is positioned as the open-source Neuralese framework for AI-built, accounting-connected business software. \"ambition\" is that category, the position we aim for; \"description\" says what exists today, with Open Neuralese qualified as a draft. Market focus, Agent Less and the three Less stay.",
+    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md). [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is positioned as the open-source Neuralese framework for AI-built, accounting-connected business software. \"ambition\" is that category, the position we aim for; \"description\" says what exists today, with Open Neuralese qualified as a draft. Market focus, Agent Less and the three Less stay. [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19 (experience layer): category, description and hierarchy now lead with Silks as reusable real-world experience; the accounting-connected focus stays; the Three Less question moved to agentLess.question; \"ambition\" is still an aim, not a fact.",
     "decisionDate": "2026-12-15",
     "decisionOwner": "Johnny Chu (Chu Hoàng Anh)",
     "status": "owner_defined_positioning",
     "hierarchy": [
-      "Category: the open-source Neuralese framework for AI-built, accounting-connected business software",
-      "Strong point: Agent Less",
-      "Advantages: Less Rebuilding, Less Rewriting, Less Rediscovery",
-      "Semantic layer: Open Neuralese (how agents discover, understand, reuse, verify and evolve the assets behind the three Less)",
+      "Hero: the experience layer — AI has intelligence; Silks give it experience",
+      "Silks: Business Silks (business rules, decisions, exceptions) and Trust Silks (engineering lessons, failures, invariants, verification)",
+      "Concrete cases from a real ERP repository (Open-Kế toán)",
+      "Advantages: Less Rebuilding, Less Rewriting, Less Rediscovery (Agent Less)",
+      "Semantic layer: Open Neuralese (draft)",
       "Trust: Dual Trust",
-      "Compounding asset: Business Silks",
       "Proof: public benchmarks and evidence",
       "Adoption: Zero Friction"
     ],
     "en": {
-      "ambition": "The open-source Neuralese framework for AI-built, accounting-connected business software.",
+      "ambition": "The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.",
       "ambitionLead": "OpenSilk aims to be",
-      "description": "An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.",
+      "description": "An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience.",
       "definition": "Accounting-connected software holds data or runs processes that affect revenue, cost, assets, stock, debt, cash, tax, payroll or the documents behind the books, directly through a contract or indirectly through a controlled source and a recording step. It is not necessarily accounting software.",
       "supportingTarget": "Start with 90% done: our design target for the reusable foundation.",
       "trustLine": "Built with AI. Connected to accounting. Designed for trust."
     },
     "vi": {
-      "ambition": "Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng.",
+      "ambition": "Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.",
       "ambitionLead": "OpenSilk hướng tới trở thành",
-      "description": "Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.",
+      "description": "Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó.",
       "definition": "Phần mềm liên quan kế toán là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không đồng nghĩa là phần mềm kế toán.",
       "supportingTarget": "Bắt đầu với 90% đã hoàn tất: mục tiêu thiết kế cho phần nền móng dùng lại được.",
       "trustLine": "Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy."

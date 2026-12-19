@@ -4,7 +4,7 @@
 
 ## Định vị <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-**Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ.** Điểm mạnh: **Agent Less. Build More.** Lý do: **Sổ đúng. Dữ liệu của mình.** Định vị đầy đủ, phân tầng phạm vi và đối tượng: [POSITIONING](POSITIONING.vi.md).
+<!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> **AI có trí thông minh. Silks trao cho AI kinh nghiệm.** Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó. Điểm mạnh: **Agent Less. Build More.** Lý do: **Sổ đúng. Dữ liệu của mình.** Định vị đầy đủ, phân tầng phạm vi và đối tượng: [POSITIONING](POSITIONING.vi.md).
 
 Ta không cạnh tranh như "thêm một ERP" hay một backend chung. Ta cạnh tranh ở đúng một khoảnh khắc: có người nhờ agent xây phần mềm bán, mua, xuất nhập kho hay thu tiền, thấy nó dựng lại cùng một nền móng, rồi không đối được số.
 
@@ -17,7 +17,7 @@ Tuyên bố: 90% và "10 phút" là **mục tiêu** cho tới khi `opensilk-benc
 
 - **Tầm nhìn:** Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy.
 - **Sứ mệnh:** Dân chủ hoá quyền làm chủ công nghệ, dữ liệu và nghiệp vụ, để con người và AI xây, dùng, thay thế và nâng cấp ứng dụng độc lập như một hệ thống xuyên suốt, tin cậy, tự chủ.
-- **Luận điểm:** agent là trung tâm điều phối; ngữ cảnh là tài sản; phần mềm là công cụ; con người xác lập mục tiêu, chính sách và các bất biến quan trọng.
+- **Luận điểm:** Trí thông minh không phải là kinh nghiệm. Ghi lại kinh nghiệm thực tế thành Silks dùng lại được. Mô hình thay đổi; kinh nghiệm có thể tích lũy. Con người giữ thẩm quyền về mục tiêu nghiệp vụ, chính sách và các bất biến. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->
 - **North Star:** thời gian và chi phí để biến một ý định nghiệp vụ thành kết quả đúng, an toàn, kiểm chứng được và duy trì được, không phải số dòng code sinh ra. OpenSilk phải được chọn vì hiệu quả đã chứng minh, không phải vì ép agent dùng.
 
 Bản đầy đủ (kiến trúc lấy agent làm trung tâm, ngữ cảnh là tài sản, hợp đồng công cụ, Zero Friction tám cấp, Business Registry, bánh đà tăng trưởng, SilkBench, lộ trình D0–D365) là bản chuẩn ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md); tệp này chỉ ánh xạ sang phân phối. Câu chữ nằm ở `brand/messaging.json` (`vision`, `mission`, `thesis`, `northStar`, `maxim`).
