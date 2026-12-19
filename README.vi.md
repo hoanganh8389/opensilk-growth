@@ -3,20 +3,34 @@
 [English](README.md) · **Tiếng Việt**
 
 <!-- opensilk:campaign:start -->
-<p align="center"><a href="https://github.com/hoanganh8389/awesome-kill-saas"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.vi.svg" alt="Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn." width="720"></a></p>
+## AI CÓ TRÍ THÔNG MINH. SILKS TRAO CHO AI KINH NGHIỆM.
 
-**Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.**
+**OpenSilk là framework mã nguồn mở giúp tích lũy kinh nghiệm nghiệp vụ và kỹ thuật từ thực tế thành Silks có thể tái sử dụng, để bất kỳ mô hình AI nào cũng có thể kế thừa những gì người đi trước đã học được.**
 
-**Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**
+Doanh nghiệp thật. Vấn đề thật. Kinh nghiệm thật.
 
-- **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+Khám phá [Open-Kế toán — repo kế toán và ERP với kho Silk ngày càng phong phú](https://github.com/hoanganh8389/open-ketoan/tree/main/docs/silk):
 
-**Repo này: Lan toả phong trào.**
+**Business Silk — Kinh nghiệm nghiệp vụ thực tế**
 
-<sub>Bỏ nghĩa là tự chọn dừng thuê bao, sau khi đã chuyển dữ liệu, sao lưu và nghiệm thu. Thấy SaaS vẫn hợp thì cứ giữ.</sub>
+- [Quản lý lô theo FEFO](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.fefo-picking.silk.md) — Ưu tiên lô hết hạn sớm.
+- [Đối chiếu công nợ](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/accounting.debt-reconciliation.silk.md) — Khớp khoản thanh toán, chứng từ và số dư.
+- [Điều chuyển bổ sung tồn kho](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.replenishment-transfer.silk.md) — Xác định lượng hàng cần bổ sung cho cửa hàng, tránh lập phiếu trùng.
+
+**Trust Silk — Kinh nghiệm kỹ thuật và độ tin cậy**
+
+- [Phân quyền](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/trust.action-authorization.silk.md) — Từ chối thao tác thiếu quyền mà không làm thay đổi dữ liệu.
+- [Cô lập worker lỗi](https://github.com/hoanganh8389/open-silk/blob/main/docs/silk/trust.worker-isolation.silk.md) — Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững.
+
+**Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa.**
+
+### Three Less. More Expertise.
+
+- **Less Rebuilding** — Kế thừa ERP Core và framework.
+- **Less Rewriting** — Dùng lại năng lực đã có.
+- **Less Rediscovery** — Kế thừa kinh nghiệm thực tế.
+
+**Agent Less. Build More.**
 <!-- opensilk:campaign:end -->
 
 <!-- opensilk:value:start -->
@@ -186,20 +200,9 @@ _Càng xây nhiều, càng ít phải xây lại._
 <!-- opensilk:footer:start -->
 ---
 
-## [Bỏ SaaS chỉ trong 10 phút](https://github.com/hoanganh8389/awesome-kill-saas)
+**Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa.**
 
-**90% đã xong, nếu bạn muốn.**
-
-Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.
-
-- **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
-
-Bắt đầu với 90% đã làm sẵn. Hướng tới giảm đến 90% token AI.
-
-Công cụ của chiến dịch: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
+Chiến dịch: [Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.](https://github.com/hoanganh8389/awesome-kill-saas) · Công cụ của chiến dịch: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
 
 **[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
 

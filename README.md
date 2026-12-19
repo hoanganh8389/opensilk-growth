@@ -3,20 +3,34 @@
 **English** · [Tiếng Việt](README.vi.md)
 
 <!-- opensilk:campaign:start -->
-<p align="center"><a href="https://github.com/hoanganh8389/awesome-kill-saas"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.svg" alt="KILL SAAS NOW. 10 minutes. 90% done. If you want." width="720"></a></p>
+## AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.
 
-**KILL SAAS NOW. 10 minutes. 90% done. If you want.**
+**OpenSilk is an open-source framework that accumulates real-world business expertise and engineering experience into reusable Silks, so any AI model can inherit what others have already learned.**
 
-**Kill one SaaS. Own your business.**
+Real businesses. Real problems. Real experience.
 
-- **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+Explore [Open-Kế Toán — an accounting and ERP repository with a growing Silk library](https://github.com/hoanganh8389/open-ketoan/tree/main/docs/silk):
 
-**This repo: Spread the Movement.**
+**Business Silks — Real business expertise**
 
-<sub>Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.</sub>
+- [FEFO inventory](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.fefo-picking.silk.md) — Pick stock by earliest expiry.
+- [Debt reconciliation](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/accounting.debt-reconciliation.silk.md) — Match payments, documents and accounting balances.
+- [Stock replenishment](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.replenishment-transfer.silk.md) — Calculate store replenishment needs without duplicate transfer requests.
+
+**Trust Silks — Real engineering experience**
+
+- [Authorization](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/trust.action-authorization.silk.md) — Reject unauthorized actions without changing data.
+- [Worker isolation](https://github.com/hoanganh8389/open-silk/blob/main/docs/silk/trust.worker-isolation.silk.md) — Learn how to isolate worker failures and resume durable work.
+
+**More projects. More Silks. More experience to inherit.**
+
+### Three Less. More Expertise.
+
+- **Less Rebuilding** — Inherit the ERP core and frameworks.
+- **Less Rewriting** — Reuse existing capabilities.
+- **Less Rediscovery** — Inherit real-world expertise.
+
+**Agent Less. Build More.**
 <!-- opensilk:campaign:end -->
 
 <!-- opensilk:value:start -->
@@ -186,20 +200,9 @@ _The more we build, the less we need to build again._
 <!-- opensilk:footer:start -->
 ---
 
-## [KILL SAAS NOW](https://github.com/hoanganh8389/awesome-kill-saas)
+**More projects. More Silks. More experience to inherit.**
 
-**10 minutes. 90% done. If you want.**
-
-Kill one SaaS. Own your business.
-
-- **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
-
-Start with 90% done. Aim for up to 90% fewer AI tokens.
-
-Tools of the campaign: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
+Campaign: [KILL SAAS NOW. 10 minutes. 90% done. If you want.](https://github.com/hoanganh8389/awesome-kill-saas) · Tools of the campaign: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
 
 **[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
 

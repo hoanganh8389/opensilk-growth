@@ -60,7 +60,8 @@ test('only the approved slogans skip the 90% footnote; forbidden claims still fa
 });
 
 test('the call to action falls back to an existing repo until the campaign repo is published', () => {
-  const b = renderBlock('campaign', 'en', 'open-silk');
+  // [2026-12-19 05:41 PM Johnny Chu - Chu Hoàng Anh] EXP — open-silk now carries the experience hero; check a KILL SAAS NOW repo.
+  const b = renderBlock('campaign', 'en', 'open-ketoan');
   if (!k.published) assert.ok(!b.includes('github.com/hoanganh8389/awesome-kill-saas'), 'no dead link before publication');
   assert.ok(b.includes(`github.com/hoanganh8389/${k.published ? k.repo : k.fallbackRepo}`));
 });
