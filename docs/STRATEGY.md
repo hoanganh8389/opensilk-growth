@@ -4,7 +4,7 @@
 
 ## Position <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-**An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.** Strong point: **Agent Less. Build More.** Why: **Correct books. Your own data.** Full position, scope tiers and audiences: [POSITIONING](POSITIONING.md).
+<!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> **AI has intelligence. Silks give it experience.** An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience. Strong point: **Agent Less. Build More.** Why: **Correct books. Your own data.** Full position, scope tiers and audiences: [POSITIONING](POSITIONING.md).
 
 We do not compete as "another ERP" or as a general backend. We compete for one moment: someone asks a coding agent to build software that sells, buys, moves stock or collects money, watches it regenerate the same foundation, and then cannot make the figures reconcile.
 
@@ -13,7 +13,7 @@ North-star keyword cluster: **accounting-connected business software** (order-to
 Claims: 90% and "10 minutes" are **targets** until `opensilk-benchmarks` publishes reproducible results (see `brand/messaging.json` → `claimsPolicy`). Developers distrust token-saving claims, so we win by showing the method.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
-**Lead message (2026-12-13):** Agent Less. Build More. — the three Less (Rebuilding, Rewriting, Rediscovery) are the funnel's first screen; details in [POSITIONING](POSITIONING.md). <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
+**Lead message (2026-12-19):** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> AI has intelligence. Silks give it experience. — a Silk, then a real case from Open-Kế toán, then the three Less (Rebuilding, Rewriting, Rediscovery). Agent Less. Build More. stays the tagline. Before 2026-12-19 the three Less were the funnel's first screen; details in [POSITIONING](POSITIONING.md). <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — owner direction 2026-12-13: Agent Less and the three Less lead all public communication -->
 
 **Flywheel:** more useful apps → more verified business decisions → more Silks → better reuse → less unnecessary agent work → more useful apps. A hypothesis to measure, not a growth law.
 
@@ -130,6 +130,18 @@ Source of truth: [`registry/keywords.json`](../registry/keywords.json).
 | 11–13 | Review `reports/visibility-*`; top 10 GitHub search rank for at least 6 primary keywords; plan the next kit |
 
 ## Metrics
+
+### Experience assets: what we will measure (plan, not measured) <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->
+
+The experience message is only as good as its proof. Each number below is reported per version, with its evidence, and is UNKNOWN until measured; none is a target we may state as a result.
+
+- Business Silks and Trust Silks per repo and version (from each repo's `docs/silk/index.json`).
+- Silks with a real source: origin native or retrospective, with the PR or commit cited.
+- Evidence coverage: share of Silks whose `verification` / `acceptance` is recorded, not just reported.
+- Verified cross-repo reuse: a Silk used by another repo and accepted there. An agent reading a file is not a reuse.
+- Business decisions inherited inside their approved scope; cases sent back to a person with authority.
+- Failure recurrence: the same failure seen again after a Trust Silk exists.
+- Time, tokens and cost per **accepted** result: same task, same model, same acceptance tests, with and without Silks (opensilk-benchmarks, N ≥ 5 runs per arm).
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
 **Public scoreboard:** [reports/scoreboard.md](../reports/scoreboard.md) — the 59 metrics of the Agent Adoption Scoreboard (catalog in bizcity-platform, `bizcity_adoption_scoreboard@1`), D30–D365 targets, measured actuals with evidence, mandatory gates shown separately. Update: edit `registry/scoreboard-actuals.json`, then `npm run scoreboard`; every registered README carries the `scoreboard` block (vision + North Star targets + link). Distribution metrics below feed the AD group.

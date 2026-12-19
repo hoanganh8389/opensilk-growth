@@ -27,12 +27,14 @@ Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là
 
 | Tầng | Câu |
 | --- | --- |
+| Hero <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> | AI có trí thông minh. Silks trao cho AI kinh nghiệm. — OpenSilk, lớp kinh nghiệm mở cho AI. |
 | Tầm nhìn | Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy. |
-| Phân loại hướng tới | Framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng. |
-| Giới thiệu (cái đang có) | Framework mã nguồn mở để AI xây dựng phần mềm doanh nghiệp liên thông kế toán, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ. |
+| Phân loại hướng tới | Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán. |
+| Giới thiệu (cái đang có) | Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó. |
 | Chuẩn ngữ nghĩa | Open Neuralese là chuẩn ngữ nghĩa mở của chúng tôi, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ. (bản nháp) |
 | Điểm mạnh, khẩu hiệu | Agent Less. Build More. |
-| Câu mở | Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết? |
+| Silks | Kinh nghiệm thực tế, hai loại: Business Silk (quy tắc, quyết định, ngoại lệ) và Trust Silk (bài học kỹ thuật, lỗi, bất biến, kiểm chứng). |
+| Câu hỏi của ba Less | Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết? |
 | Ba Less | Less Rebuilding. Less Rewriting. Less Rediscovery. |
 | Lý do | Sổ đúng. Dữ liệu của mình. |
 | Câu tin cậy | Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy. |

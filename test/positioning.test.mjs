@@ -12,7 +12,10 @@ const LANGS = ['en', 'vi'];
 
 test('market position: the owner sentence, the factual description and the fit tiers', () => {
   // [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: the Neuralese framework category; the description qualifies Open Neuralese as a draft.
-  assert.equal(m.marketPosition.en.ambition, 'The open-source Neuralese framework for AI-built, accounting-connected business software.');
+  // [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: the category accumulates real-world business expertise; accounting-connected stays.
+  assert.equal(m.marketPosition.en.ambition, 'The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.');
+  assert.equal(m.oneLiner, 'AI has intelligence. Silks give it experience.');
+  assert.equal(m.agentLess.question.en, 'Why pay AI to solve the same problem twice?');
   assert.equal(m.category + '.', m.marketPosition.en.ambition);
   for (const lang of LANGS) assert.match(m.marketPosition[lang].description, /Open Neuralese.*(draft|bản nháp)/, `${lang}: description qualifies the draft`);
   assert.deepEqual(m.marketPosition.fit.map((x) => x.tier), ['A', 'B', 'C', 'D']);
@@ -60,11 +63,15 @@ test('comparison and correctness guarantees are rejected, in both languages', ()
   assert.deepEqual(checkClaims('a.md', 'Does OpenSilk replace Supabase? Do not claim it is faster than Supabase.', m), []);
 });
 
-test('the positioning page leads with the accounting-connected position', () => {
+test('the positioning page leads with the experience hero and keeps the accounting-connected position', () => {
   for (const [file, lang] of [['docs/POSITIONING.md', 'en'], ['docs/POSITIONING.vi.md', 'vi']]) {
     const t = read(file);
     assert.ok(t.includes(m.marketPosition[lang].ambition), `${file}: ambition`);
-    assert.ok(t.indexOf(m.marketPosition[lang].ambition) < t.indexOf('Less Rebuilding'), `${file}: order`);
+    // [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner 2026-12-19: the experience hero leads, then Silks, then the three Less; the category stays on the page.
+    const hero = (lang === 'vi' ? m.silkExperience.vi : m.silkExperience.en).hero;
+    assert.ok(t.includes(hero), `${file}: experience hero`);
+    assert.ok(t.indexOf(hero) < t.indexOf('Business Silk') && t.indexOf('Business Silk') < t.indexOf('Less Rebuilding'), `${file}: order`);
+    assert.ok(t.indexOf(hero) < t.indexOf('KILL SAAS NOW'), `${file}: hero above the campaign`);
   }
 });
 

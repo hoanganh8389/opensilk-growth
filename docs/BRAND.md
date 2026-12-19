@@ -25,18 +25,20 @@ Open Neuralese is always written as two words with a capital N, names the open s
 
 | Layer | Line |
 | --- | --- |
+| Hero <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> | AI has intelligence. Silks give it experience. — OpenSilk, the open experience layer for AI. |
 | Vision | Anyone can build and own trustworthy software with AI. |
-| Category we aim for | The open-source Neuralese framework for AI-built, accounting-connected business software. |
-| Introduction (what exists) | An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. |
+| Category we aim for | The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software. |
+| Introduction (what exists) | An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience. |
 | Semantic standard | Open Neuralese is our open semantic standard for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. (draft) |
 | Strong point, slogan | Agent Less. Build More. |
-| Hook | Why pay AI to solve the same problem twice? |
+| Silks | Real-world experience, two kinds: Business Silk (rules, decisions, exceptions) and Trust Silk (engineering lessons, failures, invariants, verification). |
+| Three Less question | Why pay AI to solve the same problem twice? |
 | Three Less | Less Rebuilding. Less Rewriting. Less Rediscovery. |
 | Why | Correct books. Your own data. |
 | Trust line | Built with AI. Connected to accounting. Designed for trust. |
 | Supporting target | Start with 90% done: our design target for the reusable foundation. |
 
-**Elevator pitch (30 seconds).** Software that sells, buys or moves stock has to end up in books that are right, and those books should be yours. OpenSilk is an open-source foundation for building that kind of software with AI: your agent reuses the foundation, the existing code and the business knowledge instead of producing them again, and you check the result. Agent Less. Build More.
+**Elevator pitch (30 seconds).** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> AI has intelligence, but not the experience of the people who ran real business software: the exceptions, the failures, the rules an accountant settled. OpenSilk turns that experience into reusable Silks, like picking stock by earliest expiry or rejecting an unauthorized action without changing data, so any AI can inherit it instead of researching again. On top of an ERP core for accounting-connected software, that means less rebuilding, less rewriting and less rediscovery. Agent Less. Build More.
 
 ## 3. Key values and what proves them
 

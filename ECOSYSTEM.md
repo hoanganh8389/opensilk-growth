@@ -4,7 +4,7 @@
 
 **Agent Less. Build More.** Why pay AI to solve the same problem twice?
 
-Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neuralese framework for AI-built, accounting-connected business software.** Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today. Correct books. Your own data.
+Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.** Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today. Correct books. Your own data.
 
 | Repo | Role | What it is | Reduces |
 | --- | --- | --- | --- |
@@ -63,6 +63,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neurale
 | Less Rebuilding / Less Rebuilding | Less Rebuilding | open-silk |
 | Less Rewriting / Less Rewriting | Less Rewriting | open-silk |
 | Less Rediscovery / Less Rediscovery | Less Rediscovery | open-silk |
+| AI experience layer / Lớp kinh nghiệm cho AI | real-world business expertise | open-silk, opensilk-growth |
 | Business Silks / Business Silks | Business Silk | open-silk |
 | Open Neuralese / Open Neuralese | Open Neuralese | open-silk, tracking-open-library, opensilk-growth |
 | Owning the software you rent / Tự làm chủ phần mềm đang thuê | open source SaaS alternatives | awesome-kill-saas |

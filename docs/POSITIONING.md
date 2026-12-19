@@ -16,6 +16,35 @@ A product repo does not invent its own vision or numbers: it links here for the 
 
 <!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: OpenSilk is the foundation, open-ketoan is where Dual Trust becomes real.
 
+## The hero: AI has intelligence. Silks give it experience. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->
+
+> **AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.**
+>
+> **OpenSilk — the open experience layer for AI.**
+
+AI models reason well and know a lot from their training data. They do not have the direct experience of the people who set up, ran, repaired and accepted real business software: the exceptions, the failed attempts, the rules a chief accountant settled. **Silks** package that grounded experience as assets any AI can find, check and inherit instead of researching again, whichever model vendor it comes from.
+
+| Part | What it is |
+| --- | --- |
+| **Silks** (the asset) | Real-world experience: rules, exceptions, decisions and lessons. Two kinds only: **Business Silk** (business rules, decisions, exceptions) and **Trust Silk** (engineering lessons, failures, invariants, verification). Experience is what both are; there is no third "Experience Silk". |
+| **ERP core** (where it runs) | Documents, data, access, workflow, sync and the accounting contracts. |
+| **Three Less** (the benefit) | Less Rebuilding, Less Rewriting, Less Rediscovery. |
+| **Compounding** (the expected growth) | Each project may add or improve a Silk, so the next project inherits more. An aim, not a measured result. |
+
+**Order, always:** Silks → a concrete case from the ERP repository → Three Less. Do not lead with a framework list or a token promise before the reader knows what a Silk is.
+
+Cases used today (real files on `main`; most are drafts, so never call them "verified"):
+
+- **Business** — [FEFO inventory](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.fefo-picking.silk.md): Pick stock by earliest expiry.
+- **Business** — [Debt reconciliation](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/accounting.debt-reconciliation.silk.md): Match payments, documents and accounting balances.
+- **Business** — [Stock replenishment](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.replenishment-transfer.silk.md): Calculate store replenishment needs without duplicate transfer requests.
+- **Trust** — [Authorization](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/trust.action-authorization.silk.md): Reject unauthorized actions without changing data.
+- **Trust** — [Worker isolation](https://github.com/hoanganh8389/open-silk/blob/main/docs/silk/trust.worker-isolation.silk.md): Learn how to isolate worker failures and resume durable work.
+
+- **Source of truth:** `brand/messaging.json › silkExperience` (hero, lead, examples) and `oneLiner`, `category`, `thesis`, `closing`, `marketPosition`. The generated `campaign` block shows it on **open-silk, opensilk-growth and bizcity-platform** only.
+- **"Any AI model"** states the model-agnostic aim for an agent that can read the standard; it does not promise the same result on every model.
+- **Ownership:** marketing words here; the Silk standard, checks and provenance in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform); runtime and framework in [open-silk](https://github.com/hoanganh8389/open-silk); proof in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).
+
 ## The campaign: KILL SAAS NOW <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15 (image): the single acquisition campaign -->
 
 > **KILL SAAS NOW.**
@@ -30,7 +59,7 @@ A product repo does not invent its own vision or numbers: it links here for the 
 - **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
 - **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
 
-This is the **one** acquisition message of the Bizcity Open ecosystem. It sits above the product positioning below; it does not replace it. The category line, Agent Less, Open Neuralese and Dual Trust stay the product identity.
+<!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> Since 2026-12-19 this is the campaign of [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) and of the product and kit repositories. The three foundation repositories (open-silk, opensilk-growth, bizcity-platform) lead with the experience hero above and keep KILL SAAS NOW as one optional link in their footer. It does not replace the product positioning below. The category line, Agent Less, Open Neuralese and Dual Trust stay the product identity.
 
 - **Source of truth:** `brand/messaging.json › campaign` (hero, tagline, the four promises, one hook per repo, colours red #b50916 / white / black). Every README gets it from the generated `campaign` block and the `footer` block; do not copy it by hand.
 - **Clone Everything, Excel / Screenshot / HTML to Anything** are tools of this campaign, not campaigns of their own. Their names, commands and URLs stay; `Vibe Anything` is retired as a campaign and kept as an alias.
@@ -39,11 +68,11 @@ This is the **one** acquisition message of the Bizcity Open ecosystem. It sits a
 
 ## Category and market position: the Neuralese framework for accounting-connected business software <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-> **The open-source Neuralese framework for AI-built, accounting-connected business software.**
+> **The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->
 
-That sentence is the category we aim for, not a statement that the market has chosen us and not a claim that Open Neuralese is finished. Public introductions say what exists today: **An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.** OpenSilk is not a framework for every kind of software.
+That sentence is the category we aim for, not a statement that the market has chosen us and not a claim that Open Neuralese is finished. Public introductions say what exists today: **An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience.** OpenSilk is not a framework for every kind of software.
 
-**Message hierarchy**, always in this order: category and market position → Agent Less → three Less → Open Neuralese → Dual Trust → Business Silks → public evidence → Zero Friction.
+**Message hierarchy**, always in this order (owner 2026-12-19): the experience hero → Silks (Business + Trust) → concrete ERP cases → the three Less (Agent Less) → Open Neuralese → Dual Trust → public evidence → Zero Friction.
 
 **Accounting-connected** means software whose data or processes affect revenue, cost, assets, stock, debt, cash, tax, payroll or the documents behind the books, directly through a contract or indirectly through a controlled source and a recording step. It does not mean every app is accounting software, or that every app posts to a ledger.
 
@@ -141,7 +170,7 @@ Machine copy: top-level `vision`, `mission`, `thesis`, `northStar`, `maxim` in `
 
 - **Vision:** Anyone can build and own trustworthy software with AI.
 - **Mission:** Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.
-- **Thesis:** The agent orchestrates. Context is the asset. Software is the tool. People set the goals, the policies and the invariants that matter.
+- **Thesis:** Intelligence is not experience. Capture real-world expertise as reusable Silks. Models change; experience can compound. People keep the authority over business intent, policies and invariants. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> (Replaces "The agent orchestrates. Context is the asset. Software is the tool.")
 - **North Star:** Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. Metrics and targets: [scoreboard](../reports/scoreboard.md).
 - **Maxim:** Don't rebuild the foundation. Build the business. Build trust into every step. Make every verified outcome a reusable asset.
 
@@ -155,7 +184,7 @@ A second tier under the platform North Star above, which stays as it is. Machine
 
 ## Category and core point <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-- Category: **The open-source Neuralese framework for AI-built, accounting-connected business software.** (Owner direction 2026-12-15; replaces "An open-source, AI-native foundation for accounting-connected business software" of 2026-12-14.) <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software -->
+- Category: **The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.** (Owner direction 2026-12-19, <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->; before: "The open-source Neuralese framework for AI-built, accounting-connected business software", owner direction 2026-12-15; replaces "An open-source, AI-native foundation for accounting-connected business software" of 2026-12-14.) <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software -->
 - Why: **Correct books. Your own data.** ([RED-THREAD](RED-THREAD.md))
 - Supporting target: **Start with 90% done** is a design target for the reusable foundation, not the headline and not a saving.
 - **Core point:** AI does not need to rebuild the foundation. People do not need to become technical experts. Both focus on the business, using ready-made skills: **Clone Everything**, **Excel to Anything**, **Screenshot to Anything**.
@@ -163,13 +192,14 @@ A second tier under the platform North Star above, which stays as it is. Machine
 
 ## Value statement
 
-- One-liner: **Why pay AI to solve the same problem twice?**
+- One-liner: **AI has intelligence. Silks give it experience.** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->
+- Three Less question: **Why pay AI to solve the same problem twice?**
 - Strong point: **Agent Less. Build More.** — Less Rebuilding. Less Rewriting. Less Rediscovery.
-- Market line: **An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities.** · red thread: **Correct books. Your own data.**
+- Market line: **An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience.** · red thread: **Correct books. Your own data.**
 - Campaign line for developers (supporting, a target): **Start with 90% done. Just add your business document.**
 - Product line: **One business document. One business application.**
 - Campaign: **Vibe Anything. Build with Trust.**
-- Closing: **The more we build, the less we need to build again.**
+- Closing: **More projects. More Silks. More experience to inherit.** (before: "The more we build, the less we need to build again.")
 
 ## Values
 

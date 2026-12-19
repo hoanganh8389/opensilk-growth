@@ -17,6 +17,7 @@ Không viết cho nhà đầu tư, không viết kiểu thông cáo báo chí.
 ## Agent Less đi đầu <!-- [2026-12-14 12:20 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — chủ chốt 2026-12-13: Agent Less và ba Less dẫn đầu mọi truyền thông -->
 
 - Mọi README trong hệ sinh thái có khối sinh `value` ở gần đầu: tagline, ba Less, và dòng **"Repo này — Less …"** nói repo góp gì (`registry/repositories.json › agentLess`). Nỗi đau và sản phẩm riêng của repo vẫn đi trước bằng lời của repo; repo nghiệp vụ không chép lại open-silk.
+- <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> **Ba repo nền tảng (open-silk, opensilk-growth, bizcity-platform)** hiện hero kinh nghiệm trong khối sinh `campaign`: AI có trí thông minh. Silks trao cho AI kinh nghiệm. → Silk thật của Open-Kế toán → ba Less. Mọi repo khác giữ KILL SAAS NOW ở đó. Nguồn: `brand/messaging.json › silkExperience`.
 - **open-silk là ngoại lệ**: mở đầu bằng hero (khối `pitch`), rồi `capabilities`, rồi kiến trúc, đóng góp, tầm nhìn. Tám phần bên dưới vẫn áp dụng cho mọi repo khác.
 - Fork và repo nghiệp vụ người khác dựng từ kit không bị chèn thông điệp.
 

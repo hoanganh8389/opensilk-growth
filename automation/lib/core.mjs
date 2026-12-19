@@ -245,7 +245,10 @@ export function renderValue(vi, messaging = loadMessaging(), repo = null, owner 
     `[${vi ? 'Xem benchmark' : 'See the benchmarks'}](${a.links.benchmarks})`,
   ];
   return [
-    `> **${a.tagline}** ${m.oneLiner}`,
+// [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — experience line first, then Agent Less with the Three Less question (agentLess.question).
+    `> **${m.oneLiner}**`,
+    '>',
+    `> **${a.tagline}** ${a.question[l]}`,
     '>',
     ...a.less.map((x) => `> - **${x.name}:** ${x[l].line}`),
     ...(own ? ['>', `> **${vi ? 'Repo này' : 'This repo'} — ${a.less.find((x) => x.id === own.less).name}:** ${own[l]}.`] : []),
@@ -295,7 +298,8 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
   return [
     `## ${a.tagline}`,
     '',
-    `**${m.oneLiner}**`,
+    // [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — the pitch sits under the experience hero, so it carries the Three Less question, not the one-liner again.
+    `**${a.question[l]}**`,
     '',
     // [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — the hero says what the foundation is for before the three Less.
     `${messaging.marketPosition[l].description} **${messaging.redThread[l].short}**`,
