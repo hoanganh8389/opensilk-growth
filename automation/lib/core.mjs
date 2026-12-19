@@ -154,7 +154,9 @@ export function readmeTargets(repo, has) {
 }
 // Profile blocks plus the repo's own extraBlocks (registry › extraBlocks, e.g. faq on open-silk and open-ketoan).
 export function blocksFor(repo, registry = loadRegistry()) {
-  return [...registry.profiles[repo.role].blocks, ...(repo.extraBlocks ?? [])];
+  // [2026-12-19 07:55 PM Johnny Chu - Chu Hoàng Anh] EXP — registry › omitBlocks: a repo may drop a profile block (owner decision per repo); the generator and the audit both read this list.
+  const omit = new Set(repo.omitBlocks ?? []);
+  return [...registry.profiles[repo.role].blocks, ...(repo.extraBlocks ?? [])].filter((k) => !omit.has(k));
 }
 export function blockLang(kind, target) {
   return (kind === 'footer' || kind === 'contact') && target.single ? 'both' : target.lang;
