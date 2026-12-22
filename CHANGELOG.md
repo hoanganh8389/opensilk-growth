@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22 — "10 minutes" and "90% done" are declarations
+
+<!-- [2026-12-22 02:22 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-22 -->
+- Owner: "10 minutes" and "90% done" are statements, not targets. Removed "(target)" / "(targets)" / "(mục tiêu)" after them in `registry/repositories.json` (opensilk-agent-kit, clone-everything, excel-to-anything, screenshot-to-anything, awesome-kill-saas), `registry/entities.json` (clone-everything), `brand/messaging.json` (vibe-anything entries, red-thread pillar), RED-THREAD and README-STANDARD (en + vi).
+- `claimsPolicy.approvedSlogans` adds "Start with 90% done", "Bắt đầu với 90% đã hoàn tất", "90% đã hoàn tất", "10 minutes" / "10 Minutes" / "10 phút". Other figures (100,000 orders/day, benchmark tables, token savings) still need a target label or evidence.
+
 ## 2026-12-22 — Open Library becomes Open BA
 
 <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22 -->

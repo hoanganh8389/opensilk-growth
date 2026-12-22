@@ -130,7 +130,7 @@
       ]
     },
     "approvedSlogans": {
-      "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15: these campaign lines carry no target footnote. Only these exact lines are exempt from claims-qualifier; every other 90% figure still needs it, and the forbidden list still applies (no \"saves 90%\", no \"cuts tokens by 90%\"). [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — hero updated to \"10 minutes. 90% done.\" (second image).",
+      "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15: these campaign lines carry no target footnote. Only these exact lines are exempt from claims-qualifier; every other 90% figure still needs it, and the forbidden list still applies (no \"saves 90%\", no \"cuts tokens by 90%\"). [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — hero updated to \"10 minutes. 90% done.\" (second image). [2026-12-22 02:22 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-22: \"10 minutes\" and \"90% done\" are declarations, not targets: no (target) / (mục tiêu) on them anywhere (repo descriptions, entity summaries, entries); added the start-line forms and \"10 minutes\" / \"10 phút\".",
       "lines": [
         "10 minutes. 90% done.",
         "Start with 90% done. Aim for up to 90% fewer AI tokens.",
@@ -139,7 +139,13 @@
         "Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.",
         "Bỏ SaaS chỉ trong 10 phút",
         "90% đã xong, nếu bạn muốn.",
-        "90% đã xong"
+        "90% đã xong",
+        "Start with 90% done",
+        "Bắt đầu với 90% đã hoàn tất",
+        "90% đã hoàn tất",
+        "10 minutes",
+        "10 Minutes",
+        "10 phút"
       ]
     }
   },
@@ -343,7 +349,7 @@
       "entries": [
         {
           "repo": "clone-everything",
-          "line": "One Business Document. One App. 10 Minutes (target)."
+          "line": "One Business Document. One App. 10 Minutes."
         },
         {
           "repo": "excel-to-anything",
@@ -366,7 +372,7 @@
         "entries": [
           {
             "repo": "clone-everything",
-            "line": "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút (mục tiêu)."
+            "line": "Một tài liệu nghiệp vụ. Một ứng dụng. 10 phút."
           },
           {
             "repo": "excel-to-anything",
@@ -969,7 +975,7 @@
         ],
         [
           "Build fast with AI",
-          "Start with 90% done (target); AI writes only your own business logic."
+          "Start with 90% done; AI writes only your own business logic."
         ]
       ],
       "test": [
@@ -998,7 +1004,7 @@
         ],
         [
           "Xây nhanh với AI",
-          "Bắt đầu với 90% đã hoàn tất (mục tiêu); AI chỉ viết phần nghiệp vụ riêng."
+          "Bắt đầu với 90% đã hoàn tất; AI chỉ viết phần nghiệp vụ riêng."
         ]
       ],
       "test": [

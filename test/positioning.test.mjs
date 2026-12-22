@@ -38,6 +38,7 @@ test('90% and "10 minutes" carry their status on the same line in every generate
   const bad = [];
   for (const repo of loadRegistry().repositories) {
     // [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-15: the exact campaign slogans (claimsPolicy.approvedSlogans) carry no footnote; every other 90% / 10 minutes still does.
+    // [2026-12-22 02:22 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-22: "10 minutes" and "90% done" are declarations; approvedSlogans now lists "10 minutes" / "10 phút" and the start-line forms.
     const approved = m.claimsPolicy.approvedSlogans.lines;
     for (const lang of LANGS) for (const kind of ['campaign', 'value', 'pitch', 'footer', 'ecosystem', 'faq', 'capabilities']) {
       for (const raw of renderBlock(kind, lang, repo.name).split('\n')) {

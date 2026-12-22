@@ -107,7 +107,7 @@ Each pain lists the evidence, who feels it, what we **already have**, and what w
 
 | Pillar | Correct books | Your own data | Build fast with AI |
 | --- | --- | --- | --- |
-| Promise | Every transaction posts to a double-entry ledger by Vietnamese accounting standards; mistakes are reversed, never deleted | Open source, self-hosted, data in your own database; changing provider does not lose your data | Start with 90% done (target); AI writes only your own business logic |
+| Promise | Every transaction posts to a double-entry ledger by Vietnamese accounting standards; mistakes are reversed, never deleted | Open source, self-hosted, data in your own database; changing provider does not lose your data | Start with 90% done; AI writes only your own business logic |
 | Dual Trust side | Business & Accounting Trust (open-ketoan) | Technical Trust (OpenSilk) | Both, for every app on the foundation |
 | Proof we have | Append-only ledger; TT99 trading posting pack; AI proposes drafts that wait for approval | GPL-2.0-or-later; Docker self-install; permissions, company separation, logs, monitoring | Agent Skills for Claude Code, Cursor, Codex, Gemini CLI; Clone Everything |
 | Pains answered | P1, P3, P6, P8 | P4, P5, P7 | P2, P6 |

@@ -120,7 +120,7 @@
       "name": "opensilk-agent-kit",
       "role": "kit",
       "pin": 1,
-      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Start with 90% done (target); just add your business document.",
+      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Start with 90% done; just add your business document.",
       "topics": [
         "typescript",
         "erp",
@@ -313,7 +313,7 @@
       "name": "clone-everything",
       "role": "kit",
       "pin": 0,
-      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes (target); start with 90% done (target), just add your business document.",
+      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done, just add your business document.",
       "topics": [
         "business-requirements",
         "acceptance-testing",
@@ -331,8 +331,8 @@
         "topics": true
       },
       "short": {
-        "en": "One business document → one app in 10 minutes (target)",
-        "vi": "Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút (mục tiêu)"
+        "en": "One business document → one app in 10 minutes",
+        "vi": "Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút"
       },
       "agentLess": {
         "less": "rebuilding",
@@ -344,7 +344,7 @@
       "name": "excel-to-anything",
       "role": "kit",
       "pin": 0,
-      "description": "Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your Excel.",
+      "description": "Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your Excel.",
       "topics": [
         "excel",
         "spreadsheet",
@@ -375,7 +375,7 @@
       "name": "screenshot-to-anything",
       "role": "kit",
       "pin": 0,
-      "description": "Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your screenshots.",
+      "description": "Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your screenshots.",
       "topics": [
         "screenshot-to-app",
         "screenshot-to-code",
@@ -896,7 +896,7 @@
       "name": "awesome-kill-saas",
       "role": "hub",
       "pin": 0,
-      "description": "Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done (targets). Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.",
+      "description": "Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done. Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.",
       "topics": [
         "awesome",
         "awesome-list",

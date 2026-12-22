@@ -48,7 +48,7 @@ Both editions share the voice and the eight sections and change in the same PR.
 
 | # | Section | Must have | Must not |
 | --- | --- | --- | --- |
-| 1 | **Opening that talks to developers** | one positioning line (what this repo helps you do for accounting-connected business software), 2–4 sentences of prose on the benefits: control, time, tokens, fast packaging; "Start with 90% done (target)" only as a supporting line | an aside next to the slogan, a long jargon paragraph |
+| 1 | **Opening that talks to developers** | one positioning line (what this repo helps you do for accounting-connected business software), 2–4 sentences of prose on the benefits: control, time, tokens, fast packaging; "Start with 90% done" as a declaration, no "(target)" (owner 2026-12-22) | an aside next to the slogan, a long jargon paragraph |
 | 2 | **The pain, and why Dual Trust** | the developer's real pain (AI builds an app fast, but figures, permissions and upgrades are not necessarily right); how Dual Trust helps: technical standard (OpenSilk Core) + business standard (Business Specs + Open-Kế Toán); the two-axis table quoted from `brand/messaging.json › dualTrust` | claiming Dual Trust before `verified`; status notes or disclaimers |
 | 3 | **Savings numbers** | the time-to-working-version table (`timeTargets`, the whole table), measured numbers with date and source (e.g. Trust Scoreboard, test count), the "target" label once here | one cell alone, "% saved", numbers without a source |
 | 4 | **Quick setup, demo** | ≤ 3 commands that run today, or a demo link; say what is needed (Docker, Node…); mark anything not shipped "planned" | unreplaced placeholders, long instructions before anything runs |
