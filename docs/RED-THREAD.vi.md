@@ -107,7 +107,7 @@ Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** c�
 
 | Trụ | Sổ đúng | Dữ liệu của mình | Xây nhanh với AI |
 | --- | --- | --- | --- |
-| Lời hứa | Mọi nghiệp vụ ghi vào sổ kép theo chuẩn kế toán Việt Nam; sai thì đảo, không xoá | Mã nguồn mở, tự cài, dữ liệu trong CSDL của anh em; đổi nhà cung cấp không mất dữ liệu | Bắt đầu với 90% đã hoàn tất (mục tiêu); AI chỉ viết phần nghiệp vụ riêng |
+| Lời hứa | Mọi nghiệp vụ ghi vào sổ kép theo chuẩn kế toán Việt Nam; sai thì đảo, không xoá | Mã nguồn mở, tự cài, dữ liệu trong CSDL của anh em; đổi nhà cung cấp không mất dữ liệu | Bắt đầu với 90% đã hoàn tất; AI chỉ viết phần nghiệp vụ riêng |
 | Vế Dual Trust | Tin cậy nghiệp vụ & kế toán (open-ketoan) | Tin cậy kỹ thuật (OpenSilk) | Cả hai, cho mọi app xây trên nền |
 | Bằng chứng đã có | Sổ cái chỉ thêm; gói định khoản TT99 thương mại; AI chỉ đề xuất nháp chờ duyệt | GPL-2.0-or-later; Docker tự cài; phân quyền, tách công ty, nhật ký, giám sát | Agent Skills cho Claude Code, Cursor, Codex, Gemini CLI; Clone Everything |
 | Nỗi đau trả lời | Đ1, Đ3, Đ6, Đ8 | Đ4, Đ5, Đ7 | Đ2, Đ6 |
