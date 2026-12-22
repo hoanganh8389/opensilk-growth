@@ -108,7 +108,7 @@ Ba lợi thế, luôn đủ cả ba và đúng thứ tự:
 | | Dùng lại cái gì | Tầng | Nơi giữ nguồn |
 | --- | --- | --- | --- |
 | **Less Rebuilding** | Nền tảng | OpenSilk Framework | open-silk |
-| **Less Rewriting** | Mã và năng lực | Open Library (Thư viện tri thức và năng lực cho AI) | repo chủ, lập chỉ mục ở bizcity-platform |
+| **Less Rewriting** | Mã và năng lực | Open BA (thư viện BA mã nguồn mở, tên cũ Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | repo chủ, lập chỉ mục ở bizcity-platform |
 | **Less Rediscovery** | Tri thức nghiệp vụ | Silk Thread | repo nghiệp vụ |
 
 - **Thứ tự một trang công khai:** điểm mạnh → ba Less → Business Silks → quick start → bằng chứng → ứng dụng nghiệp vụ → Dual Trust và kiểm chứng nhanh → năng lực → kiến trúc → đóng góp → tầm nhìn.
@@ -135,7 +135,7 @@ Năm động từ, luôn đúng thứ tự: **tìm, hiểu, dùng lại, kiểm 
 | Loại tài sản | Trạng thái | Agent nhận được gì | Nguồn sự thật |
 | --- | --- | --- | --- |
 | 1. Business Silk | đã có | quy tắc, ngoại lệ, quyết định nghiệp vụ (silk.mjs project) | `docs/silk/<id>.silk.md` |
-| 2. Function | đã có | function công khai trong Open Library (library-agent.mjs project) | `library/<lib>/<version>.json` |
+| 2. Function | đã có | function công khai trong Open BA (library-agent.mjs project) | `library/<lib>/<version>.json` |
 | 3. Contract | một phần | symbol hợp đồng đã chiếu; hợp đồng JSON Schema còn kế hoạch | `library symbols with role CTR; schema/**` |
 | 4. Framework | kế hoạch | gói framework và luật của chúng | `packages and their canon` |
 | 5. Workflow | kế hoạch | luồng nghiệp vụ | `flow definitions, the Flow section of a Silk` |
@@ -146,7 +146,7 @@ Không ép tài sản nào thành tệp `.silk.md`: mỗi loại giữ nguồn r
 
 **Năng lực theo độ chín** (công bố tách riêng, không gộp thành một trạng thái):
 
-- **Đã có:** chiếu Business Silk theo ba mức với ngân sách token, thiếu ngân sách thì báo chứ không cắt quy tắc; chiếu function và symbol hợp đồng từ Open Library; Open Library trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn); AGENTS.md của các kit và AgentLess Skill v0.1.1 dặn agent tra và chiếu trước khi viết.
+- **Đã có:** chiếu Business Silk theo ba mức với ngân sách token, thiếu ngân sách thì báo chứ không cắt quy tắc; chiếu function và symbol hợp đồng từ Open BA; Open Library trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn); AGENTS.md của các kit và AgentLess Skill v0.1.1 dặn agent tra và chiếu trước khi viết.
 - **Thử nghiệm:** khối neuralese: tuỳ chọn (concepts, aliases) trong .silk.md; chưa sợi nào có.
 - **Kế hoạch:** framework, workflow, evidence, failure knowledge và hợp đồng JSON Schema; bộ câu có nhãn để đo tra Silk (Recall@5, Success@3).
 - **Bị chặn:** benchmark agent có đối chứng giữa tra Silk và tra Neuralese (chưa duyệt ngân sách).
@@ -158,7 +158,7 @@ Không ép tài sản nào thành tệp `.silk.md`: mỗi loại giữ nguồn r
 | **OpenSilk** | framework: nền móng agent không phải xây lại, và là dự án công bố Open Neuralese |
 | **Open Neuralese** | chuẩn ngữ nghĩa: cách agent tìm một tài sản, đọc nó là gì và tin được tới đâu, trong ngân sách token |
 | **Business Silks** | tài sản tri thức nghiệp vụ, loại tài sản đầu tiên Open Neuralese mô tả |
-| **Open Library** | Thư viện tri thức và năng lực cho AI, nơi đánh chỉ mục và phục vụ các tài sản |
+| **Open BA** | thư viện BA mã nguồn mở (tên cũ Open Library), nơi đánh chỉ mục và phục vụ các tài sản |
 | **AgentLess Skill** | skill độc lập chọn đường đơn giản mà an toàn; trong dự án OpenSilk nó đưa agent tới thư viện trước |
 
 **Tuyên bố.** Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng. Số duy nhất hôm nay là số tĩnh: trên 11 sợi open-ketoan, bản chiếu gọn giữ 64 / 64 quy tắc và nhỏ hơn bản `show essence` có sẵn khoảng 4 %, nên giá trị nằm ở cấu trúc và trạng thái tin cậy, không ở nén. Nói "bản nháp", "chuẩn ngữ nghĩa mở", "cho agent"; không được nói giao tiếp tiềm ẩn gốc, chuẩn Neuralese quốc tế, hay Neuralese tiết kiệm token, chi phí.

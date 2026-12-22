@@ -199,16 +199,20 @@
     {
       "id": "open-library",
       "kind": "library",
-      "name": "Open Library",
+      "name": "Open BA",
       "aliases": [
+        "Open Library",
+        "Open Business Analysis",
         "Bizcity Open Library",
         "OpenSilk Open Library"
       ],
       "url": "https://bizcity.vn/open-library/",
       "description": {
-        "en": "Open Library is the AI Knowledge & Capability Library of OpenSilk: agents look up existing functions, contracts and Business Silks through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. Other asset types are planned.",
-        "vi": "Open Library là Thư viện tri thức và năng lực cho AI của OpenSilk: agent tra function, hợp đồng và Business Silk đã có qua Open Neuralese trước khi viết mới. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn có thẩm quyền và chia sẻ cần đồng ý. Các loại tài sản khác còn kế hoạch."
-      }
+        "en": "Open BA (Open Business Analysis, formerly Open Library) is the open-source business analysis library of OpenSilk: developers and agents look up business logic that is already solved, and the Business Silks, functions and contracts behind it, through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. It aims for thousands of business cases; current counts come from its scoreboard.",
+        "vi": "Open BA (Open Business Analysis, tên cũ Open Library) là thư viện BA mã nguồn mở của OpenSilk: dev và agent tra nghiệp vụ đã có người giải, cùng Business Silk, function và hợp đồng đứng sau, qua Open Neuralese trước khi viết mới. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn có thẩm quyền và chia sẻ cần đồng ý. Hướng tới hàng ngàn tình huống nghiệp vụ; số hiện có lấy từ scoreboard của repo."
+      },
+      "repo": "open-ba",
+      "_comment": "[2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: renamed Open BA; id open-library is stable, the old name is an alias, URL unchanged until /open-ba/ is live"
     }
   ]
 }

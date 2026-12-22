@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-22 — Open Library becomes Open BA
+
+<!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22 -->
+- `brand/messaging.json › openLibrary`: display name **Open BA** (Open Business Analysis), `formerName` Open Library, new tagline "Open-source business analysis library" / "Thư viện BA mã nguồn mở", `repo` hoanganh8389/open-ba. Key `openLibrary` kept for the generators; URL bizcity.vn/open-library/ kept until a new route is live. Three Less: the Less Rewriting layer is named Open BA; Less Rediscovery stays "Silk Thread". Benchmark arm names ("+ Open Library") unchanged, they are opensilk-benchmarks identifiers.
+- `registry/entities.json`: entity id `open-library` stays (stable id); name Open BA, aliases Open Library, Open Business Analysis, Bizcity Open Library, OpenSilk Open Library.
+- `registry/repositories.json`: new repo `open-ba` (core, repo_id 1506691737, public, MIT, README.md vi + README.en.md, no campaign block, value block); tracking-open-library described as the Open BA website.
+- `registry/keywords.json`: cluster `business-analysis-library` (primary "open-source business analysis library").
+- Positioning docs (BRAND, POSITIONING, GEO, en + vi) use the new display name. Aim "thousands of business cases" is a target; numbers come only from the open-ba scoreboard.
+
 ## 2026-12-15 — KILL SAAS NOW: call to action goes to awesome-kill-saas
 
 <!-- [2026-12-15 08:04 PM Johnny Chu - Chu Hoàng Anh] KSN -->

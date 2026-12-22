@@ -107,7 +107,7 @@ Three advantages, always all three and always in this order:
 | | What is reused | Layer | Owner of the source |
 | --- | --- | --- | --- |
 | **Less Rebuilding** | Foundation | OpenSilk Framework | open-silk |
-| **Less Rewriting** | Code and capabilities | Open Library (AI Knowledge & Capability Library) | the owning repo, indexed in bizcity-platform |
+| **Less Rewriting** | Code and capabilities | Open BA (open-source business analysis library, formerly Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | the owning repo, indexed in bizcity-platform |
 | **Less Rediscovery** | Business knowledge | Silk Thread | the business repo |
 
 - **The order of a public page:** strong point → three Less → Business Silks → quick start → proof → business applications → Dual Trust and faster verification → capabilities → architecture → contributing → vision.
@@ -134,7 +134,7 @@ The five verbs, always in this order: **discover, understand, reuse, verify, evo
 | Asset type | Status | What the agent gets | Source of truth |
 | --- | --- | --- | --- |
 | 1. Business Silk | implemented | business rules, exceptions and decisions (silk.mjs project) | `docs/silk/<id>.silk.md` |
-| 2. Function | implemented | public functions in Open Library (library-agent.mjs project) | `library/<lib>/<version>.json` |
+| 2. Function | implemented | public functions in Open BA (library-agent.mjs project) | `library/<lib>/<version>.json` |
 | 3. Contract | partial | contract symbols projected; JSON Schema contracts planned | `library symbols with role CTR; schema/**` |
 | 4. Framework | planned | framework packages and their rules | `packages and their canon` |
 | 5. Workflow | planned | business flows | `flow definitions, the Flow section of a Silk` |
@@ -145,7 +145,7 @@ Not every asset becomes a `.silk.md` file: each type keeps its own source, and O
 
 **Capabilities by maturity** (published separately, never merged into one status):
 
-- **Implemented:** Business Silk projection in three levels with a token budget, which reports a budget that is too small instead of dropping rules; function and contract-symbol projection from Open Library; Open Library serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn); kit AGENTS.md files and AgentLess Skill v0.1.1 tell agents to look up and project before writing.
+- **Implemented:** Business Silk projection in three levels with a token budget, which reports a budget that is too small instead of dropping rules; function and contract-symbol projection from Open BA; Open Library serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn); kit AGENTS.md files and AgentLess Skill v0.1.1 tell agents to look up and project before writing.
 - **Experimental:** optional neuralese: block (concepts, aliases) in a .silk.md; no Silk carries one yet.
 - **Planned:** framework, workflow, evidence, failure knowledge and JSON Schema contracts; a labelled question set for Silk discovery (Recall@5, Success@3).
 - **Blocked:** controlled agent benchmark of Silk retrieval vs Neuralese retrieval (budget not approved).
@@ -157,7 +157,7 @@ Not every asset becomes a `.silk.md` file: each type keeps its own source, and O
 | **OpenSilk** | the framework: the foundation agents do not rebuild, and the project that publishes Open Neuralese |
 | **Open Neuralese** | the semantic standard: how an agent finds an asset, reads what it is and how far to trust it, within a token budget |
 | **Business Silks** | business knowledge assets, the first asset type Open Neuralese describes |
-| **Open Library** | the AI Knowledge & Capability Library that indexes and serves the assets |
+| **Open BA** | the open-source business analysis library (formerly Open Library) that indexes and serves the assets |
 | **AgentLess Skill** | an independent skill that picks the simplest safe route; in an OpenSilk project it sends the agent to the library first |
 
 **Claims.** No measured saving, accuracy gain or superiority is claimed until opensilk-benchmarks publishes a controlled agent run. The only numbers today are static: on 11 open-ketoan Silks the compact projection keeps 64 of 64 rules and is about 4% smaller than the existing `show essence` view, so the value is structure and trust status, not compression. Say "draft", "open semantic standard" and "for agents"; never say native latent communication, an international Neuralese standard, or that Neuralese saves tokens or cost.

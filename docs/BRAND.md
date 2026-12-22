@@ -15,7 +15,7 @@ How OpenSilk looks and sounds. Words come from [`brand/messaging.json`](../brand
 | Foundation | OpenSilk (`open-silk`) | what you do not rebuild |
 | Accounting trust | Open-Kế Toán | the only place that posts to the books |
 | Semantic standard | Open Neuralese (draft) | how agents discover, understand, reuse, verify and evolve knowledge and capabilities | <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
-| AI Knowledge & Capability Library | Open Library | what you do not rewrite or rediscover, served to agents |
+| Open-source business analysis library | Open BA (formerly Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | what you do not rewrite or rediscover, served to agents |
 | Knowledge asset | Business Silk | what you do not rediscover |
 | Way in | AgentLess Skill | the simplest safe route, with or without OpenSilk |
 
@@ -45,7 +45,7 @@ Open Neuralese is always written as two words with a capital N, names the open s
 | Value | Mechanism | Evidence needed before claiming an outcome |
 | --- | --- | --- |
 | Less Rebuilding | framework: identity, tenants, master data, documents, views, sync | setup time, infrastructure code written, acceptance |
-| Less Rewriting | Open Library: symbol, contract, exact import | reuse trace, diff |
+| Less Rewriting | Open BA: symbol, contract, exact import | reuse trace, diff |
 | Less Rediscovery | Silk Thread: rules, exceptions, decisions, source pointers | discovery tokens, correctness, rounds of follow-up |
 | Dual Trust | technical checks plus ledger and business rules | technical scope, domain acceptance, reconciliation |
 | Faster verification | isolated test batches, recorded runs | wall time, parity of pass / fail / skip |
