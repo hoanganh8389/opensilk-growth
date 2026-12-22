@@ -1292,17 +1292,18 @@
       {
         "id": "rewriting",
         "name": "Less Rewriting",
-        "layer": "Open Library",
+        "layer": "Open BA",
         "kind": "Code reuse",
         "repo": "bizcity-platform",
         "en": {
-          "line": "reuse capabilities from Open Library.",
+          "line": "reuse capabilities from Open BA.",
           "detail": "The agent looks up existing functions, classes and contracts before it writes new ones."
         },
         "vi": {
-          "line": "dùng lại năng lực đã có trong Open Library.",
+          "line": "dùng lại năng lực đã có trong Open BA.",
           "detail": "Agent tra function, class và hợp đồng đã có trước khi viết mới."
-        }
+        },
+        "_comment": "[2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — display name Open BA (formerly Open Library)"
       },
       {
         "id": "rediscovery",
@@ -1614,8 +1615,8 @@
         "name": "Function",
         "status": "implemented",
         "source": "library/<lib>/<version>.json",
-        "en": "public functions in Open Library (library-agent.mjs project)",
-        "vi": "function công khai trong Open Library (library-agent.mjs project)"
+        "en": "public functions in Open BA (library-agent.mjs project)",
+        "vi": "function công khai trong Open BA (library-agent.mjs project)"
       },
       {
         "id": "contract",
@@ -1668,14 +1669,14 @@
       {
         "id": "symbol-projection",
         "status": "implemented",
-        "en": "function and contract-symbol projection from Open Library",
-        "vi": "chiếu function và symbol hợp đồng từ Open Library"
+        "en": "function and contract-symbol projection from Open BA",
+        "vi": "chiếu function và symbol hợp đồng từ Open BA"
       },
       {
         "id": "library-api",
         "status": "implemented",
-        "en": "Open Library serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn)",
-        "vi": "Open Library trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn)"
+        "en": "Open BA serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn)",
+        "vi": "Open BA trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn)"
       },
       {
         "id": "agent-entry",
@@ -1723,8 +1724,8 @@
           "business knowledge assets, the first asset type Open Neuralese describes"
         ],
         [
-          "Open Library",
-          "the AI Knowledge & Capability Library that indexes and serves the assets"
+          "Open BA",
+          "the open-source business analysis library (formerly Open Library) that indexes and serves the assets"
         ],
         [
           "AgentLess Skill",
@@ -1745,8 +1746,8 @@
           "tài sản tri thức nghiệp vụ, loại tài sản đầu tiên Open Neuralese mô tả"
         ],
         [
-          "Open Library",
-          "Thư viện tri thức và năng lực cho AI, nơi đánh chỉ mục và phục vụ các tài sản"
+          "Open BA",
+          "thư viện BA mã nguồn mở (tên cũ Open Library), nơi đánh chỉ mục và phục vụ các tài sản"
         ],
         [
           "AgentLess Skill",
@@ -1762,19 +1763,22 @@
     }
   },
   "openLibrary": {
-    "_comment": "[2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Library is positioned as the AI Knowledge & Capability Library. Its long-term job is to serve all seven Open Neuralese asset types; today it serves functions, contract symbols and Business Silk cards / content shared with consent.",
-    "name": "Open Library",
+    "_comment": "[2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Library is positioned as the AI Knowledge & Capability Library. Its long-term job is to serve all seven Open Neuralese asset types; today it serves functions, contract symbols and Business Silk cards / content shared with consent. [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library is renamed Open BA (Open Business Analysis) and becomes its own repository, hoanganh8389/open-ba, including the signed publisher (staged cutover in open-ba docs/CUTOVER.md). The key stays openLibrary so the generators keep working; the old name stays an alias; URL and API do not change until the new route is live. Aim: thousands of business cases accumulated daily; numbers only from the open-ba scoreboard, existing and verified kept apart.",
+    "name": "Open BA",
+    "expansion": "Open Business Analysis",
+    "formerName": "Open Library",
     "en": {
-      "tagline": "AI Knowledge & Capability Library",
-      "role": "Where agents discover, understand, reuse, verify and evolve existing knowledge and capabilities through Open Neuralese. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs the contributor's consent.",
-      "today": "Today: public functions and contract symbols of OpenSilk releases, and Business Silks shared with consent."
+      "tagline": "Open-source business analysis library",
+      "role": "Where developers and agents look up business logic that is already solved (intents, workflows, rules, exceptions, controls) and the Business Silks, Trust Silks, functions and contracts behind it, through Open Neuralese, so nobody pays to rediscover it. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs the contributor's consent.",
+      "today": "Today: a 20-domain business map with draft playbooks, Business Silks shared with consent, and public functions and contract symbols of OpenSilk releases. Aiming for thousands of business cases, accumulated daily; current counts come from the open-ba scoreboard, which keeps existing and verified apart."
     },
     "vi": {
-      "tagline": "Thư viện tri thức và năng lực cho AI",
-      "role": "Nơi agent tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực đã có qua Open Neuralese. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn là bên có thẩm quyền và chia sẻ cần sự đồng ý của người đóng góp.",
-      "today": "Hiện có: function và symbol hợp đồng công khai của các bản OpenSilk, và Business Silk được chia sẻ có đồng ý."
+      "tagline": "Thư viện BA mã nguồn mở",
+      "role": "Nơi dev và agent tra nghiệp vụ đã có người giải (ý định, quy trình, quy tắc, ngoại lệ, kiểm soát) cùng Business Silk, Trust Silk, function và hợp đồng đứng sau, qua Open Neuralese, để không ai phải trả tiền nghiên cứu lại. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn là bên có thẩm quyền và chia sẻ cần sự đồng ý của người đóng góp.",
+      "today": "Hiện có: bản đồ 20 nhóm nghiệp vụ kèm playbook nháp, Business Silk được chia sẻ có đồng ý, và function, symbol hợp đồng công khai của các bản OpenSilk. Hướng tới hàng ngàn tình huống nghiệp vụ, tích luỹ hằng ngày; số hiện có lấy từ scoreboard của open-ba, tách số đã có với số đã kiểm chứng."
     },
-    "url": "https://bizcity.vn/open-library/"
+    "url": "https://bizcity.vn/open-library/",
+    "repo": "https://github.com/hoanganh8389/open-ba"
   },
   "campaign": {
     "_comment": "[2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — the ONE acquisition campaign of the Bizcity Open ecosystem. Owner decision 2026-12-15 (image): hero lines in this exact order, no target footnote next to the hero; \"Start with 90% done\" is no longer limited to a supporting line. Product-level identity (category, Agent Less, Three Less, Open Neuralese, Dual Trust) stays as it is; this is the acquisition message, not a second positioning. Clone Everything and the Anything tools are tools of this campaign, not campaigns of their own. [2026-12-15 07:46 PM Johnny Chu - Chu Hoàng Anh] KSN — owner second image 2026-12-15: the cross-cutting message is exactly \"KILL SAAS NOW. / 10 minutes. 90% done. / If you want.\" (\"already\" dropped, no tagline line); it carries the \"our apps already cover what you need\" point, so no separate 99% claim is made. [2026-12-15 07:57 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-15: the Vietnamese message is the sentence \"Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn\" (three lines joined = the sentence); \"BỎ SAAS NGAY\" is no longer used. [2026-12-15 08:04 PM Johnny Chu - Chu Hoàng Anh] KSN — awesome-kill-saas is public (checked via GitHub API, 2026-12-15): the call to action points to it.",

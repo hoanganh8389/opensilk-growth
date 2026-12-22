@@ -15,7 +15,7 @@ OpenSilk trông ra sao và nói thế nào. Câu chữ lấy từ [`brand/messag
 | Nền tảng | OpenSilk (`open-silk`) | phần anh em không phải xây lại |
 | Tin cậy kế toán | Open-Kế Toán | nơi duy nhất ghi sổ |
 | Chuẩn ngữ nghĩa | Open Neuralese (bản nháp) | cách agent tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực | <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
-| Thư viện tri thức và năng lực cho AI | Open Library | phần không phải viết lại hay nghiên cứu lại, phục vụ cho agent |
+| Thư viện BA mã nguồn mở | Open BA (tên cũ Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | phần không phải viết lại hay nghiên cứu lại, phục vụ cho agent |
 | Tài sản tri thức | Business Silk | phần không phải nghiên cứu lại |
 | Cửa vào | AgentLess Skill | đường ngắn nhất mà an toàn, dùng hay không dùng OpenSilk |
 
@@ -47,7 +47,7 @@ Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là
 | Giá trị | Cơ chế | Bằng chứng cần trước khi nhận kết quả |
 | --- | --- | --- |
 | Less Rebuilding | framework: định danh, tenant, dữ liệu gốc, chứng từ, màn hình, đồng bộ | thời gian setup, số mã hạ tầng phải viết, nghiệm thu |
-| Less Rewriting | Open Library: symbol, hợp đồng, đường import đúng | vết tái sử dụng, diff |
+| Less Rewriting | Open BA: symbol, hợp đồng, đường import đúng | vết tái sử dụng, diff |
 | Less Rediscovery | Silk Thread: quy tắc, ngoại lệ, quyết định, trỏ nguồn | token tra cứu, độ đúng, số vòng hỏi lại |
 | Dual Trust | kiểm kỹ thuật cộng quy tắc sổ và nghiệp vụ | phạm vi kỹ thuật, nghiệm thu nghiệp vụ, đối soát |
 | Kiểm chứng nhanh | test theo lô cách ly, ghi lại lượt chạy | thời gian thực, số pass / fail / skip khớp nhau |

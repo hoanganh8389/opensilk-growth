@@ -21,7 +21,10 @@ test('canonical copy: definition, draft status and what it is not, in both langu
   assert.match(n.vi.today, /bản nháp/);
   assert.match(n.en.notThis, /not latent communication/);
   assert.match(n.en.notThis, /not an established international standard/);
-  assert.equal(m.openLibrary.en.tagline, 'AI Knowledge & Capability Library');
+  // [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA; key openLibrary kept, old name is formerName
+  assert.equal(m.openLibrary.name, 'Open BA');
+  assert.equal(m.openLibrary.formerName, 'Open Library');
+  assert.equal(m.openLibrary.en.tagline, 'Open-source business analysis library');
 });
 
 test('seven asset types, each with a status from the vocabulary; only projected types are implemented', () => {

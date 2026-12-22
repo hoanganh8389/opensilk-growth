@@ -81,7 +81,7 @@ Bộ từ khoá gốc: `registry/keywords.json`. Repo chọn tập con đúng v�
 
 ### Tìm thấy Open Neuralese <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 
-- Một định nghĩa trong `registry/entities.json`: `open-neuralese` (chuẩn) và `open-library` (Thư viện tri thức và năng lực cho AI). Trích, không viết lại.
+- Một định nghĩa trong `registry/entities.json`: `open-neuralese` (chuẩn) và `open-library` (Open BA, thư viện BA mã nguồn mở; tên cũ Open Library vẫn là alias) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA -->. Trích, không viết lại.
 - Cụm từ khoá `open-neuralese` nhắm open-silk, tracking-open-library và repo này. Trang nào nhắc tên phải dẫn tới chuẩn bản nháp và ghi "bản nháp".
 - README open-silk có mục Open Neuralese qua khối sinh `pitch`; khối FAQ trả lời "Open Neuralese là gì?". Không viết tay hai chỗ đó.
 - Không trình bày Open Neuralese như giao tiếp tiềm ẩn giữa các mô hình, định dạng embedding hay chuẩn quốc tế đã được công nhận; không gắn tuyên bố tiết kiệm, độ đúng hay xếp hạng trước khi opensilk-benchmarks công bố lượt chạy có đối chứng.

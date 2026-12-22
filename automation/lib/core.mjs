@@ -243,7 +243,7 @@ export function renderValue(vi, messaging = loadMessaging(), repo = null, owner 
   const links = [
     `[${vi ? 'Thử AgentLess Skill' : 'Try AgentLess Skill'}](${a.links.agentless})`,
     `[OpenSilk](${a.links.framework})`,
-    `[Open Library](${a.links.library})`,
+    `[${messaging.openLibrary.name}](${a.links.library})`, // [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — label from messaging (Open BA), URL unchanged
     `[${vi ? 'Xem benchmark' : 'See the benchmarks'}](${a.links.benchmarks})`,
   ];
   return [
@@ -295,8 +295,8 @@ export function renderPitch(vi, messaging = loadMessaging(), owner = loadRegistr
   const row = (cells) => `| ${cells.join(' | ')} |`;
   const rule = (n) => `|${' --- |'.repeat(n)}`;
   const counts = vi
-    ? [['Silk Thread trong repo nghiệp vụ', silks.total], ['Đã có thẻ ở Open Library', silks.inLibrary], ['Lĩnh vực', `${silks.domains.length} (${silks.domains.join(', ')})`], ['Repo nguồn khai đã kiểm (reported)', silks.reportedBySource], ['Kiểm chứng độc lập', silks.independentlyVerified], ['Lượt dùng lại đã khai', silks.declaredReuse]]
-    : [['Silk Threads in business repos', silks.total], ['Cards in Open Library', silks.inLibrary], ['Domains', `${silks.domains.length} (${silks.domains.join(', ')})`], ['Verification reported by the source repo', silks.reportedBySource], ['Independently verified', silks.independentlyVerified], ['Declared reuses', silks.declaredReuse]];
+    ? [['Silk Thread trong repo nghiệp vụ', silks.total], [`Đã có thẻ ở ${messaging.openLibrary.name}`, silks.inLibrary], ['Lĩnh vực', `${silks.domains.length} (${silks.domains.join(', ')})`], ['Repo nguồn khai đã kiểm (reported)', silks.reportedBySource], ['Kiểm chứng độc lập', silks.independentlyVerified], ['Lượt dùng lại đã khai', silks.declaredReuse]]
+    : [['Silk Threads in business repos', silks.total], [`Cards in ${messaging.openLibrary.name}`, silks.inLibrary], ['Domains', `${silks.domains.length} (${silks.domains.join(', ')})`], ['Verification reported by the source repo', silks.reportedBySource], ['Independently verified', silks.independentlyVerified], ['Declared reuses', silks.declaredReuse]];
   return [
     `## ${a.tagline}`,
     '',

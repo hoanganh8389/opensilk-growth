@@ -24,7 +24,8 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neurale
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) | Less Rediscovery |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) | Less Rediscovery |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) | Less Rediscovery |
-| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | core | Open Library: the AI Knowledge & Capability Library (WordPress plugin, read-only intake, verified sync, agent API) | Less Rewriting |
+| [open-ba](https://github.com/hoanganh8389/open-ba) | core | Open BA: open-source business analysis library (business map, playbooks, Silk lookup, daily scoreboard) | Less Rediscovery |
+| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | core | Open BA website: WordPress plugin for bizcity.vn (read-only intake, verified sync, agent API) | Less Rewriting |
 | [open-agent](https://github.com/hoanganh8389/open-agent) | hub | Thin bridge for AI agents: local identity and signed work receipts, no account, no telemetry (experimental) | Less Rewriting |
 | [opensilk-pilot](https://github.com/hoanganh8389/opensilk-pilot) | business | Pilot: stock transfer between two stores, built with the Business App Starter | Less Rebuilding |
 | [agentless-skill](https://github.com/hoanganh8389/agentless-skill) | skill | Decision skill: the simplest safe route first, OpenSilk only when needed (experimental) | — |
@@ -67,6 +68,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. **The open-source Neurale
 | Business Silks / Business Silks | Business Silk | open-silk |
 | Open Neuralese / Open Neuralese | Open Neuralese | open-silk, tracking-open-library, opensilk-growth |
 | Owning the software you rent / Tự làm chủ phần mềm đang thuê | open source SaaS alternatives | awesome-kill-saas |
+| Open business analysis library / Thư viện BA nghiệp vụ mở | open-source business analysis library | open-ba, tracking-open-library |
 
 _90% is our design target for the reusable foundation._
 

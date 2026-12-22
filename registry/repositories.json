@@ -664,10 +664,59 @@
       ]
     },
     {
+      "name": "open-ba",
+      "role": "core",
+      "pin": 0,
+      "description": "Open BA (Open Business Analysis): open-source business analysis library so developers and AI stop rediscovering business logic that is already solved. Accounting, retail, multi-unit, ERP. MIT.",
+      "topics": [
+        "business-analysis",
+        "business-process",
+        "accounting",
+        "erp",
+        "retail",
+        "knowledge-base",
+        "ai-agents",
+        "open-neuralese"
+      ],
+      "keywords": [
+        "business-analysis-library",
+        "accounting-connected",
+        "open-neuralese"
+      ],
+      "manage": {
+        "description": true,
+        "topics": true
+      },
+      "short": {
+        "en": "Open BA: open-source business analysis library (business map, playbooks, Silk lookup, daily scoreboard)",
+        "vi": "Open BA: thư viện BA mã nguồn mở (bản đồ nghiệp vụ, playbook, tra Silk, scoreboard hằng ngày)"
+      },
+      "license": {
+        "spdx": "MIT",
+        "source": "LICENSE written at repository creation 2026-12-22 (owner chose MIT)"
+      },
+      "readme": {
+        "README.md": "vi",
+        "README.en.md": "en"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "business logic already solved, as a searchable map with pointers to Business Silks and evidence",
+        "vi": "nghiệp vụ đã có người giải, thành bản đồ tra được, trỏ tới Business Silk và bằng chứng"
+      },
+      "omitBlocks": [
+        "campaign"
+      ],
+      "extraBlocks": [
+        "value"
+      ],
+      "_comment": "[2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: new repo (repo_id 1506691737, public, MIT); experience-first like open-ketoan, no campaign block"
+    },
+    {
       "name": "tracking-open-library",
       "role": "core",
       "pin": 0,
-      "description": "Open Library, the AI Knowledge & Capability Library of OpenSilk: WordPress plugin that serves Business Silks and functions to agents through Open Neuralese (draft), with read-only GitHub intake and verified sync. PHP, GPL-2.0-or-later.",
+      "description": "Open BA (formerly Open Library) on bizcity.vn: WordPress plugin that serves Business Silks and functions to agents through Open Neuralese (draft), with read-only GitHub intake and verified sync. PHP, GPL-2.0-or-later.",
       "topics": [
         "wordpress-plugin",
         "github-webhooks",
@@ -688,8 +737,8 @@
         "topics": true
       },
       "short": {
-        "en": "Open Library: the AI Knowledge & Capability Library (WordPress plugin, read-only intake, verified sync, agent API)",
-        "vi": "Open Library: Thư viện tri thức và năng lực cho AI (plugin WordPress, nhận chỉ đọc, đồng bộ có kiểm, API cho agent)"
+        "en": "Open BA website: WordPress plugin for bizcity.vn (read-only intake, verified sync, agent API)",
+        "vi": "Website Open BA: plugin WordPress cho bizcity.vn (nhận chỉ đọc, đồng bộ có kiểm, API cho agent)"
       },
       "license": {
         "spdx": "GPL-2.0-or-later",
@@ -697,8 +746,8 @@
       },
       "agentLess": {
         "less": "rewriting",
-        "en": "serves functions and Business Silks to agents through Open Neuralese",
-        "vi": "phục vụ function và Business Silk cho agent qua Open Neuralese"
+        "en": "serves Open BA functions and Business Silks to agents through Open Neuralese",
+        "vi": "phục vụ function và Business Silk của Open BA cho agent qua Open Neuralese"
       },
       "extraBlocks": [
         "value"
