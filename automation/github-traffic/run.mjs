@@ -37,6 +37,9 @@ const get = async (name, part) => {
 if (!args['dry-run']) mkdirSync(DIR, { recursive: true });
 const summary = [];
 for (const name of repos) {
+  // [2026-12-27 06:39 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-2 — this repo is public: a private repo's traffic (paths, referrers) is never written here
+  const meta = await gh(`/repos/${owner}/${name}`, { token }).catch(() => null);
+  if (!meta || meta.private) { summary.push(`${name}: skipped (${meta ? 'private' : 'not found'})`); continue; }
   const [views, clones, referrers, paths] = await Promise.all(['views', 'clones', 'popular/referrers', 'popular/paths'].map((p) => get(name, p)));
   const failed = [views, clones].some((x) => !x || x.error);
   if (failed) { summary.push(`${name}: unavailable (${(views?.error ?? clones?.error ?? 'not found').split(':')[0]})`); continue; }
