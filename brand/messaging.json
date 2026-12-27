@@ -734,7 +734,7 @@
   },
   "dualTrust": {
     "note": "[2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — the two sides of Dual Trust (owner card 2026-12-07). These are what each side covers, not a certificate: live status is the Trust Scoreboard (provisional, no certification).",
-    "scoreboard": "https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md",
+    "scoreboard": "https://github.com/hoanganh8389/open-backend/blob/main/docs/trust/TRUST-SCOREBOARD.md",
     "en": {
       "title": "Dual Trust — the biggest difference",
       "lead": "AI can build a sales app very fast. But an app that runs is not necessarily correct about stock, debt, cost of goods and profit.",
@@ -1564,7 +1564,7 @@
     ],
     "links": {
       "agentless": "https://github.com/hoanganh8389/agentless-skill#quick-start",
-      "framework": "https://github.com/hoanganh8389/open-silk",
+      "framework": "https://github.com/hoanganh8389/open-backend",
       "library": "https://bizcity.vn/open-library/",
       "libraryData": "https://github.com/hoanganh8389/bizcity-platform/tree/main/library",
       "silkStandard": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-SILK-THREAD-v1.md",

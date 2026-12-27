@@ -133,7 +133,7 @@ test('footer support line points to the repo itself', async () => {
   const { renderFooter, loadMessaging } = await import('../automation/lib/core.mjs');
   const m = loadMessaging();
   const en = renderFooter('en', { owner: 'o', messaging: m, repo: 'my-repo' });
-  assert.ok(en.includes(`[${m.support.en.starOpenSilk}](https://github.com/o/open-silk)`), 'star goes to open-silk');
+  assert.ok(en.includes(`[${m.support.en.starOpenSilk}](https://github.com/o/open-backend)`), 'star goes to open-backend'); // [2026-12-27 11:16 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — repo renamed to open-backend: links follow the GitHub name
   assert.ok(en.includes('https://github.com/o/my-repo/issues'));
   assert.ok(renderFooter('vi', { owner: 'o', messaging: m, repo: 'my-repo' }).includes(m.support.vi.starOpenSilk));
   assert.ok(!/⭐/.test(renderFooter('en', { owner: 'o', messaging: m })));

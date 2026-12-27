@@ -5,7 +5,9 @@ import { checkDrift, markerOf } from './i18n-drift.mjs';
 import { checkGeo, GEO_FILE } from './geo.mjs';
 import { checkRetailClaims, loadCases } from './retail-claims.mjs';
 
-export const BUSINESS_SPEC_HOME = 'hoanganh8389/open-silk/main/skills/business-specification/';
+// [2026-12-27 11:16 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — repo renamed open-silk → open-backend; pages that still link the old name redirect and stay accepted.
+export const BUSINESS_SPEC_HOME = 'hoanganh8389/open-backend/main/skills/business-specification/';
+export const BUSINESS_SPEC_HOMES = [BUSINESS_SPEC_HOME, 'hoanganh8389/open-silk/main/skills/business-specification/'];
 const lower = (s) => (s ?? '').toLowerCase();
 
 export function parseFrontmatter(text) {
@@ -33,7 +35,7 @@ export function checkSkill(path, text) {
   // [2026-12-08 06:08 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — repo bản địa (open-ketoan…) viết skill tiếng Việt: nhận cả "Dùng khi / Dùng trước / Dùng sau"
   if (d && !/\buse (it )?when\b/i.test(d) && !/(?<!\p{L})dùng (khi|trước|sau)(?!\p{L})/iu.test(d)) f.push({ level: 'warn', id: 'skill-trigger', file: path, message: 'description should say "Use when …" so agents know when to load it.' });
   if (d.length > 600) f.push({ level: 'warn', id: 'skill-description-long', file: path, message: `description is ${d.length} chars; skill lists truncate long ones, aim for ≤ 600.` });
-  if (d && !/opensilk|open-silk|open-ketoan|open-cake|open-kiot|bizcity/i.test(d + (fm.name ?? ''))) f.push({ level: 'warn', id: 'skill-brand', file: path, message: 'description or name should name OpenSilk (or open-silk / open-ketoan / open-cake) so the skill is found by brand searches.' });
+  if (d && !/opensilk|open-silk|open-backend|open backend|open-ketoan|open-cake|open-kiot|bizcity/i.test(d + (fm.name ?? ''))) f.push({ level: 'warn', id: 'skill-brand', file: path, message: 'description or name should name OpenSilk (or open-silk / open-ketoan / open-cake) so the skill is found by brand searches.' });
   return f;
 }
 
@@ -150,7 +152,7 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   if (repo.businessSpec) {
     const page = files.includes(repo.businessSpec) ? await source.read(repo.businessSpec) : null;
     if (page == null) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: 'missing entry page for business specifications.' });
-    else if (!page.includes(BUSINESS_SPEC_HOME)) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: `entry page does not link the template in open-silk (${BUSINESS_SPEC_HOME}).` });
+    else if (!BUSINESS_SPEC_HOMES.some((h) => page.includes(h))) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: `entry page does not link the template in open-silk (${BUSINESS_SPEC_HOME}).` });
     // Web-only assistants get long pages paraphrased: the titles and the handoff keys must sit on the entry page itself.
     else if (!(/20\. (Bàn giao Silk và nguồn|Silk handoff and sources)/.test(page) && page.includes('confirmed, open_decisions, blocking'))) push({ level: 'error', id: 'business-spec', file: repo.businessSpec, message: 'entry page does not carry the 20 section titles and the silk_handoff keys to copy.' });
     for (const { file } of readmeTargets(repo, (f) => files.includes(f))) {

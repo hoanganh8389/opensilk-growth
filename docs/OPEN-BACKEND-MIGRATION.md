@@ -128,3 +128,25 @@ freeze releases first. After 3b, revert the link PRs; old URLs keep redirecting 
 1. Do the secondary repos (opensilk-growth, opensilk-skills, opensilk-benchmarks, opensilk-*-kit) keep their names for now? Default: yes.
 2. Market position: the new category is "experience-driven backend"; "accounting-connected business software" moves to the business framework and Open-Kế Toán sections. Default: as in the master prompt.
 3. User-level agent rules (`CLAUDE.md` R-OPENSILK-VOICE, skill `opensilk-voice`) still say OpenSilk; they are updated after this plan is approved.
+
+## 9. Cutover result (2026-12-27)
+
+<!-- [2026-12-27 11:18 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — cutover done 2026-12-27 -->
+
+| Check | Before | After |
+|---|---|---|
+| Repository id | `R_kgDOV-V5kg` | `R_kgDOV-V5kg` (unchanged) |
+| Name / URL | open-silk | **open-backend** · https://github.com/hoanganh8389/open-backend |
+| `main` head | `be3e1fc` | `be3e1fc` (`git ls-remote` on the old and the new name) |
+| Tags / releases | 56 / 54 | 56 / 54 |
+| Stars / forks | 68 / 5 | 68 / 5 |
+| `v0.9.17` download, old / new name | 200 | 200 (2 redirects) / 200 |
+| raw, old / new name | 200 | 200 / 200 |
+| API `repos/hoanganh8389/open-silk` | — | returns `hoanganh8389/open-backend` |
+| open-kiot `tools/kiem-loi.mjs` (downloads and checks the real core pins) | PASS | PASS |
+
+Gates: G1 ✅ (owner instruction, run without asking) · G2 ✅ · G3 ✅ · G4 ✅ bizcity-platform #325, open-ba #24, tracking-open-library #56 (0.27.0, waiting for the bizcity.vn deploy) · G5 ✅ open-ketoan #2922, open-silk #1038, bizcity-platform #324 (open-kiot, open-cake needed no change) · G6 ✅ growth #77 · G7 ⚠ only the surfaces the rename touches were measured (table above); full app suites were not rerun because the rename changes no code · G8 ✅ · G9 ✗ CI still locked by billing.
+
+Phase 1 (display brand): growth #78, #79; 39 repositories through `docs/open-backend-brand` PRs; open-silk #1039; open-ketoan #2925, open-kiot #192, open-cake #70; bizcity-platform #326; open-ba #25. Phase 3b: registry `github: open-backend` (this PR); generated links follow the new name.
+
+Still open: deploy tracking-open-library 0.27.0 to bizcity.vn; app pins keep the old URL until a release ≥ 0.9.18 (change `REPO` in open-backend `tools/dong-goi.mjs`); the T6/T13 library-manifest signature failures predate this work; a new logo; the launch notice.

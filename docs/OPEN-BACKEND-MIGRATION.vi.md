@@ -128,3 +128,25 @@ Không bao giờ tạo lại repo tên `open-silk`, không force-push, không xo
 1. Các repo phụ (opensilk-growth, opensilk-skills, opensilk-benchmarks, opensilk-*-kit) giữ tên trong đợt này? Mặc định: giữ.
 2. Định vị thị trường: phân loại mới là "backend dẫn dắt bằng kinh nghiệm"; câu "phần mềm doanh nghiệp liên thông kế toán" chuyển vào phần business framework và Open-Kế Toán. Mặc định: theo đúng tài liệu chỉ đạo.
 3. Luật agent cấp người dùng (`CLAUDE.md` R-OPENSILK-VOICE, skill `opensilk-voice`) vẫn ghi OpenSilk; sẽ cập nhật sau khi kế hoạch này được duyệt.
+
+## 9. Kết quả đổi tên (2026-12-27)
+
+<!-- [2026-12-27 11:18 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — cutover done 2026-12-27 -->
+
+| Kiểm | Trước | Sau |
+|---|---|---|
+| Repository id | `R_kgDOV-V5kg` | `R_kgDOV-V5kg` (giữ nguyên) |
+| Tên / URL | open-silk | **open-backend** · https://github.com/hoanganh8389/open-backend |
+| Head `main` | `be3e1fc` | `be3e1fc` (cả `git ls-remote` theo tên cũ lẫn tên mới) |
+| Tag / bản phát hành | 56 / 54 | 56 / 54 |
+| Star / fork | 68 / 5 | 68 / 5 |
+| Tải `v0.9.17` theo tên cũ / mới | 200 | 200 (2 lần chuyển hướng) / 200 |
+| raw theo tên cũ / mới | 200 | 200 / 200 |
+| API `repos/hoanganh8389/open-silk` | — | trả `hoanganh8389/open-backend` |
+| open-kiot `tools/kiem-loi.mjs` (tải và kiểm sha256 ghim lõi thật) | PASS | PASS |
+
+Cổng: G1 ✅ (chủ giao, tự chạy) · G2 ✅ · G3 ✅ · G4 ✅ bizcity-platform #325, open-ba #24, tracking-open-library #56 (0.27.0, chờ triển khai lên bizcity.vn) · G5 ✅ open-ketoan #2922, open-silk #1038, bizcity-platform #324 (open-kiot, open-cake không cần sửa) · G6 ✅ growth #77 · G7 ⚠ chỉ đo phần chạm tên repo (bảng trên); chưa chạy lại toàn bộ test của các app vì đổi tên không đổi mã · G8 ✅ · G9 ✗ CI vẫn bị khoá thanh toán.
+
+Phase 1 (tên hiển thị): growth #78, #79; 39 repo qua PR `docs/open-backend-brand`; open-silk #1039; open-ketoan #2925, open-kiot #192, open-cake #70; bizcity-platform #326; open-ba #25. Phase 3b: registry `github: open-backend` (PR này), link sinh tự động trỏ tên mới.
+
+Còn mở: triển khai tracking-open-library 0.27.0 lên bizcity.vn; ghim lõi trong app giữ URL cũ tới bản phát hành ≥ 0.9.18 (cần đổi `REPO` trong `tools/dong-goi.mjs` của open-backend); hai lỗi T6/T13 (chữ ký manifest library/) có từ trước; logo mới; thông báo ra mắt.

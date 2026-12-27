@@ -20,7 +20,7 @@ Less Rebuilding · Less Rewriting · Less Rediscovery. **An open-source, self-ho
 | [html-to-anything](https://github.com/hoanganh8389/html-to-anything) | kit | A Claude artifact link → a web page that remembers and shares | Less Rewriting |
 | [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production) | kit | The app you built with AI → evidence it is ready for production | Less Rebuilding |
 | [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth) | hub | Distribution: value statement, keywords, SEO audit | Less Rewriting |
-| [open-silk](https://github.com/hoanganh8389/open-silk) | core | Foundation for accounting-connected business software, the part you do not rebuild (`@bizcity/*`) | Less Rebuilding |
+| [open-silk](https://github.com/hoanganh8389/open-silk) | core | Open Backend: self-hostable backend for developers and AI agents, with a business framework for accounting-connected business software (`@bizcity/*`) | Less Rebuilding |
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | core | Accounting engine (Vietnam, double-entry ledger) | Less Rediscovery |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | core | Customer framework (web CRM) | Less Rediscovery |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | core | Retail POS for store chains (API skeleton and pricing engine; checkout planned) | Less Rediscovery |
@@ -83,11 +83,11 @@ Kill one SaaS. Own your business.
 - **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-silk).
+- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-backend).
 
 Start with 90% done. Aim for up to 90% fewer AI tokens.
 
 Tools of the campaign: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
 
-**[Powered by Open Backend](https://github.com/hoanganh8389/open-silk).**
+**[Powered by Open Backend](https://github.com/hoanganh8389/open-backend).**
 

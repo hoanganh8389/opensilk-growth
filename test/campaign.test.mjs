@@ -24,7 +24,7 @@ test('the hero is exactly the owner image, in order, in both languages', () => {
 test('the four ownership promises link to the apps and OpenSilk', () => {
   assert.deepEqual(k.promises.map((p) => p.id), ['customers', 'sales', 'numbers', 'technology']);
   const b = renderBlock('campaign', 'en', 'open-cake');
-  for (const [line, repos] of [['Own your customers', ['open-cake']], ['Own your sales', ['open-kiot', 'open-pos']], ['Own your numbers', ['open-ketoan']], ['Own your technology', ['open-silk']]]) {
+  for (const [line, repos] of [['Own your customers', ['open-cake']], ['Own your sales', ['open-kiot', 'open-pos']], ['Own your numbers', ['open-ketoan']], ['Own your technology', ['open-backend']] /* [2026-12-27 11:16 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — repo renamed to open-backend: links follow the GitHub name */]) {
     const l = b.split('\n').find((x) => x.includes(line));
     for (const r of repos) assert.ok(l.includes(`https://github.com/hoanganh8389/${r})`), `${line} → ${r}`);
   }

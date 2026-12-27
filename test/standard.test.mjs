@@ -109,7 +109,7 @@ test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is n
   assert.ok(en.includes('## [KILL SAAS NOW](https://github.com/hoanganh8389/' + (kc.published ? kc.repo : kc.fallbackRepo) + ')'), 'call to action: campaign repo once published, else the fallback');
   assert.ok(en.includes('**10 minutes. 90% done. If you want.**'));
   assert.ok(en.includes('Kill one SaaS. Own your business.'));
-  for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-silk']) assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);
+  for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-backend']) /* [2026-12-27 11:16 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — repo renamed to open-backend: links follow the GitHub name */ assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);
   assert.ok(en.includes('Powered by Open Backend')) /* [2026-12-27 10:34 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27: OpenSilk becomes Open Backend; category = experience-driven backend (docs/OPEN-BACKEND-MIGRATION.md). */;
   assert.ok(!en.includes('## [Clone Everything]'), 'Clone Everything is no longer the footer campaign');
   assert.ok(en.includes('[Clone Everything](https://github.com/hoanganh8389/clone-everything)'), 'it stays linked as a tool (search alias)');

@@ -5,11 +5,13 @@ import assert from 'node:assert/strict';
 import { canonicalName, findRepo, githubName, loadRegistry, renderBlock } from '../automation/lib/core.mjs';
 
 const registry = loadRegistry();
-const renamed = () => {
+// [2026-12-27 11:17 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — the repo was renamed on 2026-12-27: the registry now says github = open-backend; `beforeRename` simulates the old state (rollback path).
+const beforeRename = () => {
   const r = structuredClone(registry);
-  r.repositories.find((x) => x.name === 'open-silk').github = 'open-backend';
+  r.repositories.find((x) => x.name === 'open-silk').github = 'open-silk';
   return r;
 };
+const renamed = () => registry;
 
 test('open-backend resolves to the one open-silk entry, no duplicate', () => {
   assert.equal(findRepo('open-backend', registry), findRepo('open-silk', registry));
@@ -18,10 +20,11 @@ test('open-backend resolves to the one open-silk entry, no duplicate', () => {
   assert.equal(canonicalName('some-other-repo', registry), 'some-other-repo');
 });
 
-test('before the rename every link still points to open-silk', () => {
-  assert.equal(githubName('open-silk', registry), 'open-silk');
-  assert.equal(githubName('open-backend', registry), 'open-silk');
-  const block = renderBlock('ecosystem', 'en', 'open-ketoan', { registry });
+test('before the rename (rollback state) every link points to open-silk', () => {
+  const old = beforeRename();
+  assert.equal(githubName('open-silk', old), 'open-silk');
+  assert.equal(githubName('open-backend', old), 'open-silk');
+  const block = renderBlock('ecosystem', 'en', 'open-ketoan', { registry: old });
   assert.match(block, /github\.com\/hoanganh8389\/open-silk\)/);
   assert.doesNotMatch(block, /open-backend/);
 });
@@ -34,5 +37,5 @@ test('after the rename (github = open-backend) links follow, the key does not', 
   assert.match(block, /\[open-backend\]\(https:\/\/github\.com\/hoanganh8389\/open-backend\)/);
   assert.doesNotMatch(block, /github\.com\/hoanganh8389\/open-silk\)/);
   // the active registry is restored after rendering
-  assert.match(renderBlock('ecosystem', 'en', 'open-ketoan', { registry }), /hoanganh8389\/open-silk\)/);
+  assert.match(renderBlock('ecosystem', 'en', 'open-ketoan', { registry: beforeRename() }), /hoanganh8389\/open-silk\)/);
 });
