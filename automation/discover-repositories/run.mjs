@@ -6,7 +6,8 @@ import { parseArgs, loadRegistry, gh } from '../lib/core.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const registry = loadRegistry();
-const known = new Set(registry.repositories.map((r) => r.name));
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — a renamed repo is known by its canonical key, its GitHub name and its aliases
+const known = new Set(registry.repositories.flatMap((r) => [r.name, r.github, ...(r.aliases ?? [])].filter(Boolean)));
 const repos = [];
 for (let page = 1; page < 20; page++) {
   const batch = await gh(`/users/${registry.owner}/repos?per_page=100&type=owner&page=${page}`);

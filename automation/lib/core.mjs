@@ -25,9 +25,17 @@ export function parseArgs(argv) {
   return out;
 }
 
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — a registry entry keeps its canonical key (`name`, e.g. open-silk) and may carry `aliases` (other names that resolve to it) and `github` (the repository name on GitHub today). Renaming a repo on GitHub changes only `github`; history files, scoreboards and Silk IDs stay keyed by `name` (docs/OPEN-BACKEND-MIGRATION.md §4).
 export function findRepo(name, registry = loadRegistry()) {
-  return registry.repositories.find((r) => r.name === name) ?? null;
+  return registry.repositories.find((r) => r.name === name || (r.aliases ?? []).includes(name) || r.github === name) ?? null;
 }
+/** Canonical registry key for a name or alias; unknown names pass through. */
+export const canonicalName = (name, registry = loadRegistry()) => findRepo(name, registry)?.name ?? name;
+/** Repository name on GitHub (URLs, API calls) for a key or alias; unknown names pass through. */
+export const githubName = (name, registry = loadRegistry()) => findRepo(name, registry)?.github ?? findRepo(name, registry)?.name ?? name;
+let REGISTRY_CACHE = null;
+let ACTIVE_REGISTRY = null; // the registry renderBlock was given, so links follow it (tests, other owners)
+const reg = () => ACTIVE_REGISTRY ?? (REGISTRY_CACHE ??= loadRegistry());
 
 export function topicsFor(repo, registry = loadRegistry()) {
   const all = [...registry.baseTopics, ...(repo.topics ?? [])];
@@ -104,7 +112,8 @@ export function hasPath(files, pattern) {
 }
 
 // ---------- Generated README blocks ----------
-const GH = (owner, name) => `https://github.com/${owner}/${name}`;
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — links go to the repository name on GitHub, not the canonical key
+const GH = (owner, name) => `https://github.com/${owner}/${githubName(name, reg())}`;
 
 // [2026-12-27 06:41 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-4 — one localization contract for en / vi / zh-CN (owner 2026-12-27, Lane 4).
 //   A renderer takes a language key; the old boolean (`true` = vi) still works. zh-CN text sits next to `vi` in brand/messaging.json;
@@ -148,7 +157,12 @@ export function missingTranslations(messaging, keys, lang = 'zh-CN') {
   return out;
 }
 
-export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), messaging: raw = loadMessaging() } = {}) {
+export function renderBlock(kind, lang, repoName, opts = {}) {
+  const prev = ACTIVE_REGISTRY;
+  ACTIVE_REGISTRY = opts.registry ?? null;
+  try { return renderBlockFor(kind, lang, repoName, opts); } finally { ACTIVE_REGISTRY = prev; }
+}
+function renderBlockFor(kind, lang, repoName, { registry = loadRegistry(), messaging: raw = loadMessaging() } = {}) {
   const owner = registry.owner;
   const l = lang === 'both' ? 'both' : langKey(lang);
   const messaging = localize(raw, l);
@@ -163,7 +177,7 @@ export function renderBlock(kind, lang, repoName, { registry = loadRegistry(), m
     const lessName = (r) => messaging.agentLess.less.find((x) => x.id === r.agentLess?.less)?.name ?? '—';
     const head = tr(L, '| Repo | Role | Reduces |\n| --- | --- | --- |', '| Repo | Vai trò | Giảm việc gì |\n| --- | --- | --- |', '| 仓库 | 角色 | 减少什么 |\n| --- | --- | --- |');
     const rows = repos.map((r) => {
-      const label = r.name === repoName ? `**${r.name}** (${tr(L, 'this repo', 'repo này', '本仓库')})` : `[${r.name}](${GH(owner, r.name)})`;
+      const label = r.name === repoName ? `**${r.name}** (${tr(L, 'this repo', 'repo này', '本仓库')})` : `[${githubName(r.name, registry)}](${GH(owner, r.name)})`;
       return `| ${label} | ${r.short[L] ?? r.short.en} | ${lessName(r)} |`;
     });
     const title = tr(L, '## OpenSilk ecosystem', '## Hệ sinh thái OpenSilk', '## OpenSilk 生态');

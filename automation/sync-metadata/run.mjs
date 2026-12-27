@@ -4,16 +4,17 @@
 //   node automation/sync-metadata/run.mjs --all
 //   node automation/sync-metadata/run.mjs --repo opensilk-crm-kit --apply
 // Needs a token with repo admin rights: GITHUB_TOKEN / GH_TOKEN, or `gh auth login`.
-import { parseArgs, loadRegistry, gh, topicsFor } from '../lib/core.mjs';
+import { parseArgs, loadRegistry, gh, topicsFor, canonicalName, githubName } from '../lib/core.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const registry = loadRegistry();
-const repos = args.all ? registry.repositories : registry.repositories.filter((r) => r.name === args.repo);
+const repos = args.all ? registry.repositories : registry.repositories.filter((r) => r.name === canonicalName(args.repo, registry));
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — metadata is read and written on the GitHub name
 if (!repos.length) { console.error('usage: --repo <name> | --all  [--apply]'); process.exit(2); }
 
 let failures = 0;
 for (const repo of repos) {
-  const path = `/repos/${registry.owner}/${repo.name}`;
+  const path = `/repos/${registry.owner}/${githubName(repo.name, registry)}`;
   const meta = await gh(path);
   if (!meta) { console.log(`skip ${repo.name}: not on GitHub yet`); continue; }
   const plan = [];

@@ -1,6 +1,6 @@
 // The OpenSilk repo standard as code. Each check returns findings:
 // { level: 'error' | 'warn', id, file?, message, fix? }
-import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor, missingTranslations } from './core.mjs';
+import { findRepo, loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor, missingTranslations } from './core.mjs';
 import { checkDrift, markerOf } from './i18n-drift.mjs';
 import { checkGeo, GEO_FILE } from './geo.mjs';
 import { checkRetailClaims, loadCases } from './retail-claims.mjs';
@@ -84,7 +84,9 @@ export function checkClaims(path, text, messaging = loadMessaging()) {
 // private deployments) are audited as profile "business" when they carry docs/geo.json; `owner` other than the registry owner = fork.
 export async function auditRepo({ name, source, owner, registry = loadRegistry(), messaging = loadMessaging(), keywords = loadKeywords() }) {
   const fork = Boolean(owner) && owner.toLowerCase() !== registry.owner.toLowerCase();
-  const registered = !fork ? registry.repositories.find((r) => r.name === name) : null;
+  // [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — an alias (open-backend) finds the canonical entry (open-silk)
+  const registered = !fork ? findRepo(name, registry) : null;
+  if (registered) name = registered.name;
   if (!registered && !source.files.includes(GEO_FILE)) return { name, findings: [{ level: 'error', id: 'registry', message: `${name} is neither in registry/repositories.json nor carries ${GEO_FILE}.`, fix: 'node <opensilk-growth>/automation/geo-init/run.mjs --dir . --write' }] };
   const repo = registered ?? { name, role: 'business', community: true };
   // A private business repo (visibility private) carries no public footer: nothing about it is published.

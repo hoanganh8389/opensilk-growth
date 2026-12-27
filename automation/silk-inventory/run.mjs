@@ -2,7 +2,7 @@
 // [2026-12-14 12:05 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — the only source of Business Silk numbers: count docs/silk/*.silk.md in the owning repos
 // and the public cards in bizcity-platform library/_silk, at origin/main. Nothing is typed by hand; an unknown number stays null.
 //   node automation/silk-inventory/run.mjs --root .. [--repo-dir open-ketoan=../open-ketoan-main] [--write]
-import { writeFileSync } from 'node:fs';
+import { existsSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { parseArgs, loadRegistry, ROOT } from '../lib/core.mjs';
@@ -13,8 +13,11 @@ const root = resolve(args.root && args.root !== true ? args.root : '..');
 const overrides = Object.fromEntries(process.argv.filter((a) => a.includes('=') && !a.startsWith('--')).map((a) => a.split('=')));
 const git = (dir, ...a) => execFileSync('git', ['-C', dir, ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 });
 
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — a local checkout may be named after the canonical key, the GitHub name or an alias
 function read(name) {
-  const dir = resolve(overrides[name] ?? join(root, name));
+  const e = loadRegistry().repositories.find((r) => r.name === name);
+  const names = [name, e?.github, ...(e?.aliases ?? [])].filter(Boolean);
+  const dir = resolve(overrides[name] ?? names.map((n) => join(root, n)).find((p) => existsSync(p)) ?? join(root, name));
   const paths = git(dir, 'ls-tree', '-r', '--name-only', 'origin/main').split('\n');
   return { dir, paths, commit: git(dir, 'rev-parse', '--short', 'origin/main').trim(), show: (p) => git(dir, 'show', `origin/main:${p}`) };
 }

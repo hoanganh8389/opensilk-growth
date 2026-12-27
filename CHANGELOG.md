@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-27 — Registry aliases for the Open Backend rename (G6)
+
+<!-- [2026-12-27 10:31 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 -->
+- `registry/repositories.json`: the open-silk entry keeps its canonical key and gains `github` (the repository name on GitHub, still `open-silk`) and `aliases: ["open-backend"]`.
+- `automation/lib/core.mjs`: `findRepo` resolves aliases; `canonicalName` / `githubName`; every generated link uses the GitHub name. audit-readme, readme-blocks, sync-metadata, github-traffic, discover-repositories, geo-init and silk-inventory accept the alias; traffic history stays keyed by the canonical name.
+- At the rename only `github` changes. Generated blocks of the 45 registered READMEs are byte-identical today. Tests: `test/registry-alias.test.mjs` (3).
+
 ## 2026-12-27 — OpenSilk → Open Backend: Phase 0 plan
 
 <!-- [2026-12-27 10:26 PM Johnny Chu - Chu Hoàng Anh] OBM-0 — owner 2026-12-27 -->

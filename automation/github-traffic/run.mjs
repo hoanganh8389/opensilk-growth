@@ -7,14 +7,15 @@
 //   --check: exit 1 when any history is stale (> 36 h) — UNKNOWN freshness is reported, not hidden.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { gh, githubToken, loadRegistry, parseArgs } from '../lib/core.mjs';
+import { gh, githubToken, loadRegistry, parseArgs, canonicalName, githubName } from '../lib/core.mjs';
 import { fetchRecord, freshness, mergeHistory } from '../lib/github-traffic.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const registry = loadRegistry();
 const owner = registry.owner;
 const DIR = 'reports/history/github-traffic';
-const repos = registry.repositories.map((r) => r.name).filter((n) => !args.repo || n === args.repo);
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — history stays keyed by the canonical name; the API is called on the GitHub name
+const repos = registry.repositories.map((r) => r.name).filter((n) => !args.repo || n === canonicalName(args.repo, registry));
 const now = new Date().toISOString();
 const read = (name) => { const p = join(DIR, `${name}.json`); return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null; };
 
@@ -31,14 +32,14 @@ if (args.check) {
 const token = process.env.TRAFFIC_TOKEN || githubToken();
 if (!token) { console.log('SKIP: no token (TRAFFIC_TOKEN / GITHUB_TOKEN / gh auth). Nothing written.'); process.exit(0); }
 const get = async (name, part) => {
-  try { return await gh(`/repos/${owner}/${name}/traffic/${part}`, { token }); } catch (e) { return { error: String(e.message).slice(0, 120) }; }
+  try { return await gh(`/repos/${owner}/${githubName(name, registry)}/traffic/${part}`, { token }); } catch (e) { return { error: String(e.message).slice(0, 120) }; }
 };
 
 if (!args['dry-run']) mkdirSync(DIR, { recursive: true });
 const summary = [];
 for (const name of repos) {
   // [2026-12-27 06:38 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-2 — this repo is public: a private repo's traffic (paths, referrers) is never written here
-  const meta = await gh(`/repos/${owner}/${name}`, { token }).catch(() => null);
+  const meta = await gh(`/repos/${owner}/${githubName(name, registry)}`, { token }).catch(() => null);
   if (!meta || meta.private) { summary.push(`${name}: skipped (${meta ? 'private' : 'not found'})`); continue; }
   const [views, clones, referrers, paths] = await Promise.all(['views', 'clones', 'popular/referrers', 'popular/paths'].map((p) => get(name, p)));
   const failed = [views, clones].some((x) => !x || x.error);

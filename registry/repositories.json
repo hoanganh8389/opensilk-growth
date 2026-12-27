@@ -496,6 +496,8 @@
     },
     {
       "name": "open-silk",
+      "github": "open-silk",
+      "aliases": ["open-backend"],
       "role": "core",
       "businessSpec": "AI-READ-FIRST-BUSINESS-SPECIFICATION/README.md",
       "pin": 0,
