@@ -25,7 +25,8 @@ const SURVEYED = /surveyed set|survey(ed)? of|tập khảo sát|trong (số|nhó
 const TOP3 =/\btop\s?-?3\b|\btop three\b|\btop-three\b/i;
 const CASE_CONTEXT = /chain|chuỗi|sector|ngành/i;
 const CASE_PENDING = /owner[-_ ]reported|in preparation|being prepared|đang chuẩn bị|chủ cung cấp|chủ xác nhận|theo thông tin (của )?chủ|case files?|hồ sơ case|retail-cases/i;
-const FREE = /\b0\s?(đ|đồng|vnd)\b|\bzero (software )?licen[cs]e|miễn phí|free of charge/i;
+// [2026-12-27 08:52 PM Johnny Chu - Chu Hoàng Anh] CLAIMS-FREE-U — `\\b` treats đ as a non-word character, so "2.0 đang" read as "0 đ": a lone 0 (not part of 2.0 / 10 / 0,5) followed by đ / đồng / VND and no more letters.
+const FREE = /(?<![\p{L}\p{N}.,])0\s?(đ|đồng|vnd)(?![\p{L}\p{N}])|\bzero (software )?licen[cs]e|miễn phí|free of charge/iu;
 const LICENSE = /bản quyền|licen[cs]e/i;
 const NOT_LICENSE = /hosting|hạ tầng|server|máy chủ|\bservices?\b|dịch vụ|triển khai|deployment|tư vấn|consulting|vận hành|operations|tích hợp|integration/i;
 const COSTS_SEPARATE = /không đồng nghĩa|does(n't| not) mean|is not the same as|separate|tính riêng|not included|không (bao )?gồm|may cost|có thể tốn|chi phí (khác|riêng)|extra|riêng\b|apart/i;
