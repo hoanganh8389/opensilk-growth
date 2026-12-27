@@ -110,3 +110,12 @@ test('an edition that does not link the others gets a lang-switch warning', () =
   assert.ok(f.some((x) => x.id === 'lang-switch' && x.file === 'README.zh-CN.md' && x.level === 'warn'));
   assert.ok(!f.some((x) => x.file === 'README.vi.md' && x.level === 'error'), 'a vi edition without a marker is not checked');
 });
+
+test('Chinese claims follow the same policy: a target word qualifies 90%, overclaims are refused', async () => {
+  const { checkClaims } = await import('../automation/lib/audit.mjs');
+  const ids2 = (t) => checkClaims('README.zh-CN.md', t, m).map((x) => x.id).sort();
+  assert.deepEqual(ids2('| 任务成功率 | ≥ 90 % |'), ['claims-qualifier']);
+  assert.deepEqual(ids2('| 任务成功率（目标） | ≥ 90 % |'), []);
+  assert.deepEqual(ids2('OpenSilk 让开发快 10 倍。'), ['claims-forbidden']);
+  assert.deepEqual(ids2('保证会计正确。'), ['claims-forbidden']);
+});

@@ -7,7 +7,8 @@
 - `brand/messaging.json`: `zh-CN` text next to every `vi` used by the open-silk blocks (Silks, Three Less, pitch, Open Neuralese, market position, FAQ, Dual Trust, capabilities, footer, support, contact) plus a top-level `zh-CN` override (oneLiner, vision, mission, northStar, category, corePoint, closing). Less Rebuilding / Rewriting / Rediscovery stay in English. The Chinese FAQ says plainly that Open-Kế Toán is not a claim of compliance with Chinese accounting or tax standards. A missing zh-CN text falls back to English and is reported by the audit (`i18n-messaging`).
 - `automation/lib/i18n-drift.mjs` (new) + audit: a zh-CN edition must carry `<!-- opensilk:i18n source=<hash> -->` (hash of the English edition outside generated blocks). A stale marker is a warning; a current edition must keep the same headings per level, code blocks and external links (error). Every edition should link the others (`English · Tiếng Việt · 简体中文`). vi editions without a marker are not checked.
 - `registry/repositories.json`: open-silk declares `README.md` en, `README.vi.md` vi, `README.zh-CN.md` zh-CN. `registry/keywords.json`: Chinese phrases (`zh-CN.primary`, `supporting`) on eight clusters, checked in the zh-CN edition (`keyword-zh`).
-- Tests: `test/i18n-zh-cn.test.mjs` (13).
+- `claimsPolicy`: Chinese qualifiers (目标, 尚未测量, 不是保证) and Chinese forms of the forbidden claims (快 10 倍, 节省 90%, 保证会计正确, …). The experience-layer cluster uses 真实世界的业务经验, the Chinese form of its English primary.
+- Tests: `test/i18n-zh-cn.test.mjs` (14).
 
 ## 2026-12-22 — "10 minutes" and "90% done" are declarations
 

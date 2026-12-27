@@ -624,10 +624,10 @@
         "AgentLess"
       ],
       "zh-CN": {
-        "primary": "AI 的经验层",
+        "primary": "真实世界的业务经验",
         "supporting": [
-          "可复用的业务经验",
-          "真实世界的业务经验"
+          "AI 的开放经验层",
+          "可复用的业务经验"
         ]
       },
       "targets": [

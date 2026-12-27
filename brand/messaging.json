@@ -32,7 +32,10 @@
       "not a guarantee",
       "mục tiêu",
       "chưa đo",
-      "chưa phải kết quả đo"
+      "chưa phải kết quả đo",
+      "目标",
+      "尚未测量",
+      "不是保证"
     ],
     "forbidden": [
       "guaranteed 90%",
@@ -57,7 +60,15 @@
       "neuralese saves",
       "neuralese cuts tokens",
       "giao tiếp tiềm ẩn gốc",
-      "chuẩn neuralese quốc tế"
+      "chuẩn neuralese quốc tế",
+      "保证节省",
+      "已证明节省",
+      "节省 90%",
+      "快 10 倍",
+      "比 supabase 更快",
+      "比 supabase 更便宜",
+      "保证会计正确",
+      "国际 neuralese 标准"
     ],
     "unlockWhen": "A result in opensilk-benchmarks/results with N >= 5 runs per arm and passing acceptance tests; then quote the median with a link to the run.",
     "retail": {
