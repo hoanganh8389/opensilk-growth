@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27 — OpenSilk → Open Backend: Phase 0 plan
+
+<!-- [2026-12-27 10:26 PM Johnny Chu - Chu Hoàng Anh] OBM-0 — owner 2026-12-27 -->
+- `docs/OPEN-BACKEND-MIGRATION.md` (+ `.vi.md`): brand dictionary (EN / VI / 简体中文), baseline of hoanganh8389/open-silk, redirect evidence from the earlier open-core rename, what changes and what stays (stable IDs, pins, markers), impact manifest for 47 repositories, go / no-go gates and the cutover runbook. No repository is renamed and no brand text changes yet.
+
 ## 2026-12-27 — License-fee check no longer reads "2.0 đang" as "0 đ"
 
 <!-- [2026-12-27 08:52 PM Johnny Chu - Chu Hoàng Anh] CLAIMS-FREE-U -->
