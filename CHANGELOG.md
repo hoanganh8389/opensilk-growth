@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-27 — Discovery to Adoption: audit, roadmap, scoreboard, GitHub Traffic history
+
+<!-- [2026-12-27 06:37 PM Johnny Chu - Chu Hoàng Anh] D2A — owner 2026-12-27 "làm luôn" -->
+- `docs/DISCOVERY-TO-ADOPTION-{AUDIT,ROADMAP,SCOREBOARD}.md` (+ `.vi.md`): current state of 8 repos pinned by commit (CURRENT / GAP / REUSE / EXTEND / NEW), lanes and owners, DE01–DE12 and CN01–CN10 defined on top of the existing KPI catalog (`same as` AP01, AP02, BR04 where they overlap; AD11 stays the North Star), owner decisions Q-D2A-1…6.
+- `automation/github-traffic/run.mjs` + `automation/lib/github-traffic.mjs`: GitHub Traffic per registered repo, history kept beyond the 14-day window in `reports/history/github-traffic/<repo>.json` (`opensilk_github_traffic@1`, UTC, newest fetch wins per day, today stays partial, uniques never summed, `--check` reports stale or UNKNOWN freshness). First baseline 2026-12-27 11:35 UTC for 23 repos.
+- `automation/lib/traffic-class.mjs`: one traffic vocabulary (human, search_crawler, ai_search_crawler, ai_user_retrieval, training_crawler, agent_api, internal_ci, unknown); a crawler name is a claim until IP range / reverse DNS verification, a failed check is `unknown` (spoofed); the result never carries the user agent, IP or path.
+- `.github/workflows/discovery-metrics.yml`: daily 01:15 UTC; needs secret `TRAFFIC_TOKEN`, prints SKIP and writes nothing without it.
+- Tests: `test/discovery-adoption.test.mjs` (8).
+
 ## 2026-12-22 — "10 minutes" and "90% done" are declarations
 
 <!-- [2026-12-22 02:22 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-22 -->
