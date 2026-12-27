@@ -4,7 +4,7 @@
 
 <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — brand guideline for the accounting-connected position -->
 
-How OpenSilk looks and sounds. Words come from [`brand/messaging.json`](../brand/messaging.json); this page never becomes a second source for them. Colour values, layouts and templates are a **proposal** until the owner approves them in review; no logo or typeface changes.
+How Open Backend looks and sounds. Words come from [`brand/messaging.json`](../brand/messaging.json); this page never becomes a second source for them. Colour values, layouts and templates are a **proposal** until the owner approves them in review; no logo or typeface changes.
 
 ## 1. Brand architecture
 
@@ -12,12 +12,12 @@ How OpenSilk looks and sounds. Words come from [`brand/messaging.json`](../brand
 | --- | --- | --- |
 | Publisher | Bizcity | designs, sets up and integrates business systems |
 | Ecosystem | Bizcity Open | the open-source family |
-| Foundation | OpenSilk (`open-silk`) | what you do not rebuild |
+| Foundation | Open Backend (`open-silk`) | what you do not rebuild |
 | Accounting trust | Open-Kế Toán | the only place that posts to the books |
 | Semantic standard | Open Neuralese (draft) | how agents discover, understand, reuse, verify and evolve knowledge and capabilities | <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 | Open-source business analysis library | Open BA (formerly Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | what you do not rewrite or rediscover, served to agents |
 | Knowledge asset | Business Silk | what you do not rediscover |
-| Way in | AgentLess Skill | the simplest safe route, with or without OpenSilk |
+| Way in | AgentLess Skill | the simplest safe route, with or without Open Backend |
 
 Open Neuralese is always written as two words with a capital N, names the open semantic standard (entity `open-neuralese`) and is introduced with "draft" until bizcity-platform releases v1. Never say it is native latent communication between models or an international standard. <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning --> Proper names and entity ids do not change for keywords. "Open Silk" is a search alias, not a second entity. OpenSilk is never presented as one monolithic ERP, nor as a framework that only writes accounting software.
 
@@ -56,7 +56,7 @@ Open Neuralese is always written as two words with a capital N, names the open s
 
 Short, true, specific, peer to peer. One real pain, one example, one next step. No hype about agent swarms, no attacks on vendors, never "AI gets accounting 100% right".
 
-Every piece answers: what is the problem, why OpenSilk fits, what the agent no longer does, how it connects to accounting, which asset is reused, where the evidence is, how to start.
+Every piece answers: what is the problem, why Open Backend fits, what the agent no longer does, how it connects to accounting, which asset is reused, where the evidence is, how to start.
 
 ## 5. Visual identity (proposal)
 

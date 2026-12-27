@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-27 — Brand source: OpenSilk → Open Backend (Phase 1)
+
+<!-- [2026-12-27 10:37 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27 -->
+- `brand/messaging.json`: brand Open Backend (formerly OpenSilk); category, market position, solution, experience lead, FAQ (What is / Supabase) rewritten from the owner master copy in EN / VI / 简体中文; new `promise` and `signatureInnovation` (Silk). 62 display strings renamed; identifiers (skill and kit names, env keys, schema, repo keys, `opensilk:*` markers), URLs and stamped history unchanged.
+- docs/POSITIONING, BRAND (+ .vi), README, ECOSYSTEM.md, llms.txt regenerated or updated; tests follow the new category.
+- Regenerated blocks of the 45 registered READMEs keep every audit score (dry run on fresh clones). Repo PRs follow.
+
 ## 2026-12-27 — Registry aliases for the Open Backend rename (G6)
 
 <!-- [2026-12-27 10:31 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 -->

@@ -1,8 +1,8 @@
-# Định vị OpenSilk: tầm nhìn, sứ mệnh, giá trị và con số
+# Định vị Open Backend: tầm nhìn, sứ mệnh, giá trị và con số
 
 [English](POSITIONING.md)
 
-Đây là **định hướng marketing và truyền thông** chuẩn của OpenSilk và mọi sản phẩm Bizcity Open. Bài viết, landing page, phần mở đầu README, release note và bài nói đều trích từ trang này. Bản máy đọc là [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); đổi ở đó và ở đây trong cùng một pull request.
+Đây là **định hướng marketing và truyền thông** chuẩn của Open Backend và mọi sản phẩm Bizcity Open. Bài viết, landing page, phần mở đầu README, release note và bài nói đều trích từ trang này. Bản máy đọc là [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); đổi ở đó và ở đây trong cùng một pull request.
 
 ## Repo nào giữ định hướng nào
 
@@ -20,7 +20,7 @@ Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về
 
 > **AI CÓ TRÍ THÔNG MINH. SILKS TRAO CHO AI KINH NGHIỆM.**
 >
-> **OpenSilk — lớp kinh nghiệm mở cho AI.**
+> **Open Backend — lớp kinh nghiệm mở cho AI.**
 
 Mô hình AI suy luận giỏi và biết nhiều từ dữ liệu huấn luyện. Nhưng AI không mặc nhiên có kinh nghiệm trực tiếp của những người đã triển khai, vận hành, sửa lỗi và nghiệm thu phần mềm doanh nghiệp thật: các ngoại lệ, những lần thử hỏng, những quy tắc kế toán trưởng đã chốt. **Silks** đóng gói phần kinh nghiệm có căn cứ ấy thành tài sản mà AI nào cũng tìm, kiểm và kế thừa được thay vì nghiên cứu lại, không phụ thuộc nhà cung cấp mô hình.
 
@@ -58,7 +58,7 @@ Ví dụ đang dùng (file thật trên `main`; phần lớn là bản nháp, n�
 - **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Sở hữu công nghệ** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+- **Sở hữu công nghệ** — [Open Backend](https://github.com/hoanganh8389/open-silk).
 
 <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> Từ 2026-12-19 đây là chiến dịch của [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) và của các repo sản phẩm, kit. Ba repo nền tảng (open-silk, opensilk-growth, bizcity-platform) mở đầu bằng hero kinh nghiệm ở trên và giữ KILL SAAS NOW thành một liên kết tùy chọn ở footer. Chiến dịch không thay phần định vị sản phẩm bên dưới: câu phân loại, Agent Less, Open Neuralese và Dual Trust vẫn là bản sắc sản phẩm.
 
@@ -69,9 +69,11 @@ Ví dụ đang dùng (file thật trên `main`; phần lớn là bản nháp, n�
 
 ## Phân loại và định vị thị trường: framework Neuralese cho phần mềm liên thông kế toán <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — chủ chốt 2026-12-15: OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
-> **Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->
+> **Nền tảng backend mã nguồn mở, tự host được, dẫn dắt bằng kinh nghiệm, cho lập trình viên và AI Agent.** <!-- [2026-12-27 10:35 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27: Open Backend category -->
+>
+> Phần mềm doanh nghiệp liên thông kế toán vẫn là trọng tâm của business framework bên trong. Câu cũ: Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.
 
-Câu trên là phân loại ta hướng tới, không phải lời khẳng định thị trường đã chọn, cũng không nói Open Neuralese đã xong. Khi giới thiệu công khai, nói cái đang có: **Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó.** OpenSilk không phải framework cho mọi loại phần mềm.
+Câu trên là phân loại ta hướng tới, không phải lời khẳng định thị trường đã chọn, cũng không nói Open Neuralese đã xong. Khi giới thiệu công khai, nói cái đang có: **Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó.** Open Backend không phải framework cho mọi loại phần mềm.
 
 **Thứ bậc thông điệp**, luôn đúng thứ tự (chủ chốt 2026-12-19): hero kinh nghiệm → Silks (Business + Trust) → ví dụ ERP cụ thể → ba Less (Agent Less) → Open Neuralese → Dual Trust → bằng chứng công khai → Zero Friction.
 
@@ -82,7 +84,7 @@ Câu trên là phân loại ta hướng tới, không phải lời khẳng đị
 | **A. Lõi kế toán** | hạch toán, đối soát, sổ sách | sổ cái, công nợ, giá vốn, khoá kỳ | trong kiến trúc này chỉ Open-Kế Toán ghi sổ; người có thẩm quyền quyết chính sách |
 | **B. Vận hành tài chính** | phát sinh tiền, hàng, nghĩa vụ | POS, bán, mua, kho, sản xuất, tài sản, lương | chứng từ và sự kiện chuẩn, idempotency, kiểm soát phạm vi, đối soát |
 | **C. Đầu nguồn kế toán** | dữ liệu trước khi vào sổ | CRM, hợp đồng, phê duyệt, mua sắm, nhân sự | không ép ghi sổ; nêu rõ lúc nào phát sinh sự kiện tài chính |
-| **D. Công cụ chung** | không liên quan tài chính | landing page, ghi chú, bản mẫu | AgentLess và các skill Anything có thể giúp; không ép dùng OpenSilk, không hứa lợi ích kế toán |
+| **D. Công cụ chung** | không liên quan tài chính | landing page, ghi chú, bản mẫu | AgentLess và các skill Anything có thể giúp; không ép dùng Open Backend, không hứa lợi ích kế toán |
 
 Không ưu tiên: game, mạng xã hội, trình sửa media, backend-as-a-service chung, mọi dạng website. Dev vẫn dùng được framework ở đó; lộ trình và marketing không đuổi theo.
 
@@ -107,7 +109,7 @@ Ba lợi thế, luôn đủ cả ba và đúng thứ tự:
 
 | | Dùng lại cái gì | Tầng | Nơi giữ nguồn |
 | --- | --- | --- | --- |
-| **Less Rebuilding** | Nền tảng | OpenSilk Framework | open-silk |
+| **Less Rebuilding** | Nền tảng | Open Backend Framework | open-silk |
 | **Less Rewriting** | Mã và năng lực | Open BA (thư viện BA mã nguồn mở, tên cũ Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | repo chủ, lập chỉ mục ở bizcity-platform |
 | **Less Rediscovery** | Tri thức nghiệp vụ | Silk Thread | repo nghiệp vụ |
 
@@ -128,7 +130,7 @@ Hiện là bản nháp (open_neuralese@1, 0.1.0-draft): phép chiếu tất đ�
 
 **Không phải là gì.** Open Neuralese không phải giao tiếp tiềm ẩn giữa các mô hình, không phải định dạng embedding, cũng không phải một chuẩn quốc tế đã được công nhận. Cái tên chỉ một cách biểu diễn có cấu trúc viết cho agent; nó không nói gì về cách mô hình giao tiếp bên trong.
 
-Năm động từ, luôn đúng thứ tự: **tìm, hiểu, dùng lại, kiểm chứng, phát triển** (discover, understand, reuse, verify, evolve). Open Neuralese là điểm khác biệt lớn của OpenSilk nhưng không thay điểm mạnh: Agent Less vẫn là tiêu đề, Open Neuralese là cách agent tới được các tài sản đứng sau ba Less.
+Năm động từ, luôn đúng thứ tự: **tìm, hiểu, dùng lại, kiểm chứng, phát triển** (discover, understand, reuse, verify, evolve). Open Neuralese là điểm khác biệt lớn của Open Backend nhưng không thay điểm mạnh: Agent Less vẫn là tiêu đề, Open Neuralese là cách agent tới được các tài sản đứng sau ba Less.
 
 **Bảy loại tài sản** (trạng thái kiểm với bizcity-platform `a582b8a` ngày 2026-12-15):
 
@@ -155,11 +157,11 @@ Không ép tài sản nào thành tệp `.silk.md`: mỗi loại giữ nguồn r
 
 | Tên | Vai trò |
 | --- | --- |
-| **OpenSilk** | framework: nền móng agent không phải xây lại, và là dự án công bố Open Neuralese |
+| **Open Backend** | framework: nền móng agent không phải xây lại, và là dự án công bố Open Neuralese |
 | **Open Neuralese** | chuẩn ngữ nghĩa: cách agent tìm một tài sản, đọc nó là gì và tin được tới đâu, trong ngân sách token |
 | **Business Silks** | tài sản tri thức nghiệp vụ, loại tài sản đầu tiên Open Neuralese mô tả |
 | **Open BA** | thư viện BA mã nguồn mở (tên cũ Open Library), nơi đánh chỉ mục và phục vụ các tài sản |
-| **AgentLess Skill** | skill độc lập chọn đường đơn giản mà an toàn; trong dự án OpenSilk nó đưa agent tới thư viện trước |
+| **AgentLess Skill** | skill độc lập chọn đường đơn giản mà an toàn; trong dự án Open Backend nó đưa agent tới thư viện trước |
 
 **Tuyên bố.** Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng. Số duy nhất hôm nay là số tĩnh: trên 11 sợi open-ketoan, bản chiếu gọn giữ 64 / 64 quy tắc và nhỏ hơn bản `show essence` có sẵn khoảng 4 %, nên giá trị nằm ở cấu trúc và trạng thái tin cậy, không ở nén. Nói "bản nháp", "chuẩn ngữ nghĩa mở", "cho agent"; không được nói giao tiếp tiềm ẩn gốc, chuẩn Neuralese quốc tế, hay Neuralese tiết kiệm token, chi phí.
 
@@ -181,7 +183,7 @@ Tầng thứ hai dưới Platform North Star ở trên, vốn giữ nguyên. B�
 
 - **Định vị:** Bizcity Open — lựa chọn mã nguồn mở số 1 tại Việt Nam cho setup, tự động hóa, tối ưu hóa, chuẩn hóa và hệ thống hóa chuỗi bán lẻ, hướng tới 100.000 đơn/ngày; 0 đồng bản quyền phần mềm mở.
 - **Ba trụ cột:** (1) top đầu Việt Nam: hạng 2/7 trong tập khảo sát theo tổng GitHub stars của repo mã nguồn mở bán lẻ/kế toán, 2026-12-09 ([reports/retail-star-ranking](https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking)); (2) định vị lựa chọn số 1, 0 đồng bản quyền áp dụng, 100.000 đơn/ngày (mục tiêu, chưa đo); (3) kinh nghiệm triển khai tại các chuỗi TOP 3 ngành (chủ cung cấp, chờ hồ sơ case được duyệt).
-- **Luật:** hạng star, định vị lựa chọn số 1, phí bản quyền, case khách hàng và mục tiêu 100k là năm tuyên bố riêng; cái này không chứng minh cái kia. OpenSilk vẫn đa ngành; repo ngoài bán lẻ không mang câu 100k.
+- **Luật:** hạng star, định vị lựa chọn số 1, phí bản quyền, case khách hàng và mục tiêu 100k là năm tuyên bố riêng; cái này không chứng minh cái kia. Open Backend vẫn đa ngành; repo ngoài bán lẻ không mang câu 100k.
 
 ## Phân loại và điểm cốt lõi <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
@@ -225,7 +227,7 @@ Mọi con số dưới đây là **mục tiêu thiết kế hoặc ước tính 
 
 **Thời gian tới bản chạy được đầu tiên của luồng chính** (lưu dữ liệu thật, qua kiểm thử nghiệm thu, chưa phải bản vận hành chính thức):
 
-| Loại phần mềm | Từ đầu (ước tính) | OpenSilk, chưa dùng skill (mục tiêu) | OpenSilk + skill (mục tiêu) |
+| Loại phần mềm | Từ đầu (ước tính) | Open Backend, chưa dùng skill (mục tiêu) | Open Backend + skill (mục tiêu) |
 | --- | --- | --- | --- |
 | Kế toán doanh nghiệp | 4–8 tuần | 1–2 tuần | 1–3 ngày |
 | Quản lý kho | 2–4 tuần | 3–5 ngày | 4–8 giờ |

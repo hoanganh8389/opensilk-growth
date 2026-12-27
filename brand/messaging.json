@@ -1,9 +1,9 @@
 {
   "schema": "opensilk_messaging@1",
-  "brand": "OpenSilk",
+  "brand": "Open Backend",
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
-  "category": "The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software",
+  "category": "An open-source, self-hostable, experience-driven backend for developers and AI agents",
   "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",
   "thesis": "Intelligence is not experience. Capture real-world expertise as reusable Silks. Models change; experience can compound. People keep the authority over business intent, policies and invariants.",
@@ -13,15 +13,15 @@
   "tagline": "Agent Less. Build More.",
   "problem": "AI keeps rebuilding the same foundation, rewriting the same functions and rediscovering the same business rules, and an app that runs is not yet books that are right.",
   "question": "What if that work was already done and ready to reuse?",
-  "solution": "OpenSilk is an open-source framework that turns real-world business expertise and engineering experience into reusable Silks (Business Silks and Trust Silks), on an ERP core for accounting-connected software: documents, data, access, workflow, sync and accounting contracts. Open Neuralese, a draft open standard, helps an agent find a Silk, check its scope and version, and reuse it instead of researching again. Own your code, your data and your knowledge.",
+  "solution": "Open Backend is an open-source, self-hostable backend for developers and AI agents. Build on reusable backend capabilities (documents, data, access, workflow, sync), a business framework for accounting-connected software and technical trust controls instead of starting from scratch. Silk is its signature innovation: real-world business expertise and engineering experience captured as reusable Silks (Business Silks and Trust Silks). Open Neuralese, a draft open standard, helps an agent find a Silk, check its scope and version, and reuse it instead of researching again. Own your code, your data and your knowledge.",
   "goals": [
     "Less Rebuilding. Less Rewriting. Less Rediscovery.",
     "Correct books. Your own data.",
     "Own your code, your data and your knowledge."
   ],
-  "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on OpenSilk.",
+  "proof": "We are building reproducible benchmarks in opensilk-benchmarks: same requirements, same model, same acceptance tests, from scratch versus on Open Backend.",
   "closing": "More projects. More Silks. More experience to inherit.",
-  "agentLine": "Don't make developers learn OpenSilk first. Make their AI agents know how to use OpenSilk.",
+  "agentLine": "Don't make developers learn Open Backend first. Make their AI agents know how to use Open Backend.",
   "claimsPolicy": {
     "status": "target",
     "rule": "Any '90%' figure is a design target until opensilk-benchmarks publishes a reproducible result. Every file that states it must also say it is a target or goal, not a measured result.",
@@ -192,16 +192,16 @@
     "tagline": "Agent Less. Build More.",
     "problem": "AI cứ dựng lại cùng một nền tảng, viết lại cùng những function và nghiên cứu lại cùng những quy tắc nghiệp vụ, mà ứng dụng chạy được chưa chắc đã đúng sổ.",
     "question": "Nếu phần việc đó đã làm xong và dùng lại được thì sao?",
-    "solution": "OpenSilk là framework mã nguồn mở biến kinh nghiệm nghiệp vụ và kỹ thuật thực tế thành Silks dùng lại được (Business Silk và Trust Silk), trên một ERP Core cho phần mềm liên thông kế toán: chứng từ, dữ liệu, phân quyền, workflow, đồng bộ và hợp đồng kế toán. Open Neuralese, chuẩn mở (bản nháp), giúp agent tìm Silk, kiểm phạm vi và phiên bản, rồi dùng lại thay vì nghiên cứu lại. Làm chủ mã nguồn, dữ liệu và tri thức.",
+    "solution": "Open Backend là nền tảng backend mã nguồn mở, tự host được, cho lập trình viên và AI Agent. Xây ứng dụng bằng cách kế thừa năng lực backend có sẵn (chứng từ, dữ liệu, phân quyền, workflow, đồng bộ), business framework cho phần mềm liên thông kế toán và các cơ chế kiểm chứng kỹ thuật, thay vì làm lại từ đầu. Silk là phát kiến đặc trưng: kinh nghiệm nghiệp vụ và kỹ thuật thực tế được ghi thành Silks dùng lại được (Business Silk và Trust Silk). Open Neuralese, chuẩn mở (bản nháp), giúp agent tìm Silk, kiểm phạm vi và phiên bản, rồi dùng lại thay vì nghiên cứu lại. Làm chủ mã nguồn, dữ liệu và tri thức.",
     "goals": [
       "Less Rebuilding. Less Rewriting. Less Rediscovery.",
       "Sổ đúng. Dữ liệu của mình.",
       "Làm chủ mã nguồn, dữ liệu và tri thức."
     ],
-    "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên OpenSilk.",
+    "proof": "Chúng tôi đang xây benchmark tái lập được trong opensilk-benchmarks: cùng yêu cầu, cùng model, cùng bộ kiểm thử nghiệm thu, làm từ đầu so với làm trên Open Backend.",
     "closing": "Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa.",
     "qualifier": "90% là mục tiêu thiết kế cho phần nền móng dùng lại được.",
-    "category": "Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán",
+    "category": "Nền tảng backend mã nguồn mở, tự host được, dẫn dắt bằng kinh nghiệm, cho lập trình viên và AI Agent",
     "corePoint": {
       "lines": [
         "AI không cần xây lại nền móng.",
@@ -216,7 +216,7 @@
     "vision": "任何人都能用 AI 构建并拥有值得信赖的软件。",
     "mission": "让技术、数据和业务运营的所有权回归每个人，使人与 AI 能够独立地构建、使用、替换和升级应用，形成一个连续、可信、自主拥有的系统。",
     "northStar": "把业务意图变成正确、安全、可验证、可维护结果所需的时间和成本，而不是生成了多少行代码。",
-    "category": "用于沉淀真实业务经验的开源 Neuralese 框架，服务于 AI 构建、与会计打通的软件",
+    "category": "面向开发者和 AI Agent 的开源、可自托管、经验驱动的后端",
     "corePoint": {
       "lines": [
         "AI 不需要重建基础框架。",
@@ -360,13 +360,13 @@
     "source": "campaign",
     "poweredBy": "open-silk",
     "en": {
-      "powered": "Powered by OpenSilk."
+      "powered": "Powered by Open Backend."
     },
     "vi": {
-      "powered": "Powered by OpenSilk."
+      "powered": "Powered by Open Backend."
     },
     "zh-CN": {
-      "powered": "Powered by OpenSilk."
+      "powered": "Powered by Open Backend."
     }
   },
   "campaigns": {
@@ -431,31 +431,31 @@
       "readme"
     ],
     "en": {
-      "short": "Built in the open by the OpenSilk maintainers — star it or report an issue: https://github.com/{repo}",
-      "long": "Built in the open by the OpenSilk maintainers so people can own their software and data. If it helped you, a GitHub star, an issue or a pull request helps us improve it: https://github.com/{repo}. Nothing here needs a star or a sign-in.",
+      "short": "Built in the open by the Open Backend maintainers — star it or report an issue: https://github.com/{repo}",
+      "long": "Built in the open by the Open Backend maintainers so people can own their software and data. If it helped you, a GitHub star, an issue or a pull request helps us improve it: https://github.com/{repo}. Nothing here needs a star or a sign-in.",
       "hide": "hide: OPENSILK_NO_SUPPORT=1",
       "star": "Star on GitHub",
       "issue": "Report an issue",
       "thanks": "Thank you for supporting the project.",
-      "starOpenSilk": "Star OpenSilk on GitHub"
+      "starOpenSilk": "Star Open Backend on GitHub"
     },
     "vi": {
-      "short": "Được xây dựng công khai bởi nhóm OpenSilk — tặng Star hoặc báo lỗi: https://github.com/{repo}",
-      "long": "Được nhóm OpenSilk xây dựng công khai để mọi người tự làm chủ phần mềm và dữ liệu của mình. Nếu thấy hữu ích, một Star, một issue hay một pull request trên GitHub giúp dự án tốt hơn: https://github.com/{repo}. Không cần Star hay đăng nhập để dùng tiếp.",
+      "short": "Được xây dựng công khai bởi nhóm Open Backend — tặng Star hoặc báo lỗi: https://github.com/{repo}",
+      "long": "Được nhóm Open Backend xây dựng công khai để mọi người tự làm chủ phần mềm và dữ liệu của mình. Nếu thấy hữu ích, một Star, một issue hay một pull request trên GitHub giúp dự án tốt hơn: https://github.com/{repo}. Không cần Star hay đăng nhập để dùng tiếp.",
       "hide": "ẩn: OPENSILK_NO_SUPPORT=1",
       "star": "Star trên GitHub",
       "issue": "Báo lỗi",
       "thanks": "Cảm ơn bạn đã ủng hộ dự án.",
-      "starOpenSilk": "Star OpenSilk trên GitHub"
+      "starOpenSilk": "Star Open Backend trên GitHub"
     },
     "zh-CN": {
-      "short": "由 OpenSilk 维护者公开构建 —— 欢迎 Star 或提交 issue：https://github.com/{repo}",
-      "long": "由 OpenSilk 维护者公开构建，让人们拥有自己的软件和数据。如果它对你有帮助，一个 GitHub Star、一个 issue 或一个 pull request 都能帮助我们改进：https://github.com/{repo}。这里的任何功能都不需要 Star 或登录。",
+      "short": "由 Open Backend 维护者公开构建 —— 欢迎 Star 或提交 issue：https://github.com/{repo}",
+      "long": "由 Open Backend 维护者公开构建，让人们拥有自己的软件和数据。如果它对你有帮助，一个 GitHub Star、一个 issue 或一个 pull request 都能帮助我们改进：https://github.com/{repo}。这里的任何功能都不需要 Star 或登录。",
       "hide": "隐藏：OPENSILK_NO_SUPPORT=1",
       "star": "在 GitHub 上 Star",
       "issue": "提交 issue",
       "thanks": "感谢你对项目的支持。",
-      "starOpenSilk": "在 GitHub 上 Star OpenSilk"
+      "starOpenSilk": "在 GitHub 上 Star Open Backend"
     },
     "starRepo": "open-silk",
     "starNote": "[2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — owner 2026-12-07: every star invitation (README footer, CLI, inspector…) points to open-silk; \"Report an issue\" stays on the repo the reader is in."
@@ -682,9 +682,9 @@
         "status": "external",
         "evidence": "packages/contracts/src/documents.ts",
         "note": {
-          "en": "double-entry ledger lives in open-ketoan; OpenSilk holds the posting contract",
-          "vi": "sổ kép nằm ở open-ketoan; OpenSilk giữ hợp đồng ghi sổ",
-          "zh-CN": "复式总账在 open-ketoan 中；OpenSilk 持有记账契约"
+          "en": "double-entry ledger lives in open-ketoan; Open Backend holds the posting contract",
+          "vi": "sổ kép nằm ở open-ketoan; Open Backend giữ hợp đồng ghi sổ",
+          "zh-CN": "复式总账在 open-ketoan 中；Open Backend 持有记账契约"
         }
       },
       {
@@ -740,7 +740,7 @@
       "lead": "AI can build a sales app very fast. But an app that runs is not necessarily correct about stock, debt, cost of goods and profit.",
       "technical": {
         "name": "Technical Trust",
-        "source": "OpenSilk Core",
+        "source": "Open Backend Core",
         "items": [
           "Security",
           "Data integrity",
@@ -771,7 +771,7 @@
       "lead": "AI hiện nay có thể tạo ra một ứng dụng bán hàng rất nhanh. Nhưng ứng dụng chạy được chưa chắc đã tính đúng tồn kho, công nợ, giá vốn và lợi nhuận.",
       "technical": {
         "name": "Technical Trust",
-        "source": "OpenSilk Core",
+        "source": "Open Backend Core",
         "items": [
           "Bảo mật",
           "Toàn vẹn dữ liệu",
@@ -802,7 +802,7 @@
       "lead": "AI 可以很快做出一个销售应用。但一个能运行的应用，在库存、往来款、销售成本和利润上不一定是正确的。",
       "technical": {
         "name": "Technical Trust",
-        "source": "OpenSilk Core",
+        "source": "Open Backend Core",
         "items": [
           "安全",
           "数据完整性",
@@ -857,7 +857,7 @@
         "What happens"
       ],
       "proofTitle": "Public benchmarks",
-      "proof": "Same requirement, same model, same acceptance checks, five starting points: from scratch → OpenSilk → + Open Library → + Business Silks → + AgentLess. Every run is published, including the ones that do not flatter us; a task reports a result once it has 5 passing runs per arm.",
+      "proof": "Same requirement, same model, same acceptance checks, five starting points: from scratch → Open Backend → + Open Library → + Business Silks → + AgentLess. Every run is published, including the ones that do not flatter us; a task reports a result once it has 5 passing runs per arm.",
       "proofLink": "Follow the runs",
       "appsTitle": "Business applications",
       "appsHead": [
@@ -898,7 +898,7 @@
         "Chuyện gì xảy ra"
       ],
       "proofTitle": "Benchmark công khai",
-      "proof": "Cùng yêu cầu, cùng model, cùng tiêu chí nghiệm thu, năm điểm xuất phát: làm từ đầu → OpenSilk → + Open Library → + Business Silks → + AgentLess. Công bố mọi lượt chạy, kể cả lượt không đẹp cho chúng tôi; một bài chỉ có kết quả khi mỗi nhánh đủ 5 lượt đạt.",
+      "proof": "Cùng yêu cầu, cùng model, cùng tiêu chí nghiệm thu, năm điểm xuất phát: làm từ đầu → Open Backend → + Open Library → + Business Silks → + AgentLess. Công bố mọi lượt chạy, kể cả lượt không đẹp cho chúng tôi; một bài chỉ có kết quả khi mỗi nhánh đủ 5 lượt đạt.",
       "proofLink": "Theo dõi các lượt chạy",
       "appsTitle": "Ứng dụng nghiệp vụ",
       "appsHead": [
@@ -939,7 +939,7 @@
         "会发生什么"
       ],
       "proofTitle": "公开基准测试",
-      "proof": "同样的需求、同样的模型、同样的验收检查，五个起点：从零开始 → OpenSilk → + Open Library → + Business Silks → + AgentLess。每次运行都会公开，包括对我们不利的结果；每个分支累计 5 次通过后，该任务才会报告结果。",
+      "proof": "同样的需求、同样的模型、同样的验收检查，五个起点：从零开始 → Open Backend → + Open Library → + Business Silks → + AgentLess。每次运行都会公开，包括对我们不利的结果；每个分支累计 5 次通过后，该任务才会报告结果。",
       "proofLink": "查看运行记录",
       "appsTitle": "业务应用",
       "appsHead": [
@@ -992,12 +992,12 @@
       "title": "Frequently asked questions",
       "items": [
         [
-          "What is OpenSilk?",
-          "OpenSilk is an open-source TypeScript framework for AI-built, accounting-connected business software. You reuse the foundation, existing capabilities and business knowledge, which agents find through Open Neuralese (a draft standard), and verify the result within a stated scope."
+          "What is Open Backend?",
+          "Open Backend (formerly OpenSilk) is an open-source, self-hostable TypeScript backend for developers and AI agents, with a business framework for accounting-connected business software. You reuse the foundation, existing capabilities and Silks (business and engineering experience), which agents find through Open Neuralese (a draft standard), and verify the result within a stated scope."
         ],
         [
           "Is it an ERP or accounting software?",
-          "No. OpenSilk is a foundation you build your own applications on. Posting to the books belongs to Open-Kế Toán, a separate engine. An app can run on its own or connect to it through a contract."
+          "No. Open Backend is a foundation you build your own applications on. Posting to the books belongs to Open-Kế Toán, a separate engine. An app can run on its own or connect to it through a contract."
         ],
         [
           "Does every app have to post to a ledger?",
@@ -1009,11 +1009,11 @@
         ],
         [
           "Does it replace Supabase?",
-          "Not necessarily. Supabase is a general backend platform; OpenSilk concentrates on the business foundation and accounting-connected workflows. Choose by fit. OpenSilk publishes no comparative result yet and ships no Supabase adapter."
+          "Not necessarily. Supabase is a general-purpose backend platform with its own managed services. Open Backend is a self-hostable backend that adds a business framework, accounting-connected workflows and Silks. Choose by fit. Open Backend publishes no comparative result yet and ships no Supabase adapter."
         ],
         [
           "How is it different from Odoo or ERPNext?",
-          "Odoo and ERPNext are complete ERP products written in Python that you install, configure and extend inside their platform. OpenSilk is a TypeScript foundation you build your own app on with an AI agent; you own the code of the app you ship."
+          "Odoo and ERPNext are complete ERP products written in Python that you install, configure and extend inside their platform. Open Backend is a TypeScript foundation you build your own app on with an AI agent; you own the code of the app you ship."
         ],
         [
           "How many tokens does it save?",
@@ -1033,7 +1033,7 @@
         ],
         [
           "Which AI coding agents work with it?",
-          "Claude Code, Cursor, Codex and Gemini CLI, through the OpenSilk Agent Skills. AgentLess Skill works without OpenSilk too and picks the shortest safe route."
+          "Claude Code, Cursor, Codex and Gemini CLI, through the Open Backend Agent Skills. AgentLess Skill works without Open Backend too and picks the shortest safe route."
         ],
         [
           "What does it cost, and what is the license?",
@@ -1045,12 +1045,12 @@
       "title": "Câu hỏi thường gặp",
       "items": [
         [
-          "OpenSilk là gì?",
-          "OpenSilk là framework TypeScript mã nguồn mở để AI xây phần mềm doanh nghiệp liên thông kế toán. Anh em dùng lại nền móng, năng lực và tri thức nghiệp vụ đã có, agent tìm chúng qua Open Neuralese (chuẩn bản nháp), rồi kiểm chứng kết quả theo đúng phạm vi."
+          "Open Backend là gì?",
+          "Open Backend (trước đây là OpenSilk) là nền tảng backend TypeScript mã nguồn mở, tự host được, cho lập trình viên và AI Agent, kèm business framework cho phần mềm doanh nghiệp liên thông kế toán. Anh em dùng lại nền móng, năng lực có sẵn và Silks (kinh nghiệm nghiệp vụ và kỹ thuật), agent tìm chúng qua Open Neuralese (chuẩn bản nháp), rồi kiểm chứng kết quả theo đúng phạm vi."
         ],
         [
           "Đây có phải ERP hay phần mềm kế toán không?",
-          "Không. OpenSilk là nền móng để anh em xây ứng dụng của chính mình. Việc ghi sổ thuộc Open-Kế Toán, một lõi riêng. Ứng dụng chạy độc lập hoặc kết nối qua hợp đồng."
+          "Không. Open Backend là nền móng để anh em xây ứng dụng của chính mình. Việc ghi sổ thuộc Open-Kế Toán, một lõi riêng. Ứng dụng chạy độc lập hoặc kết nối qua hợp đồng."
         ],
         [
           "Ứng dụng nào cũng phải ghi sổ à?",
@@ -1062,11 +1062,11 @@
         ],
         [
           "Có thay Supabase không?",
-          "Không nhất thiết. Supabase là nền tảng backend phổ thông; OpenSilk tập trung vào nền móng nghiệp vụ và luồng liên thông kế toán. Chọn theo độ phù hợp. OpenSilk chưa công bố kết quả so sánh và chưa có adapter Supabase."
+          "Không nhất thiết. Supabase là nền tảng backend phổ thông, có dịch vụ được quản lý riêng. Open Backend là backend tự host được, có thêm business framework, luồng liên thông kế toán và Silks. Chọn theo độ phù hợp. Open Backend chưa công bố kết quả so sánh và chưa có adapter Supabase."
         ],
         [
           "Khác gì Odoo hay ERPNext?",
-          "Odoo và ERPNext là sản phẩm ERP hoàn chỉnh viết bằng Python: cài về rồi cấu hình, mở rộng bên trong nền tảng của chúng. OpenSilk là nền móng TypeScript để anh em cùng AI xây ứng dụng của chính mình; mã của ứng dụng là của anh em."
+          "Odoo và ERPNext là sản phẩm ERP hoàn chỉnh viết bằng Python: cài về rồi cấu hình, mở rộng bên trong nền tảng của chúng. Open Backend là nền móng TypeScript để anh em cùng AI xây ứng dụng của chính mình; mã của ứng dụng là của anh em."
         ],
         [
           "Tiết kiệm được bao nhiêu token?",
@@ -1086,7 +1086,7 @@
         ],
         [
           "Dùng được với trợ lý AI nào?",
-          "Claude Code, Cursor, Codex và Gemini CLI, qua bộ OpenSilk Agent Skills. AgentLess Skill dùng được cả khi không dùng OpenSilk và chọn đường ngắn nhất mà an toàn."
+          "Claude Code, Cursor, Codex và Gemini CLI, qua bộ Open Backend Agent Skills. AgentLess Skill dùng được cả khi không dùng Open Backend và chọn đường ngắn nhất mà an toàn."
         ],
         [
           "Giá bao nhiêu, giấy phép gì?",
@@ -1098,12 +1098,12 @@
       "title": "常见问题",
       "items": [
         [
-          "OpenSilk 是什么？",
-          "OpenSilk 是一个开源 TypeScript 框架，用于由 AI 构建、与会计打通的企业软件。你可以复用基础框架、现有能力和业务知识——Agent 通过 Open Neuralese（一个标准草案）找到它们——并在明确的范围内验证结果。"
+          "Open Backend 是什么？",
+          "Open Backend（原名 OpenSilk）是面向开发者和 AI Agent 的开源、可自托管 TypeScript 后端，并带有面向与会计打通的企业软件的业务框架。你可以复用基础框架、现有能力和 Silks（业务与工程经验）——Agent 通过 Open Neuralese（一个标准草案）找到它们——并在明确的范围内验证结果。"
         ],
         [
           "它是 ERP 或会计软件吗？",
-          "不是。OpenSilk 是一个基础框架，你在上面构建自己的应用。记账由独立的引擎 Open-Kế Toán 负责。应用可以独立运行，也可以通过契约与它对接。"
+          "不是。Open Backend 是一个基础框架，你在上面构建自己的应用。记账由独立的引擎 Open-Kế Toán 负责。应用可以独立运行，也可以通过契约与它对接。"
         ],
         [
           "每个应用都必须记账吗？",
@@ -1115,11 +1115,11 @@
         ],
         [
           "它能替代 Supabase 吗？",
-          "不一定。Supabase 是通用后端平台；OpenSilk 专注于业务基础和与会计打通的流程。请按需求选择。OpenSilk 目前没有发布对比结果，也没有提供 Supabase 适配器。"
+          "不一定。Supabase 是通用后端平台，提供自己的托管服务。Open Backend 是可自托管的后端，额外提供业务框架、与会计打通的流程和 Silks。请按需求选择。Open Backend 目前没有发布对比结果，也没有提供 Supabase 适配器。"
         ],
         [
           "它和 Odoo、ERPNext 有什么不同？",
-          "Odoo 和 ERPNext 是用 Python 编写的完整 ERP 产品，需要在其平台内安装、配置和扩展。OpenSilk 是一个 TypeScript 基础框架，你和 AI Agent 一起在上面构建自己的应用，交付应用的代码归你所有。"
+          "Odoo 和 ERPNext 是用 Python 编写的完整 ERP 产品，需要在其平台内安装、配置和扩展。Open Backend 是一个 TypeScript 基础框架，你和 AI Agent 一起在上面构建自己的应用，交付应用的代码归你所有。"
         ],
         [
           "它能节省多少 token？",
@@ -1139,7 +1139,7 @@
         ],
         [
           "哪些 AI 编程 Agent 可以使用？",
-          "Claude Code、Cursor、Codex 和 Gemini CLI，通过 OpenSilk Agent Skills 使用。AgentLess Skill 不依赖 OpenSilk 也能工作，并会选择最短的安全路线。"
+          "Claude Code、Cursor、Codex 和 Gemini CLI，通过 Open Backend Agent Skills 使用。AgentLess Skill 不依赖 Open Backend 也能工作，并会选择最短的安全路线。"
         ],
         [
           "费用和许可证是什么？",
@@ -1177,7 +1177,7 @@
         "Comes back to correct books or your own data?",
         "Every capability shipped or marked planned?",
         "Every number sourced and dated, targets labelled?",
-        "Links open-ketoan and OpenSilk?"
+        "Links open-ketoan and Open Backend?"
       ]
     },
     "vi": {
@@ -1206,7 +1206,7 @@
         "Quay về sổ đúng hoặc dữ liệu của mình?",
         "Năng lực nhắc tới đã có, hoặc ghi rõ dự kiến?",
         "Con số có nguồn, ngày; mục tiêu ghi \"mục tiêu\"?",
-        "Có liên kết open-ketoan và OpenSilk?"
+        "Có liên kết open-ketoan và Open Backend?"
       ]
     },
     "zh-CN": {
@@ -1235,7 +1235,7 @@
         "是否回到账目正确或数据自有？",
         "每项能力是否已发布或标注为规划中？",
         "每个数字是否有来源和日期，目标是否已标注？",
-        "是否链接 open-ketoan 和 OpenSilk？"
+        "是否链接 open-ketoan 和 Open Backend？"
       ]
     }
   },
@@ -1506,19 +1506,19 @@
       {
         "id": "rebuilding",
         "name": "Less Rebuilding",
-        "layer": "OpenSilk Framework",
+        "layer": "Open Backend Framework",
         "kind": "Foundation reuse",
         "repo": "open-silk",
         "en": {
-          "line": "reuse the OpenSilk foundation.",
+          "line": "reuse the Open Backend foundation.",
           "detail": "Sign-in, tenants, master data, documents, views, workflow, sync and migrations are already there."
         },
         "vi": {
-          "line": "dùng lại nền tảng OpenSilk.",
+          "line": "dùng lại nền tảng Open Backend.",
           "detail": "Đăng nhập, đa đơn vị, dữ liệu gốc, chứng từ, màn hình, quy trình, đồng bộ và migration đã có sẵn."
         },
         "zh-CN": {
-          "line": "复用 OpenSilk 基础框架。",
+          "line": "复用 Open Backend 基础框架。",
           "detail": "登录、租户、主数据、单据、视图、工作流、同步和数据库迁移都已经就绪。"
         }
       },
@@ -1579,17 +1579,17 @@
       "en": {
         "follow": "and follow it for this task: <describe what you want to build or change>",
         "intro": "Paste this into your coding agent. No install, no sign-up.",
-        "example": "Build a stock receiving tool that tracks item, lot, expiry date and quantity. Reuse OpenSilk capabilities and Business Silks where they fit; tell me what is missing and verify the result."
+        "example": "Build a stock receiving tool that tracks item, lot, expiry date and quantity. Reuse Open Backend capabilities and Business Silks where they fit; tell me what is missing and verify the result."
       },
       "vi": {
         "follow": "rồi làm theo cho việc này: <mô tả thứ anh em muốn xây hoặc sửa>",
         "intro": "Dán vào coding agent là chạy. Không phải cài, không phải đăng ký.",
-        "example": "Làm công cụ nhận hàng theo mặt hàng, lô, hạn dùng và số lượng. Dùng lại năng lực OpenSilk và Business Silk nếu hợp; nói rõ còn thiếu gì và kiểm lại kết quả."
+        "example": "Làm công cụ nhận hàng theo mặt hàng, lô, hạn dùng và số lượng. Dùng lại năng lực Open Backend và Business Silk nếu hợp; nói rõ còn thiếu gì và kiểm lại kết quả."
       },
       "zh-CN": {
         "follow": "并按照它完成这个任务：<用一句话描述你要构建或修改的内容>",
         "intro": "把下面这段粘贴给你的编程 Agent 即可，无需安装，无需注册。",
-        "example": "构建一个收货工具，记录商品、批次、到期日和数量。在合适的地方复用 OpenSilk 能力和 Business Silks；告诉我还缺什么，并验证结果。"
+        "example": "构建一个收货工具，记录商品、批次、到期日和数量。在合适的地方复用 Open Backend 能力和 Business Silks；告诉我还缺什么，并验证结果。"
       }
     },
     "routes": [
@@ -1687,17 +1687,17 @@
         "repo": "opensilk-skills",
         "en": [
           "Something else",
-          "OpenSilk Skills",
+          "Open Backend Skills",
           "the full skill catalog"
         ],
         "vi": [
           "Việc khác",
-          "OpenSilk Skills",
+          "Open Backend Skills",
           "toàn bộ danh mục skill"
         ],
         "zh-CN": [
           "其他情况",
-          "OpenSilk Skills",
+          "Open Backend Skills",
           "完整的 Skill 目录"
         ]
       }
@@ -1796,7 +1796,7 @@
     }
   },
   "marketPosition": {
-    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md). [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is positioned as the open-source Neuralese framework for AI-built, accounting-connected business software. \"ambition\" is that category, the position we aim for; \"description\" says what exists today, with Open Neuralese qualified as a draft. Market focus, Agent Less and the three Less stay. [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19 (experience layer): category, description and hierarchy now lead with Silks as reusable real-world experience; the accounting-connected focus stays; the Three Less question moved to agentLess.question; \"ambition\" is still an aim, not a fact.",
+    "_comment": "[2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: OpenSilk focuses on accounting-connected business software. \"ambition\" is the positioning we aim for, not a fact about the market; public introductions use \"description\". Human page: docs/POSITIONING.md (+ .vi.md). [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is positioned as the open-source Neuralese framework for AI-built, accounting-connected business software. \"ambition\" is that category, the position we aim for; \"description\" says what exists today, with Open Neuralese qualified as a draft. Market focus, Agent Less and the three Less stay. [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19 (experience layer): category, description and hierarchy now lead with Silks as reusable real-world experience; the accounting-connected focus stays; the Three Less question moved to agentLess.question; \"ambition\" is still an aim, not a fact. [2026-12-27 10:33 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27: OpenSilk becomes Open Backend (docs/OPEN-BACKEND-MIGRATION.md). The category is the experience-driven backend; accounting-connected software stays as the business framework focus inside it.",
     "decisionDate": "2026-12-15",
     "decisionOwner": "Johnny Chu (Chu Hoàng Anh)",
     "status": "owner_defined_positioning",
@@ -1811,25 +1811,25 @@
       "Adoption: Zero Friction"
     ],
     "en": {
-      "ambition": "The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.",
-      "ambitionLead": "OpenSilk aims to be",
-      "description": "An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience.",
+      "ambition": "An open-source, self-hostable, experience-driven backend for developers and AI agents.",
+      "ambitionLead": "Open Backend aims to be",
+      "description": "An open-source, self-hostable backend for developers and AI agents: reusable backend capabilities, a business framework for accounting-connected software and technical trust controls, plus Silks, real-world business and engineering experience that agents find and reuse through Open Neuralese, a draft open standard.",
       "definition": "Accounting-connected software holds data or runs processes that affect revenue, cost, assets, stock, debt, cash, tax, payroll or the documents behind the books, directly through a contract or indirectly through a controlled source and a recording step. It is not necessarily accounting software.",
       "supportingTarget": "Start with 90% done: our design target for the reusable foundation.",
       "trustLine": "Built with AI. Connected to accounting. Designed for trust."
     },
     "vi": {
-      "ambition": "Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.",
-      "ambitionLead": "OpenSilk hướng tới trở thành",
-      "description": "Framework mã nguồn mở tích lũy kinh nghiệm nghiệp vụ thực tế thành Silks dùng lại được, để AI xây phần mềm doanh nghiệp liên thông kế toán trên một ERP Core, kèm Open Neuralese, chuẩn mở (bản nháp) giúp agent AI tìm, kiểm và dùng lại kinh nghiệm đó.",
+      "ambition": "Nền tảng backend mã nguồn mở, tự host được, dẫn dắt bằng kinh nghiệm, cho lập trình viên và AI Agent.",
+      "ambitionLead": "Open Backend hướng tới trở thành",
+      "description": "Nền tảng backend mã nguồn mở, tự host được, cho lập trình viên và AI Agent: năng lực backend dùng lại được, business framework cho phần mềm doanh nghiệp liên thông kế toán và các cơ chế kiểm chứng kỹ thuật, cùng Silks, kinh nghiệm nghiệp vụ và kỹ thuật thực tế mà agent tìm và dùng lại qua Open Neuralese, chuẩn mở (bản nháp).",
       "definition": "Phần mềm liên quan kế toán là phần mềm có dữ liệu hoặc quy trình ảnh hưởng doanh thu, chi phí, tài sản, tồn kho, công nợ, dòng tiền, thuế, lương hoặc chứng từ phục vụ sổ sách, trực tiếp qua hợp đồng hoặc gián tiếp qua nguồn dữ liệu được kiểm soát và một bước ghi nhận. Không đồng nghĩa là phần mềm kế toán.",
       "supportingTarget": "Bắt đầu với 90% đã hoàn tất: mục tiêu thiết kế cho phần nền móng dùng lại được.",
       "trustLine": "Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy."
     },
     "zh-CN": {
-      "ambition": "用于沉淀真实业务经验的开源 Neuralese 框架，服务于 AI 构建、与会计打通的软件。",
-      "ambitionLead": "OpenSilk 的目标是成为",
-      "description": "一个开源框架：在 ERP 核心之上，把真实的业务经验沉淀为可复用的 Silks，服务于 AI 构建、与会计打通的软件；配合 Open Neuralese（一个开放标准草案）帮助 AI Agent 查找、核验并复用这些经验。",
+      "ambition": "面向开发者和 AI Agent 的开源、可自托管、经验驱动的后端。",
+      "ambitionLead": "Open Backend 的目标是成为",
+      "description": "面向开发者和 AI Agent 的开源、可自托管后端：可复用的后端能力、面向与会计打通的软件的业务框架和技术可信控制，以及 Silks——Agent 通过 Open Neuralese（一个开放标准草案）查找并复用的真实业务与工程经验。",
       "definition": "与会计打通的软件，是指其数据或流程会影响收入、成本、资产、库存、往来款、现金、税务、薪资或账簿背后的单据——直接通过契约，或间接通过受控来源加记账步骤。它不一定是会计软件。",
       "supportingTarget": "Start with 90% done：这是我们对可复用基础框架的设计目标。",
       "trustLine": "用 AI 构建。与会计打通。为可信而设计。"
@@ -1865,7 +1865,7 @@
         "en": "No financial link: landing pages, notes, prototypes",
         "vi": "Không liên quan tài chính: landing page, ghi chú, bản mẫu",
         "zh-CN": "与财务无关：落地页、笔记、原型",
-        "rule": "AgentLess and the Anything skills may help; never force OpenSilk or promise an accounting benefit."
+        "rule": "AgentLess and the Anything skills may help; never force Open Backend or promise an accounting benefit."
       }
     ],
     "notPriority": [
@@ -2048,7 +2048,7 @@
     "relationships": {
       "en": [
         [
-          "OpenSilk",
+          "Open Backend",
           "the framework: the foundation agents do not rebuild, and the project that publishes Open Neuralese"
         ],
         [
@@ -2065,12 +2065,12 @@
         ],
         [
           "AgentLess Skill",
-          "an independent skill that picks the simplest safe route; in an OpenSilk project it sends the agent to the library first"
+          "an independent skill that picks the simplest safe route; in an Open Backend project it sends the agent to the library first"
         ]
       ],
       "vi": [
         [
-          "OpenSilk",
+          "Open Backend",
           "framework: nền móng agent không phải xây lại, và là dự án công bố Open Neuralese"
         ],
         [
@@ -2087,12 +2087,12 @@
         ],
         [
           "AgentLess Skill",
-          "skill độc lập chọn đường đơn giản mà an toàn; trong dự án OpenSilk nó đưa agent tới thư viện trước"
+          "skill độc lập chọn đường đơn giản mà an toàn; trong dự án Open Backend nó đưa agent tới thư viện trước"
         ]
       ],
       "zh-CN": [
         [
-          "OpenSilk",
+          "Open Backend",
           "框架：Agent 不必重建的基础，也是发布 Open Neuralese 的项目"
         ],
         [
@@ -2109,7 +2109,7 @@
         ],
         [
           "AgentLess Skill",
-          "一个独立的 Skill，选择最简单的安全路线；在 OpenSilk 项目中会先把 Agent 引向资产库"
+          "一个独立的 Skill，选择最简单的安全路线；在 Open Backend 项目中会先把 Agent 引向资产库"
         ]
       ]
     },
@@ -2128,12 +2128,12 @@
     "en": {
       "tagline": "Open-source business analysis library",
       "role": "Where developers and agents look up business logic that is already solved (intents, workflows, rules, exceptions, controls) and the Business Silks, Trust Silks, functions and contracts behind it, through Open Neuralese, so nobody pays to rediscover it. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs the contributor's consent.",
-      "today": "Today: a 20-domain business map with draft playbooks, Business Silks shared with consent, and public functions and contract symbols of OpenSilk releases. Aiming for thousands of business cases, accumulated daily; current counts come from the open-ba scoreboard, which keeps existing and verified apart."
+      "today": "Today: a 20-domain business map with draft playbooks, Business Silks shared with consent, and public functions and contract symbols of Open Backend releases. Aiming for thousands of business cases, accumulated daily; current counts come from the open-ba scoreboard, which keeps existing and verified apart."
     },
     "vi": {
       "tagline": "Thư viện BA mã nguồn mở",
       "role": "Nơi dev và agent tra nghiệp vụ đã có người giải (ý định, quy trình, quy tắc, ngoại lệ, kiểm soát) cùng Business Silk, Trust Silk, function và hợp đồng đứng sau, qua Open Neuralese, để không ai phải trả tiền nghiên cứu lại. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn là bên có thẩm quyền và chia sẻ cần sự đồng ý của người đóng góp.",
-      "today": "Hiện có: bản đồ 20 nhóm nghiệp vụ kèm playbook nháp, Business Silk được chia sẻ có đồng ý, và function, symbol hợp đồng công khai của các bản OpenSilk. Hướng tới hàng ngàn tình huống nghiệp vụ, tích luỹ hằng ngày; số hiện có lấy từ scoreboard của open-ba, tách số đã có với số đã kiểm chứng."
+      "today": "Hiện có: bản đồ 20 nhóm nghiệp vụ kèm playbook nháp, Business Silk được chia sẻ có đồng ý, và function, symbol hợp đồng công khai của các bản Open Backend. Hướng tới hàng ngàn tình huống nghiệp vụ, tích luỹ hằng ngày; số hiện có lấy từ scoreboard của open-ba, tách số đã có với số đã kiểm chứng."
     },
     "url": "https://bizcity.vn/open-library/",
     "repo": "https://github.com/hoanganh8389/open-ba"
@@ -2252,7 +2252,7 @@
         "vi": "Sở hữu công nghệ",
         "repos": [
           [
-            "OpenSilk",
+            "Open Backend",
             "open-silk"
           ]
         ]
@@ -2407,7 +2407,7 @@
     },
     "en": {
       "hero": "AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.",
-      "lead": "OpenSilk is an open-source framework that accumulates real-world business expertise and engineering experience into reusable Silks, so any AI model can inherit what others have already learned.",
+      "lead": "Open Backend is an open-source backend for developers and AI agents. Silk is its signature innovation: real-world business expertise and engineering experience accumulated into reusable Silks, so any AI model can inherit what others have already learned.",
       "real": "Real businesses. Real problems. Real experience.",
       "explore": [
         "Explore",
@@ -2432,7 +2432,7 @@
     },
     "vi": {
       "hero": "AI CÓ TRÍ THÔNG MINH. SILKS TRAO CHO AI KINH NGHIỆM.",
-      "lead": "OpenSilk là framework mã nguồn mở giúp tích lũy kinh nghiệm nghiệp vụ và kỹ thuật từ thực tế thành Silks có thể tái sử dụng, để bất kỳ mô hình AI nào cũng có thể kế thừa những gì người đi trước đã học được.",
+      "lead": "Open Backend là nền tảng backend mã nguồn mở cho lập trình viên và AI Agent. Silk là phát kiến đặc trưng của Open Backend: kinh nghiệm nghiệp vụ và kỹ thuật thực tế được tích lũy thành Silks dùng lại được, để bất kỳ mô hình AI nào cũng có thể kế thừa những gì người đi trước đã học được.",
       "real": "Doanh nghiệp thật. Vấn đề thật. Kinh nghiệm thật.",
       "explore": [
         "Khám phá",
@@ -2457,7 +2457,7 @@
     },
     "zh-CN": {
       "hero": "AI 有智能，Silks 赋予它经验。",
-      "lead": "OpenSilk 是一个开源框架，将真实的业务知识和工程经验沉淀为可复用的 Silks，让不同的 AI 模型都能继承已有经验，而不必从零开始。",
+      "lead": "Open Backend 是面向开发者和 AI Agent 的开源后端。Silk 是它的标志性创新：将真实的业务知识和工程经验沉淀为可复用的 Silks，让不同的 AI 模型都能继承已有经验，而不必从零开始。",
       "real": "真实的企业。真实的问题。真实的经验。",
       "explore": [
         "浏览",
@@ -2570,5 +2570,18 @@
     "heroInTitle": [
       "open-silk"
     ]
+  },
+  "formerly": "OpenSilk",
+  "promise": {
+    "_comment": "[2026-12-27 10:33 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27 (Open Backend brand migration): supporting promise under the headline.",
+    "en": "Build any app. Own your backend. Inherit real-world experience.",
+    "vi": "Xây bất kỳ ứng dụng nào. Làm chủ backend. Kế thừa kinh nghiệm thực tế.",
+    "zh-CN": "构建任何应用。掌控你的后端。继承真实世界的经验。"
+  },
+  "signatureInnovation": {
+    "_comment": "[2026-12-27 10:33 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — Silk is the signature innovation of Open Backend, not a separate product. No \"patented\", \"the only\" or \"exclusive\".",
+    "en": "Silk is Open Backend's signature innovation: a reusable, evolving experience layer that captures real business knowledge and engineering lessons, including the rules, exceptions, verified behavior and evidence behind them.",
+    "vi": "Silk là phát kiến đặc trưng của Open Backend: tầng kinh nghiệm có thể tích lũy, kiểm chứng, truyền thừa và tái sử dụng, ghi lại nghiệp vụ thực tế, tình huống ngoại lệ, bất biến kỹ thuật, bài học từ lỗi và bằng chứng đi kèm.",
+    "zh-CN": "Silk 是 Open Backend 的标志性创新：一个可复用、持续演进的经验层，记录真实的业务知识和工程教训，包括其背后的规则、例外、已验证的行为和证据。"
   }
 }

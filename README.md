@@ -1,11 +1,11 @@
-# OpenSilk Growth
+# Open Backend Growth
 
 **English** · [Tiếng Việt](README.vi.md)
 
 <!-- opensilk:campaign:start -->
 ## AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.
 
-**OpenSilk is an open-source framework that accumulates real-world business expertise and engineering experience into reusable Silks, so any AI model can inherit what others have already learned.**
+**Open Backend is an open-source backend for developers and AI agents. Silk is its signature innovation: real-world business expertise and engineering experience accumulated into reusable Silks, so any AI model can inherit what others have already learned.**
 
 Real businesses. Real problems. Real experience.
 
@@ -38,7 +38,7 @@ Explore [Open-Kế Toán — an accounting and ERP repository with a growing Sil
 >
 > **Agent Less. Build More.** Why pay AI to solve the same problem twice?
 >
-> - **Less Rebuilding:** reuse the OpenSilk foundation.
+> - **Less Rebuilding:** reuse the Open Backend foundation.
 > - **Less Rewriting:** reuse capabilities from Open BA.
 > - **Less Rediscovery:** reuse business knowledge through Silk Threads.
 >
@@ -46,19 +46,19 @@ Explore [Open-Kế Toán — an accounting and ERP repository with a growing Sil
 >
 > [Try AgentLess Skill](https://github.com/hoanganh8389/agentless-skill#quick-start) · [OpenSilk](https://github.com/hoanganh8389/open-silk) · [Open BA](https://bizcity.vn/open-library/) · [See the benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md)
 >
-> **OpenSilk — The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.** Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today. Correct books. Your own data.
+> **OpenSilk — An open-source, self-hostable, experience-driven backend for developers and AI agents.** Open Neuralese, our open semantic standard for helping AI agents find and reuse business knowledge and capabilities, is a draft today. Correct books. Your own data.
 <!-- opensilk:value:end -->
 
 <!-- [2026-12-07 11:57 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — growth README nói với anh em dev theo docs/README-STANDARD.md -->
 ### Write your repo's pitch once. Let the checks keep it honest.
 
-If you build a repo in the OpenSilk ecosystem (a business app, a kit, a skill), you shouldn't spend your time, or your AI's tokens, writing the pitch, the keywords and the claims from scratch, then watching them drift from every other repo. This repo holds them once. You pull the generated blocks into your README, add one workflow file, and GitHub Actions tells you when something is out of date or promises more than the evidence shows.
+If you build a repo in the Open Backend ecosystem (a business app, a kit, a skill), you shouldn't spend your time, or your AI's tokens, writing the pitch, the keywords and the claims from scratch, then watching them drift from every other repo. This repo holds them once. You pull the generated blocks into your README, add one workflow file, and GitHub Actions tells you when something is out of date or promises more than the evidence shows.
 
 It's written for developers and for young business owners who want to own their software: one voice, one set of numbers, one place to change them.
 
 ## Why it matters: trust is evidence
 
-AI can write a convincing README as fast as it writes an app. The risk is the same too: it sounds right but says more than the code proves. OpenSilk's promise is **Dual Trust**: technical trust from the OpenSilk core and business trust from Business Specs + Open-Kế Toán. This repo makes sure no README claims either one without evidence: the audit blocks a Dual Trust claim while a repo's `docs/geo.json` is not `verified`, and blocks savings percentages or speed multipliers.
+AI can write a convincing README as fast as it writes an app. The risk is the same too: it sounds right but says more than the code proves. Open Backend's promise is **Dual Trust**: technical trust from the Open Backend core and business trust from Business Specs + Open-Kế Toán. This repo makes sure no README claims either one without evidence: the audit blocks a Dual Trust claim while a repo's `docs/geo.json` is not `verified`, and blocks savings percentages or speed multipliers.
 
 **Two directions, two repos.** This repo owns the **marketing direction**: vision, mission, values, value statement, keywords, claims policy and the numbers we may publish ([POSITIONING](docs/POSITIONING.md)). [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) owns the **technical direction**: standards, contract schemas and conformance checks. Product repos link to both instead of writing their own.
 
@@ -74,7 +74,7 @@ Time-to-working-version targets per kind of software, the measured numbers and t
 | [`registry/repositories.json`](registry/repositories.json) | Every repo: role, GitHub description, topics, profile of required files, keyword targets |
 | [`registry/keywords.json`](registry/keywords.json) | What developers search for, grouped in clusters; "Start with 90% done" is the north star |
 | [`registry/skills.json`](registry/skills.json) | Every Agent Skill, its home repo and mirrors |
-| [`registry/entities.json`](registry/entities.json) | Canonical entities (OpenSilk, Open-Kế Toán, Clone Everything, Dual Trust…): one id, one description, for search and AI engines |
+| [`registry/entities.json`](registry/entities.json) | Canonical entities (Open Backend, Open-Kế Toán, Clone Everything, Dual Trust…): one id, one description, for search and AI engines |
 | [`automation/`](automation) | Node scripts, no dependencies: audit, README blocks, metadata sync, discovery, skill validation, llms.txt, visibility |
 | [`skills/`](skills) | Growth skills for agents: repo SEO, skill discovery, skill publishing, AI-search optimization, benchmark publishing, content writing, community seeding |
 | [`docs/POSITIONING.md`](docs/POSITIONING.md) | Vision, mission, North Star, values, publishable numbers (targets) and showcase |
@@ -86,7 +86,7 @@ Time-to-working-version targets per kind of software, the measured numbers and t
 
 ## Standardize a repo's SEO with GitHub Actions
 
-Add one file to any OpenSilk repo:
+Add one file to any Open Backend repo:
 
 ```yaml
 # .github/workflows/opensilk-seo.yml
@@ -120,14 +120,14 @@ npm run visibility                                           # GitHub search ran
 
 | Skill | Use it when | Try |
 | --- | --- | --- |
-| [technical-content-writer](skills/technical-content-writer/SKILL.md) | writing a README, post or release note in the house voice | "Rewrite this README to the OpenSilk README standard" |
+| [technical-content-writer](skills/technical-content-writer/SKILL.md) | writing a README, post or release note in the house voice | "Rewrite this README to the Open Backend README standard" |
 | [github-repo-seo](skills/github-repo-seo/SKILL.md) | creating or polishing a repo's description, topics, README structure | "Make this repo rank for its primary keyword" |
 | [opensilk-geo](skills/opensilk-geo/SKILL.md) | publishing a repo so people and AI engines can find and verify it | "Add docs/geo.json with an honest trust status" |
 | [agent-skill-discovery](skills/agent-skill-discovery/SKILL.md) | you want coding agents to find and auto-load your skill | "Check why Claude Code doesn't load this skill" |
 | [skill-publishing](skills/skill-publishing/SKILL.md) | a SKILL.md is added, renamed or edited | "Release this skill and mirror it in opensilk-skills" |
 | [benchmark-publishing](skills/benchmark-publishing/SKILL.md) | a benchmark result lands and you want to quote it | "Can we publish this run?" |
-| [ai-search-optimization](skills/ai-search-optimization/SKILL.md) | you want AI assistants to answer with OpenSilk | "Update llms.txt for the new repo" |
-| [community-seeding](skills/community-seeding/SKILL.md) | introducing OpenSilk to a developer community without spam | "Draft a Viblo post for Clone Everything" |
+| [ai-search-optimization](skills/ai-search-optimization/SKILL.md) | you want AI assistants to answer with Open Backend | "Update llms.txt for the new repo" |
+| [community-seeding](skills/community-seeding/SKILL.md) | introducing Open Backend to a developer community without spam | "Draft a Viblo post for Clone Everything" |
 
 ## Change the message
 
@@ -207,9 +207,9 @@ _More projects. More Silks. More experience to inherit._
 
 Campaign: [KILL SAAS NOW. 10 minutes. 90% done. If you want.](https://github.com/hoanganh8389/awesome-kill-saas) · Tools of the campaign: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
 
-**[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
+**[Powered by Open Backend](https://github.com/hoanganh8389/open-silk).**
 
-⭐ [Star OpenSilk on GitHub](https://github.com/hoanganh8389/open-silk) · [Report an issue](https://github.com/hoanganh8389/opensilk-growth/issues) — Built in the open by the OpenSilk maintainers.
+⭐ [Star Open Backend on GitHub](https://github.com/hoanganh8389/open-silk) · [Report an issue](https://github.com/hoanganh8389/opensilk-growth/issues) — Built in the open by the Open Backend maintainers.
 <!-- opensilk:footer:end -->
 
 <!-- opensilk:contact:start -->

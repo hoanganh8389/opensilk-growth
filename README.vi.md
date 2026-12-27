@@ -1,11 +1,11 @@
-# OpenSilk Growth
+# Open Backend Growth
 
 [English](README.md) · **Tiếng Việt**
 
 <!-- opensilk:campaign:start -->
 ## AI CÓ TRÍ THÔNG MINH. SILKS TRAO CHO AI KINH NGHIỆM.
 
-**OpenSilk là framework mã nguồn mở giúp tích lũy kinh nghiệm nghiệp vụ và kỹ thuật từ thực tế thành Silks có thể tái sử dụng, để bất kỳ mô hình AI nào cũng có thể kế thừa những gì người đi trước đã học được.**
+**Open Backend là nền tảng backend mã nguồn mở cho lập trình viên và AI Agent. Silk là phát kiến đặc trưng của Open Backend: kinh nghiệm nghiệp vụ và kỹ thuật thực tế được tích lũy thành Silks dùng lại được, để bất kỳ mô hình AI nào cũng có thể kế thừa những gì người đi trước đã học được.**
 
 Doanh nghiệp thật. Vấn đề thật. Kinh nghiệm thật.
 
@@ -38,7 +38,7 @@ Khám phá [Open-Kế toán — repo kế toán và ERP với kho Silk ngày cà
 >
 > **Agent Less. Build More.** Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?
 >
-> - **Less Rebuilding:** dùng lại nền tảng OpenSilk.
+> - **Less Rebuilding:** dùng lại nền tảng Open Backend.
 > - **Less Rewriting:** dùng lại năng lực đã có trong Open BA.
 > - **Less Rediscovery:** dùng lại tri thức nghiệp vụ qua Silk Thread.
 >
@@ -46,19 +46,19 @@ Khám phá [Open-Kế toán — repo kế toán và ERP với kho Silk ngày cà
 >
 > [Thử AgentLess Skill](https://github.com/hoanganh8389/agentless-skill#quick-start) · [OpenSilk](https://github.com/hoanganh8389/open-silk) · [Open BA](https://bizcity.vn/open-library/) · [Xem benchmark](https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md)
 >
-> **OpenSilk — Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.** Open Neuralese, chuẩn ngữ nghĩa mở giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ, hiện là bản nháp. Sổ đúng. Dữ liệu của mình.
+> **OpenSilk — Nền tảng backend mã nguồn mở, tự host được, dẫn dắt bằng kinh nghiệm, cho lập trình viên và AI Agent.** Open Neuralese, chuẩn ngữ nghĩa mở giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ, hiện là bản nháp. Sổ đúng. Dữ liệu của mình.
 <!-- opensilk:value:end -->
 
 <!-- [2026-12-07 11:57 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — growth README nói với anh em dev theo docs/README-STANDARD.md -->
 ### Viết lời giới thiệu repo một lần. Để bộ kiểm giữ nó trung thực.
 
-Anh em làm một repo trong hệ sinh thái OpenSilk (app nghiệp vụ, kit hay skill) thì không nên mất thời gian, hay đốt token AI, tự viết lại lời giới thiệu, từ khoá và các con số từ đầu, rồi mỗi repo nói một kiểu. Repo này giữ sẵn những thứ đó. Anh em kéo các khối sinh tự động vào README, thêm một tệp workflow, GitHub Actions sẽ báo khi có chỗ lỗi thời hoặc hứa nhiều hơn bằng chứng.
+Anh em làm một repo trong hệ sinh thái Open Backend (app nghiệp vụ, kit hay skill) thì không nên mất thời gian, hay đốt token AI, tự viết lại lời giới thiệu, từ khoá và các con số từ đầu, rồi mỗi repo nói một kiểu. Repo này giữ sẵn những thứ đó. Anh em kéo các khối sinh tự động vào README, thêm một tệp workflow, GitHub Actions sẽ báo khi có chỗ lỗi thời hoặc hứa nhiều hơn bằng chứng.
 
 Viết cho anh em dev và chủ doanh nghiệp trẻ muốn tự chủ phần mềm: một giọng, một bộ số, một chỗ để sửa.
 
 ## Vì sao quan trọng: tin cậy là bằng chứng
 
-AI viết một README nghe rất thuyết phục cũng nhanh như viết một app. Rủi ro cũng giống nhau: nghe thì đúng nhưng nói nhiều hơn mã chứng minh được. Lời hứa của OpenSilk là **Dual Trust**: tin cậy kỹ thuật từ lõi OpenSilk và tin cậy nghiệp vụ từ Business Specs + Open-Kế Toán. Repo này giữ cho không README nào tuyên bố một trong hai mà thiếu bằng chứng: audit chặn mọi lời khẳng định tin cậy khi `docs/geo.json` của repo chưa `verified`, chặn phần trăm tiết kiệm và bội số tốc độ.
+AI viết một README nghe rất thuyết phục cũng nhanh như viết một app. Rủi ro cũng giống nhau: nghe thì đúng nhưng nói nhiều hơn mã chứng minh được. Lời hứa của Open Backend là **Dual Trust**: tin cậy kỹ thuật từ lõi Open Backend và tin cậy nghiệp vụ từ Business Specs + Open-Kế Toán. Repo này giữ cho không README nào tuyên bố một trong hai mà thiếu bằng chứng: audit chặn mọi lời khẳng định tin cậy khi `docs/geo.json` của repo chưa `verified`, chặn phần trăm tiết kiệm và bội số tốc độ.
 
 **Hai định hướng, hai repo.** Repo này giữ **định hướng marketing**: tầm nhìn, sứ mệnh, giá trị, tuyên bố giá trị, từ khoá, chính sách tuyên bố và các con số được phép công bố ([POSITIONING](docs/POSITIONING.vi.md)). [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform) giữ **định hướng kỹ thuật**: chuẩn, schema hợp đồng và bộ kiểm tương thích. Repo sản phẩm trỏ về cả hai thay vì tự viết.
 
@@ -74,7 +74,7 @@ Mục tiêu thời gian tới bản chạy được theo từng loại phần m�
 | [`registry/repositories.json`](registry/repositories.json) | Mọi repo: vai trò, mô tả GitHub, topic, bộ file bắt buộc, từ khoá nhắm tới |
 | [`registry/keywords.json`](registry/keywords.json) | Những gì developer tìm, gom theo cụm; "Start with 90% done" là từ khoá chính |
 | [`registry/skills.json`](registry/skills.json) | Mọi Agent Skill, repo gốc và bản sao |
-| [`registry/entities.json`](registry/entities.json) | Thực thể chuẩn (OpenSilk, Open-Kế Toán, Clone Everything, Dual Trust…): một id, một mô tả, cho công cụ tìm kiếm và AI |
+| [`registry/entities.json`](registry/entities.json) | Thực thể chuẩn (Open Backend, Open-Kế Toán, Clone Everything, Dual Trust…): một id, một mô tả, cho công cụ tìm kiếm và AI |
 | [`automation/`](automation) | Script Node không phụ thuộc: audit, khối README, đồng bộ metadata, dò repo, kiểm skill, llms.txt, đo độ hiện diện |
 | [`skills/`](skills) | Skill tăng trưởng cho agent: SEO repo, để skill được tìm thấy, phát hành skill, tối ưu AI search, công bố benchmark, viết nội dung, gieo cộng đồng |
 | [`docs/POSITIONING.vi.md`](docs/POSITIONING.vi.md) | Tầm nhìn, sứ mệnh, North Star, giá trị, con số được công bố (mục tiêu) và dự án nổi bật |
@@ -86,7 +86,7 @@ Mục tiêu thời gian tới bản chạy được theo từng loại phần m�
 
 ## Chuẩn hoá SEO repo bằng GitHub Actions
 
-Thêm một file vào repo OpenSilk bất kỳ:
+Thêm một file vào repo Open Backend bất kỳ:
 
 ```yaml
 # .github/workflows/opensilk-seo.yml
@@ -120,14 +120,14 @@ npm run visibility                                           # thứ hạng GitH
 
 | Skill | Dùng khi | Thử |
 | --- | --- | --- |
-| [technical-content-writer](skills/technical-content-writer/SKILL.md) | viết README, bài đăng, release note đúng giọng | "Viết lại README này theo chuẩn README OpenSilk" |
+| [technical-content-writer](skills/technical-content-writer/SKILL.md) | viết README, bài đăng, release note đúng giọng | "Viết lại README này theo chuẩn README Open Backend" |
 | [github-repo-seo](skills/github-repo-seo/SKILL.md) | tạo hoặc chỉnh mô tả, topic, bố cục README của repo | "Cho repo này lên top từ khoá chính" |
 | [opensilk-geo](skills/opensilk-geo/SKILL.md) | công bố repo để người và AI tìm, hiểu, kiểm được | "Thêm docs/geo.json với trạng thái tin cậy trung thực" |
 | [agent-skill-discovery](skills/agent-skill-discovery/SKILL.md) | muốn coding agent tìm và tự nạp skill của mình | "Vì sao Claude Code không nạp skill này?" |
 | [skill-publishing](skills/skill-publishing/SKILL.md) | thêm, đổi tên hay sửa một SKILL.md | "Phát hành skill này và chép sang opensilk-skills" |
 | [benchmark-publishing](skills/benchmark-publishing/SKILL.md) | có kết quả benchmark và muốn trích | "Lượt chạy này công bố được chưa?" |
-| [ai-search-optimization](skills/ai-search-optimization/SKILL.md) | muốn trợ lý AI trả lời bằng OpenSilk | "Cập nhật llms.txt cho repo mới" |
-| [community-seeding](skills/community-seeding/SKILL.md) | giới thiệu OpenSilk tới cộng đồng dev mà không spam | "Soạn bài Viblo cho Clone Everything" |
+| [ai-search-optimization](skills/ai-search-optimization/SKILL.md) | muốn trợ lý AI trả lời bằng Open Backend | "Cập nhật llms.txt cho repo mới" |
+| [community-seeding](skills/community-seeding/SKILL.md) | giới thiệu Open Backend tới cộng đồng dev mà không spam | "Soạn bài Viblo cho Clone Everything" |
 
 ## Đổi thông điệp
 
@@ -207,9 +207,9 @@ _Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để k
 
 Chiến dịch: [Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.](https://github.com/hoanganh8389/awesome-kill-saas) · Công cụ của chiến dịch: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
 
-**[Powered by OpenSilk](https://github.com/hoanganh8389/open-silk).**
+**[Powered by Open Backend](https://github.com/hoanganh8389/open-silk).**
 
-⭐ [Star OpenSilk trên GitHub](https://github.com/hoanganh8389/open-silk) · [Báo lỗi](https://github.com/hoanganh8389/opensilk-growth/issues) — Được xây dựng công khai bởi nhóm OpenSilk.
+⭐ [Star Open Backend trên GitHub](https://github.com/hoanganh8389/open-silk) · [Báo lỗi](https://github.com/hoanganh8389/opensilk-growth/issues) — Được xây dựng công khai bởi nhóm Open Backend.
 <!-- opensilk:footer:end -->
 
 <!-- opensilk:contact:start -->
