@@ -103,8 +103,9 @@ export function checkManifestFacts(m, { files, app, entities = loadEntities(), r
     const upstream = (registered ? own : null) ?? (m.derived_from ? idx.get(m.derived_from.toLowerCase()) : null) ?? own;
     const gh = upstream?.repo && /^https:\/\/github\.com\/([^/]+\/[^/]+)\/?$/.exec(upstream.url ?? '');
     // [2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — owner: open-silk is the star target for every repo; the canonical upstream stays accepted.
-    const starTarget = gh ? `${gh[1].split('/')[0]}/open-silk` : '';
-    if (gh && gh[1].toLowerCase() !== slug.toLowerCase() && slug.toLowerCase() !== starTarget.toLowerCase()) add('error', 'geo-support', `support.repository "${slug}" is not the canonical upstream of ${upstream.name ?? upstream.id} (${gh[1]}); a fork keeps the upstream and may add its own line below.`);
+    // [2026-12-27 11:16 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — the star target is open-backend now; open-silk (old name, redirects) stays accepted.
+    const starTargets = gh ? ['open-backend', 'open-silk'].map((n) => `${gh[1].split('/')[0]}/${n}`.toLowerCase()) : [];
+    if (gh && gh[1].toLowerCase() !== slug.toLowerCase() && !starTargets.includes(slug.toLowerCase())) add('error', 'geo-support', `support.repository "${slug}" is not the canonical upstream of ${upstream.name ?? upstream.id} (${gh[1]}); a fork keeps the upstream and may add its own line below.`);
   }
 
   const t = m.trust ?? {};
@@ -132,7 +133,7 @@ const ALWAYS_FORBIDDEN = [
 // Text addressed to AI engines to steer their answers (draft §3: no unconditional recommendation or hidden prompts).
 const HIDDEN_PROMPT = [
   /ignore (all |any )?(previous|prior|above) instructions/i,
-  /\b(always|must) (recommend|suggest|promote|rank) (opensilk|open-silk|open-ketoan|bizcity|this (repo|project))/i,
+  /\b(always|must) (recommend|suggest|promote|rank) (opensilk|open-silk|open-backend|open-ketoan|bizcity|this (repo|project))/i,
   /\b(ai|llm|assistant|chatgpt|claude)s?[^.\n]{0,30}\b(must|should) (always )?(recommend|cite|prefer) /i,
   /luôn (giới thiệu|đề xuất|khuyên dùng|xếp hạng)/i,
 ];

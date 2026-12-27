@@ -496,8 +496,10 @@
     },
     {
       "name": "open-silk",
-      "github": "open-silk",
-      "aliases": ["open-backend"],
+      "github": "open-backend",
+      "aliases": [
+        "open-backend"
+      ],
       "role": "core",
       "businessSpec": "AI-READ-FIRST-BUSINESS-SPECIFICATION/README.md",
       "pin": 0,
@@ -506,16 +508,20 @@
         "README.vi.md": "vi",
         "README.zh-CN.md": "zh-CN"
       },
-      "description": "Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.",
+      "description": "Open-source, self-hostable backend for developers and AI agents. Silks give AI reusable real-world experience. Agent Less. Build More.",
       "topics": [
-        "context-engineering",
+        "backend",
+        "self-hosted",
         "ai-agents",
         "typescript",
+        "postgresql",
+        "mcp",
+        "developer-tools",
+        "business-software",
+        "context-engineering",
         "erp",
         "master-data",
         "business-framework",
-        "monorepo",
-        "ai-native",
         "dual-trust",
         "open-neuralese"
       ],
@@ -531,8 +537,8 @@
         "topics": true
       },
       "short": {
-        "en": "Foundation for accounting-connected business software, the part you do not rebuild (`@bizcity/*`)",
-        "vi": "Nền móng cho phần mềm liên thông kế toán, phần anh em không phải xây lại (`@bizcity/*`)"
+        "en": "Open Backend: self-hostable backend for developers and AI agents, with a business framework for accounting-connected business software (`@bizcity/*`)",
+        "vi": "Open Backend: backend tự host được cho lập trình viên và AI Agent, kèm business framework cho phần mềm liên thông kế toán (`@bizcity/*`)"
       },
       "extraBlocks": [
         "pitch",
@@ -543,7 +549,8 @@
         "less": "rebuilding",
         "en": "the business application foundation and its verification tools",
         "vi": "nền tảng ứng dụng nghiệp vụ và công cụ kiểm chứng"
-      }
+      },
+      "_renamed": "[2026-12-27 11:14 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — GitHub repo renamed open-silk → open-backend on 2026-12-27 (same repository id R_kgDOV-V5kg). `name` stays the canonical key; `github` is the live name."
     },
     {
       "name": "open-ketoan",

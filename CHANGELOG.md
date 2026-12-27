@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-27 — Cutover: hoanganh8389/open-silk is now open-backend
+
+<!-- [2026-12-27 11:19 PM Johnny Chu - Chu Hoàng Anh] OBM-3 -->
+- GitHub rename done (same repository id `R_kgDOV-V5kg`, 56 tags, 54 releases, stars and forks unchanged; old URLs redirect). Results and gates in `docs/OPEN-BACKEND-MIGRATION.md` §9.
+- Registry: `github: open-backend`, new About description and topics for the repo; generated links follow. Entities and GEO detection know Open Backend / open-backend; messaging framework and Trust Scoreboard links use the new name.
+- Checks accept both names: business-spec template link, GEO star target, skill brand, retail claims. Tests follow the new state and keep the rollback state.
+- 45 registered READMEs regenerated on fresh clones: no score drops.
+
 ## 2026-12-27 — Generators and registry say Open Backend
 
 <!-- [2026-12-27 10:42 PM Johnny Chu - Chu Hoàng Anh] OBM-1 -->

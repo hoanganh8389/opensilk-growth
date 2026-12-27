@@ -36,9 +36,10 @@ test('order is Silks → real cases → Three Less → tagline', () => {
 test('two Silk kinds only; every example is a real Silk file on main of its repo', (t) => {
   assert.deepEqual([...new Set(x.examples.map((e) => e.kind))], ['business', 'trust']);
   for (const e of x.examples) {
+    // [2026-12-27 11:16 PM Johnny Chu - Chu Hoàng Anh] OBM-3 — repo renamed to open-backend: links follow the GitHub name
     assert.match(e.id, /^[a-z]+\.[a-z0-9-]+$/);
     assert.equal(e.kind === 'trust', e.id.startsWith('trust.'), `${e.id}: kind matches id`);
-    assert.ok(renderBlock('campaign', 'en', 'open-silk').includes(`/${e.repo}/blob/main/${x.library.path}/${e.id}.silk.md)`), e.id);
+    assert.ok(renderBlock('campaign', 'en', 'open-silk').includes(`/${e.repo === 'open-silk' ? 'open-backend' : e.repo}/blob/main/${x.library.path}/${e.id}.silk.md)`), e.id);
   }
   // Live check against sibling clones (../<repo>); a missing clone is skipped, never counted as PASS.
   for (const e of x.examples) {

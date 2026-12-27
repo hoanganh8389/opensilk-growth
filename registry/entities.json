@@ -63,18 +63,19 @@
     {
       "id": "opensilk",
       "kind": "framework",
-      "name": "OpenSilk",
+      "name": "Open Backend",
       "aliases": [
         "open-silk",
         "Open Silk",
         "open-core",
-        "@bizcity/*"
+        "@bizcity/*",
+        "open-backend"
       ],
-      "url": "https://github.com/hoanganh8389/open-silk",
+      "url": "https://github.com/hoanganh8389/open-backend",
       "repo": "open-silk",
       "description": {
-        "en": "OpenSilk is an open-source TypeScript framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery, with Open Neuralese (a draft standard) for agents to find and reuse knowledge, and trust checked within a stated scope.",
-        "vi": "OpenSilk là framework TypeScript mã nguồn mở để AI xây phần mềm doanh nghiệp liên thông kế toán: bớt xây lại, bớt viết lại, bớt nghiên cứu lại, kèm Open Neuralese (chuẩn bản nháp) để agent tìm và dùng lại tri thức, với độ tin cậy được kiểm theo phạm vi công bố."
+        "en": "Open Backend (formerly OpenSilk) is an open-source, self-hostable TypeScript backend for developers and AI agents, with a business framework for accounting-connected business software and Silks, reusable real-world experience that agents find through Open Neuralese (a draft standard).",
+        "vi": "Open Backend (trước đây là OpenSilk) là nền tảng backend TypeScript mã nguồn mở, tự host được, cho lập trình viên và AI Agent, kèm business framework cho phần mềm doanh nghiệp liên thông kế toán và Silks, kinh nghiệm thực tế dùng lại được mà agent tìm qua Open Neuralese (chuẩn bản nháp)."
       }
     },
     {
@@ -124,7 +125,7 @@
       "aliases": [
         "universal-app-runner"
       ],
-      "url": "https://github.com/hoanganh8389/open-silk/blob/main/docs/uar/20-HOP-DONG.md",
+      "url": "https://github.com/hoanganh8389/open-backend/blob/main/docs/uar/20-HOP-DONG.md",
       "description": {
         "en": "The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the OpenSilk core as a dependency.",
         "vi": "Hợp đồng cho một repo nghiệp vụ độc lập khai báo cách chạy (khoảng phiên bản lõi, module, migration) trong bizcity.app.json và chạy trên lõi OpenSilk như một dependency."

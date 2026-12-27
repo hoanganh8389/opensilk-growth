@@ -31,7 +31,7 @@ const LICENSE = /bản quyền|licen[cs]e/i;
 const NOT_LICENSE = /hosting|hạ tầng|server|máy chủ|\bservices?\b|dịch vụ|triển khai|deployment|tư vấn|consulting|vận hành|operations|tích hợp|integration/i;
 const COSTS_SEPARATE = /không đồng nghĩa|does(n't| not) mean|is not the same as|separate|tính riêng|not included|không (bao )?gồm|may cost|có thể tốn|chi phí (khác|riêng)|extra|riêng\b|apart/i;
 const MARKET_NEGATED = /\b(not|never|no)\s+(a\s+)?(market|ranking)|không phải (là )?(xếp hạng )?(thị trường|thị phần)/i;
-const OURS = /bizcity|opensilk|open-silk|open silk|open-ketoan|open-kiot|open-cake|mã nguồn mở|open[- ]source/i;
+const OURS = /bizcity|opensilk|open-silk|open silk|open-backend|open backend|open-ketoan|open-kiot|open-cake|mã nguồn mở|open[- ]source/i;
 const near = (line, re, at, before = 40, after = 60) => re.test(line.slice(Math.max(0, at - before), at + after));
 const ALL_FREE = /completely free|totally free|hoàn toàn miễn phí|100\s?% miễn phí|free forever/i;
 
