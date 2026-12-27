@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 — Generators and registry say Open Backend
+
+<!-- [2026-12-27 10:42 PM Johnny Chu - Chu Hoàng Anh] OBM-1 -->
+- Hand-written display strings in the generators (ecosystem title, scoreboard, capabilities header, pitch link, value line, GEO workflow text, sitemap / llms.txt) and 13 registry descriptions now say Open Backend. Identifiers (`starOpenSilk` key, regexes that detect the old name) unchanged.
+- 45 registered READMEs regenerated on fresh clones: no audit score change.
+
 ## 2026-12-27 — Brand source: OpenSilk → Open Backend (Phase 1)
 
 <!-- [2026-12-27 10:37 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27 -->

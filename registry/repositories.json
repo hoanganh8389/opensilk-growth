@@ -120,7 +120,7 @@
       "name": "opensilk-agent-kit",
       "role": "kit",
       "pin": 1,
-      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Start with 90% done; just add your business document.",
+      "description": "Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on Open Backend instead of rebuilding infrastructure. Start with 90% done; just add your business document.",
       "topics": [
         "typescript",
         "erp",
@@ -154,7 +154,7 @@
       "name": "opensilk-skills",
       "role": "hub",
       "pin": 2,
-      "description": "Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.",
+      "description": "Agent skills for business applications: Open Backend skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.",
       "topics": [
         "claude-skills",
         "claude-code-plugin",
@@ -187,7 +187,7 @@
       "name": "opensilk-benchmarks",
       "role": "hub",
       "pin": 3,
-      "description": "AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.",
+      "description": "AI coding token benchmark: reproducible tasks that build the same business app from scratch and on Open Backend, measuring tokens, cost, time and acceptance-test pass rate.",
       "topics": [
         "benchmark",
         "token-usage",
@@ -313,7 +313,7 @@
       "name": "clone-everything",
       "role": "kit",
       "pin": 0,
-      "description": "One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done, just add your business document.",
+      "description": "One business document, one app: turn a requirements doc into a working business app on Open Backend with Claude Code, Cursor or Codex. 10 minutes; start with 90% done, just add your business document.",
       "topics": [
         "business-requirements",
         "acceptance-testing",
@@ -344,7 +344,7 @@
       "name": "excel-to-anything",
       "role": "kit",
       "pin": 0,
-      "description": "Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your Excel.",
+      "description": "Excel to app: turn a spreadsheet into a working business application on Open Backend with Claude Code, Cursor or Codex. Start with 90% done. Just add your Excel.",
       "topics": [
         "excel",
         "spreadsheet",
@@ -375,7 +375,7 @@
       "name": "screenshot-to-anything",
       "role": "kit",
       "pin": 0,
-      "description": "Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your screenshots.",
+      "description": "Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on Open Backend with Claude Code, Cursor or Codex. Start with 90% done. Just add your screenshots.",
       "topics": [
         "screenshot-to-app",
         "screenshot-to-code",
@@ -405,7 +405,7 @@
       "name": "html-to-anything",
       "role": "kit",
       "pin": 0,
-      "description": "Paste a link, get a web page that works: run a Claude artifact or any one-page HTML with its own address, data that stays, and a link to share. Grows into business software with Clone Everything on OpenSilk.",
+      "description": "Paste a link, get a web page that works: run a Claude artifact or any one-page HTML with its own address, data that stays, and a link to share. Grows into business software with Clone Everything on Open Backend.",
       "topics": [
         "html-to-app",
         "claude-artifacts",
@@ -435,7 +435,7 @@
       "name": "vibe-to-production",
       "role": "kit",
       "pin": 0,
-      "description": "Take the app you already built with AI to production: read-only audit, acceptance gates that run, a manual from real runs, a release passport. Keep what works; rebuild on OpenSilk only when it pays.",
+      "description": "Take the app you already built with AI to production: read-only audit, acceptance gates that run, a manual from real runs, a release passport. Keep what works; rebuild on Open Backend only when it pays.",
       "topics": [
         "production-readiness",
         "acceptance-testing",
@@ -466,7 +466,7 @@
       "geo": "enforce",
       "role": "hub",
       "pin": 0,
-      "description": "Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.",
+      "description": "Distribution engine for the Open Backend ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.",
       "topics": [
         "seo",
         "github-actions",
@@ -764,7 +764,7 @@
       "name": "open-agent",
       "role": "hub",
       "pin": 0,
-      "description": "Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.",
+      "description": "Open Agent: a thin bridge for AI agents that build on Open Backend. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.",
       "topics": [
         "nodejs",
         "cli",
@@ -797,7 +797,7 @@
       "name": "opensilk-pilot",
       "role": "business",
       "pin": 0,
-      "description": "Pilot of the Business App Starter: stock transfer between two stores on the OpenSilk Universal App Runner. Describe the business with numbers, reuse the core, write only the business part, prove it with tests.",
+      "description": "Pilot of the Business App Starter: stock transfer between two stores on the Open Backend Universal App Runner. Describe the business with numbers, reuse the core, write only the business part, prove it with tests.",
       "topics": [
         "opensilk",
         "business-app",
@@ -858,8 +858,8 @@
         "topics": false
       },
       "short": {
-        "en": "Decision skill: the simplest safe route first, OpenSilk only when needed (experimental)",
-        "vi": "Skill ra quyết định: chọn đường đơn giản mà an toàn trước, cần mới dùng OpenSilk (thử nghiệm)"
+        "en": "Decision skill: the simplest safe route first, Open Backend only when needed (experimental)",
+        "vi": "Skill ra quyết định: chọn đường đơn giản mà an toàn trước, cần mới dùng Open Backend (thử nghiệm)"
       },
       "license": {
         "spdx": "MIT",

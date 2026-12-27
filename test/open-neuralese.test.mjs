@@ -67,7 +67,7 @@ test('the category line leads the shared value block and llms.txt', async () => 
   for (const vi of [false, true]) {
     const cat = vi ? mm.vi.category : mm.category;
     const v = renderValue(vi, mm);
-    assert.ok(v.includes('**OpenSilk — ' + cat + '.**'), 'value block ' + (vi ? 'vi' : 'en'));
+    assert.ok(v.includes('**Open Backend — ' + cat + '.**'), 'value block ' + (vi ? 'vi' : 'en')); // [2026-12-27 10:41 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — brand is Open Backend
     assert.match(v, vi ? /bản nháp/ : /draft/);
   }
   const llms = readFileSync(new URL('../llms.txt', import.meta.url), 'utf8');
