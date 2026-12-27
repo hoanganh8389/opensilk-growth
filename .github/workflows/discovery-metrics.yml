@@ -1,0 +1,39 @@
+# [2026-12-27 06:35 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-2 — daily Discovery-to-Adoption history (GitHub Traffic beyond 14 days).
+# Needs secret TRAFFIC_TOKEN (fine-grained, read "Administration" or classic repo scope on the registered repos; traffic is maintainer-only).
+# Without the secret the job prints SKIP and writes nothing — a missing day stays missing (UNKNOWN), never zero.
+name: Discovery metrics
+
+on:
+  schedule:
+    - cron: '15 1 * * *' # daily 01:15 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discovery-metrics
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: GitHub Traffic
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: |
+          if [ -z "$TRAFFIC_TOKEN" ]; then echo "SKIP: secret TRAFFIC_TOKEN is not set"; exit 0; fi
+          node automation/github-traffic/run.mjs
+      - name: Commit history
+        run: |
+          git config user.name "opensilk-growth-bot"
+          git config user.email "opensilk-growth-bot@users.noreply.github.com"
+          git add reports/history
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -m "metrics: discovery history $(date -u +%F)"
+          git push

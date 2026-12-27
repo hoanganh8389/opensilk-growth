@@ -1,0 +1,251 @@
+{
+ "schema": "opensilk_github_traffic@1",
+ "repo": "open-ketoan",
+ "last_fetched_at": "2026-12-27T11:35:11.764Z",
+ "days": [
+  {
+   "date": "2026-12-13",
+   "views": 54,
+   "view_uniques": 9,
+   "clones": 2818,
+   "clone_uniques": 397,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-14",
+   "views": 56,
+   "view_uniques": 6,
+   "clones": 1513,
+   "clone_uniques": 407,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-15",
+   "views": 94,
+   "view_uniques": 8,
+   "clones": 2701,
+   "clone_uniques": 466,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-16",
+   "views": 107,
+   "view_uniques": 9,
+   "clones": 2006,
+   "clone_uniques": 412,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-17",
+   "views": 67,
+   "view_uniques": 12,
+   "clones": 712,
+   "clone_uniques": 224,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-18",
+   "views": 47,
+   "view_uniques": 9,
+   "clones": 486,
+   "clone_uniques": 172,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-19",
+   "views": 111,
+   "view_uniques": 60,
+   "clones": 945,
+   "clone_uniques": 277,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-20",
+   "views": 79,
+   "view_uniques": 9,
+   "clones": 1278,
+   "clone_uniques": 346,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-21",
+   "views": 982,
+   "view_uniques": 353,
+   "clones": 2003,
+   "clone_uniques": 484,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-22",
+   "views": 546,
+   "view_uniques": 128,
+   "clones": 1428,
+   "clone_uniques": 465,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-23",
+   "views": 262,
+   "view_uniques": 41,
+   "clones": 915,
+   "clone_uniques": 283,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-24",
+   "views": 291,
+   "view_uniques": 43,
+   "clones": 1367,
+   "clone_uniques": 401,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-25",
+   "views": 74,
+   "view_uniques": 22,
+   "clones": 1425,
+   "clone_uniques": 341,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-26",
+   "views": 127,
+   "view_uniques": 42,
+   "clones": 1176,
+   "clone_uniques": 343,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  }
+ ],
+ "windows": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "views": 2897,
+   "view_uniques": 635,
+   "clones": 20773,
+   "clone_uniques": 2409
+  }
+ ],
+ "popular": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "referrers": [
+    {
+     "referrer": "l.facebook.com",
+     "count": 241,
+     "uniques": 153
+    },
+    {
+     "referrer": "github.com",
+     "count": 174,
+     "uniques": 44
+    },
+    {
+     "referrer": "facebook.com",
+     "count": 152,
+     "uniques": 141
+    },
+    {
+     "referrer": "lm.facebook.com",
+     "count": 95,
+     "uniques": 85
+    },
+    {
+     "referrer": "bizcity.vn",
+     "count": 21,
+     "uniques": 9
+    },
+    {
+     "referrer": "Google",
+     "count": 19,
+     "uniques": 9
+    },
+    {
+     "referrer": "m.facebook.com",
+     "count": 4,
+     "uniques": 4
+    },
+    {
+     "referrer": "chat.zalo.me",
+     "count": 2,
+     "uniques": 2
+    },
+    {
+     "referrer": "web.telegram.org",
+     "count": 2,
+     "uniques": 1
+    },
+    {
+     "referrer": "chatgpt.com",
+     "count": 1,
+     "uniques": 1
+    }
+   ],
+   "paths": [
+    {
+     "path": "/hoanganh8389/open-ketoan",
+     "count": 1327,
+     "uniques": 596
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/commits/main",
+     "count": 152,
+     "uniques": 2
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/pulls",
+     "count": 64,
+     "uniques": 18
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/issues",
+     "count": 30,
+     "uniques": 27
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/tree/main/docs",
+     "count": 29,
+     "uniques": 12
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/tree/main/AI-DOC-TRUOC-KHI-VIET-TAI-LIEU-NGHIEP-VU",
+     "count": 25,
+     "uniques": 25
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/tree/main",
+     "count": 25,
+     "uniques": 17
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/stargazers",
+     "count": 20,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/compare/main...dev",
+     "count": 19,
+     "uniques": 3
+    },
+    {
+     "path": "/hoanganh8389/open-ketoan/graphs/traffic",
+     "count": 19,
+     "uniques": 1
+    }
+   ]
+  }
+ ]
+}

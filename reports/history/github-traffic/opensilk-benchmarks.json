@@ -1,0 +1,171 @@
+{
+ "schema": "opensilk_github_traffic@1",
+ "repo": "opensilk-benchmarks",
+ "last_fetched_at": "2026-12-27T11:35:11.764Z",
+ "days": [
+  {
+   "date": "2026-12-13",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 79,
+   "clone_uniques": 35,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-14",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 104,
+   "clone_uniques": 41,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-15",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 83,
+   "clone_uniques": 33,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-16",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 28,
+   "clone_uniques": 15,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-17",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-18",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-19",
+   "views": 1,
+   "view_uniques": 1,
+   "clones": 27,
+   "clone_uniques": 19,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-20",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-21",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 5,
+   "clone_uniques": 5,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-22",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 14,
+   "clone_uniques": 9,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-23",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 12,
+   "clone_uniques": 6,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-24",
+   "views": 4,
+   "view_uniques": 4,
+   "clones": 7,
+   "clone_uniques": 5,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-25",
+   "views": 3,
+   "view_uniques": 2,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-26",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 15,
+   "clone_uniques": 8,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  }
+ ],
+ "windows": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "views": 8,
+   "view_uniques": 7,
+   "clones": 382,
+   "clone_uniques": 167
+  }
+ ],
+ "popular": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 1,
+     "uniques": 1
+    }
+   ],
+   "paths": [
+    {
+     "path": "/hoanganh8389/opensilk-benchmarks",
+     "count": 6,
+     "uniques": 6
+    },
+    {
+     "path": "/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/opensilk-benchmarks/blob/main/tasks/crm-contacts/TASK.md",
+     "count": 1,
+     "uniques": 1
+    }
+   ]
+  }
+ ]
+}
