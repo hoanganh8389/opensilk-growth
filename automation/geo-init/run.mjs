@@ -12,7 +12,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname, basename, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { parseArgs, renderFooter, applyBlock, readBlock, loadRegistry } from '../lib/core.mjs';
+import { parseArgs, renderFooter, applyBlock, readBlock, loadRegistry, findRepo } from '../lib/core.mjs';
 import { entityIndex, loadEntities, GEO_FILE } from '../lib/geo.mjs';
 
 const readJson = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return null; } };
@@ -70,7 +70,8 @@ if (process.argv[1] && process.argv[1].endsWith('run.mjs')) {
   const app = readJson(join(dir, 'bizcity.app.json'));
   const pkg = readJson(join(dir, 'package.json'));
   const idx = entityIndex(loadEntities());
-  const registered = loadRegistry().repositories.some((r) => r.name === (a.repo ?? basename(dir)));
+  // [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — a checkout folder named after the alias or GitHub name is still registered
+  const registered = !!findRepo(a.repo ?? basename(dir));
   const id = String(a.id ?? app?.id ?? pkg?.name?.replace(/^@[^/]+\//, '') ?? basename(dir)).toLowerCase();
   const own = idx.get(id);
   if (own && !registered && !a.canonical) {

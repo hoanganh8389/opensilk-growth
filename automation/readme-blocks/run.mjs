@@ -12,6 +12,7 @@ const args = parseArgs(process.argv.slice(2));
 if (!args.repo || !args.dir) { console.error('usage: --repo <name> --dir <path> [--write]'); process.exit(2); }
 const registry = loadRegistry();
 // Unregistered repositories (the owner's other repos) only get the blocks named in --blocks (e.g. footer).
+// [2026-12-27 10:29 PM Johnny Chu - Chu Hoàng Anh] OBM-G6 — findRepo resolves an alias to the canonical entry
 const repo = findRepo(args.repo, registry) ?? (args.blocks ? { name: args.repo } : null);
 if (!repo) { console.error(`${args.repo} is not in registry/repositories.json (pass --blocks footer for an unregistered repo)`); process.exit(2); }
 const kinds = args.blocks ? String(args.blocks).split(',') : blocksFor(repo, registry);
