@@ -1,6 +1,7 @@
 // The OpenSilk repo standard as code. Each check returns findings:
 // { level: 'error' | 'warn', id, file?, message, fix? }
-import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor } from './core.mjs';
+import { loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor, missingTranslations } from './core.mjs';
+import { checkDrift, markerOf } from './i18n-drift.mjs';
 import { checkGeo, GEO_FILE } from './geo.mjs';
 import { checkRetailClaims, loadCases } from './retail-claims.mjs';
 
@@ -127,6 +128,22 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
     }
   }
 
+  // [2026-12-27 06:43 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-5 — translation drift across README editions (en / vi / zh-CN): runs when the repo
+  //   has a zh-CN edition or an edition carries the i18n marker; zh-CN text missing from brand/messaging.json for this repo's blocks is a warning.
+  {
+    const targets = readmeTargets(repo, (f) => files.includes(f));
+    const editions = [];
+    for (const t of targets) { if (texts[t.file] == null) texts[t.file] = await source.read(t.file); if (texts[t.file] != null) editions.push({ file: t.file, lang: t.lang, text: texts[t.file] }); }
+    if (editions.some((e) => e.lang === 'zh-CN' || markerOf(e.text))) {
+      for (const f of checkDrift(editions)) push(f);
+      if (editions.some((e) => e.lang === 'zh-CN')) {
+        const keys = ['silkExperience', 'agentLess', 'pitch', 'openNeuralese', 'marketPosition', 'redThread', 'faq', 'dualTrust', 'capabilities', 'footer', 'support', 'contact'];
+        const gaps = missingTranslations(messaging, keys);
+        if (gaps.length) push({ level: 'warn', id: 'i18n-messaging', file: 'brand/messaging.json', message: `${gaps.length} text(s) have no zh-CN yet and render in English: ${gaps.slice(0, 4).join(', ')}${gaps.length > 4 ? ' …' : ''}.` });
+      }
+    }
+  }
+
   // [2026-12-14 08:35 PM Johnny Chu - Chu Hoàng Anh] BIZ-SPEC-CORE — any repo link must be enough to get a business specification: the repo has an entry page, the README shows it, and the page points at the one template in open-silk (registry › businessSpec)
   if (repo.businessSpec) {
     const page = files.includes(repo.businessSpec) ? await source.read(repo.businessSpec) : null;
@@ -153,6 +170,14 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   const haystack = lower([texts[enFile] ?? en, meta?.description ?? repo.description].join('\n'));
   for (const c of keywords.clusters.filter((k) => !repo.community && k.targets.includes(name))) {
     if (!haystack.includes(lower(c.primary))) push({ level: 'warn', id: 'keyword', message: `primary keyword "${c.primary}" (${c.id}) is not in ${enFile} or the description.` });
+  }
+  // [2026-12-27 06:45 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-7 — Chinese clusters are looked up in the zh-CN edition, only when the repo has one.
+  const zhFile = readmeTargets(repo, (f) => files.includes(f)).find((t) => t.lang === 'zh-CN')?.file;
+  if (zhFile && texts[zhFile] != null) {
+    const zhText = lower(texts[zhFile]);
+    for (const c of keywords.clusters.filter((k) => !repo.community && k.targets.includes(name) && k['zh-CN'])) {
+      if (!zhText.includes(lower(c['zh-CN'].primary))) push({ level: 'warn', id: 'keyword-zh', file: zhFile, message: `Chinese keyword "${c['zh-CN'].primary}" (${c.id}) is not in ${zhFile}.` });
+    }
   }
 
   if (meta) {

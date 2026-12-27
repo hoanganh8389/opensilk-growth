@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-27 — Simplified Chinese (zh-CN) edition and translation-drift gate
+
+<!-- [2026-12-27 06:47 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-4/P0-5/P0-7 — owner 2026-12-27, Lane 4 China growth -->
+- One localization contract for en / vi / zh-CN in `automation/lib/core.mjs`: renderers take a language key (the old `true` = vi boolean still works). The en and vi output is byte-identical (621 block outputs compared before and after).
+- `brand/messaging.json`: `zh-CN` text next to every `vi` used by the open-silk blocks (Silks, Three Less, pitch, Open Neuralese, market position, FAQ, Dual Trust, capabilities, footer, support, contact) plus a top-level `zh-CN` override (oneLiner, vision, mission, northStar, category, corePoint, closing). Less Rebuilding / Rewriting / Rediscovery stay in English. The Chinese FAQ says plainly that Open-Kế Toán is not a claim of compliance with Chinese accounting or tax standards. A missing zh-CN text falls back to English and is reported by the audit (`i18n-messaging`).
+- `automation/lib/i18n-drift.mjs` (new) + audit: a zh-CN edition must carry `<!-- opensilk:i18n source=<hash> -->` (hash of the English edition outside generated blocks). A stale marker is a warning; a current edition must keep the same headings per level, code blocks and external links (error). Every edition should link the others (`English · Tiếng Việt · 简体中文`). vi editions without a marker are not checked.
+- `registry/repositories.json`: open-silk declares `README.md` en, `README.vi.md` vi, `README.zh-CN.md` zh-CN. `registry/keywords.json`: Chinese phrases (`zh-CN.primary`, `supporting`) on eight clusters, checked in the zh-CN edition (`keyword-zh`).
+- Tests: `test/i18n-zh-cn.test.mjs` (13).
+
 ## 2026-12-22 — "10 minutes" and "90% done" are declarations
 
 <!-- [2026-12-22 02:22 PM Johnny Chu - Chu Hoàng Anh] KSN — owner 2026-12-22 -->

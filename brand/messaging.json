@@ -200,6 +200,22 @@
       "scope": "Dành cho phần mềm có liên quan kế toán: bán hàng, mua hàng, kho, công nợ, dòng tiền, lương, tài sản và công việc đầu nguồn (CRM, hợp đồng, phê duyệt). Ứng dụng không phát sinh nghiệp vụ tài chính thì không cần ghi sổ."
     }
   },
+  "zh-CN": {
+    "oneLiner": "AI 有智能，Silks 赋予它经验。",
+    "vision": "任何人都能用 AI 构建并拥有值得信赖的软件。",
+    "mission": "让技术、数据和业务运营的所有权回归每个人，使人与 AI 能够独立地构建、使用、替换和升级应用，形成一个连续、可信、自主拥有的系统。",
+    "northStar": "把业务意图变成正确、安全、可验证、可维护结果所需的时间和成本，而不是生成了多少行代码。",
+    "category": "用于沉淀真实业务经验的开源 Neuralese 框架，服务于 AI 构建、与会计打通的软件",
+    "corePoint": {
+      "lines": [
+        "AI 不需要重建基础框架。",
+        "人不需要成为技术专家。",
+        "双方都专注于业务，使用现成的 Skill：Clone Everything、Excel to Anything、Screenshot to Anything。"
+      ],
+      "scope": "为涉及会计的软件而构建：销售、采购、库存、往来款、现金、薪资、资产，以及为它们提供数据的工作（CRM、合同、审批）。没有财务事件的应用不需要账簿。"
+    },
+    "closing": "项目越多，Silks 越多，可继承的经验就越丰富。"
+  },
   "qualifier": "90% is our design target for the reusable foundation.",
   "positioning": {
     "note": "Values and principles for marketing and communication (technical direction lives in bizcity-platform). Vision, mission, thesis, northStar and maxim are the top-level fields of this file (owner-confirmed 2026-12-05). Human-readable page: docs/POSITIONING.md (+ .vi.md); change both in the same PR.",
@@ -337,6 +353,9 @@
     },
     "vi": {
       "powered": "Powered by OpenSilk."
+    },
+    "zh-CN": {
+      "powered": "Powered by OpenSilk."
     }
   },
   "campaigns": {
@@ -418,6 +437,15 @@
       "thanks": "Cảm ơn bạn đã ủng hộ dự án.",
       "starOpenSilk": "Star OpenSilk trên GitHub"
     },
+    "zh-CN": {
+      "short": "由 OpenSilk 维护者公开构建 —— 欢迎 Star 或提交 issue：https://github.com/{repo}",
+      "long": "由 OpenSilk 维护者公开构建，让人们拥有自己的软件和数据。如果它对你有帮助，一个 GitHub Star、一个 issue 或一个 pull request 都能帮助我们改进：https://github.com/{repo}。这里的任何功能都不需要 Star 或登录。",
+      "hide": "隐藏：OPENSILK_NO_SUPPORT=1",
+      "star": "在 GitHub 上 Star",
+      "issue": "提交 issue",
+      "thanks": "感谢你对项目的支持。",
+      "starOpenSilk": "在 GitHub 上 Star OpenSilk"
+    },
     "starRepo": "open-silk",
     "starNote": "[2026-12-07 08:19 PM Johnny Chu - Chu Hoàng Anh] GROW-ADR-001 — owner 2026-12-07: every star invitation (README footer, CLI, inspector…) points to open-silk; \"Report an issue\" stays on the repo the reader is in."
   },
@@ -440,21 +468,24 @@
         "id": 1,
         "problem": {
           "en": "Bootstrapping the application",
-          "vi": "Khởi tạo ứng dụng"
+          "vi": "Khởi tạo ứng dụng",
+          "zh-CN": "应用启动"
         },
         "name": "Universal App Runner",
         "status": "partial",
         "evidence": "packages/server/src/index.ts",
         "note": {
           "en": "runner and CLI exist; validate / plan / build / start still to come",
-          "vi": "đã có runner và CLI; còn thiếu validate / plan / build / start"
+          "vi": "đã có runner và CLI; còn thiếu validate / plan / build / start",
+          "zh-CN": "已有 runner 和 CLI；validate / plan / build / start 尚待完成"
         }
       },
       {
         "id": 2,
         "problem": {
           "en": "Database",
-          "vi": "Database"
+          "vi": "Database",
+          "zh-CN": "数据库"
         },
         "name": "PostgreSQL Foundation",
         "status": "shipped",
@@ -464,7 +495,8 @@
         "id": 3,
         "problem": {
           "en": "Database change management",
-          "vi": "Quản lý thay đổi DB"
+          "vi": "Quản lý thay đổi DB",
+          "zh-CN": "数据库变更管理"
         },
         "name": "Safe Migration",
         "status": "shipped",
@@ -474,7 +506,8 @@
         "id": 4,
         "problem": {
           "en": "Sign-in and identity",
-          "vi": "Đăng nhập, định danh"
+          "vi": "Đăng nhập, định danh",
+          "zh-CN": "登录与身份"
         },
         "name": "Identity Framework",
         "status": "shipped",
@@ -484,35 +517,40 @@
         "id": 5,
         "problem": {
           "en": "Permissions",
-          "vi": "Phân quyền"
+          "vi": "Phân quyền",
+          "zh-CN": "权限"
         },
         "name": "Permission Framework",
         "status": "partial",
         "evidence": "packages/platform/src/core/roles.ts",
         "note": {
           "en": "roles and row-level security enforced; new policy engine runs in shadow mode",
-          "vi": "vai trò và row-level security đã chạy; bộ máy chính sách mới đang chạy song song (shadow)"
+          "vi": "vai trò và row-level security đã chạy; bộ máy chính sách mới đang chạy song song (shadow)",
+          "zh-CN": "角色与行级安全已强制执行；新策略引擎以影子模式运行"
         }
       },
       {
         "id": 6,
         "problem": {
           "en": "Multiple units and branches",
-          "vi": "Nhiều đơn vị, chi nhánh"
+          "vi": "Nhiều đơn vị, chi nhánh",
+          "zh-CN": "多单位与多分支"
         },
         "name": "Multi-tenant / Multi-site",
         "status": "partial",
         "evidence": "packages/platform/src/db/site-provisioner.ts",
         "note": {
           "en": "isolation and backup / restore tested; multi-site migration not yet tested",
-          "vi": "cách ly và sao lưu / khôi phục đã có test; migration nhiều site chưa có test"
+          "vi": "cách ly và sao lưu / khôi phục đã có test; migration nhiều site chưa có test",
+          "zh-CN": "隔离与备份 / 恢复已测试；多站点迁移尚未测试"
         }
       },
       {
         "id": 7,
         "problem": {
           "en": "Partner master data",
-          "vi": "Danh mục đối tác"
+          "vi": "Danh mục đối tác",
+          "zh-CN": "往来单位主数据"
         },
         "name": "Contact Master",
         "status": "shipped",
@@ -522,7 +560,8 @@
         "id": 8,
         "problem": {
           "en": "Item and asset master data",
-          "vi": "Danh mục hàng hoá, tài sản"
+          "vi": "Danh mục hàng hoá, tài sản",
+          "zh-CN": "物品与资产主数据"
         },
         "name": "Universal Item Framework",
         "status": "shipped",
@@ -532,7 +571,8 @@
         "id": 9,
         "problem": {
           "en": "Business documents",
-          "vi": "Chứng từ"
+          "vi": "Chứng từ",
+          "zh-CN": "业务单据"
         },
         "name": "Universal Document Framework",
         "status": "shipped",
@@ -542,7 +582,8 @@
         "id": 10,
         "problem": {
           "en": "Approval workflows",
-          "vi": "Quy trình phê duyệt"
+          "vi": "Quy trình phê duyệt",
+          "zh-CN": "审批流程"
         },
         "name": "Workflow Framework",
         "status": "shipped",
@@ -552,7 +593,8 @@
         "id": 11,
         "problem": {
           "en": "CRUD screens",
-          "vi": "Giao diện CRUD"
+          "vi": "Giao diện CRUD",
+          "zh-CN": "增删改查界面"
         },
         "name": "View Framework",
         "status": "shipped",
@@ -562,21 +604,24 @@
         "id": 12,
         "problem": {
           "en": "Dashboards and lookup",
-          "vi": "Dashboard, tra cứu"
+          "vi": "Dashboard, tra cứu",
+          "zh-CN": "仪表盘与查询"
         },
         "name": "Reporting & Search",
         "status": "partial",
         "evidence": "packages/platform/src/core/report.ts",
         "note": {
           "en": "reports, search and dashboard exist; quick search (Ctrl K) and background reports still to come",
-          "vi": "đã có báo cáo, tìm kiếm, dashboard; còn thiếu tìm nhanh (Ctrl K) và chạy báo cáo nền"
+          "vi": "đã có báo cáo, tìm kiếm, dashboard; còn thiếu tìm nhanh (Ctrl K) và chạy báo cáo nền",
+          "zh-CN": "已有报表、搜索和仪表盘；快速搜索（Ctrl K）和后台报表尚待完成"
         }
       },
       {
         "id": 13,
         "problem": {
           "en": "Modules and plugins",
-          "vi": "Module và plugin"
+          "vi": "Module và plugin",
+          "zh-CN": "模块与插件"
         },
         "name": "Module SDK",
         "status": "shipped",
@@ -586,7 +631,8 @@
         "id": 14,
         "problem": {
           "en": "Application integration",
-          "vi": "Tích hợp ứng dụng"
+          "vi": "Tích hợp ứng dụng",
+          "zh-CN": "应用集成"
         },
         "name": "API / MCP Contracts",
         "status": "shipped",
@@ -596,7 +642,8 @@
         "id": 15,
         "problem": {
           "en": "Data sync",
-          "vi": "Đồng bộ dữ liệu"
+          "vi": "Đồng bộ dữ liệu",
+          "zh-CN": "数据同步"
         },
         "name": "Outbox / Inbox",
         "status": "shipped",
@@ -606,7 +653,8 @@
         "id": 16,
         "problem": {
           "en": "Change history",
-          "vi": "Lịch sử thay đổi"
+          "vi": "Lịch sử thay đổi",
+          "zh-CN": "变更历史"
         },
         "name": "Audit & Traceability",
         "status": "shipped",
@@ -616,21 +664,24 @@
         "id": 17,
         "problem": {
           "en": "Accounting entries",
-          "vi": "Ghi nhận kế toán"
+          "vi": "Ghi nhận kế toán",
+          "zh-CN": "会计分录"
         },
         "name": "Open-Kế Toán",
         "status": "external",
         "evidence": "packages/contracts/src/documents.ts",
         "note": {
           "en": "double-entry ledger lives in open-ketoan; OpenSilk holds the posting contract",
-          "vi": "sổ kép nằm ở open-ketoan; OpenSilk giữ hợp đồng ghi sổ"
+          "vi": "sổ kép nằm ở open-ketoan; OpenSilk giữ hợp đồng ghi sổ",
+          "zh-CN": "复式总账在 open-ketoan 中；OpenSilk 持有记账契约"
         }
       },
       {
         "id": 18,
         "problem": {
           "en": "System health checks",
-          "vi": "Kiểm tra lỗi hệ thống"
+          "vi": "Kiểm tra lỗi hệ thống",
+          "zh-CN": "系统健康检查"
         },
         "name": "SelfCheck / DB Doctor",
         "status": "shipped",
@@ -640,28 +691,32 @@
         "id": 19,
         "problem": {
           "en": "Fixing errors and preventing repeats",
-          "vi": "Sửa lỗi và chống tái diễn"
+          "vi": "Sửa lỗi và chống tái diễn",
+          "zh-CN": "修复错误并防止重复发生"
         },
         "name": "SelfFix / Failure Ledger",
         "status": "partial",
         "evidence": "tools/kiem-loi-da-gap.mjs",
         "note": {
           "en": "failure ledger shipped; automatic repair has one recipe so far",
-          "vi": "sổ lỗi đã có; sửa tự động mới có một công thức"
+          "vi": "sổ lỗi đã có; sửa tự động mới có một công thức",
+          "zh-CN": "故障账本已发布；自动修复目前只有一个方案"
         }
       },
       {
         "id": 20,
         "problem": {
           "en": "Upgrades without data loss",
-          "vi": "Nâng cấp không mất dữ liệu"
+          "vi": "Nâng cấp không mất dữ liệu",
+          "zh-CN": "升级不丢数据"
         },
         "name": "Compatibility & Data Continuity",
         "status": "partial",
         "evidence": "tools/kiem-ban-phat-hanh.mjs",
         "note": {
           "en": "release checks and upgrade drills exist; the cross-app release matrix still has failures and skips",
-          "vi": "đã có kiểm bản phát hành và diễn tập nâng cấp; ma trận nhiều app còn ca lỗi và ca bỏ qua"
+          "vi": "đã có kiểm bản phát hành và diễn tập nâng cấp; ma trận nhiều app còn ca lỗi và ca bỏ qua",
+          "zh-CN": "已有发布检查和升级演练；跨应用发布矩阵仍有失败和跳过项"
         }
       }
     ]
@@ -730,6 +785,37 @@
         ]
       },
       "status": "Mọi phép kiểm đều chạy công khai, anh em xem từng cái trên"
+    },
+    "zh-CN": {
+      "title": "Dual Trust —— 最大的不同",
+      "lead": "AI 可以很快做出一个销售应用。但一个能运行的应用，在库存、往来款、销售成本和利润上不一定是正确的。",
+      "technical": {
+        "name": "Technical Trust",
+        "source": "OpenSilk Core",
+        "items": [
+          "安全",
+          "数据完整性",
+          "权限",
+          "事务安全",
+          "可升级",
+          "系统恢复",
+          "SelfCheck & SelfFix"
+        ]
+      },
+      "business": {
+        "name": "Business Trust",
+        "source": "Business Specs + Open-Kế Toán",
+        "items": [
+          "业务标准",
+          "库存数字正确",
+          "收入与费用正确",
+          "单据可追溯",
+          "总账对账",
+          "会计控制",
+          "税务报表依据"
+        ]
+      },
+      "status": "每一项检查都公开运行：逐项查看请访问"
     }
   },
   "pitch": {
@@ -826,6 +912,47 @@
         "Tên",
         "Vai trò"
       ]
+    },
+    "zh-CN": {
+      "lessTitle": "Three Less",
+      "lessHead": [
+        "",
+        "你复用的是什么",
+        "层级"
+      ],
+      "startTitle": "快速开始",
+      "startFrom": "从你手头已有的开始",
+      "routeHead": [
+        "你有",
+        "从这里开始",
+        "会发生什么"
+      ],
+      "proofTitle": "公开基准测试",
+      "proof": "同样的需求、同样的模型、同样的验收检查，五个起点：从零开始 → OpenSilk → + Open Library → + Business Silks → + AgentLess。每次运行都会公开，包括对我们不利的结果；每个分支累计 5 次通过后，该任务才会报告结果。",
+      "proofLink": "查看运行记录",
+      "appsTitle": "业务应用",
+      "appsHead": [
+        "领域",
+        "仓库",
+        "你不必重新研究的内容"
+      ],
+      "neuraleseTitle": "Open Neuralese",
+      "neuraleseHead": [
+        "资产类型",
+        "状态",
+        "Agent 能获得什么"
+      ],
+      "neuraleseStatus": {
+        "implemented": "已实现",
+        "partial": "部分实现",
+        "planned": "规划中"
+      },
+      "neuraleseLink": "阅读标准草案",
+      "neuraleseRelTitle": "这些名称之间的关系",
+      "neuraleseRelHead": [
+        "名称",
+        "角色"
+      ]
     }
   },
   "contact": {
@@ -843,6 +970,9 @@
     },
     "vi": {
       "label": "Liên hệ"
+    },
+    "zh-CN": {
+      "label": "联系方式"
     }
   },
   "faq": {
@@ -952,6 +1082,59 @@
           "Các thành phần mã nguồn mở theo GPL-2.0-or-later, không thu phí bản quyền. Hạ tầng, lượt AI, triển khai và hỗ trợ có thể phát sinh chi phí."
         ]
       ]
+    },
+    "zh-CN": {
+      "title": "常见问题",
+      "items": [
+        [
+          "OpenSilk 是什么？",
+          "OpenSilk 是一个开源 TypeScript 框架，用于由 AI 构建、与会计打通的企业软件。你可以复用基础框架、现有能力和业务知识——Agent 通过 Open Neuralese（一个标准草案）找到它们——并在明确的范围内验证结果。"
+        ],
+        [
+          "它是 ERP 或会计软件吗？",
+          "不是。OpenSilk 是一个基础框架，你在上面构建自己的应用。记账由独立的引擎 Open-Kế Toán 负责。应用可以独立运行，也可以通过契约与它对接。"
+        ],
+        [
+          "每个应用都必须记账吗？",
+          "不需要。只有产生财务影响的业务事件才会进入会计。CRM 或审批类应用只需指明触发记账的事件；与财务无关的工具完全不需要账簿。"
+        ],
+        [
+          "可以用它构建什么？",
+          "门店与 POS、销售、采购、库存与成本、应收款、CRM、审批、薪资和资产工具——这些软件的数字最终都会进入账簿。登录、角色、按公司隔离数据、主数据、单据和同步都已就绪。"
+        ],
+        [
+          "它能替代 Supabase 吗？",
+          "不一定。Supabase 是通用后端平台；OpenSilk 专注于业务基础和与会计打通的流程。请按需求选择。OpenSilk 目前没有发布对比结果，也没有提供 Supabase 适配器。"
+        ],
+        [
+          "它和 Odoo、ERPNext 有什么不同？",
+          "Odoo 和 ERPNext 是用 Python 编写的完整 ERP 产品，需要在其平台内安装、配置和扩展。OpenSilk 是一个 TypeScript 基础框架，你和 AI Agent 一起在上面构建自己的应用，交付应用的代码归你所有。"
+        ],
+        [
+          "它能节省多少 token？",
+          "Less Rebuilding、Less Rewriting、Less Rediscovery 的结果都尚未发布。测试协议和每一次运行都在 opensilk-benchmarks 中；每个分支累计 5 次通过后，任务才会报告结果。"
+        ],
+        [
+          "什么是 Business Silk？",
+          "一项写清楚的业务能力：意图、规则、例外，以及背后的源代码和测试链接。它是知识而不是运行时，只有在所有者同意后才会分享。"
+        ],
+        [
+          "什么是 Open Neuralese？",
+          "Open Neuralese 是我们的开放语义标准，帮助 AI Agent 发现、理解、复用、验证并演进业务知识与能力。目前它还是草案（open_neuralese@1，0.1.0-draft）：把 Business Silks、函数和契约以确定、带版本的方式投影为结构化记录，包含身份、来源、版本、可信状态和 token 预算。其他资产类型仍在规划中。它不是模型之间的隐式通信，也不是已确立的国际标准。"
+        ],
+        [
+          "它支持越南会计吗？",
+          "通过 Open-Kế Toán 支持——一个带复式总账的开源越南会计引擎（TT99）。使用前请确认每个流程已验证的范围。它不代表符合中国的会计或税务标准。"
+        ],
+        [
+          "哪些 AI 编程 Agent 可以使用？",
+          "Claude Code、Cursor、Codex 和 Gemini CLI，通过 OpenSilk Agent Skills 使用。AgentLess Skill 不依赖 OpenSilk 也能工作，并会选择最短的安全路线。"
+        ],
+        [
+          "费用和许可证是什么？",
+          "开源组件采用 GPL-2.0-or-later，没有许可费。托管、AI 使用、部署和支持可能产生费用。"
+        ]
+      ]
     }
   },
   "redThread": {
@@ -1013,6 +1196,35 @@
         "Năng lực nhắc tới đã có, hoặc ghi rõ dự kiến?",
         "Con số có nguồn, ngày; mục tiêu ghi \"mục tiêu\"?",
         "Có liên kết open-ketoan và OpenSilk?"
+      ]
+    },
+    "zh-CN": {
+      "line": "每一个涉及销售、采购或库存移动的软件，都必须记入符合会计准则的正确账簿，而这些账簿必须属于企业自己。",
+      "short": "账目正确。数据自有。",
+      "roles": {
+        "opensilk": "所有 Bizcity 仓库的基础框架：不拥有任何业务领域。",
+        "open-ketoan": "开放、自主拥有的会计软件：账目正确，数据自有。Dual Trust 在这里落地。"
+      },
+      "pillars": [
+        [
+          "账目正确",
+          "每笔交易都记入复式账簿；错误通过冲销更正，绝不删除；AI 只提出草稿，等待审批。"
+        ],
+        [
+          "数据自有",
+          "开源、自托管，数据在你自己的数据库中；更换服务商也不会丢失数据。"
+        ],
+        [
+          "用 AI 快速构建",
+          "Start with 90% done；AI 只编写你自己的业务逻辑。"
+        ]
+      ],
+      "test": [
+        "是否触及有来源依据的痛点？",
+        "是否回到账目正确或数据自有？",
+        "每项能力是否已发布或标注为规划中？",
+        "每个数字是否有来源和日期，目标是否已标注？",
+        "是否链接 open-ketoan 和 OpenSilk？"
       ]
     }
   },
@@ -1293,6 +1505,10 @@
         "vi": {
           "line": "dùng lại nền tảng OpenSilk.",
           "detail": "Đăng nhập, đa đơn vị, dữ liệu gốc, chứng từ, màn hình, quy trình, đồng bộ và migration đã có sẵn."
+        },
+        "zh-CN": {
+          "line": "复用 OpenSilk 基础框架。",
+          "detail": "登录、租户、主数据、单据、视图、工作流、同步和数据库迁移都已经就绪。"
         }
       },
       {
@@ -1309,6 +1525,10 @@
           "line": "dùng lại năng lực đã có trong Open BA.",
           "detail": "Agent tra function, class và hợp đồng đã có trước khi viết mới."
         },
+        "zh-CN": {
+          "line": "复用 Open BA 中已有的能力。",
+          "detail": "Agent 先查找已有的函数、类和契约，再决定是否编写新代码。"
+        },
         "_comment": "[2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — display name Open BA (formerly Open Library)"
       },
       {
@@ -1324,6 +1544,10 @@
         "vi": {
           "line": "dùng lại tri thức nghiệp vụ qua Silk Thread.",
           "detail": "Quy tắc, ngoại lệ và quyết định đã chốt được đọc lại, không phải nghiên cứu lại."
+        },
+        "zh-CN": {
+          "line": "通过 Silk Thread 复用业务知识。",
+          "detail": "业务规则、例外情况和已确认的决策直接读取，而不是重新研究一遍。"
         }
       }
     ],
@@ -1350,6 +1574,11 @@
         "follow": "rồi làm theo cho việc này: <mô tả thứ anh em muốn xây hoặc sửa>",
         "intro": "Dán vào coding agent là chạy. Không phải cài, không phải đăng ký.",
         "example": "Làm công cụ nhận hàng theo mặt hàng, lô, hạn dùng và số lượng. Dùng lại năng lực OpenSilk và Business Silk nếu hợp; nói rõ còn thiếu gì và kiểm lại kết quả."
+      },
+      "zh-CN": {
+        "follow": "并按照它完成这个任务：<用一句话描述你要构建或修改的内容>",
+        "intro": "把下面这段粘贴给你的编程 Agent 即可，无需安装，无需注册。",
+        "example": "构建一个收货工具，记录商品、批次、到期日和数量。在合适的地方复用 OpenSilk 能力和 Business Silks；告诉我还缺什么，并验证结果。"
       }
     },
     "routes": [
@@ -1364,6 +1593,11 @@
           "Một ý tưởng hoặc một việc cần giải quyết",
           "AgentLess Skill",
           "chọn đường ngắn nhất mà an toàn"
+        ],
+        "zh-CN": [
+          "一个想法或问题",
+          "AgentLess Skill",
+          "选择最短的安全路线"
         ]
       },
       {
@@ -1377,6 +1611,11 @@
           "Một tài liệu nghiệp vụ",
           "Clone Everything",
           "thành ứng dụng chạy được"
+        ],
+        "zh-CN": [
+          "一份业务文档",
+          "Clone Everything",
+          "把它变成可运行的应用"
         ]
       },
       {
@@ -1390,6 +1629,11 @@
           "Một file Excel",
           "Excel to Anything",
           "rút quy tắc, xác nhận rồi mới xây"
+        ],
+        "zh-CN": [
+          "一个 Excel 文件",
+          "Excel to Anything",
+          "先还原规则、确认，再构建"
         ]
       },
       {
@@ -1403,6 +1647,11 @@
           "Ảnh chụp phần mềm anh em được phép dựng lại",
           "Screenshot to Anything",
           "dựng thành app của mình"
+        ],
+        "zh-CN": [
+          "你有权重建的软件截图",
+          "Screenshot to Anything",
+          "把它重建为你自己的应用"
         ]
       },
       {
@@ -1416,6 +1665,11 @@
           "Một trang HTML hoặc bản mẫu",
           "HTML to Anything",
           "thành trang biết lưu và chia sẻ"
+        ],
+        "zh-CN": [
+          "一个 HTML 页面或原型",
+          "HTML to Anything",
+          "变成能保存数据、可分享的页面"
         ]
       },
       {
@@ -1429,6 +1683,11 @@
           "Việc khác",
           "OpenSilk Skills",
           "toàn bộ danh mục skill"
+        ],
+        "zh-CN": [
+          "其他情况",
+          "OpenSilk Skills",
+          "完整的 Skill 目录"
         ]
       }
     ],
@@ -1446,6 +1705,13 @@
         "target": "Hệ sinh thái Business Silks đang lớn dần, hướng tới hàng nghìn tài sản tri thức kế toán, CRM, bán lẻ và các lĩnh vực khác.",
         "loop": "Ý định nghiệp vụ → vibe coding → kết quả đã kiểm → Business Silk → dùng lại → bớt nghiên cứu lại",
         "own": "Đóng góp là tự nguyện: Silk nằm trong repo của anh em cho tới khi anh em đồng ý chia sẻ thẻ của nó."
+      },
+      "zh-CN": {
+        "title": "Business Silks",
+        "lead": "一条 Silk Thread 就是一项写清楚的业务能力：意图、规则、例外，以及支撑它们的代码和测试链接。",
+        "target": "可复用 Business Silks 的生态正在成长，目标是在会计、CRM、零售等领域积累数以千计的业务知识资产。",
+        "loop": "业务意图 → vibe coding → 已验证的结果 → Business Silk → 复用 → 少重复研究业务",
+        "own": "是否贡献由你决定：在你同意分享卡片之前，Silk 一直留在你自己的仓库里。"
       }
     },
     "apps": [
@@ -1458,6 +1724,10 @@
         "vi": [
           "Kế toán",
           "Kế toán kép Việt Nam: ghi sổ, giá vốn, đối chiếu"
+        ],
+        "zh-CN": [
+          "会计",
+          "越南复式记账：过账、存货成本核算、对账"
         ]
       },
       {
@@ -1469,6 +1739,10 @@
         "vi": [
           "CRM",
           "Một định danh khách hàng xuyên các kênh"
+        ],
+        "zh-CN": [
+          "CRM",
+          "跨渠道统一的客户身份"
         ]
       },
       {
@@ -1480,6 +1754,10 @@
         "vi": [
           "POS bán lẻ",
           "Giá và bán hàng cho chuỗi; thanh toán tại quầy đang làm"
+        ],
+        "zh-CN": [
+          "零售 POS",
+          "连锁门店定价与销售；收银功能规划中"
         ]
       }
     ],
@@ -1493,11 +1771,17 @@
         "title": "Kiểm chứng nhanh hơn",
         "line": "Vòng phản hồi ngắn hơn mà không nới tiêu chuẩn: `bizcity-test` chạy chính các file node:test hoặc Vitest của anh em theo lô cách ly, mỗi lô một cơ sở dữ liệu, và ghi lại lượt chạy để file bị bỏ qua không thể thành \"xanh\". Thử nghiệm, tự bật.",
         "link": "Hướng dẫn test runner"
+      },
+      "zh-CN": {
+        "title": "更快的验证",
+        "line": "缩短反馈周期，但不降低检查标准：`bizcity-test` 以隔离批次运行你现有的 node:test 或 Vitest 文件，每批一个数据库，并记录每次运行，被跳过的文件不会被当成通过。实验功能，需主动启用。",
+        "link": "测试运行器指南"
       }
     },
     "question": {
       "en": "Why pay AI to solve the same problem twice?",
-      "vi": "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?"
+      "vi": "Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?",
+      "zh-CN": "为什么要为同一个问题，花钱让 AI 解决两次？"
     }
   },
   "marketPosition": {
@@ -1531,12 +1815,21 @@
       "supportingTarget": "Bắt đầu với 90% đã hoàn tất: mục tiêu thiết kế cho phần nền móng dùng lại được.",
       "trustLine": "Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy."
     },
+    "zh-CN": {
+      "ambition": "用于沉淀真实业务经验的开源 Neuralese 框架，服务于 AI 构建、与会计打通的软件。",
+      "ambitionLead": "OpenSilk 的目标是成为",
+      "description": "一个开源框架：在 ERP 核心之上，把真实的业务经验沉淀为可复用的 Silks，服务于 AI 构建、与会计打通的软件；配合 Open Neuralese（一个开放标准草案）帮助 AI Agent 查找、核验并复用这些经验。",
+      "definition": "与会计打通的软件，是指其数据或流程会影响收入、成本、资产、库存、往来款、现金、税务、薪资或账簿背后的单据——直接通过契约，或间接通过受控来源加记账步骤。它不一定是会计软件。",
+      "supportingTarget": "Start with 90% done：这是我们对可复用基础框架的设计目标。",
+      "trustLine": "用 AI 构建。与会计打通。为可信而设计。"
+    },
     "fit": [
       {
         "tier": "A",
         "id": "accounting-core",
         "en": "Accounting core: posting, reconciliation, ledgers, period close",
         "vi": "Lõi kế toán: hạch toán, đối soát, sổ sách, khoá kỳ",
+        "zh-CN": "会计核心：过账、对账、总账、期末结账",
         "rule": "Only Open-Kế Toán posts journal entries in this architecture."
       },
       {
@@ -1544,6 +1837,7 @@
         "id": "operational-finance",
         "en": "Operations that create money, stock or obligations: POS, sales, purchasing, stock, production, assets, payroll",
         "vi": "Nghiệp vụ phát sinh tiền, hàng, nghĩa vụ: POS, bán, mua, kho, sản xuất, tài sản, lương",
+        "zh-CN": "产生资金、库存或债务的业务：POS、销售、采购、库存、生产、资产、薪资",
         "rule": "Standard documents, events, idempotency, scoped access, reconciliation."
       },
       {
@@ -1551,6 +1845,7 @@
         "id": "accounting-adjacent",
         "en": "Upstream of the books: CRM, contracts, approvals, procurement work, HR",
         "vi": "Dữ liệu đầu nguồn: CRM, hợp đồng, phê duyệt, mua sắm, nhân sự",
+        "zh-CN": "账簿上游：CRM、合同、审批、采购流程、人力资源",
         "rule": "No forced ledger posting; name the trigger that creates a financial event."
       },
       {
@@ -1558,6 +1853,7 @@
         "id": "general-tooling",
         "en": "No financial link: landing pages, notes, prototypes",
         "vi": "Không liên quan tài chính: landing page, ghi chú, bản mẫu",
+        "zh-CN": "与财务无关：落地页、笔记、原型",
         "rule": "AgentLess and the Anything skills may help; never force OpenSilk or promise an accounting benefit."
       }
     ],
@@ -1600,6 +1896,14 @@
       "claims": "Không tuyên bố tiết kiệm, tăng độ đúng hay hơn ai cho tới khi opensilk-benchmarks công bố lượt chạy agent có đối chứng.",
       "short": "Open Neuralese, chuẩn ngữ nghĩa mở giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ, hiện là bản nháp."
     },
+    "zh-CN": {
+      "definition": "Open Neuralese 是我们的开放语义标准，帮助 AI Agent 发现、理解、复用、验证并演进业务知识与能力。",
+      "today": "目前它还是草案（open_neuralese@1，0.1.0-draft）：把 Business Silks、函数和契约以确定、带版本的方式投影为结构化记录，记录中包含身份、来源、版本、可信状态和 token 预算。其他资产类型仍在规划中。",
+      "notThis": "Open Neuralese 不是模型之间的隐式通信，不是向量嵌入格式，也不是已确立的国际标准。这个名字指的是为 Agent 编写的结构化表示，与模型内部如何通信无关。",
+      "whyItMatters": "Agent 如果能找到已经存在的东西、读懂它的可信程度、只加载需要的部分，就不必重新造轮子、重写代码或重新研究业务。",
+      "claims": "在 opensilk-benchmarks 发布受控的 Agent 运行结果之前，我们不宣称任何节省、准确率提升或优势。",
+      "short": "Open Neuralese 是我们的开放语义标准，帮助 AI Agent 查找并复用业务知识与能力，目前为草案。"
+    },
     "statusVocabulary": {
       "implemented": "code and tests on bizcity-platform main, under a draft standard",
       "partial": "part of the asset type has code and tests; the rest is planned",
@@ -1614,7 +1918,8 @@
         "status": "implemented",
         "source": "docs/silk/<id>.silk.md",
         "en": "business rules, exceptions and decisions (silk.mjs project)",
-        "vi": "quy tắc, ngoại lệ, quyết định nghiệp vụ (silk.mjs project)"
+        "vi": "quy tắc, ngoại lệ, quyết định nghiệp vụ (silk.mjs project)",
+        "zh-CN": "业务规则、例外与决策（silk.mjs project）"
       },
       {
         "id": "function",
@@ -1622,7 +1927,8 @@
         "status": "implemented",
         "source": "library/<lib>/<version>.json",
         "en": "public functions in Open BA (library-agent.mjs project)",
-        "vi": "function công khai trong Open BA (library-agent.mjs project)"
+        "vi": "function công khai trong Open BA (library-agent.mjs project)",
+        "zh-CN": "Open BA 中的公开函数（library-agent.mjs project）"
       },
       {
         "id": "contract",
@@ -1630,7 +1936,8 @@
         "status": "partial",
         "source": "library symbols with role CTR; schema/**",
         "en": "contract symbols projected; JSON Schema contracts planned",
-        "vi": "symbol hợp đồng đã chiếu; hợp đồng JSON Schema còn kế hoạch"
+        "vi": "symbol hợp đồng đã chiếu; hợp đồng JSON Schema còn kế hoạch",
+        "zh-CN": "已投影契约符号；JSON Schema 契约规划中"
       },
       {
         "id": "framework",
@@ -1638,7 +1945,8 @@
         "status": "planned",
         "source": "packages and their canon",
         "en": "framework packages and their rules",
-        "vi": "gói framework và luật của chúng"
+        "vi": "gói framework và luật của chúng",
+        "zh-CN": "框架包及其规则"
       },
       {
         "id": "workflow",
@@ -1646,7 +1954,8 @@
         "status": "planned",
         "source": "flow definitions, the Flow section of a Silk",
         "en": "business flows",
-        "vi": "luồng nghiệp vụ"
+        "vi": "luồng nghiệp vụ",
+        "zh-CN": "业务流程"
       },
       {
         "id": "evidence",
@@ -1654,7 +1963,8 @@
         "status": "planned",
         "source": "bizcity_verification_run@1, library/_impact/evidence/",
         "en": "verification runs behind a claim",
-        "vi": "lượt kiểm chứng đứng sau một tuyên bố"
+        "vi": "lượt kiểm chứng đứng sau một tuyên bố",
+        "zh-CN": "支撑某项结论的验证运行"
       },
       {
         "id": "failure-knowledge",
@@ -1662,7 +1972,8 @@
         "status": "planned",
         "source": "Failure Ledger, bizcity_failure_map@1",
         "en": "known failures and their fixes",
-        "vi": "lỗi đã gặp và cách sửa"
+        "vi": "lỗi đã gặp và cách sửa",
+        "zh-CN": "已知故障及其修复"
       }
     ],
     "capabilities": [
@@ -1670,49 +1981,57 @@
         "id": "silk-projection",
         "status": "implemented",
         "en": "Business Silk projection in three levels with a token budget, which reports a budget that is too small instead of dropping rules",
-        "vi": "chiếu Business Silk theo ba mức với ngân sách token, thiếu ngân sách thì báo chứ không cắt quy tắc"
+        "vi": "chiếu Business Silk theo ba mức với ngân sách token, thiếu ngân sách thì báo chứ không cắt quy tắc",
+        "zh-CN": "Business Silk 三级投影，带 token 预算；预算不足时会报告，而不是丢弃规则"
       },
       {
         "id": "symbol-projection",
         "status": "implemented",
         "en": "function and contract-symbol projection from Open BA",
-        "vi": "chiếu function và symbol hợp đồng từ Open BA"
+        "vi": "chiếu function và symbol hợp đồng từ Open BA",
+        "zh-CN": "从 Open BA 投影函数和契约符号"
       },
       {
         "id": "library-api",
         "status": "implemented",
         "en": "Open BA serves Silk projections as JSON and Markdown, and lists them in llms.txt (bizcity.vn)",
-        "vi": "Open BA trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn)"
+        "vi": "Open BA trả phép chiếu Silk dạng JSON và Markdown, có mục trong llms.txt (bizcity.vn)",
+        "zh-CN": "Open BA 以 JSON 和 Markdown 提供 Silk 投影，并在 llms.txt（bizcity.vn）中列出"
       },
       {
         "id": "agent-entry",
         "status": "implemented",
         "en": "kit AGENTS.md files and AgentLess Skill v0.1.1 tell agents to look up and project before writing",
-        "vi": "AGENTS.md của các kit và AgentLess Skill v0.1.1 dặn agent tra và chiếu trước khi viết"
+        "vi": "AGENTS.md của các kit và AgentLess Skill v0.1.1 dặn agent tra và chiếu trước khi viết",
+        "zh-CN": "kit 中的 AGENTS.md 和 AgentLess Skill v0.1.1 要求 Agent 先查找、先投影，再编写代码"
       },
       {
         "id": "descriptor-block",
         "status": "experimental",
         "en": "optional neuralese: block (concepts, aliases) in a .silk.md; no Silk carries one yet",
-        "vi": "khối neuralese: tuỳ chọn (concepts, aliases) trong .silk.md; chưa sợi nào có"
+        "vi": "khối neuralese: tuỳ chọn (concepts, aliases) trong .silk.md; chưa sợi nào có",
+        "zh-CN": ".silk.md 中可选的 neuralese: 区块（concepts、aliases）；目前还没有 Silk 使用"
       },
       {
         "id": "other-asset-types",
         "status": "planned",
         "en": "framework, workflow, evidence, failure knowledge and JSON Schema contracts",
-        "vi": "framework, workflow, evidence, failure knowledge và hợp đồng JSON Schema"
+        "vi": "framework, workflow, evidence, failure knowledge và hợp đồng JSON Schema",
+        "zh-CN": "框架、工作流、证据、故障知识和 JSON Schema 契约"
       },
       {
         "id": "retrieval-eval",
         "status": "planned",
         "en": "a labelled question set for Silk discovery (Recall@5, Success@3)",
-        "vi": "bộ câu có nhãn để đo tra Silk (Recall@5, Success@3)"
+        "vi": "bộ câu có nhãn để đo tra Silk (Recall@5, Success@3)",
+        "zh-CN": "用于 Silk 发现的标注问题集（Recall@5、Success@3）"
       },
       {
         "id": "agent-benchmark",
         "status": "blocked",
         "en": "controlled agent benchmark of Silk retrieval vs Neuralese retrieval (budget not approved)",
-        "vi": "benchmark agent có đối chứng giữa tra Silk và tra Neuralese (chưa duyệt ngân sách)"
+        "vi": "benchmark agent có đối chứng giữa tra Silk và tra Neuralese (chưa duyệt ngân sách)",
+        "zh-CN": "Silk 检索与 Neuralese 检索的受控 Agent 基准测试（预算尚未批准）"
       }
     ],
     "relationships": {
@@ -1758,6 +2077,28 @@
         [
           "AgentLess Skill",
           "skill độc lập chọn đường đơn giản mà an toàn; trong dự án OpenSilk nó đưa agent tới thư viện trước"
+        ]
+      ],
+      "zh-CN": [
+        [
+          "OpenSilk",
+          "框架：Agent 不必重建的基础，也是发布 Open Neuralese 的项目"
+        ],
+        [
+          "Open Neuralese",
+          "语义标准：Agent 如何在 token 预算内找到资产、读懂它是什么以及可信到什么程度"
+        ],
+        [
+          "Business Silks",
+          "业务知识资产，Open Neuralese 描述的第一类资产"
+        ],
+        [
+          "Open BA",
+          "开源业务分析库（原 Open Library），负责索引和提供这些资产"
+        ],
+        [
+          "AgentLess Skill",
+          "一个独立的 Skill，选择最简单的安全路线；在 OpenSilk 项目中会先把 Agent 引向资产库"
         ]
       ]
     },
@@ -1837,6 +2178,24 @@
       "thisRepo": "Repo này",
       "comingSoon": "danh mục chiến dịch sắp ra mắt",
       "toolsLabel": "Công cụ của chiến dịch"
+    },
+    "zh-CN": {
+      "hero": [
+        "KILL SAAS NOW.",
+        "10 minutes. 90% done.",
+        "If you want."
+      ],
+      "promise": "Kill one SaaS. Own your business.",
+      "support": [
+        "Kill the subscription. Own your business.",
+        "Start with 90% done. Aim for up to 90% fewer AI tokens.",
+        "Agent Less. Build More."
+      ],
+      "challenge": "10 minutes. Kill one SaaS. If you want.",
+      "keep": "Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.",
+      "thisRepo": "This repo",
+      "comingSoon": "campaign catalog coming soon",
+      "toolsLabel": "活动工具"
     },
     "promises": [
       {
@@ -2085,6 +2444,31 @@
       ],
       "campaignLink": "Chiến dịch"
     },
+    "zh-CN": {
+      "hero": "AI 有智能，Silks 赋予它经验。",
+      "lead": "OpenSilk 是一个开源框架，将真实的业务知识和工程经验沉淀为可复用的 Silks，让不同的 AI 模型都能继承已有经验，而不必从零开始。",
+      "real": "真实的企业。真实的问题。真实的经验。",
+      "explore": [
+        "浏览",
+        "Open-Kế Toán —— 一个会计与 ERP 仓库，Silk 库仍在持续增长"
+      ],
+      "business": [
+        "Business Silks",
+        "真实的业务经验"
+      ],
+      "trust": [
+        "Trust Silks",
+        "真实的工程经验"
+      ],
+      "closing": "项目越多，Silks 越多，可继承的经验就越丰富。",
+      "lessTitle": "Three Less，更多经验。",
+      "less": [
+        "少重复造轮子 —— 复用基础框架。",
+        "少重复写代码 —— 复用现有能力。",
+        "少重复研究业务 —— 继承真实业务经验。"
+      ],
+      "campaignLink": "活动"
+    },
     "examples": [
       {
         "kind": "business",
@@ -2097,6 +2481,10 @@
         "vi": [
           "Quản lý lô theo FEFO",
           "Ưu tiên lô hết hạn sớm."
+        ],
+        "zh-CN": [
+          "FEFO 库存",
+          "按最早到期日拣货出库。"
         ]
       },
       {
@@ -2110,6 +2498,10 @@
         "vi": [
           "Đối chiếu công nợ",
           "Khớp khoản thanh toán, chứng từ và số dư."
+        ],
+        "zh-CN": [
+          "往来对账",
+          "核对收付款、单据与会计余额。"
         ]
       },
       {
@@ -2123,6 +2515,10 @@
         "vi": [
           "Điều chuyển bổ sung tồn kho",
           "Xác định lượng hàng cần bổ sung cho cửa hàng, tránh lập phiếu trùng."
+        ],
+        "zh-CN": [
+          "门店补货",
+          "计算门店补货需求，不产生重复的调拨申请。"
         ]
       },
       {
@@ -2136,6 +2532,10 @@
         "vi": [
           "Phân quyền",
           "Từ chối thao tác thiếu quyền mà không làm thay đổi dữ liệu."
+        ],
+        "zh-CN": [
+          "权限控制",
+          "拒绝未授权的操作，且不改动任何数据。"
         ]
       },
       {
@@ -2149,6 +2549,10 @@
         "vi": [
           "Cô lập worker lỗi",
           "Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững."
+        ],
+        "zh-CN": [
+          "Worker 隔离",
+          "学习如何隔离 worker 故障，并恢复持久化任务。"
         ]
       }
     ],

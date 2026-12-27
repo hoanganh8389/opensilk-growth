@@ -22,6 +22,15 @@
         "reusable business rules for AI agents",
         "xây phần mềm doanh nghiệp liên thông kế toán bằng AI"
       ],
+      "zh-CN": {
+        "primary": "业财一体化的业务软件",
+        "supporting": [
+          "用 AI 构建业财一体化应用",
+          "开源业务应用框架",
+          "订单到总账",
+          "AI 编程 ERP"
+        ]
+      },
       "targets": [
         "opensilk-agent-kit",
         "opensilk-skills",
@@ -148,6 +157,14 @@
         "build ERP with Claude Code",
         "ERP starter for coding agents"
       ],
+      "zh-CN": {
+        "primary": "用 AI 构建 ERP",
+        "supporting": [
+          "开源 ERP 框架",
+          "AI 生成 ERP",
+          "Claude Code 开发 ERP"
+        ]
+      },
       "targets": [
         "opensilk-erp-kit",
         "open-silk"
@@ -164,6 +181,13 @@
         "AI-native business framework",
         "business app foundation for TypeScript"
       ],
+      "zh-CN": {
+        "primary": "开源业务应用框架",
+        "supporting": [
+          "TypeScript 业务框架",
+          "多租户业务应用"
+        ]
+      },
       "targets": [
         "open-silk",
         "opensilk-agent-kit"
@@ -319,6 +343,12 @@
         "versioned catalogs",
         "master data governance open source"
       ],
+      "zh-CN": {
+        "primary": "TypeScript 主数据框架",
+        "supporting": [
+          "主数据管理"
+        ]
+      },
       "targets": [
         "open-silk",
         "opensilk-agent-kit"
@@ -371,6 +401,13 @@
         "own your code and your data",
         "no vendor lock-in business software"
       ],
+      "zh-CN": {
+        "primary": "可自托管的 AI 业务应用",
+        "supporting": [
+          "私有化部署",
+          "自托管 ERP"
+        ]
+      },
       "targets": [
         "opensilk-agent-kit",
         "open-silk",
@@ -510,6 +547,13 @@
         "how to reduce AI coding tokens",
         "AI coding token optimization"
       ],
+      "zh-CN": {
+        "primary": "Agent Less",
+        "supporting": [
+          "减少 AI token 消耗",
+          "复用业务经验"
+        ]
+      },
       "targets": [
         "open-silk",
         "opensilk-growth"
@@ -579,6 +623,13 @@
         "Trust Silk",
         "AgentLess"
       ],
+      "zh-CN": {
+        "primary": "AI 的经验层",
+        "supporting": [
+          "可复用的业务经验",
+          "真实世界的业务经验"
+        ]
+      },
       "targets": [
         "open-silk",
         "opensilk-growth"
@@ -618,6 +669,12 @@
         "how AI agents reuse business knowledge",
         "agent-readable business rules"
       ],
+      "zh-CN": {
+        "primary": "Open Neuralese",
+        "supporting": [
+          "AI 编程代理的上下文工程"
+        ]
+      },
       "targets": [
         "open-silk",
         "tracking-open-library",
