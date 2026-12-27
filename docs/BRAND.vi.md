@@ -4,7 +4,7 @@
 
 <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — cẩm nang thương hiệu cho định vị liên thông kế toán -->
 
-OpenSilk trông ra sao và nói thế nào. Câu chữ lấy từ [`brand/messaging.json`](../brand/messaging.json); trang này không thành nguồn thứ hai. Màu, bố cục, mẫu là **đề xuất** tới khi chủ duyệt; không đổi logo hay font chính.
+Open Backend trông ra sao và nói thế nào. Câu chữ lấy từ [`brand/messaging.json`](../brand/messaging.json); trang này không thành nguồn thứ hai. Màu, bố cục, mẫu là **đề xuất** tới khi chủ duyệt; không đổi logo hay font chính.
 
 ## 1. Kiến trúc thương hiệu
 
@@ -12,16 +12,16 @@ OpenSilk trông ra sao và nói thế nào. Câu chữ lấy từ [`brand/messag
 | --- | --- | --- |
 | Đơn vị phát hành | Bizcity | thiết kế, setup, tích hợp hệ thống doanh nghiệp |
 | Hệ sinh thái | Bizcity Open | gia đình mã nguồn mở |
-| Nền tảng | OpenSilk (`open-silk`) | phần anh em không phải xây lại |
+| Nền tảng | Open Backend (`open-silk`) | phần anh em không phải xây lại |
 | Tin cậy kế toán | Open-Kế Toán | nơi duy nhất ghi sổ |
 | Chuẩn ngữ nghĩa | Open Neuralese (bản nháp) | cách agent tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực | <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 | Thư viện BA mã nguồn mở | Open BA (tên cũ Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | phần không phải viết lại hay nghiên cứu lại, phục vụ cho agent |
 | Tài sản tri thức | Business Silk | phần không phải nghiên cứu lại |
-| Cửa vào | AgentLess Skill | đường ngắn nhất mà an toàn, dùng hay không dùng OpenSilk |
+| Cửa vào | AgentLess Skill | đường ngắn nhất mà an toàn, dùng hay không dùng Open Backend |
 
 Open Neuralese luôn viết hai chữ, N hoa, là tên chuẩn ngữ nghĩa mở (thực thể `open-neuralese`) và giới thiệu kèm "bản nháp" cho tới khi bizcity-platform phát hành v1. Không được nói nó là giao tiếp tiềm ẩn gốc giữa các mô hình hay một chuẩn quốc tế. <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 
-Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là tên tìm kiếm, không phải thực thể thứ hai. Không trình bày OpenSilk như một ERP nguyên khối, cũng không như framework chỉ để viết phần mềm kế toán.
+Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Backend" là tên tìm kiếm, không phải thực thể thứ hai. Không trình bày Open Backend như một ERP nguyên khối, cũng không như framework chỉ để viết phần mềm kế toán.
 
 ## 2. Thông điệp từ trên xuống
 
@@ -40,7 +40,7 @@ Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là
 | Câu tin cậy | Cùng AI xây dựng. Liên thông kế toán. Thiết kế hướng tới tin cậy. |
 | Mục tiêu hỗ trợ | Bắt đầu với 90% đã hoàn tất: mục tiêu thiết kế cho phần nền móng dùng lại được. |
 
-**Giới thiệu 30 giây.** Phần mềm bán hàng, mua hàng, xuất nhập kho rồi cũng phải vào một bộ sổ đúng, và bộ sổ đó nên là của anh em. OpenSilk là nền tảng mã nguồn mở để cùng AI xây loại phần mềm đó: agent dùng lại nền móng, mã và tri thức nghiệp vụ đã có thay vì làm lại, còn anh em kiểm kết quả. Agent Less. Build More.
+**Giới thiệu 30 giây.** Phần mềm bán hàng, mua hàng, xuất nhập kho rồi cũng phải vào một bộ sổ đúng, và bộ sổ đó nên là của anh em. Open Backend là nền tảng mã nguồn mở để cùng AI xây loại phần mềm đó: agent dùng lại nền móng, mã và tri thức nghiệp vụ đã có thay vì làm lại, còn anh em kiểm kết quả. Agent Less. Build More.
 
 ## 3. Giá trị và bằng chứng cần có
 
@@ -58,7 +58,7 @@ Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Silk" là
 
 Ngắn, thật, cụ thể, nói ngang hàng với anh em. Một nỗi đau thật, một ví dụ, một bước tiếp. Không thổi phồng "bầy agent", không đả kích nhà cung cấp, không bao giờ nói "AI làm đúng kế toán 100%".
 
-Bài nào cũng trả lời: vấn đề là gì, vì sao OpenSilk hợp, agent bớt làm gì, liên thông kế toán thế nào, tài sản nào được dùng lại, bằng chứng ở đâu, bắt đầu bằng cách nào.
+Bài nào cũng trả lời: vấn đề là gì, vì sao Open Backend hợp, agent bớt làm gì, liên thông kế toán thế nào, tài sản nào được dùng lại, bằng chứng ở đâu, bắt đầu bằng cách nào.
 
 ## 5. Nhận diện hình ảnh (đề xuất)
 

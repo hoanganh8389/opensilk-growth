@@ -1,8 +1,8 @@
-# OpenSilk positioning: vision, mission, values and numbers
+# Open Backend positioning: vision, mission, values and numbers
 
 [Tiếng Việt](POSITIONING.vi.md)
 
-This is the canonical **marketing and communication direction** for OpenSilk and every Bizcity Open product. Posts, landing pages, README intros, release notes and talks quote this page. The machine-readable copy is [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); change it there and here in the same pull request.
+This is the canonical **marketing and communication direction** for Open Backend and every Bizcity Open product. Posts, landing pages, README intros, release notes and talks quote this page. The machine-readable copy is [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); change it there and here in the same pull request.
 
 ## Who owns which direction
 
@@ -20,7 +20,7 @@ A product repo does not invent its own vision or numbers: it links here for the 
 
 > **AI HAS INTELLIGENCE. SILKS GIVE IT EXPERIENCE.**
 >
-> **OpenSilk — the open experience layer for AI.**
+> **Open Backend — the open experience layer for AI.**
 
 AI models reason well and know a lot from their training data. They do not have the direct experience of the people who set up, ran, repaired and accepted real business software: the exceptions, the failed attempts, the rules a chief accountant settled. **Silks** package that grounded experience as assets any AI can find, check and inherit instead of researching again, whichever model vendor it comes from.
 
@@ -57,7 +57,7 @@ Cases used today (real files on `main`; most are drafts, so never call them "ver
 - **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [OpenSilk](https://github.com/hoanganh8389/open-silk).
+- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-silk).
 
 <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> Since 2026-12-19 this is the campaign of [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) and of the product and kit repositories. The three foundation repositories (open-silk, opensilk-growth, bizcity-platform) lead with the experience hero above and keep KILL SAAS NOW as one optional link in their footer. It does not replace the product positioning below. The category line, Agent Less, Open Neuralese and Dual Trust stay the product identity.
 
@@ -68,9 +68,11 @@ Cases used today (real files on `main`; most are drafts, so never call them "ver
 
 ## Category and market position: the Neuralese framework for accounting-connected business software <!-- [2026-12-15 05:39 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
-> **The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.** <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->
+> **An open-source, self-hostable, experience-driven backend for developers and AI agents.** <!-- [2026-12-27 10:35 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27: Open Backend category -->
+>
+> Accounting-connected business software stays the focus of the business framework inside it. Formerly: The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.
 
-That sentence is the category we aim for, not a statement that the market has chosen us and not a claim that Open Neuralese is finished. Public introductions say what exists today: **An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience.** OpenSilk is not a framework for every kind of software.
+That sentence is the category we aim for, not a statement that the market has chosen us and not a claim that Open Neuralese is finished. Public introductions say what exists today: **An open-source framework that accumulates real-world business expertise into reusable Silks for AI-built, accounting-connected software, on an ERP core, with Open Neuralese, a draft open standard that helps AI agents find, check and reuse that experience.** Open Backend is not a framework for every kind of software.
 
 **Message hierarchy**, always in this order (owner 2026-12-19): the experience hero → Silks (Business + Trust) → concrete ERP cases → the three Less (Agent Less) → Open Neuralese → Dual Trust → public evidence → Zero Friction.
 
@@ -81,7 +83,7 @@ That sentence is the category we aim for, not a statement that the market has ch
 | **A. Accounting core** | posting, reconciliation, books | ledger, AR/AP, stock cost, period close | only Open-Kế Toán posts journal entries in this architecture; a person with authority sets the policy |
 | **B. Operational finance** | creates money, stock or obligations | POS, sales, purchasing, stock, production, assets, payroll | standard documents and events, idempotency, scoped access, reconciliation |
 | **C. Accounting-adjacent** | upstream of the books | CRM, contracts, approvals, procurement, HR | no forced ledger posting; name the trigger that creates a financial event |
-| **D. General tooling** | no financial link | landing pages, notes, prototypes | AgentLess and the Anything skills may help; never force OpenSilk or promise an accounting benefit |
+| **D. General tooling** | no financial link | landing pages, notes, prototypes | AgentLess and the Anything skills may help; never force Open Backend or promise an accounting benefit |
 
 Not a priority: games, consumer social, media editors, general backend-as-a-service, websites of any kind. Developers may still use the framework there; the roadmap and the marketing do not chase it.
 
@@ -106,7 +108,7 @@ Three advantages, always all three and always in this order:
 
 | | What is reused | Layer | Owner of the source |
 | --- | --- | --- | --- |
-| **Less Rebuilding** | Foundation | OpenSilk Framework | open-silk |
+| **Less Rebuilding** | Foundation | Open Backend Framework | open-silk |
 | **Less Rewriting** | Code and capabilities | Open BA (open-source business analysis library, formerly Open Library) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA --> | the owning repo, indexed in bizcity-platform |
 | **Less Rediscovery** | Business knowledge | Silk Thread | the business repo |
 
@@ -127,7 +129,7 @@ Today it is a draft (open_neuralese@1, 0.1.0-draft): a deterministic, versioned 
 
 **What it is not.** Open Neuralese is not latent communication between models, not an embedding format and not an established international standard. The name describes a structured representation written for agents; it says nothing about how models communicate internally.
 
-The five verbs, always in this order: **discover, understand, reuse, verify, evolve**. Open Neuralese is the major differentiator of OpenSilk, but it does not replace the strong point: Agent Less stays the headline, and Open Neuralese is how an agent gets to the assets behind the three Less.
+The five verbs, always in this order: **discover, understand, reuse, verify, evolve**. Open Neuralese is the major differentiator of Open Backend, but it does not replace the strong point: Agent Less stays the headline, and Open Neuralese is how an agent gets to the assets behind the three Less.
 
 **Seven asset types** (status checked against bizcity-platform `a582b8a` on 2026-12-15):
 
@@ -154,11 +156,11 @@ Not every asset becomes a `.silk.md` file: each type keeps its own source, and O
 
 | Name | Role |
 | --- | --- |
-| **OpenSilk** | the framework: the foundation agents do not rebuild, and the project that publishes Open Neuralese |
+| **Open Backend** | the framework: the foundation agents do not rebuild, and the project that publishes Open Neuralese |
 | **Open Neuralese** | the semantic standard: how an agent finds an asset, reads what it is and how far to trust it, within a token budget |
 | **Business Silks** | business knowledge assets, the first asset type Open Neuralese describes |
 | **Open BA** | the open-source business analysis library (formerly Open Library) that indexes and serves the assets |
-| **AgentLess Skill** | an independent skill that picks the simplest safe route; in an OpenSilk project it sends the agent to the library first |
+| **AgentLess Skill** | an independent skill that picks the simplest safe route; in an Open Backend project it sends the agent to the library first |
 
 **Claims.** No measured saving, accuracy gain or superiority is claimed until opensilk-benchmarks publishes a controlled agent run. The only numbers today are static: on 11 open-ketoan Silks the compact projection keeps 64 of 64 rules and is about 4% smaller than the existing `show essence` view, so the value is structure and trust status, not compression. Say "draft", "open semantic standard" and "for agents"; never say native latent communication, an international Neuralese standard, or that Neuralese saves tokens or cost.
 
@@ -180,7 +182,7 @@ A second tier under the platform North Star above, which stays as it is. Machine
 
 - **Positioning:** Bizcity Open aims to be Vietnam's first-choice open-source ecosystem for retail-chain setup, automation, optimization, standardization and systemization, with zero software license fees for its open-source components and a scale target of 100,000 orders per day.
 - **Three pillars:** (1) among the top in Vietnam: rank 2 of 7 in the surveyed set by total GitHub stars of open-source retail/accounting repositories, 2026-12-09 ([reports/retail-star-ranking](https://github.com/hoanganh8389/opensilk-growth/tree/main/reports/retail-star-ranking)); (2) first-choice positioning, zero applicable license fees, 100,000 orders per day (target, not measured); (3) implementation experience at chains in the top three of their sector (owner-reported until case files are reviewed).
-- **Rule:** star rank, first-choice positioning, license fees, customer cases and the 100k target are five separate claims; one never proves another. OpenSilk stays multi-sector; repos outside retail do not carry the 100k line.
+- **Rule:** star rank, first-choice positioning, license fees, customer cases and the 100k target are five separate claims; one never proves another. Open Backend stays multi-sector; repos outside retail do not carry the 100k line.
 
 ## Category and core point <!-- [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST --> <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
@@ -224,7 +226,7 @@ Every number below is a **design target or reference estimate, not a measured re
 
 **Time to the first working version of the main workflow** (real persistence, acceptance tests passing, not production-ready):
 
-| Software | From scratch (estimate) | OpenSilk, no skill (target) | OpenSilk + skill (target) |
+| Software | From scratch (estimate) | Open Backend, no skill (target) | Open Backend + skill (target) |
 | --- | --- | --- | --- |
 | Business accounting | 4–8 weeks | 1–2 weeks | 1–3 days |
 | Inventory management | 2–4 weeks | 3–5 days | 4–8 hours |

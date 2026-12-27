@@ -13,7 +13,9 @@ const LANGS = ['en', 'vi'];
 test('market position: the owner sentence, the factual description and the fit tiers', () => {
   // [2026-12-15 05:36 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: the Neuralese framework category; the description qualifies Open Neuralese as a draft.
   // [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: the category accumulates real-world business expertise; accounting-connected stays.
-  assert.equal(m.marketPosition.en.ambition, 'The open-source Neuralese framework for accumulating real-world business expertise for AI-built, accounting-connected software.');
+  // [2026-12-27 10:34 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27: OpenSilk becomes Open Backend; category = experience-driven backend (docs/OPEN-BACKEND-MIGRATION.md).
+  assert.equal(m.marketPosition.en.ambition, 'An open-source, self-hostable, experience-driven backend for developers and AI agents.');
+  assert.equal(m.brand, 'Open Backend');
   assert.equal(m.oneLiner, 'AI has intelligence. Silks give it experience.');
   assert.equal(m.agentLess.question.en, 'Why pay AI to solve the same problem twice?');
   assert.equal(m.category + '.', m.marketPosition.en.ambition);

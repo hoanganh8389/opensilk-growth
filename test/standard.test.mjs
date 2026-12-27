@@ -110,7 +110,7 @@ test('footer: KILL SAAS NOW call to action, English + Vietnamese when there is n
   assert.ok(en.includes('**10 minutes. 90% done. If you want.**'));
   assert.ok(en.includes('Kill one SaaS. Own your business.'));
   for (const r of ['open-cake', 'open-kiot', 'open-pos', 'open-ketoan', 'open-silk']) assert.ok(en.includes('https://github.com/hoanganh8389/' + r), r);
-  assert.ok(en.includes('Powered by OpenSilk'));
+  assert.ok(en.includes('Powered by Open Backend')) /* [2026-12-27 10:34 PM Johnny Chu - Chu Hoàng Anh] OBM-1 — owner 2026-12-27: OpenSilk becomes Open Backend; category = experience-driven backend (docs/OPEN-BACKEND-MIGRATION.md). */;
   assert.ok(!en.includes('## [Clone Everything]'), 'Clone Everything is no longer the footer campaign');
   assert.ok(en.includes('[Clone Everything](https://github.com/hoanganh8389/clone-everything)'), 'it stays linked as a tool (search alias)');
   assert.ok(en.includes('Start with 90% done.'), 'old keyword kept');
@@ -135,7 +135,7 @@ test('capabilities block: status + evidence on every row, EN + VI, Dual Trust, h
   for (const vi of [false, true]) {
     const b = renderCapabilities(vi, m, 'hoanganh8389');
     for (const x of m.capabilities.items) assert.ok(b.includes(x.name), x.name);
-    assert.match(b, /Technical Trust · OpenSilk Core/);
+    assert.match(b, /Technical Trust · Open Backend Core/);
     assert.match(b, /Business Trust · Business Specs \+ Open-Kế Toán/);
     assert.match(b, /TRUST-SCOREBOARD\.md/);
     assert.doesNotMatch(b, /certified|chứng nhận đạt|100\s?%/i);
