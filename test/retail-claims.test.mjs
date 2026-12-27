@@ -56,6 +56,11 @@ test('AT17: "0 đồng" is the license fee only', () => {
   assert.deepEqual(ids('0 đồng bản quyền phần mềm mở; hạ tầng, tích hợp và dịch vụ tính riêng.'), []);
   assert.deepEqual(ids('Mã nguồn mở không đồng nghĩa miễn phí hạ tầng, triển khai và vận hành.'), []);
   assert.deepEqual(ids('Ô tiền bỏ trống khi nhập tệp thành 0 đồng.'), [], 'an amount is not a price claim');
+  // [2026-12-27 08:52 PM Johnny Chu - Chu Hoàng Anh] CLAIMS-FREE-U — a version number before a Vietnamese word is not a price.
+  assert.deepEqual(ids('Open-Kiot 2.0 đang được phát triển cùng Bizcity Open.'), []);
+  assert.deepEqual(ids('Bizcity Open 1.0 đồng bộ đơn hàng về kế toán.'), []);
+  assert.ok(ids('Bizcity Open: phí 0đ!').includes('claims-license-scope'));
+  assert.ok(ids('Bizcity Open giá 0 VND.').includes('claims-license-scope'));
   assert.deepEqual(ids('Nhà nước hỗ trợ cung cấp miễn phí phần mềm kế toán dùng chung, tích hợp hoá đơn.'), [], 'not our claim');
 });
 

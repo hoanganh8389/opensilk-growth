@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 — License-fee check no longer reads "2.0 đang" as "0 đ"
+
+<!-- [2026-12-27 08:52 PM Johnny Chu - Chu Hoàng Anh] CLAIMS-FREE-U -->
+- `automation/lib/retail-claims.mjs`: the "0 đ / 0 đồng / 0 VND" pattern now uses Unicode lookarounds. JavaScript `\b` treats đ as a non-word character, so a version number before a Vietnamese word ("Open-Kiot 2.0 đang …") was flagged as a price claim (seen on open-kiot #169). 0đ, 0 đồng and 0 VND are still caught.
+- Tests: four cases in `test/retail-claims.test.mjs` (the version case fails on the old pattern).
+
 ## 2026-12-27 — Simplified Chinese (zh-CN) edition and translation-drift gate
 
 <!-- [2026-12-27 06:47 PM Johnny Chu - Chu Hoàng Anh] D2A-P0-4/P0-5/P0-7 — owner 2026-12-27, Lane 4 China growth -->
