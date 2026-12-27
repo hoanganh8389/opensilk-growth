@@ -26,7 +26,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 
 ## Vision and scoreboard
 - Vision: Anyone can build and own trustworthy software with AI. North Star: Time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated.
-- [OpenSilk Agent Adoption Scoreboard](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md): 59 metrics with D30–D365 R&D targets (not measured results), measured actuals with evidence, mandatory gates.
+- [Open Backend Agent Adoption Scoreboard](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md): 59 metrics with D30–D365 R&D targets (not measured results), measured actuals with evidence, mandatory gates.
 - [Bizcity Agent-Centric Strategy](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md): agent-centric architecture, Zero Friction levels, Business Registry, Growth Flywheel, roadmap D0–D365.
 
 ## Entities
@@ -45,7 +45,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [Silk Thread](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/BIZCITY-SILK-THREAD-v1.md) (id `silk-thread`; also Business Silk): A Silk Thread is one business capability written down once (intent, rules, exceptions, links to code and tests) so people and agents reuse it instead of rediscovering it.
 - [Open Neuralese](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md) (id `open-neuralese`; also open_neuralese@1, OpenSilk Neuralese): Open Neuralese is the open semantic standard OpenSilk publishes for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. Today a draft (open_neuralese@1): Business Silks, functions and contract symbols are projected into structured records with identity, provenance, version, trust status and a token budget; framework, workflow, evidence and failure knowledge are planned. It is not latent communication between models and not an established international standard.
 - [Open BA](https://bizcity.vn/open-library/) (id `open-library`; also Open Library, Open Business Analysis, Bizcity Open Library, OpenSilk Open Library): Open BA (Open Business Analysis, formerly Open Library) is the open-source business analysis library of OpenSilk: developers and agents look up business logic that is already solved, and the Business Silks, functions and contracts behind it, through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. It aims for thousands of business cases; current counts come from its scoreboard.
-- Publishing standard for every repo and fork: [OpenSilk GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md).
+- Publishing standard for every repo and fork: [Open Backend GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md).
 
 ## KILL SAAS NOW
 - 10 minutes. Kill one SaaS. If you want. Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.
@@ -56,15 +56,15 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [AgentLess](https://github.com/hoanganh8389/agentless-skill): Stop Wasting Tokens. A tool of KILL SAAS NOW.
 
 ## Start here
-- [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit): Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on OpenSilk instead of rebuilding infrastructure. Start with 90% done; just add your business document.
+- [opensilk-agent-kit](https://github.com/hoanganh8389/opensilk-agent-kit): Agent Skills + pinned registry so Claude Code, Cursor, Codex and Gemini CLI build business apps on Open Backend instead of rebuilding infrastructure. Start with 90% done; just add your business document.
 - [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit): Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter kit.
 - [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit): Build accounting software with AI, or post any POS, shop or CRM to a real double-entry ledger, on open-silk + open-ketoan.
 - [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit): Build a CRM with AI agents on open-silk + open-cake: one contact_id per person across channels, append-only touch log, omnichannel inbox.
-- [clone-everything](https://github.com/hoanganh8389/clone-everything): One business document, one app: turn a requirements doc into a working business app on OpenSilk with Claude Code, Cursor or Codex. 10 minutes; start with 90% done, just add your business document.
-- [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything): Excel to app: turn a spreadsheet into a working business application on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your Excel.
-- [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything): Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your screenshots.
-- [html-to-anything](https://github.com/hoanganh8389/html-to-anything): Paste a link, get a web page that works: run a Claude artifact or any one-page HTML with its own address, data that stays, and a link to share. Grows into business software with Clone Everything on OpenSilk.
-- [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production): Take the app you already built with AI to production: read-only audit, acceptance gates that run, a manual from real runs, a release passport. Keep what works; rebuild on OpenSilk only when it pays.
+- [clone-everything](https://github.com/hoanganh8389/clone-everything): One business document, one app: turn a requirements doc into a working business app on Open Backend with Claude Code, Cursor or Codex. 10 minutes; start with 90% done, just add your business document.
+- [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything): Excel to app: turn a spreadsheet into a working business application on Open Backend with Claude Code, Cursor or Codex. Start with 90% done. Just add your Excel.
+- [screenshot-to-anything](https://github.com/hoanganh8389/screenshot-to-anything): Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on Open Backend with Claude Code, Cursor or Codex. Start with 90% done. Just add your screenshots.
+- [html-to-anything](https://github.com/hoanganh8389/html-to-anything): Paste a link, get a web page that works: run a Claude artifact or any one-page HTML with its own address, data that stays, and a link to share. Grows into business software with Clone Everything on Open Backend.
+- [vibe-to-production](https://github.com/hoanganh8389/vibe-to-production): Take the app you already built with AI to production: read-only audit, acceptance gates that run, a manual from real runs, a release passport. Keep what works; rebuild on Open Backend only when it pays.
 
 ## Agent Skills
 - [opensilk-init](https://github.com/hoanganh8389/opensilk-agent-kit/blob/main/skills/opensilk-init/SKILL.md): skill for business-apps, erp, pos, inventory
@@ -81,10 +81,10 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [business-specification](https://github.com/hoanganh8389/open-silk/blob/main/skills/business-specification/KHUON.md): skill for business-apps
 
 ## Proof and distribution
-- [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: OpenSilk skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.
-- [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks): AI coding token benchmark: reproducible tasks that build the same business app from scratch and on OpenSilk, measuring tokens, cost, time and acceptance-test pass rate.
-- [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the OpenSilk ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
-- [open-agent](https://github.com/hoanganh8389/open-agent): Open Agent: a thin bridge for AI agents that build on OpenSilk. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.
+- [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills): Agent skills for business applications: Open Backend skills for Claude Code (plugin marketplace), Cursor, Codex and Gemini CLI. Reuse a business foundation instead of spending tokens rebuilding it.
+- [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks): AI coding token benchmark: reproducible tasks that build the same business app from scratch and on Open Backend, measuring tokens, cost, time and acceptance-test pass rate.
+- [opensilk-growth](https://github.com/hoanganh8389/opensilk-growth): Distribution engine for the Open Backend ecosystem: canonical value statement, keyword map, repo registry and GitHub Actions that audit README, topics and skills for SEO and AI-search visibility.
+- [open-agent](https://github.com/hoanganh8389/open-agent): Open Agent: a thin bridge for AI agents that build on Open Backend. A local agent identity, signed work receipts and optional sharing. No account, no server, no telemetry. Experimental.
 - [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan): Awesome Kế Toán: open AI skills for Vietnamese accountants and retail business owners — e-invoice reading, bank reconciliation, Tết gift-box costing; tested, with an Evidence Ledger. MIT.
 - [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas): Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done. Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.
 

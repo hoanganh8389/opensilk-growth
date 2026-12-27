@@ -38,8 +38,8 @@ const sum = summarize(actuals, catalog);
 function render(lang) {
   const vi = lang === 'vi';
   const T = vi
-    ? { title: 'Bảng chỉ số áp dụng OpenSilk cho agent', switch: '[English](scoreboard.md) · **Tiếng Việt**', status: 'Trạng thái', group: 'Nhóm', gates: 'Cổng bắt buộc (fail-closed)', all: 'Toàn bộ 59 chỉ số', actual: 'Số đo', ev: 'Bằng chứng', none: 'chưa đo', obs: 'Quan sát (chưa phải baseline)' }
-    : { title: 'OpenSilk Agent Adoption Scoreboard', switch: '**English** · [Tiếng Việt](scoreboard.vi.md)', status: 'Status', group: 'Group', gates: 'Mandatory gates (fail-closed)', all: 'All 59 metrics', actual: 'Actual', ev: 'Evidence', none: 'not measured', obs: 'Observations (not a baseline)' };
+    ? { title: 'Bảng chỉ số áp dụng Open Backend cho agent', switch: '[English](scoreboard.md) · **Tiếng Việt**', status: 'Trạng thái', group: 'Nhóm', gates: 'Cổng bắt buộc (fail-closed)', all: 'Toàn bộ 59 chỉ số', actual: 'Số đo', ev: 'Bằng chứng', none: 'chưa đo', obs: 'Quan sát (chưa phải baseline)' }
+    : { title: 'Open Backend Agent Adoption Scoreboard', switch: '**English** · [Tiếng Việt](scoreboard.vi.md)', status: 'Status', group: 'Group', gates: 'Mandatory gates (fail-closed)', all: 'All 59 metrics', actual: 'Actual', ev: 'Evidence', none: 'not measured', obs: 'Observations (not a baseline)' };
   const intro = vi
     ? [`Mục tiêu D30–D365 là **mục tiêu R&D đề xuất**, chưa phải kết quả đo và không phải SLA. Baseline đo trong D0–D14 sau khi ADR được thống nhất; tới lúc đó các chỉ số ở trạng thái \`unknown\`. Một chỉ số chỉ \`pass\` khi có số đo, cỡ mẫu và bằng chứng (bộ kiểm \`tools/scoreboard-check.mjs\` của bizcity-platform chặn số giả).`,
       `Chiến lược: [Bizcity Agent-Centric Strategy](${STRATEGY_URL}) · chuẩn đo: [\`bizcity_adoption_scoreboard@1\`](${STANDARD_URL}) · danh mục ${catalog.metric_schema_version}.`]

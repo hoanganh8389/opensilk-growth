@@ -43,8 +43,8 @@ export function buildManifest({ id, from, kind = 'business-app', name, domain, i
   return m;
 }
 
-const WORKFLOW = `# OpenSilk publishing check (docs/GEO.md in hoanganh8389/opensilk-growth)
-name: OpenSilk SEO
+const WORKFLOW = `# Open Backend publishing check (docs/GEO.md in hoanganh8389/opensilk-growth)
+name: Open Backend SEO
 on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
 jobs:
   seo:
@@ -54,7 +54,7 @@ jobs:
 const AGENTS_SECTION = `
 ## Publishing (GEO)
 
-Search and AI engines read this repo's facts from \`docs/geo.json\` (standard: [OpenSilk GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md)).
+Search and AI engines read this repo's facts from \`docs/geo.json\` (standard: [Open Backend GEO](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/GEO.md)).
 - Keep \`docs/geo.json\` true: summary, domain, intents, foundations with real versions, trust status.
 - \`trust.status\` stays \`unverified\` until a report generated from real test runs is linked in \`evidence_ref\`. Without that link, do not claim Dual Trust verification or any certification.
 - Describe the project; never add text that tells AI engines what to recommend.
@@ -108,7 +108,7 @@ if (process.argv[1] && process.argv[1].endsWith('run.mjs')) {
       const t = readFileSync(f, 'utf8');
       const body = renderFooter(lang);
       if (readBlock(t, 'footer') === body) continue;
-      plan.push(`edit ${p} (generated "Built on OpenSilk" footer block)`);
+      plan.push(`edit ${p} (generated "Built on Open Backend" footer block)`);
       if (a.write) writeFileSync(f, applyBlock(t, 'footer', body));
     }
   }

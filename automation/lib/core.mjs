@@ -180,7 +180,7 @@ function renderBlockFor(kind, lang, repoName, { registry = loadRegistry(), messa
       const label = r.name === repoName ? `**${r.name}** (${tr(L, 'this repo', 'repo này', '本仓库')})` : `[${githubName(r.name, registry)}](${GH(owner, r.name)})`;
       return `| ${label} | ${r.short[L] ?? r.short.en} | ${lessName(r)} |`;
     });
-    const title = tr(L, '## OpenSilk ecosystem', '## Hệ sinh thái OpenSilk', '## OpenSilk 生态');
+    const title = tr(L, '## Open Backend ecosystem', '## Hệ sinh thái Open Backend', '## Open Backend 生态');
     const tail = `_${topText(messaging, L).closing}_`;
     return [title, '', head, ...rows, '', tail].join('\n');
   }
@@ -232,14 +232,14 @@ export function renderScoreboard(lang, messaging = loadMessaging()) {
   const g = sb.summary; const tot = Object.values(g).reduce((a, x) => ({ pass: a.pass + x.pass, total: a.total + x.total }), { pass: 0, total: 0 });
   if (l === 'zh-CN') return ['## AI 构建企业应用的愿景与指标看板', '', `**愿景：** ${m.vision}`, '', `**使命：** ${m.mission}`, '', `**North Star：** ${m.northStar}`, '',
     '| North Star 指标 | D90 目标 | D365 目标 |', '| --- | ---: | ---: |', ...rows, '',
-    `<sub>D90 与 D365 为目标值。实时状态、证据及全部 ${tot.total} 项指标：[OpenSilk Agent Adoption Scoreboard](${sb.report_url}) · 战略：[Bizcity Agent-Centric](${sb.strategy_url})。</sub>`].join('\n');
+    `<sub>D90 与 D365 为目标值。实时状态、证据及全部 ${tot.total} 项指标：[Open Backend Agent Adoption Scoreboard](${sb.report_url}) · 战略：[Bizcity Agent-Centric](${sb.strategy_url})。</sub>`].join('\n');
   return vi
     ? ['## Tầm nhìn và bảng chỉ số cho ứng dụng doanh nghiệp do AI xây dựng', '', `**Tầm nhìn:** ${m.vision}`, '', `**Sứ mệnh:** ${m.mission}`, '', `**North Star:** ${m.northStar}`, '',
       '| Chỉ số North Star | Mục tiêu D90 | Mục tiêu D365 |', '| --- | ---: | ---: |', ...rows, '',
-      `<sub>Mục tiêu D90 và D365. Trạng thái sống, bằng chứng và cả ${tot.total} chỉ số: [Bảng chỉ số áp dụng OpenSilk](${sb.report_url.replace(/scoreboard\.md$/, 'scoreboard.vi.md')}) · chiến lược: [Bizcity Agent-Centric](${sb.strategy_url}).</sub>`].join('\n')
+      `<sub>Mục tiêu D90 và D365. Trạng thái sống, bằng chứng và cả ${tot.total} chỉ số: [Bảng chỉ số áp dụng Open Backend](${sb.report_url.replace(/scoreboard\.md$/, 'scoreboard.vi.md')}) · chiến lược: [Bizcity Agent-Centric](${sb.strategy_url}).</sub>`].join('\n')
     : ['## Vision and scoreboard for AI-built business applications', '', `**Vision:** ${m.vision}`, '', `**Mission:** ${m.mission}`, '', `**North Star:** ${m.northStar}`, '',
       '| North Star metric | D90 target | D365 target |', '| --- | ---: | ---: |', ...rows, '',
-      `<sub>D90 and D365 targets. Live status, evidence and all ${tot.total} metrics: [OpenSilk Agent Adoption Scoreboard](${sb.report_url}) · strategy: [Bizcity Agent-Centric](${sb.strategy_url}).</sub>`].join('\n');
+      `<sub>D90 and D365 targets. Live status, evidence and all ${tot.total} metrics: [Open Backend Agent Adoption Scoreboard](${sb.report_url}) · strategy: [Bizcity Agent-Centric](${sb.strategy_url}).</sub>`].join('\n');
 }
 
 // [2026-12-07 11:34 AM Johnny Chu - Chu Hoàng Anh] TRUST-FIRST — "see the value in seconds": core point, the framework capabilities with their REAL status
@@ -283,7 +283,7 @@ export function renderCapabilities(lang, messaging = loadMessaging(), owner = lo
     '',
     ...core.lines.map((x) => `- ${x}`),
     '',
-    tr(l, '| # | What AI usually rebuilds | OpenSilk capability | Status |', '| # | Việc AI thường phải xây lại | Năng lực OpenSilk | Trạng thái |', '| # | AI 通常要重建的部分 | OpenSilk 能力 | 状态 |'),
+    tr(l, '| # | What AI usually rebuilds | Open Backend capability | Status |', '| # | Việc AI thường phải xây lại | Năng lực Open Backend | Trạng thái |', '| # | AI 通常要重建的部分 | Open Backend 能力 | 状态 |'),
     '| ---: | --- | --- | --- |',
     ...rows,
     '',
@@ -305,7 +305,7 @@ export function renderValue(lang, messaging = loadMessaging(), repo = null, owne
   const own = repo?.agentLess;
   const links = [
     `[${tr(l, 'Try AgentLess Skill', 'Thử AgentLess Skill', '试用 AgentLess Skill')}](${a.links.agentless})`,
-    `[OpenSilk](${a.links.framework})`,
+    `[Open Backend](${a.links.framework})`,
     `[${messaging.openLibrary.name}](${a.links.library})`, // [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — label from messaging (Open BA), URL unchanged
     `[${tr(l, 'See the benchmarks', 'Xem benchmark', '查看基准测试')}](${a.links.benchmarks})`,
   ];
@@ -321,7 +321,7 @@ export function renderValue(lang, messaging = loadMessaging(), repo = null, owne
     `> ${links.join(' · ')}`,
     '>',
     // [2026-12-15 06:30 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner 2026-12-15: the category line is the key point, so it leads the shared block in bold.
-    `> **OpenSilk — ${m.category}.** ${messaging.openNeuralese[l].short} ${messaging.redThread[l].short}`,
+    `> **Open Backend — ${m.category}.** ${messaging.openNeuralese[l].short} ${messaging.redThread[l].short}`,
   ].join('\n');
 }
 

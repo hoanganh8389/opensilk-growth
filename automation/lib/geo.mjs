@@ -117,7 +117,7 @@ export function checkManifestFacts(m, { files, app, entities = loadEntities(), r
   }
   const isFoundation = (id) => ['opensilk', 'open-ketoan'].includes(idx.get(String(id).toLowerCase())?.id);
   if (t.standard === 'dual-trust' && !isFoundation(m.entity_id) && !(m.foundations ?? []).some((d) => isFoundation(d.entity_id))) {
-    add('warn', 'geo-trust', 'dual-trust names OpenSilk and Open-Kế Toán as foundations; neither is listed.');
+    add('warn', 'geo-trust', 'dual-trust names Open Backend and Open-Kế Toán as foundations; neither is listed.');
   }
   return f;
 }

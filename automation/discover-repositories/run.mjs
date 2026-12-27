@@ -27,7 +27,7 @@ const out = { unregisteredCandidates: candidates, registeredButMissing: missing,
 if (args.json) console.log(JSON.stringify(out, null, 2));
 else {
   console.log(`Public repos scanned: ${repos.filter((r) => !r.private).length}`);
-  console.log(`Unregistered OpenSilk-looking repos: ${candidates.map((c) => c.name).join(', ') || 'none'}`);
+  console.log(`Unregistered Open Backend-looking repos: ${candidates.map((c) => c.name).join(', ') || 'none'}`);
   console.log(`Registered but not on GitHub: ${missing.join(', ') || 'none'}`);
   console.log(`Registered but private: ${priv.join(', ') || 'none'}`);
 }
