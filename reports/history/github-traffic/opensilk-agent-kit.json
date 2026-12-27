@@ -1,0 +1,161 @@
+{
+ "schema": "opensilk_github_traffic@1",
+ "repo": "opensilk-agent-kit",
+ "last_fetched_at": "2026-12-27T11:35:11.764Z",
+ "days": [
+  {
+   "date": "2026-12-13",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 72,
+   "clone_uniques": 34,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-14",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 60,
+   "clone_uniques": 29,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-15",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 57,
+   "clone_uniques": 30,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-16",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 48,
+   "clone_uniques": 19,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-17",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 5,
+   "clone_uniques": 4,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-18",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 1,
+   "clone_uniques": 1,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-19",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 29,
+   "clone_uniques": 22,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-20",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 1,
+   "clone_uniques": 1,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-21",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 4,
+   "clone_uniques": 4,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-22",
+   "views": 1,
+   "view_uniques": 1,
+   "clones": 19,
+   "clone_uniques": 12,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-23",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 13,
+   "clone_uniques": 7,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-24",
+   "views": 3,
+   "view_uniques": 3,
+   "clones": 5,
+   "clone_uniques": 3,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-25",
+   "views": 1,
+   "view_uniques": 1,
+   "clones": 4,
+   "clone_uniques": 4,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-26",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  }
+ ],
+ "windows": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "views": 5,
+   "view_uniques": 5,
+   "clones": 320,
+   "clone_uniques": 160
+  }
+ ],
+ "popular": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 2,
+     "uniques": 2
+    }
+   ],
+   "paths": [
+    {
+     "path": "/hoanganh8389/opensilk-agent-kit",
+     "count": 5,
+     "uniques": 5
+    }
+   ]
+  }
+ ]
+}

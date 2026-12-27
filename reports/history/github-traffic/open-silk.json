@@ -1,0 +1,236 @@
+{
+ "schema": "opensilk_github_traffic@1",
+ "repo": "open-silk",
+ "last_fetched_at": "2026-12-27T11:35:11.764Z",
+ "days": [
+  {
+   "date": "2026-12-13",
+   "views": 11,
+   "view_uniques": 2,
+   "clones": 247,
+   "clone_uniques": 107,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-14",
+   "views": 10,
+   "view_uniques": 5,
+   "clones": 157,
+   "clone_uniques": 72,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-15",
+   "views": 23,
+   "view_uniques": 5,
+   "clones": 201,
+   "clone_uniques": 84,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-16",
+   "views": 6,
+   "view_uniques": 1,
+   "clones": 569,
+   "clone_uniques": 224,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-17",
+   "views": 6,
+   "view_uniques": 5,
+   "clones": 176,
+   "clone_uniques": 77,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-18",
+   "views": 15,
+   "view_uniques": 7,
+   "clones": 361,
+   "clone_uniques": 133,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-19",
+   "views": 10,
+   "view_uniques": 2,
+   "clones": 462,
+   "clone_uniques": 177,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-20",
+   "views": 5,
+   "view_uniques": 3,
+   "clones": 404,
+   "clone_uniques": 163,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-21",
+   "views": 50,
+   "view_uniques": 26,
+   "clones": 321,
+   "clone_uniques": 142,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-22",
+   "views": 17,
+   "view_uniques": 9,
+   "clones": 509,
+   "clone_uniques": 219,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-23",
+   "views": 3,
+   "view_uniques": 1,
+   "clones": 149,
+   "clone_uniques": 76,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-24",
+   "views": 7,
+   "view_uniques": 6,
+   "clones": 302,
+   "clone_uniques": 134,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-25",
+   "views": 4,
+   "view_uniques": 3,
+   "clones": 273,
+   "clone_uniques": 121,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-26",
+   "views": 11,
+   "view_uniques": 6,
+   "clones": 234,
+   "clone_uniques": 115,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  }
+ ],
+ "windows": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "views": 178,
+   "view_uniques": 65,
+   "clones": 4365,
+   "clone_uniques": 1134
+  }
+ ],
+ "popular": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 79,
+     "uniques": 38
+    },
+    {
+     "referrer": "Google",
+     "count": 3,
+     "uniques": 3
+    },
+    {
+     "referrer": "bizcity.vn",
+     "count": 3,
+     "uniques": 2
+    },
+    {
+     "referrer": "niubistar.com",
+     "count": 2,
+     "uniques": 2
+    },
+    {
+     "referrer": "Bing",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "referrer": "brokerod.github.io",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "referrer": "l.facebook.com",
+     "count": 1,
+     "uniques": 1
+    }
+   ],
+   "paths": [
+    {
+     "path": "/hoanganh8389/open-silk",
+     "count": 107,
+     "uniques": 56
+    },
+    {
+     "path": "/hoanganh8389/open-silk/graphs/traffic",
+     "count": 6,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-silk/blob/main/README.vi.md",
+     "count": 5,
+     "uniques": 5
+    },
+    {
+     "path": "/hoanganh8389/open-silk/tree/main",
+     "count": 5,
+     "uniques": 4
+    },
+    {
+     "path": "/hoanganh8389/open-silk/pulse",
+     "count": 5,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-silk/stargazers",
+     "count": 5,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-silk/forks",
+     "count": 4,
+     "uniques": 2
+    },
+    {
+     "path": "/hoanganh8389/open-silk/blob/main/AI-READ-FIRST-BUSINESS-SPECIFICATION/README.md",
+     "count": 3,
+     "uniques": 3
+    },
+    {
+     "path": "/hoanganh8389/open-silk/fork",
+     "count": 3,
+     "uniques": 3
+    },
+    {
+     "path": "/hoanganh8389/open-silk/issues",
+     "count": 3,
+     "uniques": 2
+    }
+   ]
+  }
+ ]
+}

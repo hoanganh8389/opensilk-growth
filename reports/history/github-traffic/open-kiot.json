@@ -1,0 +1,211 @@
+{
+ "schema": "opensilk_github_traffic@1",
+ "repo": "open-kiot",
+ "last_fetched_at": "2026-12-27T11:35:11.764Z",
+ "days": [
+  {
+   "date": "2026-12-13",
+   "views": 1,
+   "view_uniques": 1,
+   "clones": 37,
+   "clone_uniques": 15,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-14",
+   "views": 2,
+   "view_uniques": 1,
+   "clones": 89,
+   "clone_uniques": 40,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-15",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 137,
+   "clone_uniques": 59,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-16",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 122,
+   "clone_uniques": 54,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-17",
+   "views": 3,
+   "view_uniques": 3,
+   "clones": 10,
+   "clone_uniques": 5,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-18",
+   "views": 1,
+   "view_uniques": 1,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-19",
+   "views": 2,
+   "view_uniques": 1,
+   "clones": 13,
+   "clone_uniques": 9,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-20",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 5,
+   "clone_uniques": 3,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-21",
+   "views": 11,
+   "view_uniques": 9,
+   "clones": 4,
+   "clone_uniques": 4,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-22",
+   "views": 10,
+   "view_uniques": 6,
+   "clones": 21,
+   "clone_uniques": 11,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-23",
+   "views": 1,
+   "view_uniques": 1,
+   "clones": 4,
+   "clone_uniques": 4,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-24",
+   "views": 0,
+   "view_uniques": 0,
+   "clones": 6,
+   "clone_uniques": 4,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-25",
+   "views": 2,
+   "view_uniques": 2,
+   "clones": 2,
+   "clone_uniques": 2,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  },
+  {
+   "date": "2026-12-26",
+   "views": 6,
+   "view_uniques": 2,
+   "clones": 107,
+   "clone_uniques": 42,
+   "partial": false,
+   "fetched_at": "2026-12-27T11:35:11.764Z"
+  }
+ ],
+ "windows": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "views": 39,
+   "view_uniques": 26,
+   "clones": 559,
+   "clone_uniques": 222
+  }
+ ],
+ "popular": [
+  {
+   "fetched_at": "2026-12-27T11:35:11.764Z",
+   "referrers": [
+    {
+     "referrer": "github.com",
+     "count": 19,
+     "uniques": 14
+    },
+    {
+     "referrer": "bizcity.vn",
+     "count": 6,
+     "uniques": 6
+    },
+    {
+     "referrer": "Google",
+     "count": 2,
+     "uniques": 2
+    }
+   ],
+   "paths": [
+    {
+     "path": "/hoanganh8389/open-kiot",
+     "count": 30,
+     "uniques": 24
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/forks",
+     "count": 2,
+     "uniques": 2
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/blob/main/AI-DOC-TRUOC-KHI-VIET-TAI-LIEU-NGHIEP-VU/README.md",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/blob/main/CLAUDE.md",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/blob/main/docs/research/sources/B-open-pos-react.md",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/commit/08098c44f95821e92dd5d3571d0019a0bde947e7",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/fork",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/network/members",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "path": "/hoanganh8389/open-kiot/tree/main/AI-DOC-TRUOC-KHI-VIET-TAI-LIEU-NGHIEP-VU",
+     "count": 1,
+     "uniques": 1
+    }
+   ]
+  }
+ ]
+}
