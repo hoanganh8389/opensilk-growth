@@ -72,7 +72,7 @@ Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** c�
 
 - **Bằng chứng:** giá niêm yết một gói phần mềm kế toán phổ biến cho doanh nghiệp nhỏ là 6.150.000đ/năm, thêm 2.050.000đ cho mỗi người dùng/năm (MISA SME, giá niêm yết khi tra 08/12/2026). Nhiều chủ doanh nghiệp nhỏ thấy chi phí không nhỏ so với lợi ích. Rủi ro lớn nhất khi đổi phần mềm là không xuất được dữ liệu hoặc bị khoá dữ liệu. Trên thế giới, khảo sát lãnh đạo tài chính: 44% gặp phí ẩn, 14% bị tăng giá đột ngột, 81% chuyển sang lựa chọn rẻ hơn vì tăng giá (Accounting Today).
 - **Ai đau:** chủ doanh nghiệp, hộ kinh doanh.
-- **Đã có:** GPL-2.0-or-later, 0đ bản quyền, tự cài trên máy chủ của mình, dữ liệu nằm trong CSDL của chính doanh nghiệp (PostgreSQL), mã nguồn mở để ai cũng đọc được cách tính.
+- **Đã có:** GPL-2.0-or-later, 0đ bản quyền phần mềm (máy chủ, triển khai và vận hành tính riêng), tự cài trên máy chủ của mình, dữ liệu nằm trong CSDL của chính doanh nghiệp (PostgreSQL), mã nguồn mở để ai cũng đọc được cách tính. <!-- [2026-12-27 10:27 PM Johnny Chu - Chu Hoàng Anh] CLAIMS-FREE-U — nói rõ chi phí máy chủ tính riêng (regex mới bắt được "0đ" viết liền) -->
 - **Không nói:** "miễn phí hoàn toàn". Mã nguồn mở không đồng nghĩa không tốn hạ tầng, triển khai, vận hành (README open-silk đã ghi). Không nêu tên đối thủ trong nội dung công kích.
 
 ### Đ5. Dữ liệu tài chính là mục tiêu tấn công, và giờ có luật
