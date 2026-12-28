@@ -150,3 +150,15 @@ Gates: G1 ✅ (owner instruction, run without asking) · G2 ✅ · G3 ✅ · G4 
 Phase 1 (display brand): growth #78, #79; 39 repositories through `docs/open-backend-brand` PRs; open-silk #1039; open-ketoan #2925, open-kiot #192, open-cake #70; bizcity-platform #326; open-ba #25. Phase 3b: registry `github: open-backend` (this PR); generated links follow the new name.
 
 Still open: deploy tracking-open-library 0.27.0 to bizcity.vn; app pins keep the old URL until a release ≥ 0.9.18 (change `REPO` in open-backend `tools/dong-goi.mjs`); the T6/T13 library-manifest signature failures predate this work; a new logo; the launch notice.
+
+
+## 10. Debt (open, owner-tracked)
+
+<!-- [2026-12-28 08:51 AM Johnny Chu - Chu Hoàng Anh] OBM — owner 2026-12-28: record the undeployed tracking-open-library 0.27.0 as debt -->
+
+| # | Debt | Who | Done when | Since |
+|---|---|---|---|---|
+| D1 | **tracking-open-library 0.27.0 is merged (#56) but not deployed to bizcity.vn.** Until it is, the live plugin only knows `open-silk`: a webhook or lookup sent as `hoanganh8389/open-backend` is not matched to the existing record. | owner (deploy on the VPS under `/www/wwwroot/huongnguyen.vibeyeu.com.vn/wp-content/plugins/`, then `chown -R www:www`) | the plugin header on the VPS reads `Version: 0.27.0` and the open-backend library page on bizcity.vn shows the same record as before the rename | 2026-12-27 |
+| D2 | App pins still point at `open-silk` release URLs (they redirect). | lane R, next core release | release ≥ 0.9.18 built after `REPO` in open-backend `tools/dong-goi.mjs` is changed | 2026-12-27 |
+| D3 | T6/T13 library-manifest `BAD_SIGNATURE` in tracking-open-library tests (predates this migration). | tracking-open-library maintainer | both tests pass on main | before 2026-12-27 |
+| D4 | New logo; launch notice (only after D1). | owner | published | 2026-12-27 |

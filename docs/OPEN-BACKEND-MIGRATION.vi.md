@@ -150,3 +150,15 @@ Cổng: G1 ✅ (chủ giao, tự chạy) · G2 ✅ · G3 ✅ · G4 ✅ bizcity-p
 Phase 1 (tên hiển thị): growth #78, #79; 39 repo qua PR `docs/open-backend-brand`; open-silk #1039; open-ketoan #2925, open-kiot #192, open-cake #70; bizcity-platform #326; open-ba #25. Phase 3b: registry `github: open-backend` (PR này), link sinh tự động trỏ tên mới.
 
 Còn mở: triển khai tracking-open-library 0.27.0 lên bizcity.vn; ghim lõi trong app giữ URL cũ tới bản phát hành ≥ 0.9.18 (cần đổi `REPO` trong `tools/dong-goi.mjs` của open-backend); hai lỗi T6/T13 (chữ ký manifest library/) có từ trước; logo mới; thông báo ra mắt.
+
+
+## 10. Nợ (đang mở, chủ theo dõi)
+
+<!-- [2026-12-28 08:51 AM Johnny Chu - Chu Hoàng Anh] OBM — chủ 2026-12-28: ghi nợ tracking-open-library 0.27.0 chưa triển khai -->
+
+| # | Nợ | Ai làm | Xong khi | Từ |
+|---|---|---|---|---|
+| D1 | **tracking-open-library 0.27.0 đã merge (#56) nhưng chưa triển khai lên bizcity.vn.** Khi chưa lên, plugin đang chạy chỉ biết `open-silk`: webhook hay tra cứu gửi bằng `hoanganh8389/open-backend` không khớp bản ghi cũ. | chủ (triển khai trên VPS vào `/www/wwwroot/huongnguyen.vibeyeu.com.vn/wp-content/plugins/`, rồi `chown -R www:www`) | header plugin trên VPS ghi `Version: 0.27.0` và trang thư viện open-backend trên bizcity.vn hiện đúng bản ghi như trước khi đổi tên | 2026-12-27 |
+| D2 | Ghim lõi trong app vẫn trỏ URL release `open-silk` (vẫn chuyển hướng được). | lane R, bản lõi kế tiếp | bản ≥ 0.9.18 dựng sau khi đổi `REPO` trong `tools/dong-goi.mjs` của open-backend | 2026-12-27 |
+| D3 | Test T6/T13 của tracking-open-library báo `BAD_SIGNATURE` (manifest library/), có từ trước đợt này. | người giữ tracking-open-library | hai test qua trên main | trước 2026-12-27 |
+| D4 | Logo mới; thông báo ra mắt (chỉ sau D1). | chủ | đã đăng | 2026-12-27 |
