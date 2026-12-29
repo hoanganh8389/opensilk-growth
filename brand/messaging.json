@@ -1590,6 +1590,32 @@
         "follow": "并按照它完成这个任务：<用一句话描述你要构建或修改的内容>",
         "intro": "把下面这段粘贴给你的编程 Agent 即可，无需安装，无需注册。",
         "example": "构建一个收货工具，记录商品、批次、到期日和数量。在合适的地方复用 Open Backend 能力和 Business Silks；告诉我还缺什么，并验证结果。"
+      },
+      "run": {
+        "cliVersion": "0.9.18",
+        "app": "my-app",
+        "guide": "https://github.com/hoanganh8389/open-backend/blob/main/templates/tarball-app/README.md",
+        "en": {
+          "reuseTitle": "Reuse with AI",
+          "title": "Run Open Backend",
+          "intro": "You need Node.js 22.12+ and an empty PostgreSQL 15+ database. Set `DATABASE_URL` to it first (`bizcity init` copies it into `.env`), then:",
+          "after": "`npm start` prints `READY` and serves `http://127.0.0.1:4100`; the owner's first sign-in is in `.owner-signin.txt`.",
+          "guideText": "Step by step, with the first sign-in and the first record"
+        },
+        "vi": {
+          "reuseTitle": "Dùng lại cùng AI",
+          "title": "Chạy Open Backend",
+          "intro": "Anh em cần Node.js 22.12+ và một CSDL PostgreSQL 15+ còn trống. Đặt `DATABASE_URL` trỏ vào đó trước (`bizcity init` chép nó vào `.env`), rồi chạy:",
+          "after": "`npm start` in `READY` và phục vụ ở `http://127.0.0.1:4100`; thông tin đăng nhập đầu tiên của chủ nằm trong `.owner-signin.txt`.",
+          "guideText": "Từng bước, kèm lần đăng nhập và bản ghi đầu tiên"
+        },
+        "zh-CN": {
+          "reuseTitle": "借助 AI 复用",
+          "title": "运行 Open Backend",
+          "intro": "你需要 Node.js 22.12+ 和一个空的 PostgreSQL 15+ 数据库。先把 `DATABASE_URL` 指向它（`bizcity init` 会把它写入 `.env`），然后运行：",
+          "after": "`npm start` 会打印 `READY` 并在 `http://127.0.0.1:4100` 提供服务；所有者的首次登录信息在 `.owner-signin.txt` 中。",
+          "guideText": "分步说明，包括首次登录和第一条记录"
+        }
       }
     },
     "routes": [
