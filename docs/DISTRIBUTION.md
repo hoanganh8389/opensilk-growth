@@ -1,4 +1,4 @@
-# Distribution playbook: getting developers to use OpenSilk skills
+# Distribution playbook: getting developers to use Open Backend skills
 
 [Tiếng Việt](DISTRIBUTION.vi.md)
 
@@ -18,7 +18,7 @@ Content pillars: the three Less, a public Silk of the week, before / after runs,
 
 ## Open Neuralese in posts and social content <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 
-- Lead with Agent Less, then name Open Neuralese as how the agent finds what already exists: "OpenSilk is the open-source Neuralese framework for AI-built, accounting-connected business software" is the category; the introduction says what exists today and calls Open Neuralese a draft.
+- Lead with Agent Less, then name Open Neuralese as how the agent finds what already exists: "Open Backend is the open-source Neuralese framework for AI-built, accounting-connected business software" is the category; the introduction says what exists today and calls Open Neuralese a draft.
 - One post, one asset type, one real example (a Business Silk read back with its open questions, a function found instead of rewritten). Show the status column from POSITIONING; never present a planned asset type as shipped.
 - Allowed: "draft open semantic standard", "structured records with provenance and trust status", "projection under a token budget".
 - Never say: native latent communication between models, an international Neuralese standard, "Neuralese saves N% tokens", rankings or comparisons. Static measurements are quoted with their scope (11 Silks, about 4% smaller than `show essence`), never as an agent saving.
@@ -33,7 +33,7 @@ Lead each channel with one business flow that ends in the books (sale, purchase,
 | Rule | Why it drives adoption | Check |
 | --- | --- | --- |
 | Name = folder, lowercase-hyphen, `opensilk-*` | stable install name, brand search | `skill-name`, `skill-brand` |
-| Description: the job in the user's words + "Use when …" ≤ 600 chars, names OpenSilk | agents choose skills by this line | `skill-trigger`, `skill-description-long`, `skill-brand` |
+| Description: the job in the user's words + "Use when …" ≤ 600 chars, names Open Backend | agents choose skills by this line | `skill-trigger`, `skill-description-long`, `skill-brand` |
 | Builder skills ask approval before writes and forbid inventing packages/APIs | trust; one bad run ends adoption | `skill-approval`, `skill-no-invent` |
 | Under 300 lines, detail in reference files | fewer tokens per load: the product's own promise | `skill-size` |
 | "90%" only as a target | credibility | `claims-*` |

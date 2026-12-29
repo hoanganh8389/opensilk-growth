@@ -4,7 +4,7 @@
 
 <!-- [2026-12-08 08:16 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD — owner 2026-12-08: open-silk is the foundation framework for the owner's repositories; open-ketoan is the repository that brings Dual Trust together, can be deployed for real, and answers the public question of an open, self-owned accounting software. Init document: accounting-software pain points (sourced) → the core value that runs through marketing, SEO and GEO. -->
 
-This page is the **core value that runs through every piece of OpenSilk and Bizcity Open content**: posts, landing pages, READMEs, videos, talks, FAQ answers. Positioning and numbers stay in [POSITIONING](POSITIONING.md). This page answers the question in front of positioning: **why should anyone care**. Machine-readable: [`brand/messaging.json › redThread`](../brand/messaging.json).
+This page is the **core value that runs through every piece of Open Backend and Bizcity Open content**: posts, landing pages, READMEs, videos, talks, FAQ answers. Positioning and numbers stay in [POSITIONING](POSITIONING.md). This page answers the question in front of positioning: **why should anyone care**. Machine-readable: [`brand/messaging.json › redThread`](../brand/messaging.json).
 
 Status: v1, 2026-12-08; the owner approves it in its PR. Research figures carry a source and date in [§8](#8-sources); re-read the original before quoting one. The Vietnamese edition is the working copy for the Vietnamese market.
 
@@ -19,10 +19,10 @@ The red thread does not replace the headline. It is the reason behind it:
 | Layer | Line | Role |
 | --- | --- | --- |
 | Why (red thread) | Correct books. Your own data. | The shared pain of owners, household businesses, accountants and developers |
-| What (position) | An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. Agent Less. Build More. | OpenSilk's promise to people who build software |
+| What (position) | An open-source framework for AI-built, accounting-connected business software, with Open Neuralese, a draft open standard that helps AI agents find and reuse business knowledge and capabilities. Agent Less. Build More. | Open Backend's promise to people who build software |
 | Vision | Anyone can build and own trustworthy software with AI. | The long-term destination |
 
-Every piece of content follows one arc: **a real pain (sourced) → why the old way does not solve it → OpenSilk is the foundation → open-ketoan is where Dual Trust becomes real → you build your own software on it.**
+Every piece of content follows one arc: **a real pain (sourced) → why the old way does not solve it → Open Backend is the foundation → open-ketoan is where Dual Trust becomes real → you build your own software on it.**
 
 ### The thread as a picture <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->
 
@@ -30,16 +30,16 @@ Business intent → vibe coding → business application → **accounting** (whe
 
 It is a brand image, not a protocol: no app is forced to post to a ledger, and the thread is unrelated to any runtime or Silk ID.
 
-## 2. Two roles: OpenSilk is the foundation, open-ketoan is the proof
+## 2. Two roles: Open Backend is the foundation, open-ketoan is the proof
 
-| | OpenSilk ([open-silk](https://github.com/hoanganh8389/open-silk)) | Open-Kế Toán ([open-ketoan](https://github.com/hoanganh8389/open-ketoan)) |
+| | Open Backend ([open-backend](https://github.com/hoanganh8389/open-backend)) | Open-Kế Toán ([open-ketoan](https://github.com/hoanganh8389/open-ketoan)) |
 | --- | --- | --- |
-| What it is | The foundation framework of every Bizcity repository: tenants, users, permissions, master data, documents, sync, module lifecycle. It owns no business domain. | The open accounting application on OpenSilk: documents, books, inventory, cost of goods, receivables and payables. It brings **Dual Trust** together: Technical Trust (from OpenSilk) and Business & Accounting Trust (its own). |
+| What it is | The foundation framework of every Bizcity repository: tenants, users, permissions, master data, documents, sync, module lifecycle. It owns no business domain. | The open accounting application on Open Backend: documents, books, inventory, cost of goods, receivables and payables. It brings **Dual Trust** together: Technical Trust (from Open Backend) and Business & Accounting Trust (its own). |
 | Speaks to | Developers, people who build software with AI | Business owners, household businesses, accountants, and developers who need an accounting core to post to |
 | Lead line | "Don't let AI rebuild the foundation." | "Open, self-owned accounting software: correct books, your own data." |
 | Why the public cares | Anyone can make software with AI; the question is whether it can be trusted | In 2026 millions of household businesses and small firms must keep their own books and file their own taxes; the question is which software, where the data lives, who owns it |
 
-Storytelling rule: **talk about OpenSilk through open-ketoan.** A framework is hard to picture; correct, open, self-hostable books are not. When introducing OpenSilk, show open-ketoan as the first example of what the foundation makes possible.
+Storytelling rule: **talk about Open Backend through open-ketoan.** A framework is hard to picture; correct, open, self-hostable books are not. When introducing Open Backend, show open-ketoan as the first example of what the foundation makes possible.
 
 <!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> **Where it leads first:** retail chains. The red thread is the reason; [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.md) is the sector, the three pillars and the proof each claim needs.
 
@@ -65,7 +65,7 @@ Each pain lists the evidence, who feels it, what we **already have**, and what w
 
 - **Evidence:** when sales and accounting run on two systems, accountants re-key orders, customer and item lists are duplicated, stock and receivables drift apart, and period-end matching takes hours. The largest vendors write about this themselves (MISA AMIS, several articles).
 - **Who:** accountants, shop owners, developers who write the bridge.
-- **We have:** one shared master data (OpenSilk); every sale, purchase and stock move posts to the double-entry ledger through one door (open-ketoan); open contracts so third-party POS and CRM can post.
+- **We have:** one shared master data (Open Backend); every sale, purchase and stock move posts to the double-entry ledger through one door (open-ketoan); open contracts so third-party POS and CRM can post.
 - **Do not claim:** "never reconcile again". Say: **one source of data, fewer places to reconcile**.
 
 ### P4. Subscriptions per user, and locked-in data
@@ -79,7 +79,7 @@ Each pain lists the evidence, who feels it, what we **already have**, and what w
 
 - **Evidence:** the Personal Data Protection Law 91/2025/QH15 and Decree 356/2025/NĐ-CP take effect on 1 January 2026; many businesses are still unsure about technical measures. In 2025 Vietnam saw about 552,000 cyber attacks, fewer than in 2024, but 52.3% of organisations reported damage (2024: 46.15%); the focus moved from ransomware to data theft (NCA, via VCCI and Nhân Dân).
 - **Who:** owners, whoever runs IT.
-- **We have:** OpenSilk Technical Trust: role-based permissions, per-company data separation, logs, self-hosting; Prometheus / Grafana / Loki monitoring in open-ketoan.
+- **We have:** Open Backend Technical Trust: role-based permissions, per-company data separation, logs, self-hosting; Prometheus / Grafana / Loki monitoring in open-ketoan.
 - **Do not claim:** "absolutely secure", "compliant with the Personal Data Protection Law". Say: **self-hosted, you keep your data, permissions and logs built in**.
 
 ### P6. AI writes software fast, and gets the books wrong
@@ -108,7 +108,7 @@ Each pain lists the evidence, who feels it, what we **already have**, and what w
 | Pillar | Correct books | Your own data | Build fast with AI |
 | --- | --- | --- | --- |
 | Promise | Every transaction posts to a double-entry ledger by Vietnamese accounting standards; mistakes are reversed, never deleted | Open source, self-hosted, data in your own database; changing provider does not lose your data | Start with 90% done; AI writes only your own business logic |
-| Dual Trust side | Business & Accounting Trust (open-ketoan) | Technical Trust (OpenSilk) | Both, for every app on the foundation |
+| Dual Trust side | Business & Accounting Trust (open-ketoan) | Technical Trust (Open Backend) | Both, for every app on the foundation |
 | Proof we have | Append-only ledger; TT99 trading posting pack; AI proposes drafts that wait for approval | GPL-2.0-or-later; Docker self-install; permissions, company separation, logs, monitoring | Agent Skills for Claude Code, Cursor, Codex, Gemini CLI; Clone Everything |
 | Pains answered | P1, P3, P6, P8 | P4, P5, P7 | P2, P6 |
 | Primary keywords | TT99 accounting software · double-entry ledger for AI-built apps | open source accounting software · own your data | build accounting software with AI · Start with 90% done |
@@ -119,7 +119,7 @@ Each pain lists the evidence, who feels it, what we **already have**, and what w
 | --- | --- | --- | --- |
 | Owners, household businesses | P2, P4, P5 | "From 2026 you keep your own books. Keep them in books you own, not rented per user." | Visit bizcity.vn, self-install or use an implementation partner |
 | Accountants | P1, P3, P8 | "One set of books that every sales app posts to. Mistakes get a reversal; nobody can erase history." | Read the posting packs, try the demo |
-| Developers | P6, P3 | "AI writes a sales app in an afternoon. For correct books, post to open-ketoan; don't let AI invent accounting." | Star OpenSilk, run Clone Everything |
+| Developers | P6, P3 | "AI writes a sales app in an afternoon. For correct books, post to open-ketoan; don't let AI invent accounting." | Star Open Backend, run Clone Everything |
 | Associations, regulators, press | P7, P2 | "Shared accounting for millions of households should be open: readable calculations, data that belongs to its users." | Read the manifesto, contact us about a Hub |
 
 ## 6. SEO and GEO
@@ -135,15 +135,15 @@ phần mềm kế toán mã nguồn mở · phần mềm kế toán miễn phí 
 | Pillar page | Supporting articles (one pain each, ending on the red thread) |
 | --- | --- |
 | Open, self-owned accounting (open-ketoan) | Circular 99 replaces Circular 200: what accounting software must change (P1) · Household businesses after the lump-sum tax: where to start keeping books (P2) · Why sales and accounting must share one set of books (P3) · Taking your accounting data with you when you switch (P4) · Shared accounting software should be open source (P7) |
-| OpenSilk for developers | Let AI write the sales app while the books stay correct (P6) · Append-only ledgers and reversals, explained for developers · Post from your POS / CRM to open-ketoan in four steps |
+| Open Backend for developers | Let AI write the sales app while the books stay correct (P6) · Append-only ledgers and reversals, explained for developers · Post from your POS / CRM to open-ketoan in four steps |
 
-Each article: keyword in the title; the first paragraph answers the question in 2–3 sentences (so AI engines can quote it); one table or list; dated sources; an FAQ at the end (`FAQPage` when the FAQ is visible, [GEO §8](GEO.md)); links to open-ketoan and OpenSilk.
+Each article: keyword in the title; the first paragraph answers the question in 2–3 sentences (so AI engines can quote it); one table or list; dated sources; an FAQ at the end (`FAQPage` when the FAQ is visible, [GEO §8](GEO.md)); links to open-ketoan and Open Backend.
 
 ### GEO
 
 - README FAQ answers (`messaging.json › faq`) keep the red thread: "Does it handle Vietnamese accounting?" is where open-ketoan appears.
 - The prompt suite ([`registry/geo-prompts.json`](../registry/geo-prompts.json), PR #36) already asks about MISA alternatives, TT99, household businesses and ledgers for AI apps. At the next baseline change, add prompts for P2 (lump-sum tax), P5 (self-hosted accounting data) and P7 (open shared accounting software).
-- Entities: keep **OpenSilk** (framework) and **Open-Kế Toán / open-ketoan** (accounting application) exactly as in [`registry/entities.json`](../registry/entities.json); do not call open-ketoan an "accounting framework" in new content, so AI engines do not merge the two entities.
+- Entities: keep **Open Backend** (framework) and **Open-Kế Toán / open-ketoan** (accounting application) exactly as in [`registry/entities.json`](../registry/entities.json); do not call open-ketoan an "accounting framework" in new content, so AI engines do not merge the two entities.
 
 ## 7. The red-thread test (before publishing anything)
 
@@ -151,7 +151,7 @@ Each article: keyword in the title; the first paragraph answers the question in 
 2. Does it come back to **correct books** or **your own data**?
 3. Is every capability mentioned **already shipped** (or clearly marked planned)?
 4. Does every number carry a source and date, and every target the word "target" ([POSITIONING](POSITIONING.md))?
-5. Does it link to open-ketoan (correct books) and OpenSilk (the foundation)?
+5. Does it link to open-ketoan (correct books) and Open Backend (the foundation)?
 
 A "no" to question 3 or 4: do not publish.
 

@@ -4,7 +4,7 @@
 
 <!-- [2026-12-08 08:16 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD — chủ 2026-12-08: open-silk là framework nền cho các repo của chủ; open-ketoan là repo hội tụ đủ Dual Trust, triển khai được vào thực tế, đúng vấn đề xã hội quan tâm về một phần mềm kế toán mở, tự chủ. Tài liệu init: nỗi đau phần mềm kế toán (có nguồn) → giá trị cốt lõi xuyên suốt cho marketing, SEO, GEO. -->
 
-Trang này là **giá trị cốt lõi xuyên suốt** của mọi nội dung OpenSilk và Bizcity Open: bài viết, landing page, README, video, bài nói, câu trả lời FAQ. Định vị và con số vẫn nằm ở [POSITIONING](POSITIONING.vi.md). Trang này trả lời câu hỏi đứng trước định vị: **vì sao một người phải quan tâm**. Bản máy đọc: [`brand/messaging.json › redThread`](../brand/messaging.json).
+Trang này là **giá trị cốt lõi xuyên suốt** của mọi nội dung Open Backend và Bizcity Open: bài viết, landing page, README, video, bài nói, câu trả lời FAQ. Định vị và con số vẫn nằm ở [POSITIONING](POSITIONING.vi.md). Trang này trả lời câu hỏi đứng trước định vị: **vì sao một người phải quan tâm**. Bản máy đọc: [`brand/messaging.json › redThread`](../brand/messaging.json).
 
 Trạng thái: v1, 2026-12-08. Chủ duyệt trong PR. Số liệu nghiên cứu có nguồn và ngày ở [§8](#8-nguồn). Trước khi trích lại một con số, đọc lại nguồn gốc.
 
@@ -19,10 +19,10 @@ Sợi chỉ đỏ không thay khẩu hiệu. Nó là lý do đứng sau khẩu h
 | Lớp | Câu | Vai trò |
 | --- | --- | --- |
 | Vì sao (sợi chỉ đỏ) | Sổ đúng. Dữ liệu của mình. | Nỗi đau chung của chủ doanh nghiệp, hộ kinh doanh, kế toán, dev |
-| Cái gì (định vị) | Nền tảng mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán. Agent Less. Build More. | Lời hứa của OpenSilk với người xây phần mềm |
+| Cái gì (định vị) | Nền tảng mã nguồn mở để cùng AI xây phần mềm doanh nghiệp liên thông kế toán. Agent Less. Build More. | Lời hứa của Open Backend với người xây phần mềm |
 | Tầm nhìn | Bất kỳ ai cũng có thể dùng AI để tự xây dựng và sở hữu phần mềm tin cậy. | Đích dài hạn |
 
-Mọi nội dung đi theo một mạch: **nỗi đau thật (có nguồn) → vì sao cách cũ không giải được → OpenSilk là nền móng → open-ketoan là nơi Dual Trust thành sự thật → anh em tự xây phần mềm của mình trên đó.**
+Mọi nội dung đi theo một mạch: **nỗi đau thật (có nguồn) → vì sao cách cũ không giải được → Open Backend là nền móng → open-ketoan là nơi Dual Trust thành sự thật → anh em tự xây phần mềm của mình trên đó.**
 
 ### Sợi chỉ vẽ thành hình <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — chủ chốt 2026-12-14: trọng tâm là phần mềm doanh nghiệp liên quan kế toán -->
 
@@ -30,16 +30,16 @@ Mọi nội dung đi theo một mạch: **nỗi đau thật (có nguồn) → v�
 
 Đây là hình ảnh thương hiệu, không phải giao thức: không ép app nào ghi sổ, và không dính tới runtime hay Silk ID.
 
-## 2. Hai vai: OpenSilk là nền móng, open-ketoan là bằng chứng
+## 2. Hai vai: Open Backend là nền móng, open-ketoan là bằng chứng
 
-| | OpenSilk ([open-silk](https://github.com/hoanganh8389/open-silk)) | Open-Kế Toán ([open-ketoan](https://github.com/hoanganh8389/open-ketoan)) |
+| | Open Backend ([open-backend](https://github.com/hoanganh8389/open-backend)) | Open-Kế Toán ([open-ketoan](https://github.com/hoanganh8389/open-ketoan)) |
 | --- | --- | --- |
-| Là gì | Framework nền cho mọi repo của Bizcity: tenant, người dùng, phân quyền, dữ liệu gốc, chứng từ, đồng bộ, vòng đời module. Không làm chủ nghiệp vụ nào. | Ứng dụng kế toán mở chạy trên OpenSilk: chứng từ, sổ sách, tồn kho, giá vốn, công nợ. Hội tụ đủ **Dual Trust**: tin cậy kỹ thuật (từ OpenSilk) và tin cậy nghiệp vụ, kế toán (của chính nó). |
+| Là gì | Framework nền cho mọi repo của Bizcity: tenant, người dùng, phân quyền, dữ liệu gốc, chứng từ, đồng bộ, vòng đời module. Không làm chủ nghiệp vụ nào. | Ứng dụng kế toán mở chạy trên Open Backend: chứng từ, sổ sách, tồn kho, giá vốn, công nợ. Hội tụ đủ **Dual Trust**: tin cậy kỹ thuật (từ Open Backend) và tin cậy nghiệp vụ, kế toán (của chính nó). |
 | Nói với ai | Anh em dev, người dựng phần mềm bằng AI | Chủ doanh nghiệp, hộ kinh doanh, kế toán, và dev cần một lõi kế toán để ghi sổ vào |
 | Câu dẫn | "Đừng để AI xây lại nền móng." | "Phần mềm kế toán mở, tự chủ: sổ đúng, dữ liệu của mình." |
 | Vì sao xã hội quan tâm | Ai cũng có thể dùng AI làm phần mềm; câu hỏi là phần mềm đó có tin được không | Năm 2026 hàng triệu hộ kinh doanh, doanh nghiệp nhỏ phải tự ghi sổ, tự kê khai; câu hỏi là dùng phần mềm gì, dữ liệu nằm ở đâu, ai sở hữu |
 
-Quy tắc kể chuyện: **nói về OpenSilk bằng open-ketoan.** Một framework khó hình dung; một bộ sổ kế toán đúng, mở, tự cài được thì ai cũng hiểu. Khi giới thiệu OpenSilk, đưa open-ketoan ra làm ví dụ đầu tiên của những gì nền móng làm được.
+Quy tắc kể chuyện: **nói về Open Backend bằng open-ketoan.** Một framework khó hình dung; một bộ sổ kế toán đúng, mở, tự cài được thì ai cũng hiểu. Khi giới thiệu Open Backend, đưa open-ketoan ra làm ví dụ đầu tiên của những gì nền móng làm được.
 
 <!-- [2026-12-09 10:24 PM Johnny Chu - Chu Hoàng Anh] RETAIL-LEADERSHIP --> **Dẫn đầu ở đâu trước:** chuỗi bán lẻ. Sợi chỉ đỏ là lý do; [RETAIL-LEADERSHIP](RETAIL-LEADERSHIP.vi.md) là ngành, ba trụ cột và bằng chứng mỗi tuyên bố cần.
 
@@ -65,7 +65,7 @@ Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** c�
 
 - **Bằng chứng:** khi bán hàng và kế toán dùng hai hệ thống, kế toán phải nhập lại đơn hàng, danh mục khách và hàng bị trùng, tồn kho và công nợ không khớp, cuối kỳ mất hàng giờ đối chiếu. Chính các nhà cung cấp lớn viết về vấn đề này (MISA AMIS, nhiều bài).
 - **Ai đau:** kế toán, chủ cửa hàng, dev phải viết cầu nối.
-- **Đã có:** một bộ dữ liệu gốc dùng chung (OpenSilk), mọi nghiệp vụ bán, mua, kho ghi vào sổ kép qua một cửa (open-ketoan). Hợp đồng mở để POS, CRM của bên khác ghi sổ vào.
+- **Đã có:** một bộ dữ liệu gốc dùng chung (Open Backend), mọi nghiệp vụ bán, mua, kho ghi vào sổ kép qua một cửa (open-ketoan). Hợp đồng mở để POS, CRM của bên khác ghi sổ vào.
 - **Chưa có / không nói:** "không bao giờ phải đối chiếu". Nói đúng: **cùng một nguồn dữ liệu, ít chỗ phải đối chiếu hơn**.
 
 ### Đ4. Thuê bao, theo đầu người, và bị khoá dữ liệu
@@ -79,7 +79,7 @@ Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** c�
 
 - **Bằng chứng:** Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP có hiệu lực từ 01/01/2026; nhiều doanh nghiệp còn lúng túng về biện pháp kỹ thuật. Năm 2025 Việt Nam ghi nhận khoảng 552.000 cuộc tấn công mạng, ít hơn 2024 nhưng 52,3% cơ quan, doanh nghiệp xác nhận bị thiệt hại (2024: 46,15%); trọng tâm chuyển từ mã hoá tống tiền sang đánh cắp dữ liệu (NCA, qua VCCI, Nhân Dân).
 - **Ai đau:** chủ doanh nghiệp, người phụ trách IT.
-- **Đã có:** tin cậy kỹ thuật của OpenSilk: phân quyền theo vai, tách dữ liệu theo công ty, nhật ký, tự host; giám sát Prometheus / Grafana / Loki trong open-ketoan.
+- **Đã có:** tin cậy kỹ thuật của Open Backend: phân quyền theo vai, tách dữ liệu theo công ty, nhật ký, tự host; giám sát Prometheus / Grafana / Loki trong open-ketoan.
 - **Không nói:** "an toàn tuyệt đối", "tuân thủ Luật Bảo vệ dữ liệu cá nhân". Nói đúng: **tự host, tự giữ dữ liệu, có sẵn phân quyền và nhật ký**.
 
 ### Đ6. AI viết phần mềm rất nhanh, nhưng hay sai sổ
@@ -108,7 +108,7 @@ Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** c�
 | Trụ | Sổ đúng | Dữ liệu của mình | Xây nhanh với AI |
 | --- | --- | --- | --- |
 | Lời hứa | Mọi nghiệp vụ ghi vào sổ kép theo chuẩn kế toán Việt Nam; sai thì đảo, không xoá | Mã nguồn mở, tự cài, dữ liệu trong CSDL của anh em; đổi nhà cung cấp không mất dữ liệu | Bắt đầu với 90% đã hoàn tất; AI chỉ viết phần nghiệp vụ riêng |
-| Vế Dual Trust | Tin cậy nghiệp vụ & kế toán (open-ketoan) | Tin cậy kỹ thuật (OpenSilk) | Cả hai, cho mọi app xây trên nền |
+| Vế Dual Trust | Tin cậy nghiệp vụ & kế toán (open-ketoan) | Tin cậy kỹ thuật (Open Backend) | Cả hai, cho mọi app xây trên nền |
 | Bằng chứng đã có | Sổ cái chỉ thêm; gói định khoản TT99 thương mại; AI chỉ đề xuất nháp chờ duyệt | GPL-2.0-or-later; Docker tự cài; phân quyền, tách công ty, nhật ký, giám sát | Agent Skills cho Claude Code, Cursor, Codex, Gemini CLI; Clone Everything |
 | Nỗi đau trả lời | Đ1, Đ3, Đ6, Đ8 | Đ4, Đ5, Đ7 | Đ2, Đ6 |
 | Từ khoá chính | phần mềm kế toán Thông tư 99 · sổ kép cho app AI | phần mềm kế toán mã nguồn mở · tự chủ dữ liệu | build accounting software with AI · Start with 90% done |
@@ -119,7 +119,7 @@ Mỗi nỗi đau ghi: bằng chứng, ai đau, câu trả lời **đã có** c�
 | --- | --- | --- | --- |
 | Chủ doanh nghiệp, hộ kinh doanh | Đ2, Đ4, Đ5 | "Từ 2026 anh chị phải tự ghi sổ. Ghi vào bộ sổ của chính mình, không phải thuê theo đầu người." | Xem bizcity.vn, tự cài hoặc dùng đối tác triển khai |
 | Kế toán | Đ1, Đ3, Đ8 | "Một bộ sổ, mọi phần mềm bán hàng ghi vào cùng một chỗ. Sai thì có bút toán đảo, không ai xoá được lịch sử." | Đọc gói định khoản, thử bản demo |
-| Anh em dev | Đ6, Đ3 | "AI viết app bán hàng trong một buổi chiều. Để sổ đúng, cho app ghi vào open-ketoan, đừng để AI tự chế kế toán." | Star OpenSilk, chạy Clone Everything |
+| Anh em dev | Đ6, Đ3 | "AI viết app bán hàng trong một buổi chiều. Để sổ đúng, cho app ghi vào open-ketoan, đừng để AI tự chế kế toán." | Star Open Backend, chạy Clone Everything |
 | Hiệp hội, nhà quản lý, báo chí | Đ7, Đ2 | "Kế toán dùng chung cho hàng triệu hộ nên mở: đọc được cách tính, dữ liệu thuộc về người dùng." | Đọc tuyên ngôn, liên hệ hợp tác Hub |
 
 ## 6. SEO và GEO
@@ -135,15 +135,15 @@ Cụm "hoá đơn điện tử máy tính tiền" **chưa** dùng làm từ kho�
 | Trang trụ | Bài vệ tinh (mỗi bài một nỗi đau, kết bằng sợi chỉ đỏ) |
 | --- | --- |
 | Phần mềm kế toán mở, tự chủ (open-ketoan) | Thông tư 99 thay Thông tư 200: phần mềm kế toán cần đổi gì (Đ1) · Hộ kinh doanh hết thuế khoán: bắt đầu ghi sổ từ đâu (Đ2) · Vì sao bán hàng và kế toán phải chung một sổ (Đ3) · Mang dữ liệu kế toán theo khi đổi phần mềm (Đ4) · Kế toán dùng chung nên mở mã nguồn (Đ7) |
-| OpenSilk cho dev | Để AI viết app bán hàng mà sổ vẫn đúng (Đ6) · Sổ cái chỉ thêm và bút toán đảo: giải thích cho dev · Cho POS / CRM ghi sổ vào open-ketoan trong 4 bước |
+| Open Backend cho dev | Để AI viết app bán hàng mà sổ vẫn đúng (Đ6) · Sổ cái chỉ thêm và bút toán đảo: giải thích cho dev · Cho POS / CRM ghi sổ vào open-ketoan trong 4 bước |
 
-Mỗi bài: tiêu đề chứa từ khoá; đoạn đầu trả lời thẳng câu hỏi trong 2–3 câu (để công cụ AI trích được); một bảng hoặc danh sách; nguồn có ngày; FAQ ở cuối (`FAQPage` khi FAQ hiện trên trang, [GEO §8](GEO.vi.md)); liên kết về open-ketoan và OpenSilk.
+Mỗi bài: tiêu đề chứa từ khoá; đoạn đầu trả lời thẳng câu hỏi trong 2–3 câu (để công cụ AI trích được); một bảng hoặc danh sách; nguồn có ngày; FAQ ở cuối (`FAQPage` khi FAQ hiện trên trang, [GEO §8](GEO.vi.md)); liên kết về open-ketoan và Open Backend.
 
 ### GEO
 
 - Câu trả lời FAQ trong README (`messaging.json › faq`) giữ sợi chỉ đỏ: câu "Có làm được kế toán Việt Nam không?" là chỗ open-ketoan xuất hiện.
 - Bộ câu hỏi đo ([`registry/geo-prompts.json`](../registry/geo-prompts.json), PR #36) đã có các câu về thay MISA, TT99, hộ kinh doanh, sổ kép cho app AI. Khi đổi bộ ở mốc đo sau, thêm câu cho Đ2 (bỏ thuế khoán), Đ5 (dữ liệu kế toán tự host) và Đ7 (phần mềm kế toán dùng chung mở).
-- Thực thể: giữ đúng tên **OpenSilk** (framework) và **Open-Kế Toán / open-ketoan** (ứng dụng kế toán) như [`registry/entities.json`](../registry/entities.json); không gọi open-ketoan là "framework kế toán" trong nội dung mới, để công cụ AI không nhầm hai thực thể.
+- Thực thể: giữ đúng tên **Open Backend** (framework) và **Open-Kế Toán / open-ketoan** (ứng dụng kế toán) như [`registry/entities.json`](../registry/entities.json); không gọi open-ketoan là "framework kế toán" trong nội dung mới, để công cụ AI không nhầm hai thực thể.
 
 ## 7. Phép thử sợi chỉ đỏ (mọi nội dung trước khi đăng)
 
@@ -151,7 +151,7 @@ Mỗi bài: tiêu đề chứa từ khoá; đoạn đầu trả lời thẳng c�
 2. Có quay về **sổ đúng** hoặc **dữ liệu của mình** không?
 3. Mọi năng lực nhắc tới đều **đã có** (hoặc ghi rõ dự kiến) chưa?
 4. Mọi con số có nguồn và ngày, con số mục tiêu có chữ "mục tiêu" chưa ([POSITIONING](POSITIONING.vi.md))?
-5. Có liên kết về open-ketoan (sổ đúng) và OpenSilk (nền móng) không?
+5. Có liên kết về open-ketoan (sổ đúng) và Open Backend (nền móng) không?
 
 Trả lời "không" ở câu 3 hoặc 4: không đăng.
 

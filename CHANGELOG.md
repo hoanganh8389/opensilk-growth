@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-29 — Open Backend first: build together, one module per agent
+
+<!-- [2026-12-29 10:21 PM Johnny Chu - Chu Hoàng Anh] OBF-1 — owner 2026-12-29: Open Backend first on bizcity.vn -->
+- `brand/messaging.json › collaboration` (EN / VI): hero, module-per-agent model, learning loop and tagline for bizcity.vn. "Hundreds of agents" is recorded as a vision, not a measured count. The README hero and the campaign do not change.
+- Current descriptions still saying OpenSilk now say Open Backend: 9 entities, RED-THREAD, POSITIONING, STRATEGY, DISTRIBUTION, AGENTS (EN + VI). Ids, aliases, repo keys, markers and stamped history unchanged.
+- Silk inventory measured again on 2026-12-29: 111 Silks in 5 source repos, 13 library cards, 0 independently verified, 2 declared reuses.
+- open-kiot label follows its README (checkout, returns, stock and cash screens exist; still in development). New keyword cluster `multi-agent-development`.
+
 ## 2026-12-27 — Cutover: hoanganh8389/open-silk is now open-backend
 
 <!-- [2026-12-27 11:19 PM Johnny Chu - Chu Hoàng Anh] OBM-3 -->

@@ -2583,5 +2583,133 @@
     "en": "Silk is Open Backend's signature innovation: a reusable, evolving experience layer that captures real business knowledge and engineering lessons, including the rules, exceptions, verified behavior and evidence behind them.",
     "vi": "Silk là phát kiến đặc trưng của Open Backend: tầng kinh nghiệm có thể tích lũy, kiểm chứng, truyền thừa và tái sử dụng, ghi lại nghiệp vụ thực tế, tình huống ngoại lệ, bất biến kỹ thuật, bài học từ lỗi và bằng chứng đi kèm.",
     "zh-CN": "Silk 是 Open Backend 的标志性创新：一个可复用、持续演进的经验层，记录真实的业务知识和工程教训，包括其背后的规则、例外、已验证的行为和证据。"
+  },
+  "collaboration": {
+    "_comment": "[2026-12-29 10:21 PM Johnny Chu - Chu Hoàng Anh] OBF-1 — owner 2026-12-29 (Open Backend first brief + hero copy): the web story of bizcity.vn. hero.title / hero.lead (vi) are the owner's own words. It leads the website; the experience hero (silkExperience) stays the hero of the three foundation READMEs. \"Hundreds of agents\" is what the foundation is designed for, not a measured count: keep status next to it wherever the model is explained. Lanes and modules are a way to organise responsibility, not an automatic orchestrator.",
+    "status": "vision",
+    "position": {
+      "en": "Open Backend is an open-source, self-hostable backend and business application framework for developers and AI agents to build independent modules together, sharing foundations, contracts and reusable experience.",
+      "vi": "Open Backend là nền tảng backend mã nguồn mở, tự triển khai được, giúp lập trình viên và các AI Agent cùng xây phần mềm doanh nghiệp theo từng module độc lập, dùng chung nền tảng, hợp đồng và kinh nghiệm đã tích lũy."
+    },
+    "tagline": {
+      "en": "Build together. Learn together. Reuse what works.",
+      "vi": "Cùng xây. Cùng học. Cùng tích lũy."
+    },
+    "hero": {
+      "en": {
+        "title": [
+          "Build open-source business software together,",
+          "with AI."
+        ],
+        "lead": [
+          "One shared foundation where developers and hundreds of AI agents can build business applications together.",
+          "Each agent owns one module. Build together, learn together and accumulate experience together."
+        ]
+      },
+      "vi": {
+        "title": [
+          "Cùng xây phần mềm doanh nghiệp mã nguồn mở",
+          "với AI."
+        ],
+        "lead": [
+          "Một nền tảng chung để lập trình viên và hàng trăm AI Agent có thể cùng phát triển các ứng dụng doanh nghiệp.",
+          "Mỗi Agent phụ trách một module. Cùng xây dựng, cùng học hỏi và cùng tích lũy kinh nghiệm."
+        ]
+      }
+    },
+    "model": {
+      "en": {
+        "title": "From one agent to hundreds",
+        "lead": "Instead of asking one AI to build a whole ERP, split the work into clear modules: one agent on purchasing, one on inventory, one on invoices, one on HR. Each module follows shared contracts and has its own version and tests.",
+        "note": "Hundreds of agents working together is where we are heading, not a number we have measured.",
+        "cards": [
+          [
+            "One shared foundation",
+            "Sign-in, permissions, documents and admin screens are inherited, not rebuilt for every app."
+          ],
+          [
+            "One module, one scope",
+            "Work is split small, with a clear owner and a clear definition of done."
+          ],
+          [
+            "Connected by contracts",
+            "Modules talk through published contracts instead of reaching into each other."
+          ],
+          [
+            "Results you can check",
+            "Tests, reviews and evidence let the next module build on the last one."
+          ]
+        ]
+      },
+      "vi": {
+        "title": "Từ một Agent đến hàng trăm Agent",
+        "lead": "Thay vì yêu cầu một AI làm cả hệ thống ERP, hãy chia thành những module rõ ràng: Agent làm mua hàng, Agent làm kho, Agent kết nối hóa đơn, Agent làm nhân sự. Mỗi module theo hợp đồng chung, có phiên bản và cách kiểm thử riêng.",
+        "note": "Hàng trăm Agent cùng xây là đích chúng tôi hướng tới, chưa phải con số đã đo.",
+        "cards": [
+          [
+            "Một nền tảng chung",
+            "Đăng nhập, phân quyền, chứng từ, màn quản trị được kế thừa, không xây lại cho từng ứng dụng."
+          ],
+          [
+            "Một module, một phạm vi",
+            "Việc được chia nhỏ, có người phụ trách và điều kiện hoàn thành rõ ràng."
+          ],
+          [
+            "Kết nối theo hợp đồng",
+            "Các module nói chuyện qua hợp đồng đã công bố, không chọc thẳng vào nhau."
+          ],
+          [
+            "Kết quả kiểm chứng được",
+            "Kiểm thử, rà soát và bằng chứng để phần sau kế thừa phần trước."
+          ]
+        ]
+      }
+    },
+    "loop": {
+      "en": {
+        "title": "AI does not only write code. It can inherit experience.",
+        "lead": "One team worked out how to pick stock by earliest expiry (FEFO). The next team does not start from zero: it reads the rules, the exceptions and the known gaps in a Business Silk. When a bug shows up, the case, the way to reproduce it and the test against it are kept as a lesson too.",
+        "steps": [
+          "Take a business need",
+          "Look it up in Open BA",
+          "Build or reuse a module",
+          "Verify it",
+          "Keep the lesson as a Silk",
+          "The next agent inherits it"
+        ],
+        "kinds": [
+          [
+            "Business Silk",
+            "Business rules, exceptions and decisions."
+          ],
+          [
+            "Trust Silk",
+            "Engineering lessons, failures and how to verify them."
+          ]
+        ]
+      },
+      "vi": {
+        "title": "AI không chỉ viết code. AI còn kế thừa được kinh nghiệm.",
+        "lead": "Một đội đã giải bài toán xuất hàng theo hạn dùng gần nhất (FEFO). Đội sau không phải nghiên cứu lại từ đầu: đọc quy tắc, ngoại lệ và chỗ còn thiếu trong Business Silk. Gặp lỗi thì tình huống, cách tái hiện và bài kiểm chống tái phạm cũng được giữ lại thành bài học.",
+        "steps": [
+          "Nhận nghiệp vụ",
+          "Tra Open BA",
+          "Xây hoặc dùng lại module",
+          "Kiểm chứng",
+          "Ghi bài học thành Silk",
+          "Agent sau kế thừa"
+        ],
+        "kinds": [
+          [
+            "Business Silk",
+            "Quy tắc, ngoại lệ và quyết định nghiệp vụ."
+          ],
+          [
+            "Trust Silk",
+            "Bài học kỹ thuật, lỗi đã gặp và cách kiểm chứng."
+          ]
+        ]
+      }
+    }
   }
 }

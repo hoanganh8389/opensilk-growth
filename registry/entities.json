@@ -9,8 +9,8 @@
       "aliases": [],
       "url": "https://bizcity.vn",
       "description": {
-        "en": "Bizcity consults on, designs, sets up and integrates business systems, and builds OpenSilk and Open-Kế Toán, published as open source so businesses can build and own their software with AI.",
-        "vi": "Bizcity tư vấn, thiết kế, setup và tích hợp hệ thống doanh nghiệp; xây dựng OpenSilk và Open-Kế Toán, phát hành mã nguồn mở để doanh nghiệp tự xây và làm chủ phần mềm của mình bằng AI."
+        "en": "Bizcity consults on, designs, sets up and integrates business systems, and builds Open Backend and Open-Kế Toán, published as open source so businesses can build and own their software with AI.",
+        "vi": "Bizcity tư vấn, thiết kế, setup và tích hợp hệ thống doanh nghiệp; xây dựng Open Backend và Open-Kế Toán, phát hành mã nguồn mở để doanh nghiệp tự xây và làm chủ phần mềm của mình bằng AI."
       }
     },
     {
@@ -23,8 +23,8 @@
       ],
       "url": "https://github.com/hoanganh8389/opensilk-growth/blob/main/ECOSYSTEM.md",
       "description": {
-        "en": "The open-source ecosystem Bizcity publishes for accounting-connected business software: OpenSilk (foundation), Open-Kế Toán (accounting), CRM, POS, kits and Agent Skills. Its first sector is retail-chain accounting and automation in Vietnam, with 100,000 orders per day as a scale target, not a measured result.",
-        "vi": "Hệ sinh thái mã nguồn mở do Bizcity phát hành cho phần mềm nghiệp vụ liên thông kế toán: OpenSilk (nền tảng), Open-Kế Toán (kế toán), CRM, POS, kit và Agent Skills. Ngành đầu tiên là kế toán và tự động hóa chuỗi bán lẻ tại Việt Nam, với 100.000 đơn/ngày là mục tiêu quy mô, chưa phải kết quả đo."
+        "en": "The open-source ecosystem Bizcity publishes for accounting-connected business software: Open Backend (foundation), Open-Kế Toán (accounting), CRM, POS, kits and Agent Skills. Its first sector is retail-chain accounting and automation in Vietnam, with 100,000 orders per day as a scale target, not a measured result.",
+        "vi": "Hệ sinh thái mã nguồn mở do Bizcity phát hành cho phần mềm nghiệp vụ liên thông kế toán: Open Backend (nền tảng), Open-Kế Toán (kế toán), CRM, POS, kit và Agent Skills. Ngành đầu tiên là kế toán và tự động hóa chuỗi bán lẻ tại Việt Nam, với 100.000 đơn/ngày là mục tiêu quy mô, chưa phải kết quả đo."
       }
     },
     {
@@ -39,8 +39,8 @@
       ],
       "url": "https://github.com/hoanganh8389",
       "description": {
-        "en": "Retail accounting system setup expert (Chuyên gia setup hệ thống kế toán bán lẻ): sets up accounting and operations for retail chains, from master data and order-to-ledger to reconciliation and period close. Founder of Bizcity; maintainer of OpenSilk and Open-Kế Toán.",
-        "vi": "Chuyên gia setup hệ thống kế toán bán lẻ: setup kế toán và vận hành cho chuỗi bán lẻ, từ dữ liệu gốc, đơn hàng đến sổ cái, tới đối soát và khoá sổ. Người sáng lập Bizcity; duy trì OpenSilk và Open-Kế Toán."
+        "en": "Retail accounting system setup expert (Chuyên gia setup hệ thống kế toán bán lẻ): sets up accounting and operations for retail chains, from master data and order-to-ledger to reconciliation and period close. Founder of Bizcity; maintainer of Open Backend and Open-Kế Toán.",
+        "vi": "Chuyên gia setup hệ thống kế toán bán lẻ: setup kế toán và vận hành cho chuỗi bán lẻ, từ dữ liệu gốc, đơn hàng đến sổ cái, tới đối soát và khoá sổ. Người sáng lập Bizcity; duy trì Open Backend và Open-Kế Toán."
       },
       "title": {
         "en": "Retail Accounting System Setup Expert",
@@ -100,8 +100,8 @@
       "url": "https://github.com/hoanganh8389/clone-everything",
       "repo": "clone-everything",
       "description": {
-        "en": "Clone Everything turns one business document into a working app on OpenSilk with a coding agent: one business document, one app, 10 minutes.",
-        "vi": "Clone Everything biến một tài liệu nghiệp vụ thành ứng dụng chạy được trên OpenSilk bằng agent lập trình: một tài liệu nghiệp vụ, một ứng dụng, 10 phút."
+        "en": "Clone Everything turns one business document into a working app on Open Backend with a coding agent: one business document, one app, 10 minutes.",
+        "vi": "Clone Everything biến một tài liệu nghiệp vụ thành ứng dụng chạy được trên Open Backend bằng agent lập trình: một tài liệu nghiệp vụ, một ứng dụng, 10 phút."
       }
     },
     {
@@ -127,20 +127,22 @@
       ],
       "url": "https://github.com/hoanganh8389/open-backend/blob/main/docs/uar/20-HOP-DONG.md",
       "description": {
-        "en": "The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the OpenSilk core as a dependency.",
-        "vi": "Hợp đồng cho một repo nghiệp vụ độc lập khai báo cách chạy (khoảng phiên bản lõi, module, migration) trong bizcity.app.json và chạy trên lõi OpenSilk như một dependency."
+        "en": "The contract that lets an independent business repo declare its runner (core range, modules, migrations) in bizcity.app.json and run on the Open Backend core as a dependency.",
+        "vi": "Hợp đồng cho một repo nghiệp vụ độc lập khai báo cách chạy (khoảng phiên bản lõi, module, migration) trong bizcity.app.json và chạy trên lõi Open Backend như một dependency."
       }
     },
     {
       "id": "opensilk-skills",
       "kind": "skill-pack",
-      "name": "OpenSilk Agent Skills",
-      "aliases": [],
+      "name": "Open Backend Agent Skills",
+      "aliases": [
+        "OpenSilk Agent Skills"
+      ],
       "url": "https://github.com/hoanganh8389/opensilk-skills",
       "repo": "opensilk-skills",
       "description": {
-        "en": "Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on OpenSilk instead of rebuilding the infrastructure.",
-        "vi": "Agent Skills cho Claude Code, Cursor, Codex và Gemini CLI để xây ứng dụng doanh nghiệp trên OpenSilk thay vì xây lại hạ tầng."
+        "en": "Agent Skills for Claude Code, Cursor, Codex and Gemini CLI that build business apps on Open Backend instead of rebuilding the infrastructure.",
+        "vi": "Agent Skills cho Claude Code, Cursor, Codex và Gemini CLI để xây ứng dụng doanh nghiệp trên Open Backend thay vì xây lại hạ tầng."
       }
     },
     {
@@ -166,8 +168,8 @@
       ],
       "url": "https://bizcity.vn/open-silk/",
       "description": {
-        "en": "Agent Less is the OpenSilk approach: AI agents do less unnecessary work by reusing the foundation (Less Rebuilding), existing capabilities (Less Rewriting) and business knowledge (Less Rediscovery) while building accounting-connected business software.",
-        "vi": "Agent Less là cách làm của OpenSilk: agent AI bớt làm việc thừa khi xây phần mềm liên thông kế toán, bằng cách dùng lại nền tảng (Less Rebuilding), năng lực đã có (Less Rewriting) và tri thức nghiệp vụ (Less Rediscovery)."
+        "en": "Agent Less is the Open Backend approach: AI agents do less unnecessary work by reusing the foundation (Less Rebuilding), existing capabilities (Less Rewriting) and business knowledge (Less Rediscovery) while building accounting-connected business software.",
+        "vi": "Agent Less là cách làm của Open Backend: agent AI bớt làm việc thừa khi xây phần mềm liên thông kế toán, bằng cách dùng lại nền tảng (Less Rebuilding), năng lực đã có (Less Rewriting) và tri thức nghiệp vụ (Less Rediscovery)."
       }
     },
     {
@@ -193,8 +195,8 @@
       ],
       "url": "https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/standard/OPEN-NEURALESE-v1.md",
       "description": {
-        "en": "Open Neuralese is the open semantic standard OpenSilk publishes for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. Today a draft (open_neuralese@1): Business Silks, functions and contract symbols are projected into structured records with identity, provenance, version, trust status and a token budget; framework, workflow, evidence and failure knowledge are planned. It is not latent communication between models and not an established international standard.",
-        "vi": "Open Neuralese là chuẩn ngữ nghĩa mở do OpenSilk công bố, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ. Hiện là bản nháp (open_neuralese@1): Business Silk, function và symbol hợp đồng được chiếu thành bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token; framework, workflow, evidence và failure knowledge còn kế hoạch. Đây không phải giao tiếp tiềm ẩn giữa các mô hình, cũng không phải một chuẩn quốc tế đã được công nhận."
+        "en": "Open Neuralese is the open semantic standard Open Backend publishes for helping AI agents discover, understand, reuse, verify and evolve business knowledge and capabilities. Today a draft (open_neuralese@1): Business Silks, functions and contract symbols are projected into structured records with identity, provenance, version, trust status and a token budget; framework, workflow, evidence and failure knowledge are planned. It is not latent communication between models and not an established international standard.",
+        "vi": "Open Neuralese là chuẩn ngữ nghĩa mở do Open Backend công bố, giúp agent AI tìm, hiểu, dùng lại, kiểm chứng và phát triển tri thức, năng lực nghiệp vụ. Hiện là bản nháp (open_neuralese@1): Business Silk, function và symbol hợp đồng được chiếu thành bản ghi có cấu trúc, mang định danh, nguồn gốc, phiên bản, trạng thái tin cậy và ngân sách token; framework, workflow, evidence và failure knowledge còn kế hoạch. Đây không phải giao tiếp tiềm ẩn giữa các mô hình, cũng không phải một chuẩn quốc tế đã được công nhận."
       }
     },
     {
@@ -209,8 +211,8 @@
       ],
       "url": "https://bizcity.vn/open-library/",
       "description": {
-        "en": "Open BA (Open Business Analysis, formerly Open Library) is the open-source business analysis library of OpenSilk: developers and agents look up business logic that is already solved, and the Business Silks, functions and contracts behind it, through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. It aims for thousands of business cases; current counts come from its scoreboard.",
-        "vi": "Open BA (Open Business Analysis, tên cũ Open Library) là thư viện BA mã nguồn mở của OpenSilk: dev và agent tra nghiệp vụ đã có người giải, cùng Business Silk, function và hợp đồng đứng sau, qua Open Neuralese trước khi viết mới. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn có thẩm quyền và chia sẻ cần đồng ý. Hướng tới hàng ngàn tình huống nghiệp vụ; số hiện có lấy từ scoreboard của repo."
+        "en": "Open BA (Open Business Analysis, formerly Open Library) is the open-source business analysis library of Open Backend: developers and agents look up business logic that is already solved, and the Business Silks, functions and contracts behind it, through Open Neuralese before they write new ones. Every asset keeps its identity, provenance, version, source, trust status and relationships; the source repository stays the authority and sharing needs consent. It aims for thousands of business cases; current counts come from its scoreboard.",
+        "vi": "Open BA (Open Business Analysis, tên cũ Open Library) là thư viện BA mã nguồn mở của Open Backend: dev và agent tra nghiệp vụ đã có người giải, cùng Business Silk, function và hợp đồng đứng sau, qua Open Neuralese trước khi viết mới. Mỗi tài sản giữ định danh, nguồn gốc, phiên bản, nguồn, trạng thái tin cậy và quan hệ; repo nguồn vẫn có thẩm quyền và chia sẻ cần đồng ý. Hướng tới hàng ngàn tình huống nghiệp vụ; số hiện có lấy từ scoreboard của repo."
       },
       "repo": "open-ba",
       "_comment": "[2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: renamed Open BA; id open-library is stable, the old name is an alias, URL unchanged until /open-ba/ is live"

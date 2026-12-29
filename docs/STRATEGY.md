@@ -1,4 +1,4 @@
-# OpenSilk growth strategy
+# Open Backend growth strategy
 
 [Tiếng Việt](STRATEGY.vi.md)
 
@@ -22,7 +22,7 @@ Claims: 90% and "10 minutes" are **targets** until `opensilk-benchmarks` publish
 - **Vision:** Anyone can build and own trustworthy software with AI.
 - **Mission:** Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.
 - **Thesis:** the agent orchestrates; context is the asset; software is the tool; people set the goals, the policies and the invariants that matter.
-- **North Star:** time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. OpenSilk must be chosen because its efficiency is proven, not because agents are forced to use it.
+- **North Star:** time and cost to turn a business intent into a correct, safe, verifiable and maintainable result, not lines of code generated. Open Backend must be chosen because its efficiency is proven, not because agents are forced to use it.
 
 The full strategy (agent-centric architecture, context as an asset, tool contracts, Zero Friction in eight levels, Business Registry, Growth Flywheel, SilkBench, roadmap D0–D365) is canonical in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md); this file only maps it to distribution. Wording lives in `brand/messaging.json` (`vision`, `mission`, `thesis`, `northStar`, `maxim`).
 
@@ -47,7 +47,7 @@ All numbers are R&D targets, not measured results.
 
 ### Four adoption levels (never mixed in one number)
 
-L1 explicit (the user asks for OpenSilk) · L2 installed (the agent invokes an installed skill) · L3 discoverable (no skill installed, neutral search, the agent picks OpenSilk) · L4 native recognition (no hint, no search). Each is measured separately.
+L1 explicit (the user asks for Open Backend) · L2 installed (the agent invokes an installed skill) · L3 discoverable (no skill installed, neutral search, the agent picks Open Backend) · L4 native recognition (no hint, no search). Each is measured separately.
 
 ### SEO in three dimensions
 
@@ -63,7 +63,7 @@ No link buying, doorway pages, keyword stuffing or cloaking. Indexing and rankin
 
 | Asset | Job | Owns |
 | --- | --- | --- |
-| [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills) | Capability: what agents can do with OpenSilk | Agent Skills, Claude Code plugin marketplace, install paths for Cursor / Codex / Gemini CLI |
+| [opensilk-skills](https://github.com/hoanganh8389/opensilk-skills) | Capability: what agents can do with Open Backend | Agent Skills, Claude Code plugin marketplace, install paths for Cursor / Codex / Gemini CLI |
 | [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks) | Proof: is the value real? | methodology, task specs, token counter, results |
 | opensilk-growth (this repo) | Distribution: who finds it | value statement, keyword map, repo registry, SEO + AI-search audits, content and seeding playbooks |
 
