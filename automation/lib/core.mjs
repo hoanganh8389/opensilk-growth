@@ -351,6 +351,17 @@ export function renderNeuralese(lang, messaging = loadMessaging(), t) {
   ];
 }
 
+/** LF-05: the three commands of the README "Run Open Backend" block. open-backend's test lf05-run checks the README equals its RUN_COMMANDS for the CLI version of the tree. */
+// [2026-12-29 11:10 PM Johnny Chu - Chu Hoàng Anh] OB-L2-LF05 — generated from messaging.agentLess.quickstart.run (cliVersion, app)
+export function runCommands(run) {
+  const v = run.cliVersion;
+  return [
+    `npx --yes --package https://github.com/hoanganh8389/open-backend/releases/download/v${v}/bizcity-cli-${v}.tgz bizcity init ${run.app} && cd ${run.app}`,
+    'npm install && npm run setup',
+    'npm start',
+  ];
+}
+
 // The open-silk hero: Agent Less → three Less → Business Silks → quick start → proof → business applications (owner order 2026-12-13).
 // Silk numbers are read from registry/silk-inventory.json; nothing is typed here.
 export function renderPitch(lang, messaging = loadMessaging(), owner = loadRegistry().owner, silks = loadSilks()) {
@@ -393,6 +404,9 @@ export function renderPitch(lang, messaging = loadMessaging(), owner = loadRegis
     '',
     `## ${t.startTitle}`,
     '',
+    // [2026-12-29 11:10 PM Johnny Chu - Chu Hoàng Anh] OB-L2-LF05 — Quick start has two routes: reuse with AI (paste) and run Open Backend (three commands, runCommands)
+    `### ${q.run[l].reuseTitle}`,
+    '',
     q[l].intro,
     '',
     '```text',
@@ -401,6 +415,16 @@ export function renderPitch(lang, messaging = loadMessaging(), owner = loadRegis
     '```',
     '',
     `${tr(l, 'Example task:', 'Ví dụ việc:', '示例任务：')} *${q[l].example}*`,
+    '',
+    `### ${q.run[l].title}`,
+    '',
+    q.run[l].intro,
+    '',
+    '```bash',
+    ...runCommands(q.run),
+    '```',
+    '',
+    `${q.run[l].after} [${q.run[l].guideText}](${q.run.guide}).`,
     '',
     `### ${t.startFrom}`,
     '',
