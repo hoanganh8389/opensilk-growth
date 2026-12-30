@@ -4,7 +4,7 @@
 
 Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn mở thành nơi bất kỳ ai cũng có thể học, thử, tự xây dựng và làm chủ phần mềm doanh nghiệp của mình với AI.
 
-**47 / 100** ngày 2026-12-30 (ước tính ban đầu 51; lần đo đầu 44; đạt khi từ 95 điểm và mọi cổng đều đạt). Đã chấm 20/20 tiêu chí; đã thử với người dùng thật: 0. Cổng còn mở: G1, G3, G4, G6.
+**48 / 100** ngày 2026-12-30 (ước tính ban đầu 51; lần đo đầu 44; đạt khi từ 95 điểm và mọi cổng đều đạt). Đã chấm 20/20 tiêu chí; đã thử với người dùng thật: 0. Cổng còn mở: G3, G4, G6.
 
 Điểm này đo một người mới tự đi được tới đâu. Nó không phải điểm kỹ thuật, Trust hay adoption và không cộng với các điểm đó.
 
@@ -24,7 +24,7 @@ Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn 
 | U01 | Hiểu định vị | 3 | 3 | đọc trang | Trang chủ có một H1, câu định vị, hai nút chính và ba ứng dụng theo nhu cầu. | Chưa hỏi 5 người mới sau 15 giây. | Trong 15 giây, >=4/5 người mới giải thích đúng Bizcity, nền Open Backend, app và bước tiếp theo | [/](https://bizcity.vn/) |
 | U02 | Tìm giải pháp phù hợp | 4 | 4 | đo trên site | Sau bản 2.21.0: tìm theo việc trả đúng 10/10 truy vấn mẫu, gõ không dấu vẫn ra. Ô tìm có ở trang chủ và /huong-dan/. Menu tới đúng ứng dụng trong 2 lần bấm. | Chưa đo bằng người dùng thật: tới đúng chỗ trong 60 giây. | Từ search hoặc homepage tới đúng app/module/case <=2 lần bấm hoặc <=60s; 10 truy vấn nhiệm vụ kiểm được | [2026-12-30-after-2.21.0.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-after-2.21.0.json) |
 | U03 | Biết chức năng và bản nào dùng được | 3 | 3 | đo trên site | Sau bản 2.21.0: Open Kiot và Open Cake ghi "Đang phát triển" ở menu, thẻ và trang ứng dụng trên 15 trang đã kiểm. | Ngày và bằng chứng trên từng thẻ ứng dụng và module. | 100% app/nhóm/module cards có scope, status, version, ngày/evidence, phân biệt preview/production | [2026-12-30-after-2.21.0.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-after-2.21.0.json) |
-| U04 | Mở và thao tác demo | 2 | 1 | đo trên site | "Xem demo kế toán" mở màn đăng nhập đòi mã đơn vị, email, mật khẩu, không có lối cho khách. Demo Twin Brain mở một trang giới thiệu. Open Kiot và Open Cake không có demo trên trình duyệt. | Demo chỉ đọc hoặc sandbox cho khách; trong lúc chờ, nút phải ghi rõ cần tài khoản. | Mỗi app có CTA demo đúng loại, in-browser <=2 click, không đòi tài khoản khi read-only preview; writable sandbox tạo rõ ràng từ CTA | [2026-12-30-baseline.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-baseline.json) |
+| U04 | Mở và thao tác demo | 2 | 2 | đo trên site | Open Kế Toán xem thử được trên trình duyệt: /demo-ke-toan/ có tài khoản dùng chung, bốn bước đăng nhập và bảy việc nên thử; đã đăng nhập và mở đủ các màn. Open Kiot và Open Cake chưa có demo. | Tài khoản chỉ xem thay cho tài khoản quản trị; demo cho Open Kiot và Open Cake. | Mỗi app có CTA demo đúng loại, in-browser <=2 click, không đòi tài khoản khi read-only preview; writable sandbox tạo rõ ràng từ CTA | [/demo-ke-toan/](https://bizcity.vn/demo-ke-toan/), [2026-12-30-after-2.22.0.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-after-2.22.0.json) |
 | U05 | Tự cài repo | 3 | 3 | đọc trang | /tu-cai-dat/ có lệnh cài Open Kế Toán bằng Docker, 3 bước. Bản 0.6.1 có gói cài, SHA256SUMS và SBOM. Lệnh trên trang lấy nhánh chính, không ghim bản; chưa có bước kiểm sức khỏe và lùi bản. | Ghim v0.6.1, thêm kiểm sức khỏe, lùi bản, và biên bản cài sạch. | Quickstart cho app đủ điều kiện: preflight, version pinned, copy command, healthcheck, lỗi/rollback; log cài sạch được kiểm | [/tu-cai-dat/](https://bizcity.vn/tu-cai-dat/) |
 | U06 | Kết quả đầu tiên | 2 | 1 | đọc trang | Chỉ có bài "Bắt đầu dùng" cho Open Kế Toán. Chưa có bài thực hành có dữ liệu mẫu và kết quả mong đợi. | Một bài 5–15 phút cho mỗi ứng dụng. | Từng app có bài thực hành 5–15 phút (mục tiêu), input→output được quan sát, chỉ dẫn nếu lỗi, không nhập dữ liệu thật | [/nghiep-vu/ke-toan/bat-dau/](https://bizcity.vn/nghiep-vu/ke-toan/bat-dau/) |
 | U07 | Học sử dụng | 2 | 2 | đo trên site | 66 bài nghiệp vụ theo bản 0.6.1, không bài nào có ảnh hay video. /huong-dan/ hiện "Đang soạn" ở cả 6 ứng dụng. | Đưa bài đã có vào /huong-dan/; 5 bài ưu tiên mỗi ứng dụng có ảnh thật. | Mỗi app tối thiểu 5 bài ưu tiên có ảnh/video thật, bước làm, role, outcome, version; hướng dẫn theo việc, không placeholder | [2026-12-30-baseline.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-baseline.json) |
@@ -48,8 +48,8 @@ Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn 
 | --- | --- | --- | --- | --- | --- | --- |
 | Marketing | 15/25 | 60 | 15s hiểu sản phẩm? search đúng từ nhu cầu? | “Tự làm phần mềm doanh nghiệp với AI, không bắt đầu từ số 0” | Đẩy Silk/ADR/contract lên headline; SEO nhồi từ | U01, U02, U03, U08, U20 |
 | Business Analyst | 13/25 | 52 | Có đúng quy trình/tình huống của tôi? | “Xem cách xử lý công nợ theo hóa đơn”, “Thử luồng bán và trả hàng” | “Mọi nghiệp vụ đã hỗ trợ” chưa có evidence | U03, U07, U08, U09, U14 |
-| Sales | 11/25 | 44 | Demo đúng nhu cầu? hỗ trợ tiếp? | “Tự xem demo”, “Chọn bài thực hành”, “Gửi yêu cầu nghiệp vụ” | Đẩy người dùng qua nhiều trang/lead form trước khi xem | U03, U04, U06, U18, U19 |
-| Người mới | 20/45 | 44 | Có dùng được không, bấm vào đâu? | “Thử bằng dữ liệu mẫu”, “Tự cài với AI”, “Xem từng bước” | “Run UAR/Trust SDK/manifest” khi chưa giải thích | U01, U02, U04, U05, U06, U07, U09, U10, U11 |
+| Sales | 12/25 | 48 | Demo đúng nhu cầu? hỗ trợ tiếp? | “Tự xem demo”, “Chọn bài thực hành”, “Gửi yêu cầu nghiệp vụ” | Đẩy người dùng qua nhiều trang/lead form trước khi xem | U03, U04, U06, U18, U19 |
+| Người mới | 21/45 | 47 | Có dùng được không, bấm vào đâu? | “Thử bằng dữ liệu mẫu”, “Tự cài với AI”, “Xem từng bước” | “Run UAR/Trust SDK/manifest” khi chưa giải thích | U01, U02, U04, U05, U06, U07, U09, U10, U11 |
 | CEO | 12/25 | 48 | Chi phí, rủi ro, dữ liệu, vận hành? | “Mã nguồn mở 0đ bản quyền; xem chi phí máy chủ, AI, triển khai” | “Miễn phí tất cả”, “Luôn đúng”, “Thay hoàn toàn SaaS trong 10 phút” | U03, U16, U17, U18, U20 |
 | Vibe Coder | 15/35 | 43 | Chọn repo/skill, bắt đầu và test ra sao? | “Sao chép prompt cho Claude/Codex/Cursor”, “Kiểm tra trước khi dùng thật” | Dán 5 khối lệnh không giải thích, bắt tự học ERP | U05, U10, U11, U12, U13, U15, U16 |
 
@@ -60,15 +60,15 @@ Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn 
 | Hành trình | Open Kế Toán | Open Kiot | Open Cake |
 | --- | --- | --- | --- |
 | Tìm thấy | — / 4 | — / 4 | — / 4 |
-| Hiểu và biết trạng thái | 4 / 4 | 2 / 3 | 3 / 3 |
-| Demo | 1 / 2 | 1 / 1 | 1 / 1 |
+| Hiểu và biết trạng thái | 4 / 4 | 3 / 3 | 3 / 3 |
+| Demo | 3 / 2 | 1 / 1 | 1 / 1 |
 | Cài repo | 3 / 3 | 1 / 1 | 2 / 2 |
 | Học | 3 / 3 | 3 / 3 | 2 / 3 |
 | Tình huống | 3 / 3 | 3 / 3 | 3 / 3 |
 | Thử nghiệm, test | — / 2 | — / 1 | — / 1 |
 | Yêu cầu / tùy biến | — / 2 | — / 2 | — / 2 |
 | Liên thông | — / 3 | — / 2 | — / 2 |
-| Tổng phần đã đo | 14/25 | 10/25 | 11/25 |
+| Tổng phần đã đo | 16/25 | 11/25 | 11/25 |
 | Trạng thái | Bản ổn định 0.6.1; bản thử 0.7.0-rc.1. | Đang phát triển, chưa có bản phát hành. Bán tại quầy dùng được trong Open Kế Toán 0.6.1. | Bản thử 0.1.0, dữ liệu giả lập. |
 | Bài demo chuẩn | nhập một chứng từ mua/bán → xem đối chiếu tồn kho/công nợ → truy từ báo cáo về chứng từ → thử điều chỉnh hợp lệ. Kiểm expected/actual và số liệu cân đối. Phạm vi, accounting rules và version lấy thực tế repo. | tạo giỏ hàng → thanh toán bằng phương thức giả lập → trả hàng/chốt ca → xem chênh lệch → xem bước kế toán nhận/chờ ghi. Nếu luồng Store Day/standalone chưa đủ evidence, ghi rõ “mô phỏng/chưa tích hợp”, dùng bản POS hiện hữu đúng nhãn; không đẩy thanh toán thật hoặc sổ thật. | thêm khách → ghi hoạt động chăm sóc → chuyển yêu cầu mua → theo dõi khách/đơn/nợ nếu đã có API. Preview mock data thì ghi ngay từ đầu. Không đòi kết nối Zalo/khách thật chỉ để xem. |
 
@@ -76,8 +76,8 @@ Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn 
 
 | Cổng | Điều kiện | Trạng thái | Đã thấy |
 | --- | --- | --- | --- |
-| G1 | Không có liên kết hay nút quan trọng nào chết hoặc dẫn sai trạng thái | chưa đạt | Khách tiếng Anh vào /marketplace/ vẫn gặp 404. Nhãn Open Kiot, Open Cake đã khớp ở mọi nơi đã kiểm. |
-| G2 | Không quảng cáo demo thao tác được khi chỉ có màn đăng nhập | đạt | Nút demo kế toán ghi "cần tài khoản"; nút Twin Brain ghi "site mẫu". |
+| G1 | Không có liên kết hay nút quan trọng nào chết hoặc dẫn sai trạng thái | đạt | 120 trang trả 200, 293/293 liên kết sống, khách tiếng Anh vào /marketplace/ không còn 404; nhãn ứng dụng khớp. |
+| G2 | Không quảng cáo demo thao tác được khi chỉ có màn đăng nhập | đạt | Nút demo kế toán dẫn tới trang có sẵn tài khoản; nút Twin Brain ghi "site mẫu". |
 | G3 | Không có tuyên bố thiếu bằng chứng | chưa chạy | Đã gỡ câu "15 phút" chưa có số đo. Chưa rà lại toàn bộ câu chữ trên 119 trang. |
 | G4 | Không lộ dữ liệu riêng tư hoặc dữ liệu thật | chưa chạy | Mới đọc HTML công khai của 119 trang; chưa kiểm sau đăng nhập. |
 | G5 | Mọi ứng dụng và module quan trọng có phiên bản, trạng thái, bằng chứng hoặc ghi rõ chưa biết | đạt | 18 nhóm module có bản, trạng thái và liên kết mã nguồn; nhãn ứng dụng ở menu khớp trang ứng dụng. |
@@ -125,9 +125,9 @@ Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn 
 | Mã | Việc | Đợt | Lane | Tác động | Trạng thái | Tiếp theo |
 | --- | --- | --- | --- | --- | --- | --- |
 | J00 | Đo baseline độc lập | 0 | Growth, Web, Product, Tracking / Trust | tất cả | đang làm | Còn thiếu: đo bằng người dùng mới, bàn phím và khả năng tiếp cận, luồng sau đăng nhập, cài sạch. |
-| J01 | Màn đầu và menu theo nhu cầu | 1 | Growth, Web | U01, U02, U20 | chưa làm | Chủ chọn: giữ hero 29/12/2026 hay đổi sang câu trong tài liệu 30/12/2026. |
+| J01 | Màn đầu và menu theo nhu cầu | 1 | Growth, Web | U01, U02, U20 | chưa làm | Chủ chốt 30/12/2026: giữ hero 29/12/2026. Còn thiếu: hỏi 5 người mới. |
 | J02 | Khuôn trang ứng dụng thống nhất | 1 | Web, Product | U03, U04, U06, U07, U15, U16 | chưa làm | — |
-| J03 | Demo cho khách | 1 | Product, Web | U04, U06, U10 | đang vướng | Cần quyết định và người làm ở open-ketoan: đơn vị demo chỉ đọc cho khách. Website không tự mở được. |
+| J03 | Demo cho khách | 1 | Product, Web | U04, U06, U10 | đang làm | Chủ chọn 30/12/2026: công bố tài khoản chung như README. Còn thiếu: tài khoản chỉ xem, cách ly dữ liệu, demo Open Kiot và Open Cake. |
 | J04 | Hướng dẫn cài từng repo | 1 | Product, Web | U05, U06, U17 | chưa làm | — |
 | J05 | Bài học sử dụng | 1 | Business / Open BA, Web, Product | U07, U08, U06 | chưa làm | — |
 | J06 | Tìm và lọc trong Open BA | 2 | Business / Open BA, Tracking / Trust, Web | U08, U09, U02 | chưa làm | — |
@@ -139,7 +139,7 @@ Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn 
 | J12 | Kết nối phần mềm khác | 3 | Product, Tracking / Trust | U16, U11, U17 | chưa làm | — |
 | J13 | Bộ kiểm thử | 3 | Product, Tracking / Trust | U10, U11, U18 | chưa làm | — |
 | J14 | Hồ sơ cho CEO và Sales | 3 | Sales, Growth, Product | U17, U18, U19 | chưa làm | — |
-| J15 | Ngôn ngữ, SEO, liên kết | 1 | Growth, Web, Tracking / Trust | U02, U20, U18 | đang làm | Sửa /en/marketplace/ ở bizcity-llm-router; dịch lại 1.400 cụm máy cũ, rồi dịch thư viện nghiệp vụ. |
+| J15 | Ngôn ngữ, SEO, liên kết | 1 | Growth, Web, Tracking / Trust | U02, U20, U18 | đang làm | Chủ tạm dừng dịch 30/12/2026. Còn: rà câu chữ toàn site cho cổng G3. |
 | J16 | Báo cáo trước và sau | 3 | Tracking / Trust, Growth, Web, Product | tất cả | chưa làm | — |
 
 ## Prompt master
