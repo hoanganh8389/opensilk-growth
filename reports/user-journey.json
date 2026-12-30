@@ -133,9 +133,19 @@
           "evidence": [
             "reports/evidence/user-journey/2026-12-30-baseline.json"
           ]
+        },
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "live",
+          "seen_vi": "Open Kế Toán xem thử được trên trình duyệt: /demo-ke-toan/ có tài khoản dùng chung, bốn bước đăng nhập và bảy việc nên thử; đã đăng nhập và mở đủ các màn. Open Kiot và Open Cake chưa có demo.",
+          "evidence": [
+            "https://bizcity.vn/demo-ke-toan/",
+            "reports/evidence/user-journey/2026-12-30-after-2.22.0.json"
+          ]
         }
       ],
-      "missing_vi": "Demo chỉ đọc hoặc sandbox cho khách; trong lúc chờ, nút phải ghi rõ cần tài khoản."
+      "missing_vi": "Tài khoản chỉ xem thay cho tài khoản quản trị; demo cho Open Kiot và Open Cake."
     },
     {
       "id": "U05",
@@ -665,7 +675,7 @@
         {
           "journey": "demo",
           "baseline_estimate": 2,
-          "verified": 1
+          "verified": 3
         },
         {
           "journey": "install",
@@ -715,7 +725,7 @@
         {
           "journey": "status",
           "baseline_estimate": 3,
-          "verified": 2
+          "verified": 3
         },
         {
           "journey": "demo",
@@ -849,7 +859,7 @@
       "status": "todo",
       "owner": null,
       "pr": [],
-      "next_vi": "Chủ chọn: giữ hero 29/12/2026 hay đổi sang câu trong tài liệu 30/12/2026."
+      "next_vi": "Chủ chốt 30/12/2026: giữ hero 29/12/2026. Còn thiếu: hỏi 5 người mới."
     },
     {
       "id": "J02",
@@ -891,10 +901,12 @@
       ],
       "prompt_vi": "Audit liên kết “Xem demo” hiện dẫn form đăng nhập ERP. Thiết kế guest read-only hoặc guided sandbox cách ly tenant, sample data/reset/quota/expiry. Kiot/Cake preview được ghi nhãn; không bypass auth hay chia sẻ password chung.",
       "acceptance_vi": "Browser fresh session <=2 click vào demo đúng loại; test isolation, không ghi prod; fallback video/screenshot thật nếu thiếu runtime",
-      "status": "blocked",
+      "status": "doing",
       "owner": null,
-      "pr": [],
-      "next_vi": "Cần quyết định và người làm ở open-ketoan: đơn vị demo chỉ đọc cho khách. Website không tự mở được."
+      "pr": [
+        "https://github.com/hoanganh8389/open-hub/pull/53"
+      ],
+      "next_vi": "Chủ chọn 30/12/2026: công bố tài khoản chung như README. Còn thiếu: tài khoản chỉ xem, cách ly dữ liệu, demo Open Kiot và Open Cake."
     },
     {
       "id": "J04",
@@ -1153,9 +1165,10 @@
       "status": "doing",
       "owner": null,
       "pr": [
-        "https://github.com/hoanganh8389/open-hub/pull/52"
+        "https://github.com/hoanganh8389/open-hub/pull/52",
+        "https://github.com/hoanganh8389/bizcity-llm-router/pull/14"
       ],
-      "next_vi": "Sửa /en/marketplace/ ở bizcity-llm-router; dịch lại 1.400 cụm máy cũ, rồi dịch thư viện nghiệp vụ."
+      "next_vi": "Chủ tạm dừng dịch 30/12/2026. Còn: rà câu chữ toàn site cho cổng G3."
     },
     {
       "id": "J16",
@@ -1347,10 +1360,10 @@
       "id": "G1",
       "vi": "Không có liên kết hay nút quan trọng nào chết hoặc dẫn sai trạng thái",
       "en": "No dead or wrongly labelled critical link",
-      "status": "fail",
-      "seen_vi": "Khách tiếng Anh vào /marketplace/ vẫn gặp 404. Nhãn Open Kiot, Open Cake đã khớp ở mọi nơi đã kiểm.",
+      "status": "pass",
+      "seen_vi": "120 trang trả 200, 293/293 liên kết sống, khách tiếng Anh vào /marketplace/ không còn 404; nhãn ứng dụng khớp.",
       "evidence": [
-        "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
+        "reports/evidence/user-journey/2026-12-30-after-2.22.0.json"
       ],
       "as_of": "2026-12-30"
     },
@@ -1359,9 +1372,9 @@
       "vi": "Không quảng cáo demo thao tác được khi chỉ có màn đăng nhập",
       "en": "No demo claim when there is only a login screen",
       "status": "pass",
-      "seen_vi": "Nút demo kế toán ghi \"cần tài khoản\"; nút Twin Brain ghi \"site mẫu\".",
+      "seen_vi": "Nút demo kế toán dẫn tới trang có sẵn tài khoản; nút Twin Brain ghi \"site mẫu\".",
       "evidence": [
-        "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
+        "https://bizcity.vn/demo-ke-toan/"
       ],
       "as_of": "2026-12-30"
     },
@@ -1456,11 +1469,11 @@
   "summary": {
     "as_of": "2026-12-30",
     "total": {
-      "points": 47,
+      "points": 48,
       "max": 100,
       "known": 20,
       "of": 20,
-      "percent": 47,
+      "percent": 48,
       "baseline_estimate": 51,
       "first_measured": 44,
       "target": 95
@@ -1469,7 +1482,6 @@
     "release": {
       "ready": false,
       "open_gates": [
-        "G1",
         "G3",
         "G4",
         "G6"
@@ -1500,21 +1512,21 @@
         "id": "sales",
         "vi": "Sales",
         "en": "Sales",
-        "points": 11,
+        "points": 12,
         "max": 25,
         "known": 5,
         "of": 5,
-        "percent": 44
+        "percent": 48
       },
       {
         "id": "new-user",
         "vi": "Người mới",
         "en": "New user",
-        "points": 20,
+        "points": 21,
         "max": 45,
         "known": 9,
         "of": 9,
-        "percent": 44
+        "percent": 47
       },
       {
         "id": "ceo",
@@ -1541,7 +1553,7 @@
       {
         "id": "open-ke-toan",
         "name": "Open Kế Toán",
-        "points": 14,
+        "points": 16,
         "max": 25,
         "known": 5,
         "of": 9,
@@ -1550,7 +1562,7 @@
       {
         "id": "open-kiot",
         "name": "Open Kiot",
-        "points": 10,
+        "points": 11,
         "max": 25,
         "known": 5,
         "of": 9,
@@ -1568,8 +1580,8 @@
     ],
     "work": {
       "todo": 14,
-      "doing": 2,
-      "blocked": 1,
+      "doing": 3,
+      "blocked": 0,
       "done": 0
     }
   }
