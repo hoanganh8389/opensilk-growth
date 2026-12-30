@@ -24,6 +24,9 @@
     "retail:scoreboard": "node automation/retail-scoreboard/run.mjs",
     "retail:scoreboard:check": "node automation/retail-scoreboard/run.mjs --check",
     "retail:ranking:check": "node automation/retail-star-ranking/run.mjs --check",
+    "journey": "node automation/user-journey/run.mjs",
+    "journey:check": "node automation/user-journey/run.mjs --check",
+    "journey:measure": "node automation/user-journey/measure.mjs",
     "retail:evidence:check": "node automation/retail-evidence/run.mjs"
   },
   "engines": {

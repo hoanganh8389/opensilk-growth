@@ -1,0 +1,155 @@
+{
+  "schema": "bizcity_user_journey_measure@1",
+  "measured_at": "2026-12-30T14:03:39.505Z",
+  "seconds": 35,
+  "base": "https://bizcity.vn",
+  "pages": {
+    "total": 119,
+    "not_200": [],
+    "h1_not_one": [],
+    "no_canonical": [],
+    "no_description": [],
+    "placeholder": [
+      "/huong-dan/ 6"
+    ],
+    "source_note_visible": [
+      "/tu-cai-dat/"
+    ]
+  },
+  "links": {
+    "total": 399,
+    "checked": 280,
+    "broken": [],
+    "not_checked": 0
+  },
+  "english_visitor_broken": [
+    "/marketplace/ → /en/marketplace/ 404"
+  ],
+  "search": {
+    "path": "/?s=",
+    "hits": 0,
+    "total": 10,
+    "results": [
+      {
+        "q": "cài đặt",
+        "want": "/tu-cai-dat/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/phan-mem-ke-toan-ma-nguon-mo-so-dung-du-lieu-cua-minh/",
+          "/2026/12/08/phan-mem-ma-nguon-mo-0d-mien-phi-phan-nao/",
+          "/2026/04/08/bien-facebook-thanh-openclaw-plugin-than-thanh-ban-can-biet/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "chốt ca lệch tiền két",
+        "want": "/tinh-huong/chot-ca-lech-tien-ket/",
+        "status": 200,
+        "top": [],
+        "hit": false
+      },
+      {
+        "q": "cong no",
+        "want": "/nghiep-vu/",
+        "status": 200,
+        "top": [
+          "/trang-chu-backup-cu/",
+          "/hieu-ve-ai-agent-rieng/",
+          "/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "CRM",
+        "want": "/san-pham/open-cake/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/phan-mem-ke-toan-ma-nguon-mo-so-dung-du-lieu-cua-minh/",
+          "/2026/04/06/tu-dong-hoa-vuot-troi-plugin-wordpress-hien-tai-va-giai-phap-bizcity-twin-claw/",
+          "/2026/04/06/tu-dong-hoa-vuot-troi-plugin-wordpress-hien-tai-manh-hon-ca-open-claw-nho-giai-phap-bizcity-twin-claw/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "hoa don",
+        "want": "/nghiep-vu/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/phan-mem-ke-toan-ma-nguon-mo-so-dung-du-lieu-cua-minh/",
+          "/2026/12/08/vi-sao-cang-nhieu-phan-mem-cang-kho-quan-tri/",
+          "/2026/12/08/phan-mem-ma-nguon-mo-0d-mien-phi-phan-nao/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "kho",
+        "want": "/nghiep-vu/ke-toan/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/phan-mem-ke-toan-ma-nguon-mo-so-dung-du-lieu-cua-minh/",
+          "/2026/12/08/vi-sao-cang-nhieu-phan-mem-cang-kho-quan-tri/",
+          "/2026/12/08/phan-mem-ma-nguon-mo-0d-mien-phi-phan-nao/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "khuyến mại",
+        "want": "/nghiep-vu/ban-hang/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/co-doanh-thu-khong-biet-lai-that/",
+          "/he-thong-nang-luong-mat-troi/",
+          "/cua-hang-kinh-mat/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "kiểm kê",
+        "want": "/nghiep-vu/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/co-doanh-thu-khong-biet-lai-that/",
+          "/2026/04/06/bi-kip-viet-bai-trieu-view-tu-con-so-0-den-content-dinh-cao/",
+          "/2026/03/19/ai-agent-tu-len-ke-hoach-giai-phong-ban-khoi-deadline-hu-hoa/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "phần mềm kế toán mã nguồn mở",
+        "want": "/san-pham/open-ke-toan/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/phan-mem-ke-toan-ma-nguon-mo-so-dung-du-lieu-cua-minh/",
+          "/2026/12/08/vi-sao-cang-nhieu-phan-mem-cang-kho-quan-tri/",
+          "/2026/12/08/co-doanh-thu-khong-biet-lai-that/"
+        ],
+        "hit": false
+      },
+      {
+        "q": "quản lý bán hàng",
+        "want": "/san-pham/open-kiot/",
+        "status": 200,
+        "top": [
+          "/2026/12/08/vi-sao-cang-nhieu-phan-mem-cang-kho-quan-tri/",
+          "/2026/12/08/phan-mem-ma-nguon-mo-0d-mien-phi-phan-nao/",
+          "/twin-claw-ai/"
+        ],
+        "hit": false
+      }
+    ]
+  },
+  "demos": [
+    {
+      "url": "https://ketoan.bizcity.vn/",
+      "status": 200,
+      "final_url": "https://ketoan.bizcity.vn/",
+      "title": "ERP"
+    },
+    {
+      "url": "https://libedemo.bizcity.vn/twin/",
+      "status": 200,
+      "final_url": "https://libedemo.bizcity.vn/twin-ai/",
+      "title": "Libenature Twin AI &#8211; Bộ não thứ 2 cho doanh nghiệp &#8211; Libenature"
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-30 — User Journey Scoreboard for bizcity.vn
+
+<!-- [2026-12-30 09:30 PM Johnny Chu - Chu Hoàng Anh] UJS-1 — owner brief 2026-12-30 -->
+- `registry/user-journey.json`: 20 criteria, 6 role views, 3 product scorecards, 8 gates, 10 user tests, 10 KPIs, 17 work items with prompts and the master prompt.
+- `npm run journey` checks it and writes `reports/user-journey.json`, `.md` and `.vi.md`; `npm run journey:measure` measures the live site read-only.
+- First measurement 2026-12-30: 44 / 100 (estimate in the brief: 51). No user test yet. Four gates fail, two are not run.
+
 ## 2026-12-29 — Open Backend first: build together, one module per agent
 
 <!-- [2026-12-29 10:21 PM Johnny Chu - Chu Hoàng Anh] OBF-1 — owner 2026-12-29: Open Backend first on bizcity.vn -->
