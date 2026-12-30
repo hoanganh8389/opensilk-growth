@@ -1,0 +1,1436 @@
+{
+  "schema": "bizcity_user_journey@1",
+  "_comment": "[2026-12-30 09:20 PM Johnny Chu - Chu Hoàng Anh] UJS-1 — User Journey Scoreboard of bizcity.vn (owner brief 2026-12-30, v1.0). Edit scores here only: add a new entry to scores[], never overwrite an old one. Rules: automation/user-journey/run.mjs. Its own namespace: never added to the adoption, retail, Trust, CER or M1–M5 scores.",
+  "version": "1.0",
+  "since": "2026-12-30",
+  "goal_vi": "Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn mở thành nơi bất kỳ ai cũng có thể học, thử, tự xây dựng và làm chủ phần mềm doanh nghiệp của mình với AI.",
+  "goal_en": "Turn bizcity.vn from a site that presents an open-source ecosystem into a place where anyone can learn, try, build and own their business software with AI.",
+  "target": 95,
+  "links": {
+    "json": "https://bizcity.vn/bang-diem.json",
+    "markdown": "https://bizcity.vn/bang-diem.md",
+    "source": "https://github.com/hoanganh8389/opensilk-growth/blob/main/registry/user-journey.json"
+  },
+  "lanes": {
+    "G": "Growth",
+    "W": "Web",
+    "P": "Product",
+    "B": "Business / Open BA",
+    "T": "Tracking / Trust",
+    "S": "Sales"
+  },
+  "rubric_vi": [
+    "Không có hoặc không tìm được",
+    "Chỉ có nhắc tới hoặc chỗ giữ sẵn",
+    "Có đường đi một phần, còn vướng bước lớn hoặc chưa rõ",
+    "Thông tin và luồng khá rõ, còn thiếu bằng chứng hoặc độ phủ",
+    "Đường đi đầy đủ, nút đúng, tự phục vụ được phần lớn, còn chờ kiểm từ đầu tới cuối",
+    "Đạt điều kiện của tiêu chí, kiểm lại được và người dùng mục tiêu làm được"
+  ],
+  "criteria": [
+    {
+      "id": "U01",
+      "vi": "Hiểu định vị",
+      "en": "Understands the positioning",
+      "lanes": [
+        "G",
+        "W"
+      ],
+      "condition_vi": "Trong 15 giây, >=4/5 người mới giải thích đúng Bizcity, nền Open Backend, app và bước tiếp theo",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "Trang chủ có một H1, câu định vị, hai nút chính và ba ứng dụng theo nhu cầu.",
+          "evidence": [
+            "https://bizcity.vn/"
+          ]
+        }
+      ],
+      "missing_vi": "Chưa hỏi 5 người mới sau 15 giây."
+    },
+    {
+      "id": "U02",
+      "vi": "Tìm giải pháp phù hợp",
+      "en": "Finds the right solution",
+      "lanes": [
+        "G",
+        "W"
+      ],
+      "condition_vi": "Từ search hoặc homepage tới đúng app/module/case <=2 lần bấm hoặc <=60s; 10 truy vấn nhiệm vụ kiểm được",
+      "baseline_estimate": 4,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "live",
+          "seen_vi": "Menu tới đúng ứng dụng trong 2 lần bấm. Ô tìm kiếm của site trả đúng 0/10 truy vấn: gõ \"kho\" ra bài không liên quan, gõ \"chốt ca lệch tiền két\" không ra bài đã có.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-baseline.json"
+          ]
+        }
+      ],
+      "missing_vi": "Tìm kiếm theo việc cần làm, hiểu chữ không dấu."
+    },
+    {
+      "id": "U03",
+      "vi": "Biết chức năng và bản nào dùng được",
+      "en": "Knows the features and which version is usable",
+      "lanes": [
+        "P",
+        "T"
+      ],
+      "condition_vi": "100% app/nhóm/module cards có scope, status, version, ngày/evidence, phân biệt preview/production",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "live",
+          "seen_vi": "Trang khu nghiệp vụ và 18 nhóm module có nhãn bản 0.6.1, bản thử, đang phát triển. Menu ghi Open Kiot \"Đang chạy\" trong khi trang ứng dụng ghi \"đang phát triển\"; /tu-cai-dat/ ghi mã Open POS chưa công khai trong khi repo đã công khai.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-baseline.json"
+          ]
+        }
+      ],
+      "missing_vi": "Một nhãn trạng thái cho mỗi ứng dụng ở mọi chỗ."
+    },
+    {
+      "id": "U04",
+      "vi": "Mở và thao tác demo",
+      "en": "Opens and tries a demo",
+      "lanes": [
+        "W",
+        "P"
+      ],
+      "condition_vi": "Mỗi app có CTA demo đúng loại, in-browser <=2 click, không đòi tài khoản khi read-only preview; writable sandbox tạo rõ ràng từ CTA",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 1,
+          "checked_by": "live",
+          "seen_vi": "\"Xem demo kế toán\" mở màn đăng nhập đòi mã đơn vị, email, mật khẩu, không có lối cho khách. Demo Twin Brain mở một trang giới thiệu. Open Kiot và Open Cake không có demo trên trình duyệt.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-baseline.json"
+          ]
+        }
+      ],
+      "missing_vi": "Demo chỉ đọc hoặc sandbox cho khách; trong lúc chờ, nút phải ghi rõ cần tài khoản."
+    },
+    {
+      "id": "U05",
+      "vi": "Tự cài repo",
+      "en": "Installs a repo alone",
+      "lanes": [
+        "P"
+      ],
+      "condition_vi": "Quickstart cho app đủ điều kiện: preflight, version pinned, copy command, healthcheck, lỗi/rollback; log cài sạch được kiểm",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "/tu-cai-dat/ có lệnh cài Open Kế Toán bằng Docker, 3 bước. Bản 0.6.1 có gói cài, SHA256SUMS và SBOM. Lệnh trên trang lấy nhánh chính, không ghim bản; chưa có bước kiểm sức khỏe và lùi bản.",
+          "evidence": [
+            "https://bizcity.vn/tu-cai-dat/"
+          ]
+        }
+      ],
+      "missing_vi": "Ghim v0.6.1, thêm kiểm sức khỏe, lùi bản, và biên bản cài sạch."
+    },
+    {
+      "id": "U06",
+      "vi": "Kết quả đầu tiên",
+      "en": "First result",
+      "lanes": [
+        "P",
+        "W"
+      ],
+      "condition_vi": "Từng app có bài thực hành 5–15 phút (mục tiêu), input→output được quan sát, chỉ dẫn nếu lỗi, không nhập dữ liệu thật",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 1,
+          "checked_by": "content",
+          "seen_vi": "Chỉ có bài \"Bắt đầu dùng\" cho Open Kế Toán. Chưa có bài thực hành có dữ liệu mẫu và kết quả mong đợi.",
+          "evidence": [
+            "https://bizcity.vn/nghiep-vu/ke-toan/bat-dau/"
+          ]
+        }
+      ],
+      "missing_vi": "Một bài 5–15 phút cho mỗi ứng dụng."
+    },
+    {
+      "id": "U07",
+      "vi": "Học sử dụng",
+      "en": "Learns to use it",
+      "lanes": [
+        "B",
+        "W"
+      ],
+      "condition_vi": "Mỗi app tối thiểu 5 bài ưu tiên có ảnh/video thật, bước làm, role, outcome, version; hướng dẫn theo việc, không placeholder",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "live",
+          "seen_vi": "66 bài nghiệp vụ theo bản 0.6.1, không bài nào có ảnh hay video. /huong-dan/ hiện \"Đang soạn\" ở cả 6 ứng dụng.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-baseline.json"
+          ]
+        }
+      ],
+      "missing_vi": "Đưa bài đã có vào /huong-dan/; 5 bài ưu tiên mỗi ứng dụng có ảnh thật."
+    },
+    {
+      "id": "U08",
+      "vi": "Tra nghiệp vụ Open BA",
+      "en": "Looks up business rules in Open BA",
+      "lanes": [
+        "B",
+        "T"
+      ],
+      "condition_vi": "Tìm kiếm alias tiếng Việt/không dấu; filter theo app, domain, module, ngành, role, trạng thái; bài đủ nguồn và ngày",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "Open BA có 20 miền, 120 chủ đề, 25 trang chi tiết; 66 bài nghiệp vụ dẫn nguồn và bản. Chưa có ô tìm và bộ lọc.",
+          "evidence": [
+            "https://bizcity.vn/open-ba/"
+          ]
+        }
+      ],
+      "missing_vi": "Tìm kiếm, bí danh không dấu, lọc theo ứng dụng và vai trò."
+    },
+    {
+      "id": "U09",
+      "vi": "Tìm tình huống",
+      "en": "Finds case studies",
+      "lanes": [
+        "B",
+        "P"
+      ],
+      "condition_vi": "Từng app >=5 case ưu tiên được review, có bối cảnh, dữ liệu giả lập, xử lý, kỳ vọng, link BA/module và test",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "9 tình huống (3 kế toán, 3 bán hàng, 3 CRM), có cách xử lý, tự kiểm, giới hạn và bài nghiệp vụ đi kèm. Chưa có kế toán rà.",
+          "evidence": [
+            "https://bizcity.vn/tinh-huong/"
+          ]
+        }
+      ],
+      "missing_vi": "Đủ 5 tình huống mỗi ứng dụng, có người rà, dẫn tới module và test."
+    },
+    {
+      "id": "U10",
+      "vi": "Thử nghiệm độc lập",
+      "en": "Independent sandbox",
+      "lanes": [
+        "P",
+        "W"
+      ],
+      "condition_vi": "Mẫu data/import kèm môi trường cô lập, reset, TTL, quota, clear label demo; test không ghi production",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 1,
+          "checked_by": "content",
+          "seen_vi": "Không có tệp dữ liệu mẫu, môi trường cách ly, nút đặt lại hay hạn dùng nào được công bố cho khách.",
+          "evidence": [
+            "https://bizcity.vn/tu-cai-dat/"
+          ]
+        }
+      ],
+      "missing_vi": "Sandbox cách ly có dữ liệu mẫu, đặt lại và hạn dùng."
+    },
+    {
+      "id": "U11",
+      "vi": "Test, nghiệm thu",
+      "en": "Tests and acceptance",
+      "lanes": [
+        "P",
+        "T"
+      ],
+      "condition_vi": "Mỗi app/case ưu tiên có checklist và test thật, pass/fail/not run, version, đầu vào expected/actual; test permission/isolation khi phù hợp",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "content",
+          "seen_vi": "Mỗi tình huống có phần tự kiểm. Bản 0.6.1 đính kèm evidence.txt. Chưa có biên bản đạt / không đạt theo tình huống.",
+          "evidence": [
+            "https://bizcity.vn/tinh-huong/chot-ca-lech-tien-ket/"
+          ]
+        }
+      ],
+      "missing_vi": "Checklist và test có đầu vào, kết quả mong đợi và kết quả thật."
+    },
+    {
+      "id": "U12",
+      "vi": "Chọn skill AI",
+      "en": "Chooses an AI skill",
+      "lanes": [
+        "G",
+        "P"
+      ],
+      "condition_vi": "Landing lựa chọn theo đầu vào: ý tưởng, Excel, tài liệu, screenshot, HTML, repo; có ví dụ, prerequisite, version, lối quay lại",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "/open-backend/ có danh mục skill theo đầu vào: ý tưởng, tài liệu, Excel, ảnh, HTML.",
+          "evidence": [
+            "https://bizcity.vn/open-backend/"
+          ]
+        }
+      ],
+      "missing_vi": "Ví dụ đầu ra, điều kiện cần và bản ghim cho từng skill."
+    },
+    {
+      "id": "U13",
+      "vi": "Copy prompt thực thi",
+      "en": "Copies a prompt that runs",
+      "lanes": [
+        "G",
+        "P"
+      ],
+      "condition_vi": "Từng app/module/case/skill ưu tiên có prompt chạy được, chọn AI, nguồn pinned, ràng buộc và expected output; test bằng agent thật",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "content",
+          "seen_vi": "Có prompt mẫu ở trang skill. Chưa có prompt theo ứng dụng, module, tình huống và chưa có biên bản chạy bằng agent thật.",
+          "evidence": [
+            "https://bizcity.vn/vibe-anything/"
+          ]
+        }
+      ],
+      "missing_vi": "Ít nhất 3 prompt mỗi ứng dụng đã chạy thử."
+    },
+    {
+      "id": "U14",
+      "vi": "Chọn module",
+      "en": "Chooses a module",
+      "lanes": [
+        "P",
+        "T",
+        "W"
+      ],
+      "condition_vi": "Catalog đủ nhóm map module manifest thật; lọc app/version/status/compatibility/install mode; xem dependency, UI, quyền, contracts, evidence",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "content",
+          "seen_vi": "18 nhóm module có nhãn trạng thái và liên kết tới mã đúng bản. Chưa lọc được; chưa có phụ thuộc, quyền, bằng chứng. /module/ chưa có module nào đạt bộ kiểm.",
+          "evidence": [
+            "https://bizcity.vn/open-backend/"
+          ]
+        }
+      ],
+      "missing_vi": "Catalog nối với manifest thật, lọc theo ứng dụng, bản, trạng thái."
+    },
+    {
+      "id": "U15",
+      "vi": "Yêu cầu bổ sung",
+      "en": "Requests an addition",
+      "lanes": [
+        "W",
+        "S",
+        "B"
+      ],
+      "condition_vi": "Form mô tả nghiệp vụ phổ thông → ticket có issue ID, scope/acceptance criteria; luồng công khai hợp lý, bảo vệ dữ liệu; copy prompt làm tiếp",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "content",
+          "seen_vi": "Có form liên hệ và form kể tình huống. Người gửi không nhận được mã theo dõi hay tiêu chí nghiệm thu.",
+          "evidence": [
+            "https://bizcity.vn/lien-he/"
+          ]
+        }
+      ],
+      "missing_vi": "Form yêu cầu nghiệp vụ sinh phiếu có mã và biên nhận."
+    },
+    {
+      "id": "U16",
+      "vi": "Tích hợp, mở rộng",
+      "en": "Integrates and extends",
+      "lanes": [
+        "P"
+      ],
+      "condition_vi": "Integration recipes có sample/sandbox, version, tenant/scope/contract, flow + failure modes; chỉ ghi “đã kết nối” khi E2E verified",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "content",
+          "seen_vi": "/developers/ giải thích cửa nạp chứng từ và luật lõi; cầu nối POS công khai trên GitHub. Chưa có công thức tích hợp nào kèm kết quả chạy.",
+          "evidence": [
+            "https://bizcity.vn/developers/"
+          ]
+        }
+      ],
+      "missing_vi": "Công thức có mẫu, phạm vi, lỗi thường gặp và biên bản chạy từ đầu tới cuối."
+    },
+    {
+      "id": "U17",
+      "vi": "Vận hành thật",
+      "en": "Runs it for real",
+      "lanes": [
+        "P",
+        "S"
+      ],
+      "condition_vi": "Checklist dữ liệu, backup/restore, bảo mật, quyền, nâng cấp, UAT, triển khai/rollback, support, chi phí; test quy trình",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "content",
+          "seen_vi": "Có trang chuyển đổi 4 bước, trang dữ liệu và lệnh nâng, lùi bản trong ghi chú phát hành. Chưa có checklist vận hành gộp một chỗ.",
+          "evidence": [
+            "https://bizcity.vn/chuyen-doi/"
+          ]
+        }
+      ],
+      "missing_vi": "Checklist sao lưu, khôi phục, phân quyền, nghiệm thu, chi phí."
+    },
+    {
+      "id": "U18",
+      "vi": "Tin cậy và chi phí rõ",
+      "en": "Trust and clear cost",
+      "lanes": [
+        "G",
+        "T"
+      ],
+      "condition_vi": "Claim được dẫn nguồn, ngày/scope; license/chi phí hạ tầng/AI/hỗ trợ phân rõ; giới hạn, roadmap, evidence và security không lẫn",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "/bang-gia/ tách phần mềm 0đ, máy chủ, triển khai và khoá 1API. Giá đám mây ghi rõ là chưa công bố. /developers/ ghi \"15 phút\" mà chưa có số đo công khai.",
+          "evidence": [
+            "https://bizcity.vn/bang-gia/"
+          ]
+        }
+      ],
+      "missing_vi": "Gỡ hoặc đo con số chưa có bằng chứng."
+    },
+    {
+      "id": "U19",
+      "vi": "Tư vấn, hỗ trợ",
+      "en": "Advice and support",
+      "lanes": [
+        "S",
+        "W"
+      ],
+      "condition_vi": "Lead path <=2 click theo use case, kèm FAQ/fit checklist, contact đã test/receipt; không ép đăng ký trước xem info",
+      "baseline_estimate": 3,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "content",
+          "seen_vi": "Liên hệ, hotline, form và nơi báo lỗi tìm được trong 2 lần bấm. Chưa gửi thử form.",
+          "evidence": [
+            "https://bizcity.vn/lien-he/"
+          ]
+        }
+      ],
+      "missing_vi": "Gửi thử trên staging, có biên nhận; checklist phù hợp."
+    },
+    {
+      "id": "U20",
+      "vi": "Ngôn ngữ, hành trình thống nhất",
+      "en": "Consistent language and journey",
+      "lanes": [
+        "G",
+        "W",
+        "T"
+      ],
+      "condition_vi": "Navigation/header/footer/CTA/trial/install, VI/EN, status, canonical/alias consistent; không còn current-brand drift hoặc dead ends; mobile audit",
+      "baseline_estimate": 2,
+      "scores": [
+        {
+          "as_of": "2026-12-30",
+          "score": 2,
+          "checked_by": "live",
+          "seen_vi": "119 trang trả 200, một H1, có canonical và mô tả; không liên kết hỏng với khách Việt. Khách tiếng Anh vào /marketplace/ gặp 404. Bản tiếng Anh mới dịch 12/82 trang, còn từ máy cũ dịch sai. /tu-cai-dat/ hiện một dấu ghi chú mã nguồn.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-baseline.json"
+          ]
+        }
+      ],
+      "missing_vi": "Dịch đủ, sửa từ sai, kiểm bàn phím và khả năng tiếp cận."
+    }
+  ],
+  "roles": [
+    {
+      "id": "marketing",
+      "vi": "Marketing",
+      "en": "Marketing",
+      "criteria": [
+        "U01",
+        "U02",
+        "U03",
+        "U08",
+        "U20"
+      ],
+      "question_vi": "15s hiểu sản phẩm? search đúng từ nhu cầu?",
+      "copy_vi": "“Tự làm phần mềm doanh nghiệp với AI, không bắt đầu từ số 0”",
+      "avoid_vi": "Đẩy Silk/ADR/contract lên headline; SEO nhồi từ"
+    },
+    {
+      "id": "ba",
+      "vi": "Business Analyst",
+      "en": "Business analyst",
+      "criteria": [
+        "U03",
+        "U07",
+        "U08",
+        "U09",
+        "U14"
+      ],
+      "question_vi": "Có đúng quy trình/tình huống của tôi?",
+      "copy_vi": "“Xem cách xử lý công nợ theo hóa đơn”, “Thử luồng bán và trả hàng”",
+      "avoid_vi": "“Mọi nghiệp vụ đã hỗ trợ” chưa có evidence"
+    },
+    {
+      "id": "sales",
+      "vi": "Sales",
+      "en": "Sales",
+      "criteria": [
+        "U03",
+        "U04",
+        "U06",
+        "U18",
+        "U19"
+      ],
+      "question_vi": "Demo đúng nhu cầu? hỗ trợ tiếp?",
+      "copy_vi": "“Tự xem demo”, “Chọn bài thực hành”, “Gửi yêu cầu nghiệp vụ”",
+      "avoid_vi": "Đẩy người dùng qua nhiều trang/lead form trước khi xem"
+    },
+    {
+      "id": "new-user",
+      "vi": "Người mới",
+      "en": "New user",
+      "criteria": [
+        "U01",
+        "U02",
+        "U04",
+        "U05",
+        "U06",
+        "U07",
+        "U09",
+        "U10",
+        "U11"
+      ],
+      "question_vi": "Có dùng được không, bấm vào đâu?",
+      "copy_vi": "“Thử bằng dữ liệu mẫu”, “Tự cài với AI”, “Xem từng bước”",
+      "avoid_vi": "“Run UAR/Trust SDK/manifest” khi chưa giải thích"
+    },
+    {
+      "id": "ceo",
+      "vi": "CEO",
+      "en": "CEO",
+      "criteria": [
+        "U03",
+        "U16",
+        "U17",
+        "U18",
+        "U20"
+      ],
+      "question_vi": "Chi phí, rủi ro, dữ liệu, vận hành?",
+      "copy_vi": "“Mã nguồn mở 0đ bản quyền; xem chi phí máy chủ, AI, triển khai”",
+      "avoid_vi": "“Miễn phí tất cả”, “Luôn đúng”, “Thay hoàn toàn SaaS trong 10 phút”"
+    },
+    {
+      "id": "vibe-coder",
+      "vi": "Vibe Coder",
+      "en": "Vibe coder",
+      "criteria": [
+        "U05",
+        "U10",
+        "U11",
+        "U12",
+        "U13",
+        "U15",
+        "U16"
+      ],
+      "question_vi": "Chọn repo/skill, bắt đầu và test ra sao?",
+      "copy_vi": "“Sao chép prompt cho Claude/Codex/Cursor”, “Kiểm tra trước khi dùng thật”",
+      "avoid_vi": "Dán 5 khối lệnh không giải thích, bắt tự học ERP"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "find",
+      "vi": "Tìm thấy"
+    },
+    {
+      "id": "status",
+      "vi": "Hiểu và biết trạng thái"
+    },
+    {
+      "id": "demo",
+      "vi": "Demo"
+    },
+    {
+      "id": "install",
+      "vi": "Cài repo"
+    },
+    {
+      "id": "learn",
+      "vi": "Học"
+    },
+    {
+      "id": "cases",
+      "vi": "Tình huống"
+    },
+    {
+      "id": "test",
+      "vi": "Thử nghiệm, test"
+    },
+    {
+      "id": "request",
+      "vi": "Yêu cầu / tùy biến"
+    },
+    {
+      "id": "integrate",
+      "vi": "Liên thông"
+    }
+  ],
+  "apps": [
+    {
+      "id": "open-ke-toan",
+      "name": "Open Kế Toán",
+      "release": "0.6.1",
+      "released": "2026-12-14",
+      "status_vi": "Bản ổn định 0.6.1; bản thử 0.7.0-rc.1.",
+      "demo_lesson_vi": "nhập một chứng từ mua/bán → xem đối chiếu tồn kho/công nợ → truy từ báo cáo về chứng từ → thử điều chỉnh hợp lệ. Kiểm expected/actual và số liệu cân đối. Phạm vi, accounting rules và version lấy thực tế repo.",
+      "scores": [
+        {
+          "journey": "find",
+          "baseline_estimate": 4,
+          "verified": null
+        },
+        {
+          "journey": "status",
+          "baseline_estimate": 4,
+          "verified": 4
+        },
+        {
+          "journey": "demo",
+          "baseline_estimate": 2,
+          "verified": 1
+        },
+        {
+          "journey": "install",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "learn",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "cases",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "test",
+          "baseline_estimate": 2,
+          "verified": null
+        },
+        {
+          "journey": "request",
+          "baseline_estimate": 2,
+          "verified": null
+        },
+        {
+          "journey": "integrate",
+          "baseline_estimate": 3,
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "open-kiot",
+      "name": "Open Kiot",
+      "release": null,
+      "released": null,
+      "status_vi": "Đang phát triển, chưa có bản phát hành. Bán tại quầy dùng được trong Open Kế Toán 0.6.1.",
+      "demo_lesson_vi": "tạo giỏ hàng → thanh toán bằng phương thức giả lập → trả hàng/chốt ca → xem chênh lệch → xem bước kế toán nhận/chờ ghi. Nếu luồng Store Day/standalone chưa đủ evidence, ghi rõ “mô phỏng/chưa tích hợp”, dùng bản POS hiện hữu đúng nhãn; không đẩy thanh toán thật hoặc sổ thật.",
+      "scores": [
+        {
+          "journey": "find",
+          "baseline_estimate": 4,
+          "verified": null
+        },
+        {
+          "journey": "status",
+          "baseline_estimate": 3,
+          "verified": 2
+        },
+        {
+          "journey": "demo",
+          "baseline_estimate": 1,
+          "verified": 1
+        },
+        {
+          "journey": "install",
+          "baseline_estimate": 1,
+          "verified": 1
+        },
+        {
+          "journey": "learn",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "cases",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "test",
+          "baseline_estimate": 1,
+          "verified": null
+        },
+        {
+          "journey": "request",
+          "baseline_estimate": 2,
+          "verified": null
+        },
+        {
+          "journey": "integrate",
+          "baseline_estimate": 2,
+          "verified": null
+        }
+      ]
+    },
+    {
+      "id": "open-cake",
+      "name": "Open Cake",
+      "release": "0.1.0",
+      "released": "2026-11-29",
+      "status_vi": "Bản thử 0.1.0, dữ liệu giả lập.",
+      "demo_lesson_vi": "thêm khách → ghi hoạt động chăm sóc → chuyển yêu cầu mua → theo dõi khách/đơn/nợ nếu đã có API. Preview mock data thì ghi ngay từ đầu. Không đòi kết nối Zalo/khách thật chỉ để xem.",
+      "scores": [
+        {
+          "journey": "find",
+          "baseline_estimate": 4,
+          "verified": null
+        },
+        {
+          "journey": "status",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "demo",
+          "baseline_estimate": 1,
+          "verified": 1
+        },
+        {
+          "journey": "install",
+          "baseline_estimate": 2,
+          "verified": 2
+        },
+        {
+          "journey": "learn",
+          "baseline_estimate": 3,
+          "verified": 2
+        },
+        {
+          "journey": "cases",
+          "baseline_estimate": 3,
+          "verified": 3
+        },
+        {
+          "journey": "test",
+          "baseline_estimate": 1,
+          "verified": null
+        },
+        {
+          "journey": "request",
+          "baseline_estimate": 2,
+          "verified": null
+        },
+        {
+          "journey": "integrate",
+          "baseline_estimate": 2,
+          "verified": null
+        }
+      ]
+    }
+  ],
+  "work": [
+    {
+      "id": "J00",
+      "vi": "Đo baseline độc lập",
+      "en": "Independent baseline",
+      "lanes": [
+        "G",
+        "W",
+        "P",
+        "T"
+      ],
+      "wave": 0,
+      "affects": "all",
+      "prompt_vi": "Research production/staging VI/EN, desktop/mobile, fresh user không login; crawl CTA/link, theo 10 queries nhiệm vụ; trace owner file/template/route, HEAD, status/release, đo task time và click. Lập baseline UJS độc lập với evidence và blockers trước khi sửa.",
+      "acceptance_vi": "UJS baseline + screenshot + source inventory + gap/backlog/owners; unknown ghi rõ",
+      "status": "doing",
+      "owner": null,
+      "pr": [],
+      "next_vi": "Còn thiếu: đo bằng người dùng mới, bàn phím và khả năng tiếp cận, luồng sau đăng nhập, cài sạch."
+    },
+    {
+      "id": "J01",
+      "vi": "Màn đầu và menu theo nhu cầu",
+      "en": "First screen and menu by need",
+      "lanes": [
+        "G",
+        "W"
+      ],
+      "wave": 1,
+      "affects": [
+        "U01",
+        "U02",
+        "U20"
+      ],
+      "prompt_vi": "Đổi first screen và menu theo nhu cầu người dùng, Open Backend vẫn trục; tối ưu copy bằng ngôn ngữ phổ thông, test 15s với 5 người ngoài dev, preserve URL/SEO/Hub.",
+      "acceptance_vi": "4/5 hiểu và chỉ đúng bước; mobile/desktop; CTA có trạng thái",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": "Chủ chọn: giữ hero 29/12/2026 hay đổi sang câu trong tài liệu 30/12/2026."
+    },
+    {
+      "id": "J02",
+      "vi": "Khuôn trang ứng dụng thống nhất",
+      "en": "Shared app page template",
+      "lanes": [
+        "W",
+        "P"
+      ],
+      "wave": 1,
+      "affects": [
+        "U03",
+        "U04",
+        "U06",
+        "U07",
+        "U15",
+        "U16"
+      ],
+      "prompt_vi": "Tạo template trang app thống nhất và điền ba app từ nguồn version/evidence. CTA theo stable/preview/roadmap, không lẫn Kiot/WordPress POS/Cake/CRM. Đặt bài demo, cài, học, test, yêu cầu, nối app trên cùng page.",
+      "acceptance_vi": "3 app pages, mỗi CTA đi đúng đích; không claim sai",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J03",
+      "vi": "Demo cho khách",
+      "en": "Guest demo",
+      "lanes": [
+        "P",
+        "W"
+      ],
+      "wave": 1,
+      "affects": [
+        "U04",
+        "U06",
+        "U10"
+      ],
+      "prompt_vi": "Audit liên kết “Xem demo” hiện dẫn form đăng nhập ERP. Thiết kế guest read-only hoặc guided sandbox cách ly tenant, sample data/reset/quota/expiry. Kiot/Cake preview được ghi nhãn; không bypass auth hay chia sẻ password chung.",
+      "acceptance_vi": "Browser fresh session <=2 click vào demo đúng loại; test isolation, không ghi prod; fallback video/screenshot thật nếu thiếu runtime",
+      "status": "blocked",
+      "owner": null,
+      "pr": [],
+      "next_vi": "Cần quyết định và người làm ở open-ketoan: đơn vị demo chỉ đọc cho khách. Website không tự mở được."
+    },
+    {
+      "id": "J04",
+      "vi": "Hướng dẫn cài từng repo",
+      "en": "Install quickstarts",
+      "lanes": [
+        "P",
+        "W"
+      ],
+      "wave": 1,
+      "affects": [
+        "U05",
+        "U06",
+        "U17"
+      ],
+      "prompt_vi": "Research từng repo và release. Tạo quickstart cài repo qua local/VPS/cloud đúng trạng thái, preflight, version pinned, lệnh copy, healthcheck, lỗi, rollback, first task. Tạo prompt cài với AI. Chạy fresh install thật trong môi trường cách ly khi có quyền.",
+      "acceptance_vi": "Logs theo OS/version, checklist, elapsed time thực, PASS/FAIL/NOT RUN; không hứa install 10 phút khi chưa đo",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J05",
+      "vi": "Bài học sử dụng",
+      "en": "Learning articles",
+      "lanes": [
+        "B",
+        "W",
+        "P"
+      ],
+      "wave": 1,
+      "affects": [
+        "U07",
+        "U08",
+        "U06"
+      ],
+      "prompt_vi": "Tận dụng /nghiep-vu/ và /huong-dan/, sản xuất tối thiểu 5 bài ưu tiên mỗi app bằng UI thật, step-by-step, role, data mẫu, expected result, video/ảnh version thật. Không tạo bài placeholder hoặc screenshot giả.",
+      "acceptance_vi": "15 bài có review BA + product; search theo việc và link back",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J06",
+      "vi": "Tìm và lọc trong Open BA",
+      "en": "Open BA search and filters",
+      "lanes": [
+        "B",
+        "T",
+        "W"
+      ],
+      "wave": 2,
+      "affects": [
+        "U08",
+        "U09",
+        "U02"
+      ],
+      "prompt_vi": "Chuẩn hóa Open BA topic route/index dựa trên projection/silk source: alias tiếng Việt, filter app/module/ngành/role, search từ vấn đề; list coverage có nguồn; chỉ công bố consented assets.",
+      "acceptance_vi": "10 queries trả đúng top result; case → BA → module/app, no dead ends, freshness",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J07",
+      "vi": "Tình huống kèm test",
+      "en": "Case studies with tests",
+      "lanes": [
+        "B",
+        "P",
+        "T"
+      ],
+      "wave": 2,
+      "affects": [
+        "U09",
+        "U10",
+        "U11",
+        "U15"
+      ],
+      "prompt_vi": "Mở rộng /tinh-huong/ từ 9 ví dụ hiện có bằng mỗi app 5 case ưu tiên. Case đủ dữ liệu tổng hợp, result, demo action/test, prompt, rule/exception, BA/source và version. Nếu chưa triển khai thì đánh dấu roadmap/simulation.",
+      "acceptance_vi": "15 case được review; ít nhất 1 task E2E thật cho mỗi app sẵn dùng; không gán minh họa cho DN thật",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J08",
+      "vi": "Catalog module",
+      "en": "Module catalogue",
+      "lanes": [
+        "P",
+        "T",
+        "W"
+      ],
+      "wave": 2,
+      "affects": [
+        "U14",
+        "U03",
+        "U16"
+      ],
+      "prompt_vi": "Chuyển 18 nhóm năng lực thành catalog có mapping manifest thật: status, ownership, app, scope, deps, permission/menu, contract, test, version, install mode, VFER reuse and portable score verified. Marketplace giữ gate riêng.",
+      "acceptance_vi": "100% group map nguồn hoặc roadmap; không chia tách giả package, không duplicate frontend framework",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J09",
+      "vi": "Tự làm với AI",
+      "en": "Build with AI hub",
+      "lanes": [
+        "G",
+        "P",
+        "W"
+      ],
+      "wave": 2,
+      "affects": [
+        "U12",
+        "U13"
+      ],
+      "prompt_vi": "Hub “Tự làm với AI”, phân đầu vào Idea/Excel/Docs/Screenshot/HTML/Repo; reuse existing skills. Mỗi skill có mẫu, prompt copy, prereq, pinned version, output/acceptance và demo/test. Chỉ dùng nội dung có quyền, không clone UI độc quyền.",
+      "acceptance_vi": "6 entry paths; chạy ít nhất 1 skill demo thật mỗi loại nếu có; log tokens/time chỉ khi đo",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J10",
+      "vi": "Prompt theo việc",
+      "en": "Task prompts",
+      "lanes": [
+        "P",
+        "B"
+      ],
+      "wave": 2,
+      "affects": [
+        "U13",
+        "U11",
+        "U15"
+      ],
+      "prompt_vi": "Xây prompt task theo app/case/module: inspect repo/contracts/BA/Silk, reuse trước, state gaps, isolated branch, tests, expected/actual, no secrets, no accounting duplication. Nút copy trả prompt đầy đủ không chỉ repo link.",
+      "acceptance_vi": ">=3 prompt/app ưu tiên + mỗi case pilot, chạy thử bằng agent thật, receipts",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J11",
+      "vi": "Form yêu cầu bổ sung",
+      "en": "Request form",
+      "lanes": [
+        "S",
+        "B",
+        "W"
+      ],
+      "wave": 2,
+      "affects": [
+        "U15",
+        "U19"
+      ],
+      "prompt_vi": "Form mô tả yêu cầu bằng ngôn ngữ phổ thông (loại DN, việc cần, luồng hiện tại, kỳ vọng, app/version, mẫu đã ẩn dữ liệu); chuyển thành backlog issue có scope/owner/acceptance, preview trước khi gửi, consent và receipt.",
+      "acceptance_vi": "3 test submissions staging, không lộ dữ liệu, tracked next action; không hứa thời hạn chưa có",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J12",
+      "vi": "Kết nối phần mềm khác",
+      "en": "Integration recipes",
+      "lanes": [
+        "P",
+        "T"
+      ],
+      "wave": 3,
+      "affects": [
+        "U16",
+        "U11",
+        "U17"
+      ],
+      "prompt_vi": "Làm trang “Kết nối với phần mềm khác”: recipes Kiot↔Kế Toán, Cake↔Kiot/Kế Toán, module mua/kho/hóa đơn. Pin contract/version, tenant/scope, auth, mapping ID, idempotency, retries, accounting gate, test. Nếu chưa integrated label rõ.",
+      "acceptance_vi": "Evidence E2E hoặc blocker; diagrams đúng ranh giới; không đề xuất app ghi thẳng ledger, không dùng chung DB tùy tiện",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J13",
+      "vi": "Bộ kiểm thử",
+      "en": "Test kit",
+      "lanes": [
+        "P",
+        "T"
+      ],
+      "wave": 3,
+      "affects": [
+        "U10",
+        "U11",
+        "U18"
+      ],
+      "prompt_vi": "Test kit cho mỗi case: sample data/expected, UI checklist, lint/typecheck/unit/property/E2E đúng repo, permission negative tests/isolation, reconciliation; failed cases → Failure Ledger hiện có → regression → Silk/Open BA nếu có tri thức mới.",
+      "acceptance_vi": "Receipt SHA/version/env/actual; reproducible independent, không thêm ledger",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J14",
+      "vi": "Hồ sơ cho CEO và Sales",
+      "en": "CEO and sales readiness",
+      "lanes": [
+        "S",
+        "G",
+        "P"
+      ],
+      "wave": 3,
+      "affects": [
+        "U17",
+        "U18",
+        "U19"
+      ],
+      "prompt_vi": "Tạo CEO/sales readiness: fit/gap, module status, chi phí license/hạ tầng/AI/support, migration, backup/restore/export, UAT, deployment/rollback, FAQ & thông tin hỗ trợ rõ. Giữ cam kết chỉ trong phạm vi đã được duyệt.",
+      "acceptance_vi": "3 app fit-checklist; audit claim; test contact/lead; không gán preview production",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J15",
+      "vi": "Ngôn ngữ, SEO, liên kết",
+      "en": "Language, SEO and links",
+      "lanes": [
+        "G",
+        "W",
+        "T"
+      ],
+      "wave": 1,
+      "affects": [
+        "U02",
+        "U20",
+        "U18"
+      ],
+      "prompt_vi": "Rà VI/EN, menu mobile/desktop, canonical, aliases, meta/sitemap/search/LLM discovery, trial/install return; status sinh từ nguồn hiện hữu, kiểm no orphan/dead link.",
+      "acceptance_vi": "Crawl pass, 0 broken critical CTA, 0 unqualified claim, 0 current-brand drift; exceptions historical IDs",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    },
+    {
+      "id": "J16",
+      "vi": "Báo cáo trước và sau",
+      "en": "Before / after report",
+      "lanes": [
+        "T",
+        "G",
+        "W",
+        "P"
+      ],
+      "wave": 3,
+      "affects": "all",
+      "prompt_vi": "Tạo báo cáo UJS before/after theo từng item + role/app score, evidence, coverage, owner, blocker; reuse report/projection có sẵn, không sinh technical trust score giả. Chạy usability test mới, security/accessibility/mobile smoke + PR/staging.",
+      "acceptance_vi": ">=95 verified + hard gates hoặc gap cụ thể; deploy khi được phép, production smoke sau deploy",
+      "status": "todo",
+      "owner": null,
+      "pr": [],
+      "next_vi": null
+    }
+  ],
+  "tests": [
+    {
+      "id": "T01",
+      "task_vi": "Xem homepage, nói Bizcity/Open Backend giúp gì, chọn đúng bước",
+      "target_vi": "4/5 người đúng >=3/4 câu sau 15 giây",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T02",
+      "task_vi": "Tìm “phần mềm kế toán mã nguồn mở”, “quản lý bán hàng”, “CRM”, “kho”, “chốt ca lệch tiền két”",
+      "target_vi": ">=90% tìm đúng route/result trong 60s",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T03",
+      "task_vi": "Truy cập demo mỗi app/preview từ landing",
+      "target_vi": "<=2 clicks; rõ dữ liệu mẫu, version, trạng thái",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T04",
+      "task_vi": "Thực hiện bài mẫu 1 quy trình có data và output",
+      "target_vi": ">=80% hoàn thành không cần hỗ trợ; đo time P50/P90",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T05",
+      "task_vi": "Cài phiên bản hỗ trợ theo hướng dẫn AI",
+      "target_vi": ">=80% fresh installs thành công; logs + lỗi/khôi phục",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T06",
+      "task_vi": "Tìm case/BA từ app và quay lại module/demo",
+      "target_vi": "<=3 clicks, đọc đúng rule, biết nguồn/version",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T07",
+      "task_vi": "Tạo yêu cầu mới, copy prompt, chọn skill và giao agent",
+      "target_vi": ">=80% prompt chứa đủ source/scope/test/expected",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T08",
+      "task_vi": "Chạy test và giải thích pass/fail; lỗi không bị che",
+      "target_vi": "100% test có receipt/expected vs actual, NOT RUN riêng",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T09",
+      "task_vi": "Chọn module tương thích, hiểu integration boundary",
+      "target_vi": "100% nguồn/compatibility và docs; verified flow",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    },
+    {
+      "id": "T10",
+      "task_vi": "CEO hiểu giá, dữ liệu, vận hành, tìm hỗ trợ",
+      "target_vi": ">=80% có thể nêu đúng chi phí/giới hạn và next action",
+      "status": "not_run",
+      "result": null,
+      "sample": null,
+      "evidence": []
+    }
+  ],
+  "kpi": [
+    {
+      "id": "landing",
+      "vi": "Lượt hiện và bấm từ tìm kiếm tự nhiên vào trang đích",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "search_success",
+      "vi": "Tỷ lệ tìm kiếm ra đúng kết quả",
+      "value": "0/10",
+      "status": "measured_by_script",
+      "source": "reports/evidence/user-journey/2026-12-30-baseline.json",
+      "note_vi": "Đo bằng 10 truy vấn mẫu, không phải số liệu người dùng."
+    },
+    {
+      "id": "app_discovery",
+      "vi": "Người xem tới được trang một ứng dụng",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "demo",
+      "vi": "demo_open → demo_start → first_task_completed",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "install",
+      "vi": "install_start → healthcheck_pass",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "guide",
+      "vi": "guide_completed",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "ai",
+      "vi": "skill_selected → prompt_copied → agent_task_verified",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "request",
+      "vi": "request_submitted → acknowledged",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "integration",
+      "vi": "Tích hợp đã kiểm chứng",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    },
+    {
+      "id": "returning",
+      "vi": "Người dùng quay lại",
+      "value": null,
+      "status": "not_measured",
+      "source": null
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "vi": "Không có liên kết hay nút quan trọng nào chết hoặc dẫn sai trạng thái",
+      "en": "No dead or wrongly labelled critical link",
+      "status": "fail",
+      "seen_vi": "Khách tiếng Anh vào /marketplace/ gặp 404; menu ghi Open Kiot \"Đang chạy\" trong khi trang ứng dụng ghi đang phát triển.",
+      "evidence": [
+        "reports/evidence/user-journey/2026-12-30-baseline.json"
+      ],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G2",
+      "vi": "Không quảng cáo demo thao tác được khi chỉ có màn đăng nhập",
+      "en": "No demo claim when there is only a login screen",
+      "status": "fail",
+      "seen_vi": "Nút \"Xem demo kế toán\" mở màn đăng nhập, không báo trước.",
+      "evidence": [
+        "reports/evidence/user-journey/2026-12-30-baseline.json"
+      ],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G3",
+      "vi": "Không có tuyên bố thiếu bằng chứng",
+      "en": "No unsupported claim",
+      "status": "fail",
+      "seen_vi": "/developers/ ghi \"Chạy trên máy trong 15 phút\", chưa có biên bản đo.",
+      "evidence": [
+        "https://bizcity.vn/developers/"
+      ],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G4",
+      "vi": "Không lộ dữ liệu riêng tư hoặc dữ liệu thật",
+      "en": "No private or production data leak",
+      "status": "not_run",
+      "seen_vi": "Mới đọc HTML công khai của 119 trang; chưa kiểm sau đăng nhập.",
+      "evidence": [],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G5",
+      "vi": "Mọi ứng dụng và module quan trọng có phiên bản, trạng thái, bằng chứng hoặc ghi rõ chưa biết",
+      "en": "Every app and critical module shows version, status and evidence, or says unknown",
+      "status": "fail",
+      "seen_vi": "18 nhóm module có; nhãn ứng dụng trong menu chưa khớp trang ứng dụng.",
+      "evidence": [
+        "https://bizcity.vn/open-backend/"
+      ],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G6",
+      "vi": "Không vượt cổng đăng nhập, đơn vị, kế toán",
+      "en": "No bypass of auth, tenant or accounting gates",
+      "status": "not_run",
+      "seen_vi": "Chưa kiểm ở bản chạy.",
+      "evidence": [],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G7",
+      "vi": "Canonical, đường dẫn cũ và phép chiếu không hỏng",
+      "en": "Canonical, legacy URLs and projections intact",
+      "status": "pass",
+      "seen_vi": "119/119 trang có canonical và trả 200.",
+      "evidence": [
+        "reports/evidence/user-journey/2026-12-30-baseline.json"
+      ],
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "G8",
+      "vi": "Không triển khai ngoài quyền",
+      "en": "No deployment without permission",
+      "status": "pass",
+      "seen_vi": "Chủ tự triển khai; agent chỉ đóng gói và mở PR.",
+      "evidence": [
+        "https://github.com/hoanganh8389/opensilk-growth/blob/main/AGENTS.md"
+      ],
+      "as_of": "2026-12-30"
+    }
+  ],
+  "waves": [
+    {
+      "id": 0,
+      "vi": "Đo baseline và xác định nguồn",
+      "target": null
+    },
+    {
+      "id": 1,
+      "vi": "Trọng tâm Open Kế Toán: demo, cài, học, trạng thái",
+      "target": 75
+    },
+    {
+      "id": 2,
+      "vi": "Catalog, tình huống, skill, Open BA và prompt",
+      "target": 85
+    },
+    {
+      "id": 3,
+      "vi": "Tích hợp, test, sẵn sàng vận hành, thử với người dùng",
+      "target": 95
+    }
+  ],
+  "master_prompt_vi": "Bạn là Growth Lead + Product Manager + Business Analyst + Sales Enablement + CEO reviewer của Bizcity Open. Hãy đọc BIZCITY-OPEN-BACKEND-USER-JOURNEY-SCOREBOARD-CLAUDE.md và brief Open Backend First 29/12. Đứng vai người bình thường muốn dùng AI tự làm phần mềm doanh nghiệp, không phải reviewer nội bộ biết sẵn kiến trúc. Hãy đi từ nhu cầu → tìm app/module → hiểu → demo → học → cài → thử/test → vibe-code → triển khai → mở rộng → góp lại kinh nghiệm. Open Backend là trục nền tảng; Open Kế Toán, Open Kiot, Open Cake là app; module, Open BA, case, skills và trust evidence phải liên kết theo IDs/nguồn/version.\n\nBƯỚC 1 RESEARCH: đọc AGENTS theo repo; fetch HEAD; kiểm route ownership, public site/staging fresh session; baseline từng U01–U20 theo rubric, page URL/screenshot, test method, source SHA/version, actual result. Không lấy điểm 51 làm kết quả đo của Claude. Xác minh app/manifest, market/trial/demos, tình trạng Kiot/Cake, scope và release thực. Phân biệt current/legacy, demo/mock/preview/stable/production. Lập kế hoạch theo J00–J16, priority, owner, dependency, estimated effort và target từng tiêu chí.\n\nBƯỚC 2 IMPLEMENT: ưu tiên small wins cho Open Kế Toán (demo entry, app-page template, install prompt, 5 bài học + 5 case, copy prompt + test), rồi nhân sang Kiot/Cake đúng readiness. Tận dụng Growth/Tracking/Platform/Open BA/One Silk/Trust/VFER/UAR/contract standards hiện có; không dựng hệ thống dữ liệu thứ hai, không tăng runtime score vì có copy. Mỗi page dùng ngôn ngữ người dùng, một lợi ích và CTA rõ; không có claim không chứng minh. Ưu tiên mã nguồn được phép sử dụng, không sao chép UI độc quyền, không đưa secrets hay dữ liệu khách vào demo/prompt.\n\nBƯỚC 3 VERIFY: kiểm CI + e2e theo repo, clean install và sandbox nếu có quyền; 5–10 người mới thực hiện các nhiệm vụ trong mục 8, đo click/time/success, log blocked/not run. Kiểm private access, auth, scope, tenant isolation, reset, no prod writes. Không nới security hoặc accounting gate để demo. Chạy desktop/mobile, VI/EN, keyboard, accessibility, link, status, source freshness, file metadata. Không push main/deploy nếu chưa có quyền; PR staged, deploy theo quy trình và smoke sau deploy. Nếu thiếu access, báo blocker/owner.\n\nBƯỚC 4 REPORT: UJS before→after→delta, verified coverage, app/role views, evidence URLs/PR/commit, actual expected logs, blockers, next actions. Dùng scorecard cũ nơi phù hợp nhưng giữ UJS riêng. Tiêu chí 5 điểm phải có bằng chứng và điều kiện đạt; đích >=95/100 + hard gates, không làm dashboard “đẹp” để tạm tính tăng điểm. Báo rõ đã implement, staging-ready, deployed, verified live khác nhau.",
+  "before_you_start_vi": "Trước khi làm: đọc AGENTS và brief cũ, tìm owner source thật; repo hướng dẫn: opensilk-growth (canonical messaging/registry), open-hub/open-hub-core hoặc theme/plugin thực tế (web), tracking-open-library + bizcity-platform (projection), open-ba (business), open-backend và 3 app repos (runtime). Không đoán owner hoặc sửa production trực tiếp. Không dựng registry/framework mới. Các prompt dùng chung phần master phía dưới."
+}
