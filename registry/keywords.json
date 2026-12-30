@@ -721,6 +721,25 @@
         "open-ba",
         "tracking-open-library"
       ]
+    },
+    {
+      "id": "multi-agent-development",
+      "_comment": "[2026-12-29 10:21 PM Johnny Chu - Chu Hoàng Anh] OBF-1 — owner 2026-12-29: build together, one module per agent. Hypotheses: no search volume or ranking data yet.",
+      "group": {
+        "en": "Building with many agents",
+        "vi": "Nhiều Agent cùng xây"
+      },
+      "primary": "multi-agent development",
+      "supporting": [
+        "modular backend for AI agents",
+        "open-source backend for business apps",
+        "reuse business knowledge across agents",
+        "AI Agent phối hợp xây phần mềm",
+        "module ERP mã nguồn mở",
+        "thư viện nghiệp vụ mã nguồn mở",
+        "phần mềm doanh nghiệp mã nguồn mở"
+      ],
+      "targets": []
     }
   ]
 }

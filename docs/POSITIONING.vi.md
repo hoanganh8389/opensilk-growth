@@ -14,7 +14,7 @@
 
 Repo sản phẩm không tự đặt tầm nhìn hay con số riêng: trỏ về đây cho thông điệp, về bizcity-platform cho luật kỹ thuật.
 
-<!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: OpenSilk là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
+<!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Vì sao người ta quan tâm (sợi chỉ đỏ):** [RED-THREAD](RED-THREAD.vi.md) — "Sổ đúng. Dữ liệu của mình.", bản đồ nỗi đau phần mềm kế toán có nguồn, và hai vai: Open Backend là nền móng, open-ketoan là nơi Dual Trust thành sự thật.
 
 ## Hero: AI có trí thông minh. Silks trao cho AI kinh nghiệm. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm -->
 
@@ -39,11 +39,29 @@ Ví dụ đang dùng (file thật trên `main`; phần lớn là bản nháp, n�
 - **Business** — [Đối chiếu công nợ](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/accounting.debt-reconciliation.silk.md): Khớp khoản thanh toán, chứng từ và số dư.
 - **Business** — [Điều chuyển bổ sung tồn kho](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.replenishment-transfer.silk.md): Xác định lượng hàng cần bổ sung cho cửa hàng, tránh lập phiếu trùng.
 - **Trust** — [Phân quyền](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/trust.action-authorization.silk.md): Từ chối thao tác thiếu quyền mà không làm thay đổi dữ liệu.
-- **Trust** — [Cô lập worker lỗi](https://github.com/hoanganh8389/open-silk/blob/main/docs/silk/trust.worker-isolation.silk.md): Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững.
+- **Trust** — [Cô lập worker lỗi](https://github.com/hoanganh8389/open-backend/blob/main/docs/silk/trust.worker-isolation.silk.md): Bài học về cô lập lỗi và tiếp tục xử lý công việc bền vững.
 
 - **Nguồn chuẩn:** `brand/messaging.json › silkExperience` (hero, câu dẫn, ví dụ) cùng `oneLiner`, `category`, `thesis`, `closing`, `marketPosition`. Khối sinh `campaign` chỉ hiện nó ở **open-silk, opensilk-growth và bizcity-platform**.
 - **"Bất kỳ mô hình AI nào"** nói mục tiêu không phụ thuộc mô hình, với agent đọc được chuẩn; không hứa mọi mô hình cho cùng kết quả.
-- **Ai giữ gì:** câu chữ marketing ở đây; chuẩn Silk, bộ kiểm và nguồn gốc ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform); runtime và framework ở [open-silk](https://github.com/hoanganh8389/open-silk); bằng chứng ở [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).
+- **Ai giữ gì:** câu chữ marketing ở đây; chuẩn Silk, bộ kiểm và nguồn gốc ở [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform); runtime và framework ở [open-backend](https://github.com/hoanganh8389/open-backend); bằng chứng ở [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).
+
+## Câu chuyện của website: cùng xây, mỗi Agent một module <!-- [2026-12-29 10:21 PM Johnny Chu - Chu Hoàng Anh] OBF-1 — owner 2026-12-29: Open Backend first on bizcity.vn -->
+
+> **Cùng xây phần mềm doanh nghiệp mã nguồn mở với AI.**
+>
+> Một nền tảng chung để lập trình viên và hàng trăm AI Agent có thể cùng phát triển các ứng dụng doanh nghiệp.
+>
+> Mỗi Agent phụ trách một module. Cùng xây dựng, cùng học hỏi và cùng tích lũy kinh nghiệm.
+
+Open Backend là nền tảng backend mã nguồn mở, tự triển khai được, giúp lập trình viên và các AI Agent cùng xây phần mềm doanh nghiệp theo từng module độc lập, dùng chung nền tảng, hợp đồng và kinh nghiệm đã tích lũy.
+
+**Cùng xây. Cùng học. Cùng tích lũy.**
+
+- **Dùng ở đâu:** trang chủ và trang Open Backend của bizcity.vn. Hero kinh nghiệm bên trên vẫn là hero của ba README nền tảng; KILL SAAS NOW vẫn là chiến dịch của các repo sản phẩm và kit.
+- **Tầm nhìn, không phải số đếm:** "hàng trăm AI Agent" là điều nền tảng được thiết kế để làm. Chỗ nào giải thích mô hình thì nói rõ đây là đích hướng tới. Không công bố số Agent đang chạy khi chưa có biên nhận.
+- **Không phải bộ điều phối tự động:** lane và module là cách chia trách nhiệm (người phụ trách, phạm vi, điều kiện hoàn thành). Không gọi Open Backend là hệ điều phối đa Agent tự động.
+- **Chỉ ghi Silk khi có điều mới:** dùng lại, cải tiến, tạo mới hoặc không làm gì. Một PR đã merge hay một bài test tự nó không phải Silk.
+- **Nguồn chuẩn:** `brand/messaging.json › collaboration` (hero, mô hình, vòng học, tagline). open-hub sinh chữ của trang từ đây.
 
 ## Chiến dịch: KILL SAAS NOW (bản Việt: "Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn") <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — chủ chốt 2026-12-15 (hình): chiến dịch thu hút người dùng duy nhất -->
 
@@ -58,7 +76,7 @@ Ví dụ đang dùng (file thật trên `main`; phần lớn là bản nháp, n�
 - **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Sở hữu công nghệ** — [Open Backend](https://github.com/hoanganh8389/open-silk).
+- **Sở hữu công nghệ** — [Open Backend](https://github.com/hoanganh8389/open-backend).
 
 <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — chủ chốt 2026-12-19: lớp kinh nghiệm --> Từ 2026-12-19 đây là chiến dịch của [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) và của các repo sản phẩm, kit. Ba repo nền tảng (open-silk, opensilk-growth, bizcity-platform) mở đầu bằng hero kinh nghiệm ở trên và giữ KILL SAAS NOW thành một liên kết tùy chọn ở footer. Chiến dịch không thay phần định vị sản phẩm bên dưới: câu phân loại, Agent Less, Open Neuralese và Dual Trust vẫn là bản sắc sản phẩm.
 

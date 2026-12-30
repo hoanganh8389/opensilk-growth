@@ -1,4 +1,4 @@
-# Cẩm nang phân phối: để developer dùng nhiều skill OpenSilk
+# Cẩm nang phân phối: để developer dùng nhiều skill Open Backend
 
 [English](DISTRIBUTION.md)
 
@@ -18,7 +18,7 @@ Trụ nội dung: ba Less, Silk công khai của tuần, lượt chạy trước
 
 ## Open Neuralese trong bài viết và mạng xã hội <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning -->
 
-- Mở bằng Agent Less, rồi gọi tên Open Neuralese là cách agent tìm thứ đã có: "OpenSilk là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng" là phân loại; phần giới thiệu nói cái đang có và gọi Open Neuralese là bản nháp.
+- Mở bằng Agent Less, rồi gọi tên Open Neuralese là cách agent tìm thứ đã có: "Open Backend là framework Neuralese mã nguồn mở cho phần mềm doanh nghiệp liên thông kế toán do AI xây dựng" là phân loại; phần giới thiệu nói cái đang có và gọi Open Neuralese là bản nháp.
 - Mỗi bài một loại tài sản, một ví dụ thật (một Business Silk đọc lại kèm câu còn mở, một function tìm thấy thay vì viết lại). Dùng cột trạng thái ở POSITIONING; không trình bày loại tài sản còn kế hoạch như đã có.
 - Được nói: "chuẩn ngữ nghĩa mở, bản nháp", "bản ghi có cấu trúc, có nguồn gốc và trạng thái tin cậy", "phép chiếu theo ngân sách token".
 - Không được nói: giao tiếp tiềm ẩn gốc giữa các mô hình, chuẩn Neuralese quốc tế, "Neuralese tiết kiệm N% token", xếp hạng hay so sánh. Số đo tĩnh trích kèm phạm vi (11 sợi, nhỏ hơn `show essence` khoảng 4 %), không bao giờ thành mức tiết kiệm của agent.
@@ -33,7 +33,7 @@ Mỗi kênh mở bằng một luồng nghiệp vụ kết thúc ở sổ (bán, 
 | Luật | Vì sao giúp người dùng tăng | Kiểm |
 | --- | --- | --- |
 | Tên = tên thư mục, chữ thường-gạch nối, bắt đầu `opensilk-` | tên cài ổn định, tìm theo thương hiệu | `skill-name`, `skill-brand` |
-| Mô tả: việc cần làm theo lời người dùng + "Use when …", ≤ 600 ký tự, có tên OpenSilk | agent chọn skill chỉ nhờ dòng này | `skill-trigger`, `skill-description-long`, `skill-brand` |
+| Mô tả: việc cần làm theo lời người dùng + "Use when …", ≤ 600 ký tự, có tên Open Backend | agent chọn skill chỉ nhờ dòng này | `skill-trigger`, `skill-description-long`, `skill-brand` |
 | Skill xây ứng dụng phải hỏi duyệt trước khi ghi và cấm bịa gói/API | độ tin cậy; một lần chạy hỏng là mất người dùng | `skill-approval`, `skill-no-invent` |
 | Dưới 300 dòng, chi tiết để file tham chiếu | mỗi lần nạp tốn ít token: chính lời hứa của sản phẩm | `skill-size` |
 | "90%" chỉ là mục tiêu | uy tín | `claims-*` |

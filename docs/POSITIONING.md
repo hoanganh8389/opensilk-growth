@@ -14,7 +14,7 @@ This is the canonical **marketing and communication direction** for Open Backend
 
 A product repo does not invent its own vision or numbers: it links here for the message and to bizcity-platform for the technical rules.
 
-<!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: OpenSilk is the foundation, open-ketoan is where Dual Trust becomes real.
+<!-- [2026-12-08 08:19 PM Johnny Chu - Chu Hoàng Anh] RED-THREAD --> **Why it matters (the red thread):** [RED-THREAD](RED-THREAD.md) — "Correct books. Your own data.", the sourced pain map of accounting software, and the roles: Open Backend is the foundation, open-ketoan is where Dual Trust becomes real.
 
 ## The hero: AI has intelligence. Silks give it experience. <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer -->
 
@@ -39,11 +39,29 @@ Cases used today (real files on `main`; most are drafts, so never call them "ver
 - **Business** — [Debt reconciliation](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/accounting.debt-reconciliation.silk.md): Match payments, documents and accounting balances.
 - **Business** — [Stock replenishment](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/inventory.replenishment-transfer.silk.md): Calculate store replenishment needs without duplicate transfer requests.
 - **Trust** — [Authorization](https://github.com/hoanganh8389/open-ketoan/blob/main/docs/silk/trust.action-authorization.silk.md): Reject unauthorized actions without changing data.
-- **Trust** — [Worker isolation](https://github.com/hoanganh8389/open-silk/blob/main/docs/silk/trust.worker-isolation.silk.md): Learn how to isolate worker failures and resume durable work.
+- **Trust** — [Worker isolation](https://github.com/hoanganh8389/open-backend/blob/main/docs/silk/trust.worker-isolation.silk.md): Learn how to isolate worker failures and resume durable work.
 
 - **Source of truth:** `brand/messaging.json › silkExperience` (hero, lead, examples) and `oneLiner`, `category`, `thesis`, `closing`, `marketPosition`. The generated `campaign` block shows it on **open-silk, opensilk-growth and bizcity-platform** only.
 - **"Any AI model"** states the model-agnostic aim for an agent that can read the standard; it does not promise the same result on every model.
-- **Ownership:** marketing words here; the Silk standard, checks and provenance in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform); runtime and framework in [open-silk](https://github.com/hoanganh8389/open-silk); proof in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).
+- **Ownership:** marketing words here; the Silk standard, checks and provenance in [bizcity-platform](https://github.com/hoanganh8389/bizcity-platform); runtime and framework in [open-backend](https://github.com/hoanganh8389/open-backend); proof in [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).
+
+## The website story: build together, one module per agent <!-- [2026-12-29 10:21 PM Johnny Chu - Chu Hoàng Anh] OBF-1 — owner 2026-12-29: Open Backend first on bizcity.vn -->
+
+> **Build open-source business software together, with AI.**
+>
+> One shared foundation where developers and hundreds of AI agents can build business applications together.
+>
+> Each agent owns one module. Build together, learn together and accumulate experience together.
+
+Open Backend is an open-source, self-hostable backend and business application framework for developers and AI agents to build independent modules together, sharing foundations, contracts and reusable experience.
+
+**Build together. Learn together. Reuse what works.**
+
+- **Where it leads:** the home page and the Open Backend page of bizcity.vn. The experience hero above stays the hero of the three foundation READMEs; KILL SAAS NOW stays the campaign of the product and kit repositories.
+- **Vision, not a count:** "hundreds of agents" is what the foundation is designed for. Where the model is explained, say it is where we are heading. Never publish a number of running agents without receipts.
+- **Not an orchestrator:** lanes and modules organise responsibility (an owner, a scope, a definition of done). Do not call Open Backend an automatic multi-agent orchestrator.
+- **A Silk only when there is something new:** reuse, evolve, create or do nothing. A merged PR or a test is not a Silk by itself.
+- **Source of truth:** `brand/messaging.json › collaboration` (hero, model, learning loop, tagline). open-hub generates its page text from it.
 
 ## The campaign: KILL SAAS NOW <!-- [2026-12-15 07:32 PM Johnny Chu - Chu Hoàng Anh] KSN — owner decision 2026-12-15 (image): the single acquisition campaign -->
 
@@ -57,7 +75,7 @@ Cases used today (real files on `main`; most are drafts, so never call them "ver
 - **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
 - **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
 - **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-silk).
+- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-backend).
 
 <!-- [2026-12-19 05:52 PM Johnny Chu - Chu Hoàng Anh] EXP — owner direction 2026-12-19: experience layer --> Since 2026-12-19 this is the campaign of [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas) and of the product and kit repositories. The three foundation repositories (open-silk, opensilk-growth, bizcity-platform) lead with the experience hero above and keep KILL SAAS NOW as one optional link in their footer. It does not replace the product positioning below. The category line, Agent Less, Open Neuralese and Dual Trust stay the product identity.
 

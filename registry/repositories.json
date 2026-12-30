@@ -661,8 +661,8 @@
         "topics": true
       },
       "short": {
-        "en": "Retail POS for store chains (API skeleton and pricing engine; checkout planned)",
-        "vi": "POS bán lẻ cho chuỗi cửa hàng (đã có khung API, máy tính giá; màn bán hàng dự kiến)"
+        "en": "Retail POS for store chains (in development: checkout, returns, stock and cash screens)",
+        "vi": "POS bán lẻ cho chuỗi cửa hàng (đang phát triển: đã có màn bán, trả hàng, kho, quỹ)"
       },
       "license": {
         "spdx": "GPL-2.0-or-later",
