@@ -4,7 +4,7 @@
 
 Turn bizcity.vn from a site that presents an open-source ecosystem into a place where anyone can learn, try, build and own their business software with AI.
 
-**44 / 100** on 2026-12-30 (estimate in the brief: 51; first measurement: 44; release at 95 with every gate passed). Scored criteria: 20 of 20; checked with real users: 0. Open gates: G1, G2, G3, G4, G5, G6.
+**47 / 100** on 2026-12-30 (estimate in the brief: 51; first measurement: 44; release at 95 with every gate passed). Scored criteria: 20 of 20; checked with real users: 0. Open gates: G1, G3, G4, G6.
 
 This score measures how far a visitor can go alone. It is not a technical, Trust or adoption score and is never added to one.
 
@@ -13,8 +13,8 @@ This score measures how far a visitor can go alone. It is not a technical, Trust
 | Id | Criterion | Estimate | Now | How it was checked | Evidence |
 | --- | --- | --- | --- | --- | --- |
 | U01 | Understands the positioning | 3 | 3 | page review | [/](https://bizcity.vn/) |
-| U02 | Finds the right solution | 4 | 2 | measured on site | [2026-12-30-baseline.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-baseline.json) |
-| U03 | Knows the features and which version is usable | 3 | 2 | measured on site | [2026-12-30-baseline.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-baseline.json) |
+| U02 | Finds the right solution | 4 | 4 | measured on site | [2026-12-30-after-2.21.0.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-after-2.21.0.json) |
+| U03 | Knows the features and which version is usable | 3 | 3 | measured on site | [2026-12-30-after-2.21.0.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-after-2.21.0.json) |
 | U04 | Opens and tries a demo | 2 | 1 | measured on site | [2026-12-30-baseline.json](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/evidence/user-journey/2026-12-30-baseline.json) |
 | U05 | Installs a repo alone | 3 | 3 | page review | [/tu-cai-dat/](https://bizcity.vn/tu-cai-dat/) |
 | U06 | First result | 2 | 1 | page review | [/nghiep-vu/ke-toan/bat-dau/](https://bizcity.vn/nghiep-vu/ke-toan/bat-dau/) |
@@ -37,11 +37,11 @@ This score measures how far a visitor can go alone. It is not a technical, Trust
 
 | Role | Points | % | Criteria |
 | --- | --- | --- | --- |
-| Marketing | 12/25 | 48 | U01, U02, U03, U08, U20 |
-| Business analyst | 12/25 | 48 | U03, U07, U08, U09, U14 |
-| Sales | 10/25 | 40 | U03, U04, U06, U18, U19 |
-| New user | 18/45 | 40 | U01, U02, U04, U05, U06, U07, U09, U10, U11 |
-| CEO | 11/25 | 44 | U03, U16, U17, U18, U20 |
+| Marketing | 15/25 | 60 | U01, U02, U03, U08, U20 |
+| Business analyst | 13/25 | 52 | U03, U07, U08, U09, U14 |
+| Sales | 11/25 | 44 | U03, U04, U06, U18, U19 |
+| New user | 20/45 | 44 | U01, U02, U04, U05, U06, U07, U09, U10, U11 |
+| CEO | 12/25 | 48 | U03, U16, U17, U18, U20 |
 | Vibe coder | 15/35 | 43 | U05, U10, U11, U12, U13, U15, U16 |
 
 ## By product
@@ -59,10 +59,10 @@ Points cover verified journeys only.
 | Gate | Condition | Status |
 | --- | --- | --- |
 | G1 | No dead or wrongly labelled critical link | fail |
-| G2 | No demo claim when there is only a login screen | fail |
-| G3 | No unsupported claim | fail |
+| G2 | No demo claim when there is only a login screen | pass |
+| G3 | No unsupported claim | not run |
 | G4 | No private or production data leak | not run |
-| G5 | Every app and critical module shows version, status and evidence, or says unknown | fail |
+| G5 | Every app and critical module shows version, status and evidence, or says unknown | pass |
 | G6 | No bypass of auth, tenant or accounting gates | not run |
 | G7 | Canonical, legacy URLs and projections intact | pass |
 | G8 | No deployment without permission | pass |
@@ -86,5 +86,5 @@ Points cover verified journeys only.
 | J12 | Integration recipes | 3 | to do | — |
 | J13 | Test kit | 3 | to do | — |
 | J14 | CEO and sales readiness | 3 | to do | — |
-| J15 | Language, SEO and links | 1 | to do | — |
+| J15 | Language, SEO and links | 1 | in progress | [github.com/hoanganh8389/open-hub/pull/52](https://github.com/hoanganh8389/open-hub/pull/52) |
 | J16 | Before / after report | 3 | to do | — |

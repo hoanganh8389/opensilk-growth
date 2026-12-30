@@ -69,9 +69,18 @@
           "evidence": [
             "reports/evidence/user-journey/2026-12-30-baseline.json"
           ]
+        },
+        {
+          "as_of": "2026-12-30",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.21.0: tìm theo việc trả đúng 10/10 truy vấn mẫu, gõ không dấu vẫn ra. Ô tìm có ở trang chủ và /huong-dan/. Menu tới đúng ứng dụng trong 2 lần bấm.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
+          ]
         }
       ],
-      "missing_vi": "Tìm kiếm theo việc cần làm, hiểu chữ không dấu."
+      "missing_vi": "Chưa đo bằng người dùng thật: tới đúng chỗ trong 60 giây."
     },
     {
       "id": "U03",
@@ -92,9 +101,18 @@
           "evidence": [
             "reports/evidence/user-journey/2026-12-30-baseline.json"
           ]
+        },
+        {
+          "as_of": "2026-12-30",
+          "score": 3,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.21.0: Open Kiot và Open Cake ghi \"Đang phát triển\" ở menu, thẻ và trang ứng dụng trên 15 trang đã kiểm.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
+          ]
         }
       ],
-      "missing_vi": "Một nhãn trạng thái cho mỗi ứng dụng ở mọi chỗ."
+      "missing_vi": "Ngày và bằng chứng trên từng thẻ ứng dụng và module."
     },
     {
       "id": "U04",
@@ -1132,10 +1150,12 @@
       ],
       "prompt_vi": "Rà VI/EN, menu mobile/desktop, canonical, aliases, meta/sitemap/search/LLM discovery, trial/install return; status sinh từ nguồn hiện hữu, kiểm no orphan/dead link.",
       "acceptance_vi": "Crawl pass, 0 broken critical CTA, 0 unqualified claim, 0 current-brand drift; exceptions historical IDs",
-      "status": "todo",
+      "status": "doing",
       "owner": null,
-      "pr": [],
-      "next_vi": null
+      "pr": [
+        "https://github.com/hoanganh8389/open-hub/pull/52"
+      ],
+      "next_vi": "Sửa /en/marketplace/ ở bizcity-llm-router; dịch lại 1.400 cụm máy cũ, rồi dịch thư viện nghiệp vụ."
     },
     {
       "id": "J16",
@@ -1260,9 +1280,9 @@
     {
       "id": "search_success",
       "vi": "Tỷ lệ tìm kiếm ra đúng kết quả",
-      "value": "0/10",
+      "value": "10/10",
       "status": "measured_by_script",
-      "source": "reports/evidence/user-journey/2026-12-30-baseline.json",
+      "source": "reports/evidence/user-journey/2026-12-30-after-2.21.0.json",
       "note_vi": "Đo bằng 10 truy vấn mẫu, không phải số liệu người dùng."
     },
     {
@@ -1328,9 +1348,9 @@
       "vi": "Không có liên kết hay nút quan trọng nào chết hoặc dẫn sai trạng thái",
       "en": "No dead or wrongly labelled critical link",
       "status": "fail",
-      "seen_vi": "Khách tiếng Anh vào /marketplace/ gặp 404; menu ghi Open Kiot \"Đang chạy\" trong khi trang ứng dụng ghi đang phát triển.",
+      "seen_vi": "Khách tiếng Anh vào /marketplace/ vẫn gặp 404. Nhãn Open Kiot, Open Cake đã khớp ở mọi nơi đã kiểm.",
       "evidence": [
-        "reports/evidence/user-journey/2026-12-30-baseline.json"
+        "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
       ],
       "as_of": "2026-12-30"
     },
@@ -1338,10 +1358,10 @@
       "id": "G2",
       "vi": "Không quảng cáo demo thao tác được khi chỉ có màn đăng nhập",
       "en": "No demo claim when there is only a login screen",
-      "status": "fail",
-      "seen_vi": "Nút \"Xem demo kế toán\" mở màn đăng nhập, không báo trước.",
+      "status": "pass",
+      "seen_vi": "Nút demo kế toán ghi \"cần tài khoản\"; nút Twin Brain ghi \"site mẫu\".",
       "evidence": [
-        "reports/evidence/user-journey/2026-12-30-baseline.json"
+        "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
       ],
       "as_of": "2026-12-30"
     },
@@ -1349,10 +1369,10 @@
       "id": "G3",
       "vi": "Không có tuyên bố thiếu bằng chứng",
       "en": "No unsupported claim",
-      "status": "fail",
-      "seen_vi": "/developers/ ghi \"Chạy trên máy trong 15 phút\", chưa có biên bản đo.",
+      "status": "not_run",
+      "seen_vi": "Đã gỡ câu \"15 phút\" chưa có số đo. Chưa rà lại toàn bộ câu chữ trên 119 trang.",
       "evidence": [
-        "https://bizcity.vn/developers/"
+        "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
       ],
       "as_of": "2026-12-30"
     },
@@ -1369,10 +1389,10 @@
       "id": "G5",
       "vi": "Mọi ứng dụng và module quan trọng có phiên bản, trạng thái, bằng chứng hoặc ghi rõ chưa biết",
       "en": "Every app and critical module shows version, status and evidence, or says unknown",
-      "status": "fail",
-      "seen_vi": "18 nhóm module có; nhãn ứng dụng trong menu chưa khớp trang ứng dụng.",
+      "status": "pass",
+      "seen_vi": "18 nhóm module có bản, trạng thái và liên kết mã nguồn; nhãn ứng dụng ở menu khớp trang ứng dụng.",
       "evidence": [
-        "https://bizcity.vn/open-backend/"
+        "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
       ],
       "as_of": "2026-12-30"
     },
@@ -1436,11 +1456,11 @@
   "summary": {
     "as_of": "2026-12-30",
     "total": {
-      "points": 44,
+      "points": 47,
       "max": 100,
       "known": 20,
       "of": 20,
-      "percent": 44,
+      "percent": 47,
       "baseline_estimate": 51,
       "first_measured": 44,
       "target": 95
@@ -1450,10 +1470,8 @@
       "ready": false,
       "open_gates": [
         "G1",
-        "G2",
         "G3",
         "G4",
-        "G5",
         "G6"
       ]
     },
@@ -1462,51 +1480,51 @@
         "id": "marketing",
         "vi": "Marketing",
         "en": "Marketing",
-        "points": 12,
+        "points": 15,
         "max": 25,
         "known": 5,
         "of": 5,
-        "percent": 48
+        "percent": 60
       },
       {
         "id": "ba",
         "vi": "Business Analyst",
         "en": "Business analyst",
-        "points": 12,
+        "points": 13,
         "max": 25,
         "known": 5,
         "of": 5,
-        "percent": 48
+        "percent": 52
       },
       {
         "id": "sales",
         "vi": "Sales",
         "en": "Sales",
-        "points": 10,
-        "max": 25,
-        "known": 5,
-        "of": 5,
-        "percent": 40
-      },
-      {
-        "id": "new-user",
-        "vi": "Người mới",
-        "en": "New user",
-        "points": 18,
-        "max": 45,
-        "known": 9,
-        "of": 9,
-        "percent": 40
-      },
-      {
-        "id": "ceo",
-        "vi": "CEO",
-        "en": "CEO",
         "points": 11,
         "max": 25,
         "known": 5,
         "of": 5,
         "percent": 44
+      },
+      {
+        "id": "new-user",
+        "vi": "Người mới",
+        "en": "New user",
+        "points": 20,
+        "max": 45,
+        "known": 9,
+        "of": 9,
+        "percent": 44
+      },
+      {
+        "id": "ceo",
+        "vi": "CEO",
+        "en": "CEO",
+        "points": 12,
+        "max": 25,
+        "known": 5,
+        "of": 5,
+        "percent": 48
       },
       {
         "id": "vibe-coder",
@@ -1549,8 +1567,8 @@
       }
     ],
     "work": {
-      "todo": 15,
-      "doing": 1,
+      "todo": 14,
+      "doing": 2,
       "blocked": 1,
       "done": 0
     }
