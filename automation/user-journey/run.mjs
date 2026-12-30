@@ -79,7 +79,7 @@ export function render(s, lang) {
       '## Release gates', '', table(['Gate', 'Condition', 'Status'], s.gates.map((g) => [g.id, g.en, ST.en[g.status]])),
       '## Work items', '', table(['Id', 'Work', 'Wave', 'Status', 'PR'], s.work.map((w) => [w.id, w.en, w.wave, ST.en[w.status], w.pr.map(link).join(', ') || '—']))].join('\n');
   }
-  return ['# Bảng điểm hành trình người dùng bizcity.vn', '', `[English summary](user-journey.md) · dữ liệu: [user-journey.json](user-journey.json) · nguồn: \`registry/user-journey.json\` · trang: ${s.links.page}`, '', s.goal_vi, '',
+  return ['# Bảng điểm hành trình người dùng bizcity.vn', '', `[English summary](user-journey.md) · dữ liệu: [user-journey.json](user-journey.json) · nguồn: \`registry/user-journey.json\` · bản cho AI đọc: ${s.links.markdown}`, '', s.goal_vi, '',
     `**${t.points} / 100** ngày ${m.as_of} (ước tính ban đầu ${t.baseline_estimate}; lần đo đầu ${t.first_measured}; đạt khi từ ${t.target} điểm và mọi cổng đều đạt). Đã chấm ${t.known}/${t.of} tiêu chí; đã thử với người dùng thật: ${m.checked_by_users}. Cổng còn mở: ${m.release.open_gates.join(', ') || 'không'}.`, '',
     'Điểm này đo một người mới tự đi được tới đâu. Nó không phải điểm kỹ thuật, Trust hay adoption và không cộng với các điểm đó.', '',
     '## Thang điểm', '', ...s.rubric_vi.map((x, i) => `- **${i}**: ${x}`), '',

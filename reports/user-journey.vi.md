@@ -1,6 +1,6 @@
 # Bảng điểm hành trình người dùng bizcity.vn
 
-[English summary](user-journey.md) · dữ liệu: [user-journey.json](user-journey.json) · nguồn: `registry/user-journey.json` · trang: https://bizcity.vn/bang-diem/
+[English summary](user-journey.md) · dữ liệu: [user-journey.json](user-journey.json) · nguồn: `registry/user-journey.json` · bản cho AI đọc: https://bizcity.vn/bang-diem.md
 
 Biến bizcity.vn từ một website giới thiệu hệ sinh thái mã nguồn mở thành nơi bất kỳ ai cũng có thể học, thử, tự xây dựng và làm chủ phần mềm doanh nghiệp của mình với AI.
 

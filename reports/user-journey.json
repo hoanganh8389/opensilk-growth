@@ -6,7 +6,6 @@
   "goal_en": "Turn bizcity.vn from a site that presents an open-source ecosystem into a place where anyone can learn, try, build and own their business software with AI.",
   "target": 95,
   "links": {
-    "page": "https://bizcity.vn/bang-diem/",
     "json": "https://bizcity.vn/bang-diem.json",
     "markdown": "https://bizcity.vn/bang-diem.md",
     "source": "https://github.com/hoanganh8389/opensilk-growth/blob/main/registry/user-journey.json"
