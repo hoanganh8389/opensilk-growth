@@ -77,8 +77,8 @@ test('omitBlocks removes a profile block for one repo only', async () => {
   const { loadRegistry, blocksFor, findRepo } = await import('../automation/lib/core.mjs');
   const reg = loadRegistry();
   const kt = blocksFor(findRepo('open-ketoan', reg), reg);
-  // [2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31: open-ketoan moved to the owner-first template; only faq stays.
-  assert.deepEqual(kt, ['faq']);
+  // [2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31: open-ketoan moved to the owner-first template; no generated block stays (its README dropped the FAQ).
+  assert.deepEqual(kt, []);
   assert.ok(blocksFor(findRepo('open-backend', reg), reg).includes('campaign'), 'repos outside the template keep the campaign');
   assert.deepEqual(blocksFor({ role: 'core', omitBlocks: ['footer'] }, reg), reg.profiles.core.blocks.filter((k) => k !== 'footer'));
 });

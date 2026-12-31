@@ -92,7 +92,7 @@ Phần kỹ thuật sâu (kiến trúc, hợp đồng, vận hành, đóng góp,
 
 - Tối đa sáu mục `##`; nhắm 600–900 từ mỗi bản. Kiến trúc, hợp đồng, ghi chú cho người góp nằm ở `docs/` hoặc một tệp ở gốc repo, liên kết từ mục cuối.
 - Điện thoại và email đứng trên mục `##` đầu tiên, trong thư hoặc (repo chưa có thư) trong một dòng liên hệ. Không có khối liên hệ cuối trang. Thư và cam kết chép nguyên văn; không thêm cam kết cho repo chưa có.
-- Không có khối `campaign`, `value`, `scoreboard`, `footer`, `contact`. Repo được giữ khối thêm khai ở `extraBlocks` (open-ketoan `faq`).
+- Không có khối `campaign`, `value`, `scoreboard`, `footer`, `contact`. Repo được giữ khối thêm khai ở `extraBlocks`.
 - Mọi trạng thái phải khớp bằng chứng trong repo đó. Luật tuyên bố vẫn áp dụng.
 
 **Registry.** Repo đã đăng ký đặt `"readmeTemplate": "owner-first"`; danh sách khối bị bỏ nằm một chỗ ở `registry/repositories.json › readmeTemplates`, và audit báo `header-contact` khi thiếu điện thoại hoặc email phía trên mục đầu. open-crm và open-pos chưa có trong registry: làm theo khung bằng tay.
