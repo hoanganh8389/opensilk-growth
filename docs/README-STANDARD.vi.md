@@ -63,6 +63,10 @@ Hai bản cùng giọng, cùng tám mục, đổi cùng một PR.
 
 Phần kỹ thuật sâu (kiến trúc, hợp đồng, vận hành, đóng góp, giấy phép) đặt **sau mục 7**, trước footer và liên hệ. Mục 1–6 phải đọc xong trong khoảng 2 phút.
 
+## Ngoại lệ: README sản phẩm viết cho chủ doanh nghiệp (open-kiot) <!-- [2026-12-31 11:34 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — chủ 2026-12-31 -->
+
+README `open-kiot` viết cho chủ cửa hàng, không viết cho dev. Không theo tám mục dưới đây, không mở đầu bằng Agent Less, không có mục nỗi đau hay tiết kiệm. Thứ tự: dòng tầm nhìn, thư chủ dự án (nguyên văn), định vị, rồi tối đa sáu mục `##`: khác gì phần mềm bán hàng thông thường, cách sử dụng (độc lập trước), bắt đầu, tính năng và tiến độ, tìm hiểu thêm. Trạng thái tích hợp phải khớp bằng chứng. Registry bỏ `campaign`, `value`, `scoreboard`, `footer` bằng `omitBlocks`; phần chi tiết nằm ở `docs/` của repo. Ngoại lệ chỉ cho repo này.
+
 ## Khối sinh tự động
 
 Không sửa tay bên trong marker. Chạy `node automation/readme-blocks/run.mjs --repo <tên> --dir <repo> --write`:

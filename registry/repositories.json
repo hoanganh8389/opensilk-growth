@@ -673,9 +673,17 @@
         "en": "retail pricing and store selling rules",
         "vi": "quy tắc giá và bán hàng cho chuỗi bán lẻ"
       },
-      "extraBlocks": [
-        "value"
-      ]
+      "readme": {
+        "README.md": "vi",
+        "README.en.md": "en"
+      },
+      "omitBlocks": [
+        "campaign",
+        "value",
+        "scoreboard",
+        "footer"
+      ],
+      "_omitBlocks": "[2026-12-31 11:34 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31 (BIZCITY-NORTH-STAR-2026-12-31): the Open-Kiot README is owner-first and standalone-first; campaign, value, scoreboard and footer blocks are not generated here. Other repos keep them; contact stays (owner contact rule)."
     },
     {
       "name": "open-ba",
