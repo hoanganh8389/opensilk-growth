@@ -209,9 +209,16 @@ export function readmeTargets(repo, has) {
   return present.map(([file, lang]) => ({ file, lang, single: present.length === 1 }));
 }
 // Profile blocks plus the repo's own extraBlocks (registry › extraBlocks, e.g. faq on open-silk and open-ketoan).
+export function templateFor(repo, registry = loadRegistry()) {
+  if (!repo.readmeTemplate) return null;
+  const template = registry.readmeTemplates?.[repo.readmeTemplate];
+  if (!template) throw new Error(`${repo.name}: unknown readmeTemplate "${repo.readmeTemplate}" (registry › readmeTemplates).`);
+  return template;
+}
 export function blocksFor(repo, registry = loadRegistry()) {
   // [2026-12-19 07:55 PM Johnny Chu - Chu Hoàng Anh] EXP — registry › omitBlocks: a repo may drop a profile block (owner decision per repo); the generator and the audit both read this list.
-  const omit = new Set(repo.omitBlocks ?? []);
+  // [2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — registry › readmeTemplate: a shared README format drops its blocks for every repo that names it.
+  const omit = new Set([...(repo.omitBlocks ?? []), ...(templateFor(repo, registry)?.omitBlocks ?? [])]);
   return [...registry.profiles[repo.role].blocks, ...(repo.extraBlocks ?? [])].filter((k) => !omit.has(k));
 }
 export function blockLang(kind, target) {

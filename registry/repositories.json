@@ -10,6 +10,12 @@
     "open-source",
     "business-apps"
   ],
+  "readmeTemplates": {
+    "owner-first": {
+      "_comment": "[2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31: one README format for the store-owner product repos (docs/README-STANDARD.md). No campaign, value, scoreboard, footer or bottom contact block; phone and email sit in the letter or header above the first section.",
+      "omitBlocks": ["campaign", "value", "scoreboard", "footer", "contact"]
+    }
+  },
   "profiles": {
     "kit": {
       "required": [
@@ -554,6 +560,7 @@
     },
     {
       "name": "open-ketoan",
+      "readmeTemplate": "owner-first",
       "role": "core",
       "businessSpec": "AI-DOC-TRUOC-KHI-VIET-TAI-LIEU-NGHIEP-VU/README.md",
       "pin": 0,
@@ -593,14 +600,11 @@
         "less": "rediscovery",
         "en": "accounting, inventory and costing rules as Silk Threads, with a working ledger",
         "vi": "quy tắc kế toán, kho, giá vốn dưới dạng Silk Thread, kèm sổ cái chạy thật"
-      },
-      "omitBlocks": [
-        "campaign"
-      ],
-      "_omitBlocks": "[2026-12-19 07:55 PM Johnny Chu - Chu Hoàng Anh] EXP — owner 2026-12-19 (screenshot): open-ketoan README drops the campaign block (KILL SAAS NOW) and the value block (Agent Less … Sổ đúng. Dữ liệu của mình.); the repo keeps faq, scoreboard, footer, contact."
+      }
     },
     {
       "name": "open-cake",
+      "readmeTemplate": "owner-first",
       "role": "core",
       "businessSpec": "AI-DOC-TRUOC-KHI-VIET-TAI-LIEU-NGHIEP-VU/README.md",
       "pin": 0,
@@ -631,13 +635,11 @@
         "less": "rediscovery",
         "en": "customer identity and CRM rules",
         "vi": "quy tắc định danh khách hàng và CRM"
-      },
-      "extraBlocks": [
-        "value"
-      ]
+      }
     },
     {
       "name": "open-kiot",
+      "readmeTemplate": "owner-first",
       "role": "core",
       "businessSpec": "AI-DOC-TRUOC-KHI-VIET-TAI-LIEU-NGHIEP-VU/README.md",
       "pin": 0,
@@ -676,14 +678,7 @@
       "readme": {
         "README.md": "vi",
         "README.en.md": "en"
-      },
-      "omitBlocks": [
-        "campaign",
-        "value",
-        "scoreboard",
-        "footer"
-      ],
-      "_omitBlocks": "[2026-12-31 11:34 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31 (BIZCITY-NORTH-STAR-2026-12-31): the Open-Kiot README is owner-first and standalone-first; campaign, value, scoreboard and footer blocks are not generated here. Other repos keep them; contact stays (owner contact rule)."
+      }
     },
     {
       "name": "open-ba",
