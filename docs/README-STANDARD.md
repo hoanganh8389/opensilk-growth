@@ -59,9 +59,39 @@ Both editions share the voice and the eight sections and change in the same PR.
 
 Deep technical material (architecture, contracts, operations, contributing, license) goes **after section 7**, before the footer and contact. Sections 1–6 should read in about two minutes.
 
-## Exception: owner-first product README (open-kiot) <!-- [2026-12-31 11:34 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31 -->
+## Owner-first template (store-owner product repos) <!-- [2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31 -->
 
-The `open-kiot` README addresses store owners, not developers. It does not follow the eight sections below, does not open with Agent Less and has no pain or time-saved sections. Order: vision line, the owner's letter (verbatim), positioning, then at most six `##` sections: how it differs from a regular POS, ways to use it (standalone first), get started, features and progress, learn more. Integration status must match evidence. The registry drops `campaign`, `value`, `scoreboard` and `footer` through `omitBlocks`; detail lives in the repo's `docs/`. This exception covers this repo only.
+Applies to open-ketoan, open-cake, open-kiot, open-crm and open-pos. These READMEs address owners of stores and businesses, not developers. They replace the eight sections above: no Agent Less opening, no pain or time-saved section.
+
+**Files.** `README.md` is Vietnamese, `README.en.md` is English, each linking the other. Both change in the same PR.
+
+**Skeleton, in order.**
+
+```text
+# <Product name>
+**Tiếng Việt** · [English](README.en.md)
+*<vision line, brand/messaging.json › ecosystemStrategy>*
+> <the owner's letter, verbatim, signed with phone and email>
+**<positioning: what it is and for whom>**
+<what you can do with it standalone>
+<product page> · <get started>
+> **Status.** <what works today, what does not, what was not verified>
+
+## How it differs
+## Ways to use it          (table: way · what you get · status · guide; standalone first)
+## Get started             (commands that run today)
+## Features and progress
+## Learn more and join     (docs, license, issues)
+```
+
+**Rules.**
+
+- At most six `##` sections; aim for 600–900 words per language. Architecture, contracts and contributing notes live in `docs/` or a root document, linked from the last section.
+- Phone and email sit above the first `##`, in the letter or, when the repo has no letter, in one contact line. There is no bottom contact block. A letter and its commitments are copied verbatim; no commitment is added to a repo that does not already carry it.
+- No `campaign`, `value`, `scoreboard`, `footer` or `contact` block. A repo may keep an extra block named in `extraBlocks` (open-ketoan `faq`).
+- Every status must match evidence in that repo. The claims policy still applies.
+
+**Registry.** A registered repo sets `"readmeTemplate": "owner-first"`; the omitted blocks live once in `registry/repositories.json › readmeTemplates`, and the audit reports `header-contact` when phone or email is missing above the first section. open-crm and open-pos are not in the registry yet: they follow the skeleton by hand.
 
 ## Generated blocks
 
@@ -80,7 +110,7 @@ Paste into the PR description when changing a README:
 [ ] 5 Pillars already in place, each with real status + link
 [ ] 6 Skills, each with "use it when…" + sample prompt/command
 [ ] 7 Related repositories
-[ ] 8 Contact block under the footer
+[ ] 8 Contact block under the footer (owner-first repos: phone + email above the first ##, no bottom block)
 [ ] English / Vietnamese editions share voice and the eight sections
 [ ] node automation/audit-readme/run.mjs --repo <name> --dir <repo> --meta → 0 errors
 ```

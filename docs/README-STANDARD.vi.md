@@ -63,9 +63,39 @@ Hai bản cùng giọng, cùng tám mục, đổi cùng một PR.
 
 Phần kỹ thuật sâu (kiến trúc, hợp đồng, vận hành, đóng góp, giấy phép) đặt **sau mục 7**, trước footer và liên hệ. Mục 1–6 phải đọc xong trong khoảng 2 phút.
 
-## Ngoại lệ: README sản phẩm viết cho chủ doanh nghiệp (open-kiot) <!-- [2026-12-31 11:34 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — chủ 2026-12-31 -->
+## Khuôn viết cho chủ doanh nghiệp (repo sản phẩm) <!-- [2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — chủ 2026-12-31 -->
 
-README `open-kiot` viết cho chủ cửa hàng, không viết cho dev. Không theo tám mục dưới đây, không mở đầu bằng Agent Less, không có mục nỗi đau hay tiết kiệm. Thứ tự: dòng tầm nhìn, thư chủ dự án (nguyên văn), định vị, rồi tối đa sáu mục `##`: khác gì phần mềm bán hàng thông thường, cách sử dụng (độc lập trước), bắt đầu, tính năng và tiến độ, tìm hiểu thêm. Trạng thái tích hợp phải khớp bằng chứng. Registry bỏ `campaign`, `value`, `scoreboard`, `footer` bằng `omitBlocks`; phần chi tiết nằm ở `docs/` của repo. Ngoại lệ chỉ cho repo này.
+Áp cho open-ketoan, open-cake, open-kiot, open-crm, open-pos. Các README này nói với chủ cửa hàng và chủ doanh nghiệp, không nói với dev. Khuôn này thay tám mục ở trên: không mở đầu bằng Agent Less, không có mục nỗi đau hay tiết kiệm.
+
+**Tệp.** `README.md` tiếng Việt, `README.en.md` tiếng Anh, liên kết qua lại, sửa trong cùng PR.
+
+**Khung, đúng thứ tự.**
+
+```text
+# <Tên sản phẩm>
+**Tiếng Việt** · [English](README.en.md)
+*<dòng tầm nhìn, brand/messaging.json › ecosystemStrategy>*
+> <thư của chủ dự án, nguyên văn, ký kèm điện thoại và email>
+**<định vị: là gì, cho ai>**
+<chạy độc lập thì làm được gì>
+<trang sản phẩm> · <bắt đầu>
+> **Trạng thái.** <cái gì chạy được, cái gì chưa, cái gì chưa kiểm>
+
+## Khác gì …
+## Chọn cách sử dụng       (bảng: cách · được gì · trạng thái · hướng dẫn; chạy độc lập trước)
+## Bắt đầu sử dụng         (lệnh chạy được hôm nay)
+## Tính năng và tiến độ
+## Tìm hiểu thêm và tham gia (tài liệu, giấy phép, báo lỗi)
+```
+
+**Quy tắc.**
+
+- Tối đa sáu mục `##`; nhắm 600–900 từ mỗi bản. Kiến trúc, hợp đồng, ghi chú cho người góp nằm ở `docs/` hoặc một tệp ở gốc repo, liên kết từ mục cuối.
+- Điện thoại và email đứng trên mục `##` đầu tiên, trong thư hoặc (repo chưa có thư) trong một dòng liên hệ. Không có khối liên hệ cuối trang. Thư và cam kết chép nguyên văn; không thêm cam kết cho repo chưa có.
+- Không có khối `campaign`, `value`, `scoreboard`, `footer`, `contact`. Repo được giữ khối thêm khai ở `extraBlocks` (open-ketoan `faq`).
+- Mọi trạng thái phải khớp bằng chứng trong repo đó. Luật tuyên bố vẫn áp dụng.
+
+**Registry.** Repo đã đăng ký đặt `"readmeTemplate": "owner-first"`; danh sách khối bị bỏ nằm một chỗ ở `registry/repositories.json › readmeTemplates`, và audit báo `header-contact` khi thiếu điện thoại hoặc email phía trên mục đầu. open-crm và open-pos chưa có trong registry: làm theo khung bằng tay.
 
 ## Khối sinh tự động
 
@@ -84,7 +114,7 @@ Copy vào mô tả PR khi sửa README:
 [ ] 5 Trụ cột đã có, mỗi cái có trạng thái thật + link
 [ ] 6 Skill đi kèm, mỗi skill "dùng khi…" + prompt/lệnh mẫu
 [ ] 7 Repo liên quan
-[ ] 8 Khối liên hệ dưới footer
+[ ] 8 Khối liên hệ dưới footer (repo theo khuôn chủ doanh nghiệp: điện thoại + email trên mục ## đầu, không có khối cuối)
 [ ] Bản tiếng Anh / tiếng Việt cùng giọng, cùng tám mục
 [ ] node automation/audit-readme/run.mjs --repo <tên> --dir <repo> --meta → 0 lỗi
 ```

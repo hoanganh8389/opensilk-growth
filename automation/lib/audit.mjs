@@ -1,6 +1,6 @@
 // The OpenSilk repo standard as code. Each check returns findings:
 // { level: 'error' | 'warn', id, file?, message, fix? }
-import { findRepo, loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor, missingTranslations } from './core.mjs';
+import { findRepo, loadRegistry, loadMessaging, loadKeywords, loadSkills, hasPath, renderBlock, readBlock, topicsFor, readmeTargets, blockLang, blocksFor, templateFor, missingTranslations } from './core.mjs';
 import { checkDrift, markerOf } from './i18n-drift.mjs';
 import { checkGeo, GEO_FILE } from './geo.mjs';
 import { checkRetailClaims, loadCases } from './retail-claims.mjs';
@@ -123,6 +123,12 @@ export async function auditRepo({ name, source, owner, registry = loadRegistry()
   for (const target of readmeTargets(repo, (f) => files.includes(f))) {
     const p = target.file;
     if (texts[p] == null) texts[p] = await source.read(p);
+    // [2026-12-31 11:56 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — a template without the bottom contact block keeps phone and email above the first section.
+    if (templateFor(repo, registry)?.omitBlocks.includes('contact')) {
+      const header = (texts[p] ?? '').replace(/<!--[\s\S]*?-->/g, '').split(/^## /m)[0];
+      const { phone, email } = messaging.contact;
+      if (!header.includes(phone) || !header.includes(email)) push({ level: 'error', id: 'header-contact', file: p, message: `phone ${phone} and email ${email} must appear above the first "##" section (template "${repo.readmeTemplate}").` });
+    }
     // [2026-12-07 08:35 PM Johnny Chu - Chu Hoàng Anh] OWNER-CONTACT — the owner contact is required in every README of the OWNER (registered repos, private ones included); a business repo made by someone else from a kit never carries it.
     for (const kind of isPrivate ? (registered ? ['contact'] : []) : blocksFor(repo, registry)) {
       const have = readBlock(texts[p], kind);
