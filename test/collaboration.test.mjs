@@ -11,10 +11,11 @@ test('collaboration: EN and VI have the same shape and no empty text', () => {
   for (const k of ['position', 'tagline', 'hero', 'model', 'loop']) assert.deepEqual(shape(c[k].en), shape(c[k].vi), k);
 });
 
-test('collaboration: hundreds of agents stays a vision, said next to the model', () => {
+// [2026-12-31 01:04 PM Johnny Chu - Chu Hoàng Anh] UJS-4 — owner 2026-12-31: no internal caveat on public pages, so the model text itself must not claim hundreds of agents.
+test('collaboration: hundreds of agents stays a vision, never claimed in the public model text', () => {
   assert.equal(c.status, 'vision');
-  assert.match(c.model.en.note, /not a number we have measured/);
-  assert.match(c.model.vi.note, /chưa phải con số đã đo/);
+  assert.doesNotMatch(JSON.stringify(c.model), /hundreds|hàng trăm/i);
+  for (const l of ['en', 'vi']) assert.equal(c.model[l].note, undefined);
 });
 
 test('entities: names and descriptions use the current brand; the old name lives in aliases', () => {

@@ -2619,9 +2619,8 @@
     },
     "model": {
       "en": {
-        "title": "From one agent to hundreds",
+        "title": "Many agents, one module each",
         "lead": "Instead of asking one AI to build a whole ERP, split the work into clear modules: one agent on purchasing, one on inventory, one on invoices, one on HR. Each module follows shared contracts and has its own version and tests.",
-        "note": "Hundreds of agents working together is where we are heading, not a number we have measured.",
         "cards": [
           [
             "One shared foundation",
@@ -2642,9 +2641,8 @@
         ]
       },
       "vi": {
-        "title": "Từ một Agent đến hàng trăm Agent",
+        "title": "Nhiều Agent, mỗi Agent một module",
         "lead": "Thay vì yêu cầu một AI làm cả hệ thống ERP, hãy chia thành những module rõ ràng: Agent làm mua hàng, Agent làm kho, Agent kết nối hóa đơn, Agent làm nhân sự. Mỗi module theo hợp đồng chung, có phiên bản và cách kiểm thử riêng.",
-        "note": "Hàng trăm Agent cùng xây là đích chúng tôi hướng tới, chưa phải con số đã đo.",
         "cards": [
           [
             "Một nền tảng chung",
