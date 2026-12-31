@@ -21,6 +21,9 @@ How Open Backend looks and sounds. Words come from [`brand/messaging.json`](../b
 
 Open Neuralese is always written as two words with a capital N, names the open semantic standard (entity `open-neuralese`) and is introduced with "draft" until bizcity-platform releases v1. Never say it is native latent communication between models or an international standard. <!-- [2026-12-15 05:40 PM Johnny Chu - Chu Hoàng Anh] ON-POS — owner direction 2026-12-15: Open Neuralese positioning --> Proper names and entity ids do not change for keywords. "Open Silk" is a search alias, not a second entity. OpenSilk is never presented as one monolithic ERP, nor as a framework that only writes accounting software.
 
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR -->
+**Level above this table:** the BizCity ecosystem North Star (`BIZCITY-NORTH-STAR-2026-12-31`, [POSITIONING](POSITIONING.md)). Levels, never mixed: BizCity (mission and ecosystem) → Bizcity Open (the open family) → Open Backend (technical foundation) → each app. The hero below is for developer and agent surfaces; surfaces for business owners lead with owning their technology (`ecosystemStrategy.audiencePolicy`).
+
 ## 2. The message, top to bottom
 
 | Layer | Line |

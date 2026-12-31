@@ -3,6 +3,213 @@
   "brand": "Open Backend",
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
+  "ecosystemStrategy": {
+    "_comment": "[2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31: the ecosystem-level destination (BizCity), above the Open Backend vision/mission/northStar, which stay unchanged. Only the Vietnamese vision is the owner's own sentence. [2026-12-31 11:32 PM Johnny Chu - Chu Hoàng Anh] owner approved 2026-12-31 the mission, values, objectives, audience policy, VTOC definition and the EN / zh-CN text (zh-CN has had no native review); the metric is still not measured. Human page: docs/POSITIONING.md (+ .vi.md); records: docs/north-star/.",
+    "decisionId": "BIZCITY-NORTH-STAR-2026-12-31",
+    "version": "1.0.0",
+    "asOf": "2026-12-31",
+    "owner": "Johnny Chu (Chu Hoàng Anh)",
+    "scope": "BizCity ecosystem",
+    "status": {
+      "vision": "owner_defined",
+      "mission": "owner_approved",
+      "values": "owner_approved",
+      "objectives": "owner_approved",
+      "audiencePolicy": "owner_approved",
+      "northStar": "owner_approved_definition",
+      "translations": "owner_approved_en_zh_cn_no_native_review",
+      "approvedBy": "Johnny Chu (Chu Hoàng Anh)",
+      "approvedDate": "2026-12-31"
+    },
+    "vision": {
+      "vi": "Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.",
+      "en": "An ecosystem that empowers as many Vietnamese businesses as possible to become capable of owning and controlling their technology.",
+      "zh-CN": "一个让尽可能多的越南企业具备自主掌握技术能力的生态系统。"
+    },
+    "mission": {
+      "vi": "Trao cho doanh nghiệp Việt Nam, dù nhỏ hay lớn, công nghệ mở, tri thức thực tiễn, phương pháp dùng AI và mạng lưới chuyên gia để tự xây dựng, triển khai, vận hành, tùy chỉnh và làm chủ hệ thống phần mềm, dữ liệu và tri thức của mình; giảm phụ thuộc vào bất kỳ nhà cung cấp đơn lẻ nào.",
+      "en": "Empower Vietnamese businesses of every size with open technology, practical knowledge, AI-enabled methods and a network of experts, so they can build, deploy, operate, adapt and control their own software, data and knowledge without being locked into a single provider.",
+      "zh-CN": "为各种规模的越南企业提供开放技术、实践知识、AI 方法和专家网络，使其能够自行构建、部署、运营、调整并掌控自己的软件、数据和知识，不被任何单一供应商锁定。"
+    },
+    "promise": {
+      "vi": "Phần mềm của mình. Dữ liệu của mình. Công nghệ của mình.",
+      "en": "Your software. Your data. Your technology.",
+      "zh-CN": "自己的软件。自己的数据。自己的技术。"
+    },
+    "values": [
+      {
+        "id": "V01",
+        "key": "ownership",
+        "vi": "Tự chủ thực sự",
+        "en": "Ownership",
+        "inherits": [
+          "Ownership"
+        ]
+      },
+      {
+        "id": "V02",
+        "key": "accessibility",
+        "vi": "Dễ tiếp cận",
+        "en": "Accessibility",
+        "inherits": [
+          "Zero Friction",
+          "Pay for What You Use"
+        ]
+      },
+      {
+        "id": "V03",
+        "key": "evidence-trust",
+        "vi": "Tin cậy có bằng chứng",
+        "en": "Evidence and Trust",
+        "inherits": [
+          "Dual Trust",
+          "Trust Is Evidence"
+        ]
+      },
+      {
+        "id": "V04",
+        "key": "openness-interoperability",
+        "vi": "Mở và liên thông",
+        "en": "Openness and Interoperability",
+        "inherits": [
+          "Standalone by Default. Connected by Design",
+          "Small Core. Unlimited Business"
+        ]
+      },
+      {
+        "id": "V05",
+        "key": "compounding-knowledge",
+        "vi": "Kế thừa và học cùng nhau",
+        "en": "Compounding Knowledge",
+        "inherits": [
+          "Three Less",
+          "Silk",
+          "Open BA"
+        ]
+      },
+      {
+        "id": "V06",
+        "key": "empowerment",
+        "vi": "Trưởng thành cùng cộng đồng",
+        "en": "Empowerment",
+        "inherits": [
+          "Owner First",
+          "Hub",
+          "community"
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "id": "OB1",
+        "vi": "Mở rộng số doanh nghiệp có năng lực tự chủ: hộ kinh doanh, SME, chuỗi.",
+        "en": "More businesses able to own their technology: households, SMEs, chains."
+      },
+      {
+        "id": "OB2",
+        "vi": "Giảm rào cản để doanh nghiệp tiếp quản: thời gian và chi phí từ nhu cầu tới tự vận hành.",
+        "en": "Lower the barrier to take over: time and cost from need to independent operation."
+      },
+      {
+        "id": "OB3",
+        "vi": "Mở rộng công nghệ hữu ích, chất lượng: module độc lập, dữ liệu liền mạch, một lõi kế toán ghi sổ.",
+        "en": "Useful, quality technology: standalone modules, connected data, one accounting core that posts."
+      },
+      {
+        "id": "OB4",
+        "vi": "Nhân bản năng lực qua giáo dục: Hub và Master đào tạo, hỗ trợ, chuyển giao; không là cửa bắt buộc.",
+        "en": "Multiply capability through education: Hubs and Masters train and hand over, never a required gate."
+      },
+      {
+        "id": "OB5",
+        "vi": "Tăng tài sản chung từ bài toán thật; dữ liệu riêng của doanh nghiệp không mặc nhiên thành công cộng.",
+        "en": "Grow shared assets from real problems; a business’s private data is never public by default."
+      },
+      {
+        "id": "OB6",
+        "vi": "Bền vững bằng dịch vụ có giá trị, không khóa doanh nghiệp để giữ doanh thu.",
+        "en": "Sustain through valuable services, never by locking a business in."
+      }
+    ],
+    "priorityOrder": [
+      "vision",
+      "mission",
+      "values",
+      "outcome",
+      "strategy",
+      "audience-positioning",
+      "campaign",
+      "copy",
+      "feature"
+    ],
+    "audiencePolicy": [
+      {
+        "surface": "business-owner",
+        "leadsWith": "own your technology with AI: choose, try, learn, set up",
+        "avoid": "opening with only Three Less, Open Neuralese or the stack"
+      },
+      {
+        "surface": "manifesto",
+        "leadsWith": "the vision verbatim, mission, values, the right to choose",
+        "avoid": "presenting \"as many as possible\" as an achievement"
+      },
+      {
+        "surface": "business-app",
+        "leadsWith": "the pain, the result, readiness, data rights",
+        "avoid": "claiming an integration without an end-to-end check"
+      },
+      {
+        "surface": "developer-agent",
+        "leadsWith": "the experience hero (silkExperience), Agent Less and Three Less, contracts and proof",
+        "avoid": "presenting the foundation as the whole ecosystem or as an automatic orchestrator"
+      },
+      {
+        "surface": "assistant-knowledge",
+        "leadsWith": "own your knowledge and assistant: providers, install, export, limits",
+        "avoid": "saying everything is local when it is not"
+      },
+      {
+        "surface": "hub-academy-masters",
+        "leadsWith": "technology, curriculum, experts, pilot and handover",
+        "avoid": "unapproved franchise, income or certification claims"
+      },
+      {
+        "surface": "campaign",
+        "leadsWith": "KILL SAAS NOW as a voluntary, scoped choice with AI setup",
+        "avoid": "treating 10 minutes / 90% as a service level or attacking all SaaS"
+      },
+      {
+        "surface": "community",
+        "leadsWith": "plain Vietnamese, one real business story or one job",
+        "avoid": "invented cases or numbers"
+      }
+    ],
+    "northStar": {
+      "metricId": "VTOC_LIVE",
+      "vi": "Số doanh nghiệp Việt Nam duy nhất có năng lực tự chủ công nghệ đã xác minh trên hệ thống đang vận hành thật.",
+      "en": "Distinct Vietnamese businesses with verified capability to own their technology, on a system in real operation.",
+      "leading": "VTOC_PILOT",
+      "unit": "distinct verified Vietnamese businesses",
+      "windowDays": 90,
+      "gates": [
+        "O1-control",
+        "O2-run",
+        "O3-data-portability",
+        "O4-skills",
+        "O5-change-and-exit",
+        "O6-trust-and-consent"
+      ],
+      "evidenceRequired": true,
+      "baseline": "UNKNOWN",
+      "definition": "docs/north-star/DECISION.md"
+    },
+    "driverRefs": [
+      "northStar",
+      "retailLeadership",
+      "claimsPolicy",
+      "registry/user-journey.json"
+    ]
+  },
   "category": "An open-source, self-hostable, experience-driven backend for developers and AI agents",
   "vision": "Anyone can build and own trustworthy software with AI.",
   "mission": "Democratize ownership of technology, data and business operations, so people and AI can build, use, replace and upgrade applications independently as one continuous, trusted, self-owned system.",

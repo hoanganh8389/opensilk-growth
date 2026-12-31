@@ -4,6 +4,42 @@
 
 This is the canonical **marketing and communication direction** for Open Backend and every Bizcity Open product. Posts, landing pages, README intros, release notes and talks quote this page. The machine-readable copy is [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); change it there and here in the same pull request.
 
+## The BizCity ecosystem North Star <!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31: ecosystem-level vision -->
+
+> **An ecosystem that empowers as many Vietnamese businesses as possible to become capable of owning and controlling their technology.**
+>
+> Vietnamese original, which governs: **Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.**
+
+Decision `BIZCITY-NORTH-STAR-2026-12-31` v1.0.0. This is the **destination**, not an achievement. It sits above everything below: the rest of this page is the direction of Open Backend, the technical foundation, not of all BizCity.
+
+**Mission** (owner approved 2026-12-31): <!-- [2026-12-31 11:32 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner approved the canon content --> Empower Vietnamese businesses of every size with open technology, practical knowledge, AI-enabled methods and a network of experts, so they can build, deploy, operate, adapt and control their own software, data and knowledge without being locked into a single provider.
+
+**Promise:** Your software. Your data. Your technology.
+
+| ID | Value | Builds on |
+| --- | --- | --- |
+| V01 | Ownership | Ownership |
+| V02 | Accessibility | Zero Friction, Pay for What You Use |
+| V03 | Evidence and Trust | Dual Trust, Trust Is Evidence |
+| V04 | Openness and Interoperability | Standalone by Default. Connected by Design, Small Core. Unlimited Business |
+| V05 | Compounding Knowledge | Three Less, Silk, Open BA |
+| V06 | Empowerment | Owner First, Hub, community |
+
+**Strategic objectives:**
+
+1. More businesses able to own their technology: households, SMEs, chains.
+2. Lower the barrier to take over: time and cost from need to independent operation.
+3. Useful, quality technology: standalone modules, connected data, one accounting core that posts.
+4. Multiply capability through education: Hubs and Masters train and hand over, never a required gate.
+5. Grow shared assets from real problems; a business’s private data is never public by default.
+6. Sustain through valuable services, never by locking a business in.
+
+**Who leads with what:** business owners — own your technology with AI; business apps — pain, result, readiness, data rights; developers and agents — the experience hero, Agent Less, Three Less; the acquisition campaign stays a campaign and never outranks the ecosystem goal. Full matrix: `brand/messaging.json › ecosystemStrategy.audiencePolicy`.
+
+**Ecosystem North Star (definition owner approved 2026-12-31):** VTOC-Live — distinct Vietnamese businesses with verified capability to own their technology on a system in real operation. Current value: **not measured (UNKNOWN)**. Gates O1–O6, funnel and receipts: [decision record](north-star/DECISION.md) (Vietnamese). The Open Backend time-and-cost North Star below is a driver and is unchanged.
+
+**The question for every decision:** does this make more Vietnamese businesses actually capable of owning their technology?
+
 ## Who owns which direction
 
 | Direction | Repository | Holds |

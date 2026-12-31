@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-31 — BizCity ecosystem North Star (BIZCITY-NORTH-STAR-2026-12-31 v1.0.0)
+
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31 -->
+- `brand/messaging.json › ecosystemStrategy`: vision (owner's sentence), mission, six values, objectives, audience policy, VTOC metric definition and EN / zh-CN text (owner approved 2026-12-31; zh-CN without native review; VTOC not measured). Open Backend `vision` / `mission` / `northStar` unchanged.
+- `docs/POSITIONING`, `BRAND`, `STRATEGY` (EN + VI) and `AGENTS.md` point to it; "Agent Less leads" is now scoped to developer and agent surfaces.
+- `docs/north-star/`: decision record, audit register, propagation matrix, S01–S07 baseline and backlog. `test/ecosystem-strategy.test.mjs` guards drift.
+
 ## 2026-12-30 — User Journey Scoreboard for bizcity.vn
 
 <!-- [2026-12-30 09:30 PM Johnny Chu - Chu Hoàng Anh] UJS-1 — owner brief 2026-12-30 -->

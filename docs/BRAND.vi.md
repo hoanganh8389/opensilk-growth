@@ -23,6 +23,9 @@ Open Neuralese luôn viết hai chữ, N hoa, là tên chuẩn ngữ nghĩa mở
 
 Không đổi tên riêng hay entity ID để nhồi từ khoá. "Open Backend" là tên tìm kiếm, không phải thực thể thứ hai. Không trình bày Open Backend như một ERP nguyên khối, cũng không như framework chỉ để viết phần mềm kế toán.
 
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR -->
+**Tầng đứng trên bảng này:** Ngôi sao Bắc Đẩu của hệ sinh thái BizCity (`BIZCITY-NORTH-STAR-2026-12-31`, [POSITIONING](POSITIONING.vi.md)). Bốn tầng không trộn: BizCity (sứ mệnh và hệ sinh thái) → Bizcity Open (họ mã mở) → Open Backend (nền kỹ thuật) → từng app. Hero bên dưới dành cho bề mặt lập trình viên và Agent; bề mặt cho chủ doanh nghiệp dẫn bằng quyền tự làm chủ công nghệ (`ecosystemStrategy.audiencePolicy`).
+
 ## 2. Thông điệp từ trên xuống
 
 | Tầng | Câu |

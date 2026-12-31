@@ -4,6 +4,40 @@
 
 Đây là **định hướng marketing và truyền thông** chuẩn của Open Backend và mọi sản phẩm Bizcity Open. Bài viết, landing page, phần mở đầu README, release note và bài nói đều trích từ trang này. Bản máy đọc là [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); đổi ở đó và ở đây trong cùng một pull request.
 
+## Ngôi sao Bắc Đẩu của hệ sinh thái BizCity <!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — chủ chốt 2026-12-31: tầm nhìn cấp hệ sinh thái -->
+
+> **Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.**
+
+Quyết định `BIZCITY-NORTH-STAR-2026-12-31` v1.0.0. Câu trên là nguyên văn của chủ dự án và là **đích đến**, không phải thành tích đã đạt. Mục này đứng trên mọi phần bên dưới: phần còn lại của trang là định hướng của Open Backend, trục nền kỹ thuật, không phải toàn bộ BizCity.
+
+**Sứ mệnh** (chủ duyệt 2026-12-31): <!-- [2026-12-31 11:32 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — chủ duyệt nội dung canon --> Trao cho doanh nghiệp Việt Nam, dù nhỏ hay lớn, công nghệ mở, tri thức thực tiễn, phương pháp dùng AI và mạng lưới chuyên gia để tự xây dựng, triển khai, vận hành, tùy chỉnh và làm chủ hệ thống phần mềm, dữ liệu và tri thức của mình; giảm phụ thuộc vào bất kỳ nhà cung cấp đơn lẻ nào.
+
+**Lời hứa:** Phần mềm của mình. Dữ liệu của mình. Công nghệ của mình.
+
+| Mã | Giá trị | Kế thừa |
+| --- | --- | --- |
+| V01 | Tự chủ thực sự | Ownership |
+| V02 | Dễ tiếp cận | Zero Friction, Pay for What You Use |
+| V03 | Tin cậy có bằng chứng | Dual Trust, Trust Is Evidence |
+| V04 | Mở và liên thông | Standalone by Default. Connected by Design, Small Core. Unlimited Business |
+| V05 | Kế thừa và học cùng nhau | Three Less, Silk, Open BA |
+| V06 | Trưởng thành cùng cộng đồng | Owner First, Hub, community |
+
+**Mục tiêu chiến lược:**
+
+1. Mở rộng số doanh nghiệp có năng lực tự chủ: hộ kinh doanh, SME, chuỗi.
+2. Giảm rào cản để doanh nghiệp tiếp quản: thời gian và chi phí từ nhu cầu tới tự vận hành.
+3. Mở rộng công nghệ hữu ích, chất lượng: module độc lập, dữ liệu liền mạch, một lõi kế toán ghi sổ.
+4. Nhân bản năng lực qua giáo dục: Hub và Master đào tạo, hỗ trợ, chuyển giao; không là cửa bắt buộc.
+5. Tăng tài sản chung từ bài toán thật; dữ liệu riêng của doanh nghiệp không mặc nhiên thành công cộng.
+6. Bền vững bằng dịch vụ có giá trị, không khóa doanh nghiệp để giữ doanh thu.
+
+**Ai đọc thì dẫn bằng gì:** chủ doanh nghiệp — tự làm chủ công nghệ bằng AI; app nghiệp vụ — nỗi đau, kết quả, mức sẵn sàng, quyền dữ liệu; lập trình viên và Agent — hero kinh nghiệm, Agent Less, ba Less; chiến dịch thu hút người dùng vẫn là chiến dịch, không thắng mục tiêu cấp hệ. Bảng đầy đủ: `brand/messaging.json › ecosystemStrategy.audiencePolicy`.
+
+**North Star cấp hệ (định nghĩa chủ duyệt 2026-12-31):** VTOC-Live — số doanh nghiệp Việt Nam duy nhất có năng lực tự chủ công nghệ đã xác minh trên hệ thống đang chạy thật. Số hiện tại: **chưa đo (UNKNOWN)**. Cổng O1–O6, phễu và biên nhận: [hồ sơ quyết định](north-star/DECISION.md). North Star thời gian và chi phí của Open Backend bên dưới là chỉ số dẫn động, giữ nguyên.
+
+**Câu hỏi cho mọi quyết định:** việc này có giúp nhiều doanh nghiệp Việt Nam hơn thực sự có khả năng tự làm chủ công nghệ không?
+
 ## Repo nào giữ định hướng nào
 
 | Định hướng | Repo | Giữ gì |
