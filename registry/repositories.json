@@ -589,9 +589,6 @@
         "en": "Accounting engine (Vietnam, double-entry ledger)",
         "vi": "Lõi kế toán (Việt Nam, sổ kép)"
       },
-      "extraBlocks": [
-        "faq"
-      ],
       "readme": {
         "README.md": "vi",
         "README.en.md": "en"

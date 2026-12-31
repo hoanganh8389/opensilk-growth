@@ -88,7 +88,7 @@ Applies to open-ketoan, open-cake, open-kiot, open-crm and open-pos. These READM
 
 - At most six `##` sections; aim for 600–900 words per language. Architecture, contracts and contributing notes live in `docs/` or a root document, linked from the last section.
 - Phone and email sit above the first `##`, in the letter or, when the repo has no letter, in one contact line. There is no bottom contact block. A letter and its commitments are copied verbatim; no commitment is added to a repo that does not already carry it.
-- No `campaign`, `value`, `scoreboard`, `footer` or `contact` block. A repo may keep an extra block named in `extraBlocks` (open-ketoan `faq`).
+- No `campaign`, `value`, `scoreboard`, `footer` or `contact` block. A repo may keep an extra block named in `extraBlocks`.
 - Every status must match evidence in that repo. The claims policy still applies.
 
 **Registry.** A registered repo sets `"readmeTemplate": "owner-first"`; the omitted blocks live once in `registry/repositories.json › readmeTemplates`, and the audit reports `header-contact` when phone or email is missing above the first section. open-crm and open-pos are not in the registry yet: they follow the skeleton by hand.

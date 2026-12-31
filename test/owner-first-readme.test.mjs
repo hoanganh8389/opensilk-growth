@@ -12,8 +12,8 @@ test('the template drops the bottom contact block with the campaign blocks', () 
   assert.deepEqual([...DROPPED].sort(), ['campaign', 'contact', 'footer', 'scoreboard', 'value']);
 });
 
-test('the three registered product repos use the template and keep only their own extra blocks', () => {
-  for (const [name, kinds] of [['open-ketoan', ['faq']], ['open-cake', []], ['open-kiot', []]]) {
+test('the three registered product repos use the template and generate no blocks', () => {
+  for (const [name, kinds] of [['open-ketoan', []], ['open-cake', []], ['open-kiot', []]]) {
     const repo = findRepo(name, registry);
     assert.equal(repo.readmeTemplate, 'owner-first', name);
     assert.deepEqual(blocksFor(repo, registry), kinds, name);

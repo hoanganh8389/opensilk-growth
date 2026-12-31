@@ -26,7 +26,8 @@ test('a Vietnamese-first repo gets Vietnamese blocks in README.md and English in
   const targets = readmeTargets(okt, (f) => ['README.md', 'README.en.md'].includes(f));
   assert.deepEqual(targets.map((t) => [t.file, t.lang]), [['README.md', 'vi'], ['README.en.md', 'en']]);
   assert.equal(blockLang('footer', targets[0]), 'vi');
-  assert.ok(blocksFor(okt).includes('faq'));
+  // [2027-01-01 12:11 AM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — open-ketoan's README dropped the FAQ block.
+  assert.ok(!blocksFor(okt).includes('faq'));
 });
 
 test('a repo with one README keeps both languages in footer and contact', () => {
