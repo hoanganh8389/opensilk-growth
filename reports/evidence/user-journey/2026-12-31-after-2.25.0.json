@@ -1,0 +1,152 @@
+{
+  "schema": "bizcity_user_journey_measure@1",
+  "measured_at": "2026-12-31T10:31:44.004Z",
+  "seconds": 84,
+  "base": "https://bizcity.vn",
+  "pages": {
+    "total": 162,
+    "not_200": [],
+    "h1_not_one": [],
+    "no_canonical": [],
+    "no_description": [],
+    "placeholder": [],
+    "source_note_visible": []
+  },
+  "links": {
+    "total": 648,
+    "checked": 486,
+    "broken": [],
+    "not_checked": 0
+  },
+  "english_visitor_broken": [],
+  "search": {
+    "path": "/tim-kiem/?q=",
+    "hits": 10,
+    "total": 10,
+    "results": [
+      {
+        "q": "cài đặt",
+        "want": "/tu-cai-dat/",
+        "status": 200,
+        "top": [
+          "/tu-cai-dat/",
+          "/doi-tac/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "chốt ca lệch tiền két",
+        "want": "/tinh-huong/chot-ca-lech-tien-ket/",
+        "status": 200,
+        "top": [
+          "/tinh-huong/chot-ca-lech-tien-ket/",
+          "/bai-thuc-hanh/kiot-dem-ket-chot-ca/",
+          "/nghiep-vu/ban-hang/ca-ban-doi-tien-ket/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "cong no",
+        "want": "/nghiep-vu/",
+        "status": 200,
+        "top": [
+          "/nghiep-vu/ke-toan/doi-tru-cong-no/",
+          "/nghiep-vu/ke-toan/tuoi-no/",
+          "/nghiep-vu/ke-toan/can-tru-cong-no/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "CRM",
+        "want": "/san-pham/open-cake/",
+        "status": 200,
+        "top": [
+          "/san-pham/open-cake/",
+          "/nghiep-vu/crm/",
+          "/nghiep-vu/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "hoa don",
+        "want": "/nghiep-vu/",
+        "status": 200,
+        "top": [
+          "/nghiep-vu/ke-toan/hoa-don-dien-tu/",
+          "/nghiep-vu/ke-toan/hoa-don-tu-co-quan-thue/",
+          "/nghiep-vu/ke-toan/kiem-tra-chung-tu-hoa-don/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "kho",
+        "want": "/nghiep-vu/ke-toan/",
+        "status": 200,
+        "top": [
+          "/nghiep-vu/ke-toan/phieu-chuyen-kho/",
+          "/nghiep-vu/ke-toan/kiem-ke-kho/",
+          "/nghiep-vu/ke-toan/ton-kho-theo-lo/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "khuyến mại",
+        "want": "/nghiep-vu/ban-hang/",
+        "status": 200,
+        "top": [
+          "/nghiep-vu/ke-toan/chinh-sach-mua-hang/",
+          "/nghiep-vu/ban-hang/chuong-trinh-khuyen-mai/",
+          "/nghiep-vu/ban-hang/chi-phi-khuyen-mai/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "kiểm kê",
+        "want": "/nghiep-vu/",
+        "status": 200,
+        "top": [
+          "/nghiep-vu/ke-toan/kiem-ke-kho/",
+          "/tinh-huong/kiem-ke-lech-so/",
+          "/nghiep-vu/ke-toan/chung-tu-ke-toan/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "phần mềm kế toán mã nguồn mở",
+        "want": "/san-pham/open-ke-toan/",
+        "status": 200,
+        "top": [
+          "/nghiep-vu/ke-toan/bat-dau/",
+          "/san-pham/open-ke-toan/",
+          "/nghiep-vu/"
+        ],
+        "hit": true
+      },
+      {
+        "q": "quản lý bán hàng",
+        "want": "/san-pham/open-kiot/",
+        "status": 200,
+        "top": [
+          "/san-pham/open-kiot/",
+          "/nghiep-vu/ban-hang/kenh-ban-hang/",
+          "/bai-thuc-hanh/mat-hang-va-gia-ban/"
+        ],
+        "hit": true
+      }
+    ]
+  },
+  "demos": [
+    {
+      "url": "https://ketoan.bizcity.vn/",
+      "status": 200,
+      "final_url": "https://ketoan.bizcity.vn/",
+      "title": "ERP"
+    },
+    {
+      "url": "https://libedemo.bizcity.vn/twin/",
+      "status": 200,
+      "final_url": "https://libedemo.bizcity.vn/twin-ai/",
+      "title": "Libenature Twin AI &#8211; Bộ não thứ 2 cho doanh nghiệp &#8211; Libenature"
+    }
+  ]
+}
