@@ -4,7 +4,7 @@
 
 Đây là **định hướng marketing và truyền thông** chuẩn của Open Backend và mọi sản phẩm Bizcity Open. Bài viết, landing page, phần mở đầu README, release note và bài nói đều trích từ trang này. Bản máy đọc là [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); đổi ở đó và ở đây trong cùng một pull request.
 
-## Ngôi sao Bắc Đẩu của hệ sinh thái BizCity <!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — chủ chốt 2026-12-31: tầm nhìn cấp hệ sinh thái -->
+## Ngôi sao Bắc Đẩu của hệ sinh thái BizCity <!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — chủ chốt 2026-12-31: tầm nhìn cấp hệ sinh thái -->
 
 > **Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.**
 

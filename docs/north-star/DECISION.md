@@ -1,6 +1,6 @@
 # Hồ sơ quyết định BIZCITY-NORTH-STAR-2026-12-31
 
-<!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — hồ sơ quyết định, định nghĩa VTOC và biên nhận (đề xuất) -->
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — hồ sơ quyết định, định nghĩa VTOC và biên nhận (đề xuất) -->
 
 **Bản:** 1.0.0 · **Ngày chỉ đạo:** 31/12/2026 · **Chủ quyết:** Johnny Chu (Chu Hoàng Anh) · **Phạm vi:** hệ sinh thái BizCity · **Nguồn máy đọc:** [`brand/messaging.json › ecosystemStrategy`](../../brand/messaging.json)
 

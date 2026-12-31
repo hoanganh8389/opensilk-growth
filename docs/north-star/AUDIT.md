@@ -1,6 +1,6 @@
 # Audit register và ma trận lan truyền
 
-<!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — P0 audit, chỉ đọc -->
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — P0 audit, chỉ đọc -->
 
 Đọc ngày 31/12/2026 qua GitHub API và HTTP công khai. **Chỉ đọc**: không sửa repo nào ngoài opensilk-growth, không sửa website. Đây là nội dung công bố, không phải test sản phẩm. Lần đọc chỉ quét README (AGENTS.md mới ghi SHA, chưa đối chiếu nội dung từng file).
 

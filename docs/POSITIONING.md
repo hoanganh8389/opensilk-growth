@@ -4,7 +4,7 @@
 
 This is the canonical **marketing and communication direction** for Open Backend and every Bizcity Open product. Posts, landing pages, README intros, release notes and talks quote this page. The machine-readable copy is [`brand/messaging.json`](../brand/messaging.json) (`positioning`, `timeTargets`, `showcase`, `claimsPolicy`); change it there and here in the same pull request.
 
-## The BizCity ecosystem North Star <!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31: ecosystem-level vision -->
+## The BizCity ecosystem North Star <!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31: ecosystem-level vision -->
 
 > **An ecosystem that empowers as many Vietnamese businesses as possible to become capable of owning and controlling their technology.**
 >

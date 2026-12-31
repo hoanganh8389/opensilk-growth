@@ -1,4 +1,4 @@
-// [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — drift gate for the ecosystem canon (BIZCITY-NORTH-STAR-2026-12-31):
+// [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — drift gate for the ecosystem canon (BIZCITY-NORTH-STAR-2026-12-31):
 // the owner's vision stays verbatim, the Open Backend fields stay their own, every projection points back, and nothing turns into a result claim.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';

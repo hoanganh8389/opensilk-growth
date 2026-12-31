@@ -13,7 +13,7 @@ Cụm từ khoá ngôi sao Bắc Đẩu: **accounting-connected business softwar
 Tuyên bố: 90% và "10 phút" là **mục tiêu** cho tới khi `opensilk-benchmarks` công bố kết quả tái lập được (xem `brand/messaging.json` → `claimsPolicy`). Dev vốn nghi ngờ lời hứa tiết kiệm token, nên ta thắng bằng cách công khai phương pháp đo.
 
 <!-- [2026-12-05 03:30 PM Johnny Chu - Chu Hoàng Anh] SCOREBOARD-0.1 -->
-<!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR -->
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR -->
 **Phạm vi:** tầm nhìn, sứ mệnh, North Star bên dưới là của Open Backend. Tầng hệ sinh thái đứng trên là `BIZCITY-NORTH-STAR-2026-12-31` trong [POSITIONING](POSITIONING.vi.md): outcome trước (doanh nghiệp đủ khả năng tự làm chủ công nghệ), rồi mới tới các chỉ số dẫn động này. Cụm từ khoá giữ đúng mục tiêu riêng.
 
 ## Tầm nhìn, sứ mệnh, North Star (chốt 2026-12-05; tầm nhìn đổi 2026-12-06)

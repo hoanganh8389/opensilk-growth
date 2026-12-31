@@ -1,6 +1,6 @@
 # Scoreboard triển khai canon (S01–S07) và backlog
 
-<!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — baseline và backlog -->
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — baseline và backlog -->
 
 Quyết định `BIZCITY-NORTH-STAR-2026-12-31`. Điểm này đo **việc đưa canon vào hệ**, không đo số doanh nghiệp tự chủ (VTOC: UNKNOWN). Không cộng với bảng điểm nào khác.
 

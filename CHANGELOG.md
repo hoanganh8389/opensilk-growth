@@ -2,7 +2,7 @@
 
 ## 2026-12-31 — BizCity ecosystem North Star (BIZCITY-NORTH-STAR-2026-12-31 v1.0.0)
 
-<!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31 -->
+<!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31 -->
 - `brand/messaging.json › ecosystemStrategy`: vision (owner's sentence), proposed mission, six values, objectives, audience policy, VTOC metric definition. Open Backend `vision` / `mission` / `northStar` unchanged.
 - `docs/POSITIONING`, `BRAND`, `STRATEGY` (EN + VI) and `AGENTS.md` point to it; "Agent Less leads" is now scoped to developer and agent surfaces.
 - `docs/north-star/`: decision record, audit register, propagation matrix, S01–S07 baseline and backlog. `test/ecosystem-strategy.test.mjs` guards drift.
