@@ -59,6 +59,10 @@ Both editions share the voice and the eight sections and change in the same PR.
 
 Deep technical material (architecture, contracts, operations, contributing, license) goes **after section 7**, before the footer and contact. Sections 1–6 should read in about two minutes.
 
+## Exception: owner-first product README (open-kiot) <!-- [2026-12-31 11:34 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — owner 2026-12-31 -->
+
+The `open-kiot` README addresses store owners, not developers. It does not follow the eight sections below, does not open with Agent Less and has no pain or time-saved sections. Order: vision line, the owner's letter (verbatim), positioning, then at most six `##` sections: how it differs from a regular POS, ways to use it (standalone first), get started, features and progress, learn more. Integration status must match evidence. The registry drops `campaign`, `value`, `scoreboard` and `footer` through `omitBlocks`; detail lives in the repo's `docs/`. This exception covers this repo only.
+
 ## Generated blocks
 
 Never edit inside a marker. Run `node automation/readme-blocks/run.mjs --repo <name> --dir <repo> --write`:
