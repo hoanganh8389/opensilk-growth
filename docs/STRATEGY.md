@@ -17,6 +17,9 @@ Claims: 90% and "10 minutes" are **targets** until `opensilk-benchmarks` publish
 
 **Flywheel:** more useful apps → more verified business decisions → more Silks → better reuse → less unnecessary agent work → more useful apps. A hypothesis to measure, not a growth law.
 
+<!-- [2026-12-31 11:15 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR -->
+**Scope:** the vision, mission and North Star below are Open Backend’s. The ecosystem level above them is `BIZCITY-NORTH-STAR-2026-12-31` in [POSITIONING](POSITIONING.md): outcome first (businesses able to own their technology), then these drivers. Keyword clusters keep their own targets.
+
 ## Vision, mission, North Star (confirmed 2026-12-05; vision updated 2026-12-06)
 
 - **Vision:** Anyone can build and own trustworthy software with AI.
