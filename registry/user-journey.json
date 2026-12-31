@@ -47,6 +47,16 @@
           "evidence": [
             "https://bizcity.vn/"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 3,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Chưa đổi: trang chủ rõ về câu chữ, chưa hỏi người mới.",
+          "evidence": [
+            "https://bizcity.vn/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
       "missing_vi": "Chưa hỏi 5 người mới sau 15 giây."
@@ -78,6 +88,16 @@
           "seen_vi": "Sau bản 2.21.0: tìm theo việc trả đúng 10/10 truy vấn mẫu, gõ không dấu vẫn ra. Ô tìm có ở trang chủ và /huong-dan/. Menu tới đúng ứng dụng trong 2 lần bấm.",
           "evidence": [
             "reports/evidence/user-journey/2026-12-30-after-2.21.0.json"
+          ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Tìm theo việc đúng 10/10 truy vấn mẫu trên 162 trang.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
           ]
         }
       ],
@@ -122,9 +142,20 @@
             "https://bizcity.vn/chon-ban/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Module và ứng dụng ghi trạng thái, bản, ngày; ứng dụng chưa phát hành ghi rõ đang phát triển.",
+          "evidence": [
+            "https://bizcity.vn/danh-muc-module/",
+            "https://bizcity.vn/san-pham/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Bản và ngày phát hành cho các ứng dụng chưa phát hành."
+      "missing_vi": "Kiểm đủ 100% thẻ và người dùng phân biệt đúng."
     },
     {
       "id": "U04",
@@ -166,6 +197,17 @@
             "https://bizcity.vn/demo-open-kiot/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Bản thử Open Cake và quầy Open Kiot bấm lại 26/26 bước trên trang thật.",
+          "evidence": [
+            "https://bizcity.vn/demo-open-cake/",
+            "https://bizcity.vn/demo-open-kiot/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
       "missing_vi": "Tài khoản chỉ xem cho Open Kế Toán; bản thử Open Kiot thật."
@@ -199,9 +241,19 @@
             "https://github.com/hoanganh8389/open-hub/blob/main/docs/bien-ban/cai-dat.md",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Thêm hướng dẫn cài Open Kiot. Cài Open Cake bằng Docker theo README của repo chưa đạt.",
+          "evidence": [
+            "https://bizcity.vn/tu-cai-dat/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Biên bản cài sạch Open Cake, Open Kiot; người ngoài đội cài thử."
+      "missing_vi": "Sửa lỗi dựng ảnh Open Cake; người ngoài đội cài thử."
     },
     {
       "id": "U06",
@@ -233,6 +285,16 @@
             "https://bizcity.vn/demo-open-cake/",
             "https://bizcity.vn/demo-open-kiot/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
+          ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Cả ba phần mềm có bài làm theo với số để so.",
+          "evidence": [
+            "https://bizcity.vn/bai-thuc-hanh/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
           ]
         }
       ],
@@ -267,9 +329,19 @@
             "https://bizcity.vn/bai-thuc-hanh/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: 26 bài có ảnh thật: 16 Open Kế Toán, 5 Open Kiot, 5 Open Cake.",
+          "evidence": [
+            "https://bizcity.vn/bai-thuc-hanh/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Năm bài cho riêng Open Kiot và năm bài cho riêng Open Cake."
+      "missing_vi": "Người dùng thật tự làm theo bài."
     },
     {
       "id": "U08",
@@ -299,6 +371,16 @@
           "evidence": [
             "https://bizcity.vn/nghiep-vu/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
+          ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Chưa đổi.",
+          "evidence": [
+            "https://bizcity.vn/nghiep-vu/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
           ]
         }
       ],
@@ -332,6 +414,16 @@
           "evidence": [
             "https://bizcity.vn/tinh-huong/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
+          ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Chưa đổi.",
+          "evidence": [
+            "https://bizcity.vn/tinh-huong/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
           ]
         }
       ],
@@ -367,9 +459,19 @@
             "https://bizcity.vn/demo-open-cake/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Khách tải bản Open Kế Toán riêng, có nhãn, đặt lại và xoá được; tệp trên trang khớp bản đã kiểm.",
+          "evidence": [
+            "https://bizcity.vn/demo-ke-toan/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Môi trường cách ly cho từng người thử ở Open Kế Toán."
+      "missing_vi": "Phòng thử tự hết hạn; người không biết Docker chưa thử được."
     },
     {
       "id": "U11",
@@ -401,9 +503,19 @@
             "https://github.com/hoanganh8389/open-hub/blob/main/docs/nghiem-thu/open-ke-toan-0.6.1.md",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: 49 việc nghiệm thu có kết quả cho cả ba phần mềm, kiểm quyền và cách ly đơn vị.",
+          "evidence": [
+            "https://bizcity.vn/nghiem-thu/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Checklist và lượt kiểm cho Open Kiot, Open Cake."
+      "missing_vi": "Người ngoài đội chạy checklist; bốn mục Docker của Open Cake chạy lại có lưu đầu ra."
     },
     {
       "id": "U12",
@@ -434,9 +546,19 @@
             "https://bizcity.vn/prompt/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Mỗi cách bắt đầu có kết quả mẫu từ lượt chạy thật.",
+          "evidence": [
+            "https://bizcity.vn/prompt/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Ví dụ đầu ra cho từng cách bắt đầu."
+      "missing_vi": "Người dùng chọn đúng cách bắt đầu."
     },
     {
       "id": "U13",
@@ -468,9 +590,19 @@
             "https://github.com/hoanganh8389/open-hub/blob/main/docs/prompt/BIEN-BAN.md",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: 15/15 prompt chạy đạt bằng Claude; một prompt dừng ở bước người xác nhận.",
+          "evidence": [
+            "https://bizcity.vn/prompt/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Chạy đạt cả 15 prompt."
+      "missing_vi": "Khách tự chạy; thử bằng AI khác."
     },
     {
       "id": "U14",
@@ -502,9 +634,19 @@
             "https://bizcity.vn/danh-muc-module/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: 29/33 module hiện bài kiểm tự động đã chạy.",
+          "evidence": [
+            "https://bizcity.vn/danh-muc-module/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Bằng chứng kiểm cho từng module."
+      "missing_vi": "Bài kiểm cho bốn module còn lại."
     },
     {
       "id": "U15",
@@ -536,9 +678,19 @@
             "https://bizcity.vn/yeu-cau/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Gửi thử trên trang thật nhận mã, tra lại được trạng thái. Trước bản này form bị máy chủ chặn.",
+          "evidence": [
+            "https://bizcity.vn/yeu-cau/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Gửi thử một yêu cầu trên trang thật và tra lại bằng mã."
+      "missing_vi": "Xác nhận thư báo tới hộp quản trị; khách thật gửi."
     },
     {
       "id": "U16",
@@ -568,6 +720,16 @@
             "https://bizcity.vn/tich-hop/",
             "https://github.com/hoanganh8389/open-hub/blob/main/docs/bien-ban/tich-hop-0.6.1.md",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
+          ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Thêm công thức nhận tin khi chứng từ vào sổ và nối quầy Open Kiot.",
+          "evidence": [
+            "https://bizcity.vn/tich-hop/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
           ]
         }
       ],
@@ -602,9 +764,19 @@
             "https://bizcity.vn/van-hanh/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Thêm https và dựng lại vào bản cài mới.",
+          "evidence": [
+            "https://bizcity.vn/van-hanh/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "HTTPS, khôi phục sang máy khác, một đơn vị thật nghiệm thu."
+      "missing_vi": "Chứng chỉ thật, máy vật lý khác, đơn vị thật nghiệm thu."
     },
     {
       "id": "U18",
@@ -636,6 +808,16 @@
             "https://bizcity.vn/van-hanh/",
             "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Chưa đổi.",
+          "evidence": [
+            "https://bizcity.vn/bang-gia/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
       "missing_vi": "Giá đám mây và gói hỗ trợ."
@@ -659,9 +841,20 @@
           "evidence": [
             "https://bizcity.vn/lien-he/"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 4,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Form liên hệ gửi thử nhận mã trên trang thật; có trang chọn bản phù hợp.",
+          "evidence": [
+            "https://bizcity.vn/lien-he/",
+            "https://bizcity.vn/chon-ban/",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Gửi thử trên staging, có biên nhận; checklist phù hợp."
+      "missing_vi": "Xác nhận thư báo tới hộp quản trị; thời gian trả lời."
     },
     {
       "id": "U20",
@@ -683,9 +876,19 @@
           "evidence": [
             "reports/evidence/user-journey/2026-12-30-baseline.json"
           ]
+        },
+        {
+          "as_of": "2026-12-31",
+          "score": 2,
+          "checked_by": "live",
+          "seen_vi": "Sau bản 2.25.0: Khách tiếng Anh không gặp trang lỗi, điện thoại phóng to được. Bản tiếng Anh vẫn dịch dở.",
+          "evidence": [
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json",
+            "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
+          ]
         }
       ],
-      "missing_vi": "Dịch đủ, sửa từ sai, kiểm bàn phím và khả năng tiếp cận."
+      "missing_vi": "Dịch đủ, sửa từ sai."
     }
   ],
   "roles": [
@@ -1532,9 +1735,9 @@
       "vi": "Không có liên kết hay nút quan trọng nào chết hoặc dẫn sai trạng thái",
       "en": "No dead or wrongly labelled critical link",
       "status": "pass",
-      "seen_vi": "152 trang trả 200; 400/407 liên kết sống ngay lần đầu, 7 liên kết quá giờ mở lại đều trả 200.",
+      "seen_vi": "162 trang trả 200; 486/486 liên kết sống.",
       "evidence": [
-        "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
+        "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
       ],
       "as_of": "2026-12-31"
     },
@@ -1595,9 +1798,9 @@
       "vi": "Canonical, đường dẫn cũ và phép chiếu không hỏng",
       "en": "Canonical, legacy URLs and projections intact",
       "status": "pass",
-      "seen_vi": "152/152 trang có canonical và trả 200.",
+      "seen_vi": "162/162 trang có canonical và trả 200.",
       "evidence": [
-        "reports/evidence/user-journey/2026-12-31-after-2.24.0.json"
+        "reports/evidence/user-journey/2026-12-31-after-2.25.0.json"
       ],
       "as_of": "2026-12-31"
     },
