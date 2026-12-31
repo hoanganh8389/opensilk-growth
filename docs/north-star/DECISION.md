@@ -1,6 +1,7 @@
 # Hồ sơ quyết định BIZCITY-NORTH-STAR-2026-12-31
 
 <!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — hồ sơ quyết định, định nghĩa VTOC và biên nhận (đề xuất) -->
+<!-- [2026-12-31 11:32 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — chủ duyệt nội dung canon 2026-12-31 -->
 
 **Bản:** 1.0.0 · **Ngày chỉ đạo:** 31/12/2026 · **Chủ quyết:** Johnny Chu (Chu Hoàng Anh) · **Phạm vi:** hệ sinh thái BizCity · **Nguồn máy đọc:** [`brand/messaging.json › ecosystemStrategy`](../../brand/messaging.json)
 
@@ -11,8 +12,8 @@
 | Phần | Trạng thái |
 | --- | --- |
 | Tầm nhìn (câu trên) | Chủ chốt, nguyên văn |
-| Sứ mệnh, sáu giá trị, mục tiêu, ma trận audience, bản EN và ZH | **Đề xuất**, chờ chủ xác nhận |
-| VTOC, cổng O1–O6, cửa sổ 90 ngày, biên nhận | **Đề xuất**, chưa đo, chưa có nơi ghi |
+| Sứ mệnh, sáu giá trị, mục tiêu, ma trận audience, bản EN và ZH | Chủ duyệt 31/12/2026; bản ZH chưa được người bản ngữ soát |
+| Định nghĩa VTOC (cổng O1–O6, cửa sổ 90 ngày, biên nhận) | Chủ duyệt 31/12/2026; **chưa đo (UNKNOWN)**, chưa có nơi ghi |
 
 Không đổi: `vision`, `mission`, `northStar` của Open Backend; `retailLeadership`; `claimsPolicy`; chiến dịch KILL SAAS NOW.
 

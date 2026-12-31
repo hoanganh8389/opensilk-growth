@@ -27,10 +27,12 @@ test('the ecosystem level does not overwrite the Open Backend level', () => {
   assert.notEqual(m.mission, s.mission.en);
 });
 
-test('the outcome metric stays proposed and unmeasured until evidence exists', () => {
+// [2026-12-31 11:32 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner approved the definition 2026-12-31; the value stays unmeasured.
+test('the outcome metric is approved as a definition and stays unmeasured until evidence exists', () => {
   assert.equal(s.northStar.metricId, 'VTOC_LIVE');
-  assert.equal(s.status.northStar, 'proposed_metric_definition');
+  assert.equal(s.status.northStar, 'owner_approved_definition');
   assert.equal(s.northStar.baseline, 'UNKNOWN');
+  assert.equal(s.status.approvedDate, '2026-12-31');
   assert.equal(s.northStar.evidenceRequired, true);
   assert.equal(s.northStar.gates.length, 6);
   read(s.northStar.definition);

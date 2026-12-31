@@ -4,7 +4,7 @@
   "ecosystem": "Bizcity Open",
   "owner": "hoanganh8389",
   "ecosystemStrategy": {
-    "_comment": "[2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31: the ecosystem-level destination (BizCity), above the Open Backend vision/mission/northStar, which stay unchanged. Only the Vietnamese vision is the owner's own sentence; mission, values, objectives, audience policy and the metric are proposals until the owner confirms them. Human page: docs/POSITIONING.md (+ .vi.md); records: docs/north-star/.",
+    "_comment": "[2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31: the ecosystem-level destination (BizCity), above the Open Backend vision/mission/northStar, which stay unchanged. Only the Vietnamese vision is the owner's own sentence. [2026-12-31 11:32 PM Johnny Chu - Chu Hoàng Anh] owner approved 2026-12-31 the mission, values, objectives, audience policy, VTOC definition and the EN / zh-CN text (zh-CN has had no native review); the metric is still not measured. Human page: docs/POSITIONING.md (+ .vi.md); records: docs/north-star/.",
     "decisionId": "BIZCITY-NORTH-STAR-2026-12-31",
     "version": "1.0.0",
     "asOf": "2026-12-31",
@@ -12,11 +12,14 @@
     "scope": "BizCity ecosystem",
     "status": {
       "vision": "owner_defined",
-      "mission": "proposed",
-      "values": "proposed",
-      "objectives": "proposed",
-      "audiencePolicy": "proposed",
-      "northStar": "proposed_metric_definition"
+      "mission": "owner_approved",
+      "values": "owner_approved",
+      "objectives": "owner_approved",
+      "audiencePolicy": "owner_approved",
+      "northStar": "owner_approved_definition",
+      "translations": "owner_approved_en_zh_cn_no_native_review",
+      "approvedBy": "Johnny Chu (Chu Hoàng Anh)",
+      "approvedDate": "2026-12-31"
     },
     "vision": {
       "vi": "Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.",
