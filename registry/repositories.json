@@ -943,6 +943,7 @@
     {
       "name": "bizcity-learning",
       "role": "core",
+      "ecosystemTable": false,
       "pin": 0,
       "description": "BizCity Learning: chương trình giúp chủ doanh nghiệp Việt Nam tự làm chủ công nghệ, dữ liệu, giá trị và bản sắc của mình.",
       "topics": [
