@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01 — open-backend README on the open-kiot frame
+
+<!-- [2027-01-01 11:55 AM Johnny Chu - Chu Hoàng Anh] README-DEV-FRAMEWORK -->
+- Registry `open-silk`: no `pitch`, `capabilities`, `faq` or `scoreboard` block in the README; `campaign`, `footer` and `contact` stay. The moved text lives in `docs/OVERVIEW.md` of that repo.
+- `docs/README-STANDARD` and `docs/GEO` (EN + VI) describe the new frame, including the TypeScript / Node.js / PostgreSQL line.
+
 ## 2026-12-31 — BizCity ecosystem North Star (BIZCITY-NORTH-STAR-2026-12-31 v1.0.0)
 
 <!-- [2026-12-31 11:12 PM Johnny Chu - Chu Hoàng Anh] NORTH-STAR — owner direction 2026-12-31 -->
