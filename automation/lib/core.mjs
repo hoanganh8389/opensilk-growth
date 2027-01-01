@@ -172,7 +172,8 @@ function renderBlockFor(kind, lang, repoName, { registry = loadRegistry(), messa
   if (kind === 'value') return renderValue(L, messaging, findRepo(repoName, registry), owner);
   if (kind === 'ecosystem') {
     const order = { hub: 0, kit: 1, skill: 1, core: 2, business: 3 }; // business (pilot / app repos of the owner): last; [2026-12-12 10:15 PM Johnny Chu - Chu Hoàng Anh] AGENTLESS — skill: a standalone Agent Skill
-    const repos = [...registry.repositories].sort((a, b) => order[a.role] - order[b.role] || (a.pin || 99) - (b.pin || 99));
+    // [2027-01-01 10:55 PM Johnny Chu - Chu Hoàng Anh] BIZCITY-LEARNING — ecosystemTable: false keeps a business-owner repo out of the developer table.
+    const repos = registry.repositories.filter((r) => r.ecosystemTable !== false).sort((a, b) => order[a.role] - order[b.role] || (a.pin || 99) - (b.pin || 99));
     // [2026-12-14 12:10 AM Johnny Chu - Chu Hoàng Anh] AGENT-LESS — every row says which Less the repo serves.
     const lessName = (r) => messaging.agentLess.less.find((x) => x.id === r.agentLess?.less)?.name ?? '—';
     const head = tr(L, '| Repo | Role | Reduces |\n| --- | --- | --- |', '| Repo | Vai trò | Giảm việc gì |\n| --- | --- | --- |', '| 仓库 | 角色 | 减少什么 |\n| --- | --- | --- |');

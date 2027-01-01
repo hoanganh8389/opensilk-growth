@@ -939,6 +939,52 @@
         "en": "replacements already found and checked are reused, not searched for again",
         "vi": "phương án thay thế đã tìm và đã kiểm được dùng lại, không tìm lại từ đầu"
       }
+    },
+    {
+      "name": "bizcity-learning",
+      "role": "core",
+      "ecosystemTable": false,
+      "pin": 0,
+      "description": "BizCity Learning: chương trình giúp chủ doanh nghiệp Việt Nam tự làm chủ công nghệ, dữ liệu, giá trị và bản sắc của mình.",
+      "topics": [
+        "vietnam",
+        "small-business",
+        "business-owners",
+        "training",
+        "curriculum",
+        "digital-ownership",
+        "accounting",
+        "retail"
+      ],
+      "keywords": [
+        "business-analysis-library"
+      ],
+      "manage": {
+        "description": true,
+        "topics": false
+      },
+      "short": {
+        "en": "Training for Vietnamese business owners: 6 volumes, 36 small wins (drafts)",
+        "vi": "Chương trình đào tạo chủ doanh nghiệp: 6 volume, 36 Small Win (bản nháp)"
+      },
+      "license": {
+        "spdx": null,
+        "source": "LICENSE: all rights reserved until the owner picks a licence (2027-01-01)"
+      },
+      "readme": {
+        "README.md": "vi"
+      },
+      "agentLess": {
+        "less": "rediscovery",
+        "en": "lessons and checks a business owner can repeat",
+        "vi": "bài học và cách kiểm để chủ doanh nghiệp làm lại được"
+      },
+      "omitBlocks": [
+        "campaign",
+        "scoreboard",
+        "footer"
+      ],
+      "_comment": "[2027-01-01 Johnny Chu - Chu Hoàng Anh] BIZCITY-LEARNING — owner made the repo public 2027-01-01; business-owner surface (ecosystemStrategy.audiencePolicy), so no campaign, scoreboard or footer block"
     }
   ]
 }

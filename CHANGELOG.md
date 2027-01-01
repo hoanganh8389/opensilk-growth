@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-01 — bizcity-learning registered
+
+<!-- [2027-01-01 10:50 PM Johnny Chu - Chu Hoàng Anh] BIZCITY-LEARNING -->
+- New public repo `bizcity-learning`: training for business owners, all lessons still drafts. Business-owner surface, so no campaign, scoreboard or footer block.
+- Topics are not synced: the shared base topics say "open-source", and the repo has no open licence yet.
+- New registry flag `ecosystemTable: false`: the repo stays out of the ecosystem table, so the other READMEs do not change.
+
 ## 2027-01-01 — open-backend README on the open-kiot frame
 
 <!-- [2027-01-01 11:55 AM Johnny Chu - Chu Hoàng Anh] README-DEV-FRAMEWORK -->
