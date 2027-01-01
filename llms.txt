@@ -89,7 +89,7 @@ AI keeps rebuilding the same foundation, rewriting the same functions and redisc
 - [awesome-kill-saas](https://github.com/hoanganh8389/awesome-kill-saas): Awesome Kill SaaS: KILL SAAS NOW. 10 minutes, 90% done. Open-source alternatives, AI skills and reproducible recipes for customers, sales and numbers, with scoped checks and an honest run ledger.
 
 ## Optional
-- [open-silk](https://github.com/hoanganh8389/open-silk): Open-source, self-hostable backend for developers and AI agents. Silks give AI reusable real-world experience. Agent Less. Build More.
+- [open-silk](https://github.com/hoanganh8389/open-silk): Open-source, self-hostable TypeScript + PostgreSQL backend for developers and AI agents. Silks give AI reusable real-world experience.
 - [open-ketoan](https://github.com/hoanganh8389/open-ketoan): Open-source Vietnamese accounting engine (TT99) for AI-built ERP, POS and CRM: every sale, purchase and stock move posts to a real double-entry ledger. GPL-2.0-or-later.
 - [open-cake](https://github.com/hoanganh8389/open-cake): Open Customer Framework: web CRM on the open-ketoan stack, one codebase and one database per site; contact_id is the axis across every channel. GPL-2.0-or-later.
 - [open-kiot](https://github.com/hoanganh8389/open-kiot): Open-Kiot: retail POS for store chains on open-silk. The till keeps selling when accounting is offline; sales and returns post to open-ketoan after commit; order requests come from open-cake. GPL-2.0-or-later.

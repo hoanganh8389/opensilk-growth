@@ -4,6 +4,7 @@
 
 <!-- [2027-01-01 11:55 AM Johnny Chu - Chu Hoàng Anh] README-DEV-FRAMEWORK -->
 - Registry `open-silk`: no `pitch`, `capabilities`, `faq` or `scoreboard` block in the README; `campaign`, `footer` and `contact` stay. The moved text lives in `docs/OVERVIEW.md` of that repo.
+- GitHub description of open-backend names TypeScript + PostgreSQL (owner approved 2027-01-01).
 - `docs/README-STANDARD` and `docs/GEO` (EN + VI) describe the new frame, including the TypeScript / Node.js / PostgreSQL line.
 
 ## 2026-12-31 — BizCity ecosystem North Star (BIZCITY-NORTH-STAR-2026-12-31 v1.0.0)

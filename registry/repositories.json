@@ -514,7 +514,7 @@
         "README.vi.md": "vi",
         "README.zh-CN.md": "zh-CN"
       },
-      "description": "Open-source, self-hostable backend for developers and AI agents. Silks give AI reusable real-world experience. Agent Less. Build More.",
+      "description": "Open-source, self-hostable TypeScript + PostgreSQL backend for developers and AI agents. Silks give AI reusable real-world experience.",
       "topics": [
         "backend",
         "self-hosted",
