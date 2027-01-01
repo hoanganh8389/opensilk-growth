@@ -106,7 +106,7 @@ Seed vocabulary: `registry/keywords.json` (clusters, primary phrase, supporting 
 
 - One definition in `registry/entities.json`: `open-neuralese` (the standard) and `open-library` (Open BA, the open-source business analysis library; formerly Open Library, which stays an alias) <!-- [2026-12-22 01:39 PM Johnny Chu - Chu Hoàng Anh] OPEN-BA — owner 2026-12-22: Open Library renamed Open BA -->. Quote them; do not restate them.
 - Keyword cluster `open-neuralese` targets open-silk, tracking-open-library and this repo. Pages that name it link the draft standard and say "draft".
-- The open-silk README carries the Open Neuralese section through the generated `pitch` block; the FAQ block answers "What is Open Neuralese?". Never hand-write either.
+- In open-backend the Open Neuralese section and the answer to "What is Open Neuralese?" live in `docs/OVERVIEW.md`, linked from the README.
 - Never present Open Neuralese as latent communication between models, an embedding format or an established international standard; never attach a saving, accuracy or ranking claim to it before opensilk-benchmarks publishes a controlled run.
 
 ### Accounting-connected discovery <!-- [2026-12-14 04:33 PM Johnny Chu - Chu Hoàng Anh] POS-V2 — owner decision 2026-12-14: accounting-connected business software is the market focus -->

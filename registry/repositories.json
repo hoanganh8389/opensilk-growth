@@ -514,7 +514,7 @@
         "README.vi.md": "vi",
         "README.zh-CN.md": "zh-CN"
       },
-      "description": "Open-source, self-hostable backend for developers and AI agents. Silks give AI reusable real-world experience. Agent Less. Build More.",
+      "description": "Open-source, self-hostable TypeScript + PostgreSQL backend for developers and AI agents. Silks give AI reusable real-world experience.",
       "topics": [
         "backend",
         "self-hosted",
@@ -546,11 +546,10 @@
         "en": "Open Backend: self-hostable backend for developers and AI agents, with a business framework for accounting-connected business software (`@bizcity/*`)",
         "vi": "Open Backend: backend tự host được cho lập trình viên và AI Agent, kèm business framework cho phần mềm liên thông kế toán (`@bizcity/*`)"
       },
-      "extraBlocks": [
-        "pitch",
-        "capabilities",
-        "faq"
+      "omitBlocks": [
+        "scoreboard"
       ],
+      "_readme": "[2027-01-01 11:55 AM Johnny Chu - Chu Hoàng Anh] README-DEV-FRAMEWORK — owner 2027-01-01: README follows the open-kiot frame for developers; pitch, capabilities, faq and scoreboard text moved to docs/OVERVIEW.md in that repo.",
       "agentLess": {
         "less": "rebuilding",
         "en": "the business application foundation and its verification tools",
